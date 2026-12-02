@@ -3,7 +3,7 @@
   python scripts/build_fund.py    holt reihum die Titel mit den ältesten Daten (Watchlist zuerst, dann Datenbank)
                                   und schreibt site/fundamental.json
 
-Pro Lauf FUND_MAX Titel (Standard 100), weil Yahoo pro Titel drei Abrufe braucht. Werte in Millionen der Berichtswährung.
+Pro Lauf FUND_MAX Titel (Standard 300), weil Yahoo pro Titel drei Abrufe braucht. Werte in Millionen der Berichtswährung.
 Datenquelle: Yahoo Finance über yfinance (ohne Key).
 """
 import json
@@ -85,7 +85,7 @@ def main():
     if not titles:
         log("Keine Titel für Fundamentaldaten.")
         return
-    per = int(os.environ.get("FUND_MAX") or 100)
+    per = int(os.environ.get("FUND_MAX") or 300)
     # zuerst, was noch fehlt (Watchlist vor Datenbank), dann die ältesten
     order = sorted(titles, key=lambda x: (x[0] in items, (items.get(x[0]) or {}).get("t", ""), x[2]))
     t0, ok, tried = time.time(), 0, 0
