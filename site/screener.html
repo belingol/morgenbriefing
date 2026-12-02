@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screener · Morgenbriefing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#C8281C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="screener.css">
+</head>
+<body class="pg-scr">
+<header class="appbar">
+  <div class="appbar-in">
+    <a class="brand" href="./"><img class="logo" src="icon.svg" alt="" width="28" height="28">Morgenbriefing</a>
+    <nav class="appnav" aria-label="Seiten"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M18 9h2v9a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg><span>Briefing</span></a><a href="kurse.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m4 15 5-5 4 4 7-8"/><path d="M15 6h5v5"/></svg><span>Kurse</span></a><a href="etfs.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span>ETFs</span></a><a href="screener.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5Z"/></svg><span>Screener</span></a><a href="netz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.4 7.6 15.6 6.4M7.3 9.2l3.5 6.6M16.8 8.2l-3.6 7.6"/></svg><span>Zusammenhänge</span></a><a href="maerkte.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M6 16V11M10 16V6M14 16v-4M18 16V8"/></svg><span>Märkte</span></a><a href="portfolio.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9Z"/><path d="M15 3.4A9 9 0 0 1 20.6 9H15Z"/></svg><span>Portfolio</span></a><a href="copytrading.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copytrading</span></a></nav>
+  </div>
+</header>
+
+<main class="scr">
+  <div class="scr-head">
+    <h1 class="ptitle">Screener</h1>
+    <div class="stamp" id="stamp">Daten werden geladen …</div>
+  </div>
+  <div class="scr-presets" id="presets" role="group" aria-label="Vorlagen"></div>
+  <div class="scr-layout">
+    <form class="scr-filter" id="filter" aria-label="Filter" autocomplete="off">
+      <input class="search" id="q" type="search" placeholder="Name oder Kürzel" aria-label="Suchen">
+      <div class="seg-ctl" id="mkt" role="group" aria-label="Markt">
+        <button type="button" data-v="" aria-pressed="true">Alle</button><button type="button" data-v="us" aria-pressed="false">USA</button><button type="button" data-v="ch" aria-pressed="false">Schweiz</button><button type="button" data-v="asia" aria-pressed="false">Asien</button>
+      </div>
+      <div class="seg-ctl" id="src" role="group" aria-label="Quelle">
+        <button type="button" data-v="" aria-pressed="true">Alle</button><button type="button" data-v="w" aria-pressed="false">Watchlist</button><button type="button" data-v="db" aria-pressed="false">Datenbank</button>
+      </div>
+      <label class="fl">Branche<select class="select" id="sec"><option value="">Alle Branchen</option></select></label>
+      <details class="fx" id="fx" open><summary>Filter nach Kennzahlen</summary>
+      <fieldset class="fs"><legend>Bewertung</legend>
+        <label class="fl">KGV bis<input type="number" inputmode="decimal" min="0" step="1" data-f="pe" data-op="max" placeholder="z. B. 20"></label>
+        <label class="fl">KGV erwartet bis<input type="number" inputmode="decimal" min="0" step="1" data-f="fpe" data-op="max" placeholder="z. B. 18"></label>
+        <label class="fl">Kurs-Buchwert bis<input type="number" inputmode="decimal" min="0" step="0.5" data-f="pb" data-op="max" placeholder="z. B. 3"></label>
+      </fieldset>
+      <fieldset class="fs"><legend>Dividende und Wachstum</legend>
+        <label class="fl">Dividende ab %<input type="number" inputmode="decimal" min="0" step="0.5" data-f="dy" data-op="min" placeholder="z. B. 3"></label>
+        <label class="fl">Umsatzwachstum ab %<input type="number" inputmode="decimal" step="1" data-f="rg" data-op="min" placeholder="z. B. 10"></label>
+        <label class="fl">Gewinnwachstum ab %<input type="number" inputmode="decimal" step="1" data-f="eg" data-op="min" placeholder="z. B. 10"></label>
+        <label class="fl">Nettomarge ab %<input type="number" inputmode="decimal" step="1" data-f="pm" data-op="min" placeholder="z. B. 15"></label>
+      </fieldset>
+      <fieldset class="fs"><legend>Momentum</legend>
+        <label class="fl">3 Monate ab %<input type="number" inputmode="decimal" step="1" data-f="m3" data-op="min" placeholder="z. B. 5"></label>
+        <label class="fl">1 Jahr ab %<input type="number" inputmode="decimal" step="1" data-f="j1" data-op="min" placeholder="z. B. 20"></label>
+        <label class="fl chk"><input type="checkbox" id="a200"> Über der 200-Tage-Linie</label>
+      </fieldset>
+      </details>
+      <button type="button" class="more" id="reset">Filter zurücksetzen</button>
+    </form>
+    <section class="scr-res" aria-label="Ergebnisse">
+      <div class="scr-count" id="count"></div>
+      <div class="scr-table"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+      <button class="more" id="moreRows" hidden>Mehr anzeigen</button>
+      <p class="foot">Kennzahlen von Yahoo Finance, ein Teil der Datenbank wird reihum ergänzt. KGV = Kurs-Gewinn-Verhältnis der letzten 12 Monate.
+        Wachstum = letztes Quartal zum Vorjahresquartal. Momentum aus dem Kursverlauf. Ein Klick auf eine Aktie öffnet sie unter Kurse. Keine Anlageberatung.</p>
+    </section>
+  </div>
+</main>
+<script src="common.js"></script>
+<script src="screener.js"></script>
+</body>
+</html>

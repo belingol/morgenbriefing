@@ -156,8 +156,8 @@ function dinfo(key) { const [y, m, d] = key.split('-').map(Number); const dt = n
 const SORT = { 0: '00:00', 1: '12:00', 2: '16:00', 3: '22:00', 4: '23:58' };
 function sortKey(e) { return e.k === 'earnings' ? SORT[e.sk] || '23:58' : (e.t || '00:00'); }
 function evRow(e) {
-  const earn = e.k === 'earnings';
-  const kind = earn ? '<span class="kind earnings">Earnings</span>' : '<span class="kind trading">Handelstag</span>';
+  const earn = e.k === 'earnings', makro = e.k === 'makro';
+  const kind = earn ? '<span class="kind earnings">Earnings</span>' : makro ? `<span class="kind makro">${esc(e.thema || 'Wirtschaft')}</span>${e.imp === 3 ? '<span class="imp" title="Hohe Wirkung auf die Märkte">wichtig</span>' : ''}` : '<span class="kind trading">Handelstag</span>';
   const tcls = earn ? ' class="k"' : '';
   const open = earn && window.MBE && e._i != null;
   const attrs = open ? ` ev-earn" tabindex="0" role="button" data-ei="${e._i}" aria-label="${esc(e.title)}: Details zu den Quartalszahlen` : '';
@@ -272,12 +272,13 @@ function renderSummary(now) {
   const keys = dayKeys(now);
   const today = keys.length ? eventsFor(keys[0]) : [];
   const earn = today.filter(e => e.k === 'earnings' && !e.late).length;
+  const mk = today.filter(e => e.k === 'makro' && e.imp === 3).length;
   const news = (DATA.news || []).filter(n => pass(n.m, n.w));
   const imp = news.filter(n => n.prio).length;
   const open = EXCHANGES.filter(ex => state.markets.has(ex.market) && phase(ex, now.getTime(), now) === 'open').length;
   const hol = keys.reduce((s, k) => s + (DATA.events || []).filter(e => e.d === k && e.k === 'trading' && /geschlossen|früher/.test(e.title) && state.markets.has(e.m)).length, 0);
   document.getElementById('summary').innerHTML =
-    `<span><b>${earn}</b> Earnings heute</span><span><b>${news.length}</b> Schlagzeilen, davon <b>${imp}</b> wichtig</span><span><b>${open}</b> Märkte gerade offen</span><span>${hol ? `<b>${hol}</b> Feiertag${hol === 1 ? '' : 'e'} oder verkürzte Tage diese Woche` : 'Keine Feiertage diese Woche'}</span>`;
+    `<span><b>${earn}</b> Earnings heute</span><span><b>${mk}</b> wichtige Wirtschaftsdaten heute</span><span><b>${news.length}</b> Schlagzeilen, davon <b>${imp}</b> wichtig</span><span><b>${open}</b> Märkte gerade offen</span><span>${hol ? `<b>${hol}</b> Feiertag${hol === 1 ? '' : 'e'} oder verkürzte Tage diese Woche` : 'Keine Feiertage diese Woche'}</span>`;
 }
 
 // ---------- Filter und Tabs

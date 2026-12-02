@@ -107,6 +107,100 @@ def mx(path, budget, **params):
     return get_json("https://api.marketaux.com/v1/" + path, params)
 
 
+# ---------------------------------------------------------------- Wirtschaftskalender
+# Wochenkalender von Forex Factory (frei, ohne Key). Enthält Termin, Erwartung und Vorwert, aber nicht den Ist-Wert.
+MAKRO_URLS = ["https://nfs.faireconomy.media/ff_calendar_thisweek.json", "https://nfs.faireconomy.media/ff_calendar_nextweek.json"]
+MAKRO_LAND = {"USD": ("us", "USA"), "CHF": ("ch", "Schweiz"), "EUR": ("fx", "Eurozone"), "GBP": ("fx", "Grossbritannien"),
+              "JPY": ("asia", "Japan"), "CNY": ("asia", "China")}
+MAKRO_DE = [  # (Teil des englischen Titels, deutscher Titel), der erste Treffer gilt
+    ("Federal Funds Rate", "Zinsentscheid der Fed"), ("FOMC Statement", "Fed: Zinsbeschluss und Erklärung"),
+    ("FOMC Press Conference", "Fed: Pressekonferenz"), ("FOMC Meeting Minutes", "Fed: Protokoll der letzten Sitzung"),
+    ("FOMC Economic Projections", "Fed: Prognosen"), ("SNB Policy Rate", "Zinsentscheid der SNB"),
+    ("SNB Monetary Policy Assessment", "SNB: geldpolitische Lagebeurteilung"), ("SNB Press Conference", "SNB: Pressekonferenz"),
+    ("Main Refinancing Rate", "Zinsentscheid der EZB"), ("Monetary Policy Statement", "EZB: geldpolitische Erklärung"),
+    ("ECB Press Conference", "EZB: Pressekonferenz"), ("Official Bank Rate", "Zinsentscheid der Bank of England"),
+    ("BOJ Policy Rate", "Zinsentscheid der Bank of Japan"), ("Monetary Policy Statement", "Geldpolitische Erklärung"),
+    ("Core PCE Price Index", "PCE-Kerninflation"), ("Core CPI", "Kerninflation (Verbraucherpreise)"),
+    ("CPI Flash Estimate", "Inflation, erste Schätzung"), ("Core PPI", "Kern-Erzeugerpreise"), ("PPI", "Erzeugerpreise"),
+    ("CPI", "Inflation (Verbraucherpreise)"), ("ADP Non-Farm Employment Change", "ADP-Beschäftigung"),
+    ("Non-Farm Employment Change", "Arbeitsmarktbericht: neue Stellen"), ("Unemployment Claims", "Erstanträge auf Arbeitslosenhilfe"),
+    ("Unemployment Rate", "Arbeitslosenquote"), ("Average Hourly Earnings", "Stundenlöhne"), ("JOLTS Job Openings", "Offene Stellen (JOLTS)"),
+    ("Claimant Count Change", "Arbeitslosenzahl"), ("Advance GDP", "BIP, erste Schätzung"), ("Prelim GDP", "BIP, vorläufig"),
+    ("Final GDP", "BIP, endgültig"), ("GDP", "Bruttoinlandprodukt"), ("ISM Manufacturing PMI", "ISM Einkaufsmanager Industrie"),
+    ("ISM Services PMI", "ISM Einkaufsmanager Dienstleister"), ("Manufacturing PMI", "Einkaufsmanager Industrie"),
+    ("Services PMI", "Einkaufsmanager Dienstleister"), ("Core Retail Sales", "Detailhandel ohne Autos"), ("Retail Sales", "Detailhandelsumsätze"),
+    ("Prelim UoM Consumer Sentiment", "Konsumstimmung Uni Michigan"), ("CB Consumer Confidence", "Verbrauchervertrauen"),
+    ("Trade Balance", "Handelsbilanz"), ("Industrial Production", "Industrieproduktion"), ("Building Permits", "Baugenehmigungen"),
+    ("Durable Goods Orders", "Aufträge langlebiger Güter"), ("Crude Oil Inventories", "Öl-Lagerbestände (USA)"),
+    ("Empire State Manufacturing", "Empire State Industrie-Index"), ("Philly Fed Manufacturing", "Philly-Fed Industrie-Index"),
+    ("German ifo Business Climate", "ifo-Geschäftsklima Deutschland"), ("German ZEW Economic Sentiment", "ZEW-Konjunkturerwartungen"),
+    ("KOF Economic Barometer", "KOF-Konjunkturbarometer"), ("Tankan", "Tankan-Bericht der Bank of Japan"),
+]
+MAKRO_THEMA = [("Zins", "Zinsen"), ("Fed", "Zinsen"), ("EZB", "Zinsen"), ("SNB", "Zinsen"), ("Bank of", "Zinsen"),
+               ("nflation", "Inflation"), ("preise", "Inflation"), ("PCE", "Inflation"), ("Arbeits", "Arbeitsmarkt"),
+               ("Stellen", "Arbeitsmarkt"), ("Löhne", "Arbeitsmarkt"), ("Beschäftigung", "Arbeitsmarkt"), ("BIP", "Wachstum"),
+               ("Bruttoinland", "Wachstum")]
+
+
+MAKRO_LAENDER = {"German ": "Deutschland: ", "French ": "Frankreich: ", "Italian ": "Italien: ", "Spanish ": "Spanien: "}
+MAKRO_PERSON = {"Fed Chair": "Fed-Chef", "FOMC Member": "Fed-Mitglied", "ECB President": "EZB-Präsidentin", "SNB Chairman": "SNB-Präsident",
+                "BOE Gov": "BoE-Gouverneur", "BOJ Gov": "BoJ-Gouverneur"}
+
+
+def makro_de(title):
+    pre = next((de for en, de in MAKRO_LAENDER.items() if title.startswith(en)), "")
+    if title.endswith("Speaks"):
+        who = title[:-len("Speaks")].strip()
+        for en, de in MAKRO_PERSON.items():
+            who = who.replace(en, de)
+        return who + " spricht"
+    for en, de in MAKRO_DE:
+        if en.lower() in title.lower():
+            extra = " zum Vorjahr" if "y/y" in title else " zum Vormonat" if "m/m" in title else " zum Vorquartal" if "q/q" in title else ""
+            return pre + de + extra
+    return title
+
+
+def makro_events():
+    """Wichtige Wirtschaftsdaten (hohe Wirkung, bei USA, Schweiz und Eurozone auch mittlere) für die nächsten 7 Tage."""
+    out, seen = [], set()
+    keys = {d.isoformat() for d in DAYS}
+    for url in MAKRO_URLS:
+        res = get_json(url, {}, tries=2)
+        if not isinstance(res, list):
+            continue
+        for x in res:
+            land = MAKRO_LAND.get(x.get("country"))
+            imp = x.get("impact")
+            if not land or imp not in ("High", "Medium") or (imp == "Medium" and x.get("country") not in ("USD", "CHF", "EUR")):
+                continue
+            try:
+                dt = datetime.fromisoformat(x["date"]).astimezone(ZRH)
+            except (KeyError, ValueError):
+                continue
+            d = dt.date().isoformat()
+            if d not in keys:
+                continue
+            title = makro_de(x.get("title") or "")
+            key = (d, dt.strftime("%H:%M"), x.get("country"), title)
+            if key in seen:
+                continue
+            seen.add(key)
+            parts = [land[1]]
+            if x.get("forecast"):
+                parts.append(f"erwartet {x['forecast']}")
+            if x.get("previous"):
+                parts.append(f"vorher {x['previous']}")
+            thema = next((t for k, t in MAKRO_THEMA if k in title), "Konjunktur")
+            allday = dt.hour == 0 and dt.minute == 0 and imp != "High"
+            out.append({"d": d, "t": "" if allday else dt.strftime("%H:%M"), "m": land[0], "k": "makro", "title": title,
+                        "sub": " · ".join(parts), "imp": 3 if imp == "High" else 2, "thema": thema, "land": x.get("country"),
+                        "en": x.get("title")})
+        time.sleep(1)
+    log(f"Wirtschaftskalender: {len(out)} Termine ({sum(1 for e in out if e['imp'] == 3)} mit hoher Wirkung)")
+    return out
+
+
 # ---------------------------------------------------------------- Watchlist-Abgleich
 def alias_regex(aliases, case_sensitive=True):
     parts = [re.escape(a) for a in aliases if a]
@@ -639,7 +733,12 @@ def main():
         log(f"Earnings-Details übersprungen: {ex}")
 
     cal = trading_calendar()
-    events = [e for lst in per_day.values() for e in lst] + trading_events(cal)
+    try:
+        makro = makro_events()
+    except Exception as ex:  # der Kalender ist eine Ergänzung, das Briefing läuft auch ohne
+        log(f"Wirtschaftskalender übersprungen: {ex}")
+        makro = []
+    events = [e for lst in per_day.values() for e in lst] + trading_events(cal) + makro
 
     # 7) Ausgabe
     exch_days = {cid: {iso: v for iso, v in cal[cid].items() if v["status"] in ("closed", "early")} for cid in cal}

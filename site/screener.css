@@ -1,0 +1,47 @@
+/* Screener */
+.scr{max-width:1440px; margin:0 auto; padding:20px 24px 40px; display:flex; flex-direction:column; gap:14px}
+.scr-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap}
+.scr-presets{display:flex; flex-wrap:wrap; gap:8px}
+.scr-layout{display:grid; grid-template-columns:270px minmax(0,1fr); gap:18px; align-items:start}
+.scr-filter{position:sticky; top:76px; display:flex; flex-direction:column; gap:12px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:14px; box-shadow:var(--shadow); max-height:calc(100dvh - 96px); overflow:auto}
+.scr-filter .seg-ctl{display:flex} .scr-filter .seg-ctl button{flex:1; padding:6px 6px; font-size:13px}
+.fx > summary{cursor:pointer; font-weight:700; font-size:13.5px; padding:4px 0; list-style:none}
+.fx > summary::-webkit-details-marker{display:none}
+.fx > summary::after{content:" ▾"; color:var(--muted)} .fx[open] > summary::after{content:" ▴"}
+.fs{border:0; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:8px}
+.fs legend{font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:4px; padding:0}
+.fl{display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:13.5px}
+.fl input[type=number]{width:88px; border:1px solid var(--line); border-radius:9px; background:var(--bg); color:var(--fg); font:inherit; font-family:var(--f-mono); padding:6px 8px; min-height:36px}
+.fl .select{max-width:170px}
+.fl.chk{justify-content:flex-start; cursor:pointer} .fl.chk input{width:18px; height:18px; accent-color:var(--chart)}
+.scr-filter .more{margin-top:4px}
+.scr-count{font-size:13.5px; color:var(--muted)} .scr-count b{color:var(--fg); font-family:var(--f-mono)}
+.scr-table{background:var(--surface); border:1px solid var(--line); border-radius:16px; overflow:auto; box-shadow:var(--shadow); max-height:calc(100dvh - 190px)}
+.scr-table table{width:100%; border-collapse:separate; border-spacing:0; font-size:13.5px}
+.scr-table th{position:sticky; top:0; z-index:2; background:var(--surface-2); text-align:left; white-space:nowrap; padding:0}
+.scr-table th button{all:unset; box-sizing:border-box; display:block; width:100%; cursor:pointer; padding:10px 8px; font-size:11.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--muted)}
+.scr-table th button:hover,.scr-table th button[aria-sort="ascending"],.scr-table th button[aria-sort="descending"]{color:var(--fg)}
+.scr-table th.num button{text-align:right}
+.scr-table td{padding:8px 8px; border-top:1px solid var(--line-soft); white-space:nowrap; font-family:var(--f-mono); font-variant-numeric:tabular-nums}
+.scr-table td.num{text-align:right}
+.scr-table td small{color:var(--muted); font-size:11px}
+.scr-table td .na{color:var(--muted)}
+.scr-table tr:hover td{background:var(--hover)}
+.scr-table td.nm{font-family:var(--f-body); position:sticky; left:0; background:var(--surface); z-index:1; max-width:250px}
+.scr-table th.nm{position:sticky; left:0; z-index:3}
+.scr-table td.nm a{display:flex; align-items:center; gap:10px; color:var(--fg); text-decoration:none; min-width:0}
+.scr-table td.nm a > span{display:flex; flex-direction:column; min-width:0}
+.scr-table td.nm b{font-family:var(--f-mono); font-weight:600}
+.scr-table td.nm small{font-family:var(--f-body); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:190px}
+.scr-table td.nm a:hover b{color:var(--chart)}
+.scr-table td.empty{font-family:var(--f-body); white-space:normal; text-align:center; padding:30px; color:var(--muted)}
+.scr .foot{font-size:12.5px; color:var(--muted)}
+@media (max-width:760px){
+  .scr{padding:14px 16px 30px}
+  .scr-layout{grid-template-columns:minmax(0,1fr)}
+  .scr-filter{position:static; max-height:none}
+  .scr-presets{flex-wrap:nowrap; overflow-x:auto; margin:0 -16px; padding:0 16px 4px; scrollbar-width:none}
+  .scr-presets .fchip{flex:none}
+  .scr-table{max-height:70dvh; margin:0 -16px; border-radius:0; border-left:0; border-right:0}
+  .scr-table td.nm{max-width:170px} .scr-table td.nm small{max-width:120px}
+}

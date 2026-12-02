@@ -9,3 +9,5 @@ site/copytrading.json
 site/datenbank.json
 site/db/
 site/etf.json
+site/fundamental.json
+site/screener.json
