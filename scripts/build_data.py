@@ -418,7 +418,15 @@ def main():
             add_news(n.get("datetime", 0), head, n.get("summary"), n.get("source"), n.get("url"), "company", it)
             kept += 1
 
-    for it in [i for i in fixed if i.get("fh")]:
+    # Finnhub erlaubt 60 Abrufe pro Minute: bei vielen Titeln pro Lauf nur einen Teil, reihum (zwei Läufe pro Tag)
+    news_items = [i for i in fixed if i.get("fh")]
+    cap = int(os.environ.get("NEWS_MAX") or cfg.get("company_news_per_run", 150))
+    if len(news_items) > cap:
+        slot = NOW.toordinal() * 2 + (NOW.hour >= 9)
+        off = (slot * cap) % len(news_items)
+        news_items = (news_items[off:] + news_items[:off])[:cap]
+        log(f"Firmen-News: {cap} von {len([i for i in fixed if i.get('fh')])} Titeln in diesem Lauf (reihum)")
+    for it in news_items:
         company_news(it)
     for n in raw_news:
         scan.setdefault(re.sub(r"\W+", "", n["title"].lower())[:70], n["title"] + " " + n["summary"])
