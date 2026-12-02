@@ -212,11 +212,18 @@ a{color:inherit}
   .brand{display:none}
   .appbar-in{height:60px; gap:0}
   .appnav{flex:1; gap:0}
-  .appnav a{flex:1 1 auto; min-width:0; flex-direction:column; justify-content:center; gap:3px; padding:0 4px; font-size:12.5px; border-bottom-width:3px}
-  .appnav a span{overflow:hidden; text-overflow:ellipsis; max-width:100%}
+  .appnav a{flex:1 1 0; min-width:0; flex-direction:column; justify-content:center; gap:3px; padding:0 2px; font-size:12px; border-bottom-width:3px}
+  .appnav a span{overflow:hidden; max-width:100%; white-space:normal; text-align:center; line-height:1.1; -webkit-hyphens:auto; hyphens:auto}
   .appnav svg{width:21px; height:21px}
+  .appnav:has(a:nth-child(5)) a{font-size:11px; letter-spacing:-0.01em}
+  .appnav:has(a:nth-child(5)) svg{width:20px; height:20px}
+  .appnav a[href="netz.html"]{flex-grow:1.6}
+  .appnav a[href="copytrading.html"]{flex-grow:1.2}
 }
-@media (max-width:380px){ .appnav a{font-size:12px; letter-spacing:-0.01em} }
+@media (max-width:380px){ .appnav a{font-size:11px; letter-spacing:-0.01em} }
+/* Mittlere Breiten: mehr Seiten in der Leiste */
+@media (min-width:641px) and (max-width:1100px){ .appnav a{padding:0 10px; gap:6px; font-size:14px} }
+@media (min-width:641px) and (max-width:900px){ .appnav:has(a:nth-child(5)) svg{display:none} .brand{font-size:16px} }
 .up{color:var(--up)} .down{color:var(--down)}
 .seg-ctl{display:inline-flex; flex-wrap:wrap; gap:4px; border:1px solid var(--line); border-radius:12px; background:var(--surface); padding:4px}
 .seg-ctl button{border:0; background:none; min-height:36px; padding:6px 14px; border-radius:9px; font-size:14px; font-weight:600; cursor:pointer; color:var(--muted); transition:background .15s, color .15s}
