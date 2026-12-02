@@ -41,6 +41,8 @@ def fund_details(sym):
     except Exception as e:
         log(f"{sym}: keine Fondsdaten ({e})")
         info = {}
+    if not info.get("totalAssets"):
+        log(f"{sym}: Yahoo liefert {len(info)} Fondsangaben, ohne Fondsvermögen")
     cur = info.get("currency")
     if cur:
         out["cur"] = cur

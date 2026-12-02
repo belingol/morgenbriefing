@@ -110,7 +110,10 @@ function factsBox(it) {
     <dt>Kürzel</dt><dd>${esc(it.yq)} · ${esc(cur(it))}</dd></dl></div>`;
 }
 function holdBox(it) {
-  if (!it.hold || !it.hold.length) return `<div class="box"><h3>Grösste Positionen</h3><p>${/gold|silber/i.test(it.art || '') ? `Der ETF hält physisches ${esc(it.art)}, keine Aktien.` : /krypto/i.test(it.art || '') ? 'Der ETF hält Bitcoin direkt, keine Aktien.' : 'Für diesen ETF liefert die Quelle keine Positionen.'}</p></div>`;
+  if (!it.hold || !it.hold.length) {
+    const direct = /gold|silber/i.test(it.art || '') ? `Der ETF hält physisches ${esc(it.art)}, keine Aktien.` : /krypto/i.test(it.art || '') ? 'Der ETF hält Bitcoin direkt, keine Aktien.' : '';
+    return direct ? `<div class="box"><h3>Was drin ist</h3><p>${direct}</p></div>` : '';
+  }
   const sum = it.hold.reduce((s, h) => s + h[1], 0);
   return `<div class="box"><h3>Grösste Positionen</h3>${bars(it.hold, ' %')}<p class="note">Die ${it.hold.length} grössten machen ${M.num(sum, 0)} % des Fonds aus.</p></div>`;
 }
