@@ -14,55 +14,56 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="pg-kurse">
 <header class="appbar">
   <div class="appbar-in">
     <a class="brand" href="./"><span class="flag" aria-hidden="true"></span>Morgenbriefing</a>
     <nav class="appnav" aria-label="Seiten"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M18 9h2v9a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg><span>Briefing</span></a><a href="kurse.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m4 15 5-5 4 4 7-8"/><path d="M15 6h5v5"/></svg><span>Kurse</span></a><a href="netz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.4 7.6 15.6 6.4M7.3 9.2l3.5 6.6M16.8 8.2l-3.6 7.6"/></svg><span>Zusammenhänge</span></a></nav>
   </div>
 </header>
-<div class="wrap">
-  <header class="top">
-    <div>
-      <h1><span class="flag" aria-hidden="true"></span>Kurse</h1>
+
+<main class="kx">
+  <section class="kx-main">
+    <div class="kx-head">
+      <h1 class="ptitle">Kurse</h1>
       <div class="stamp" id="stamp">Kurse werden geladen …</div>
     </div>
-    <div class="clock">
-      <div class="t" id="clock">--:--</div>
-      <div class="z">Zürich · Schweizer Zeit</div>
-    </div>
-  </header>
-
-  <section aria-labelledby="hoth">
-    <div class="card-head" style="margin-bottom:10px"><h2 id="hoth" style="font-size:18px">Gerade am aktuellsten</h2><span class="legend">Aktualität aus News, Tagesbewegung und anstehenden Earnings</span></div>
-    <div class="hot" id="hot"></div>
+    <h2 class="strip-h">Gerade am aktuellsten</h2>
+    <div class="hotstrip" id="hot"></div>
+    <div class="focus" id="focus" aria-live="polite"></div>
+    <p class="foot">
+      Kurse von Yahoo Finance, alle 15 Minuten aktualisiert und je nach Börse bis zu 15 Minuten verzögert.
+      Aktualität und Volatilität sind Ränge von 0 bis 100 innerhalb deiner Watchlist. Keine Anlageberatung.
+    </p>
   </section>
 
-  <div class="ctl-row">
-    <input class="search" id="q" type="search" placeholder="Suchen, z. B. Nvidia oder UBS" aria-label="Titel suchen">
-    <div class="seg-ctl" id="region" role="group" aria-label="Region">
-      <button data-r="" aria-pressed="true">Alle</button><button data-r="us" aria-pressed="false">USA</button><button data-r="ch" aria-pressed="false">Schweiz</button><button data-r="asia" aria-pressed="false">Asien</button><button data-r="adaptive" aria-pressed="false">Adaptiv</button>
+  <aside class="wl" aria-label="Watchlist">
+    <div class="wl-tools">
+      <div class="wl-title"><h2>Watchlist</h2><span class="note" id="wlCount"></span></div>
+      <input class="search" id="q" type="search" placeholder="Suchen, z. B. Nvidia oder UBS" aria-label="Titel suchen">
+      <div class="wl-filter">
+        <div class="seg-ctl" id="region" role="group" aria-label="Region">
+          <button data-r="" aria-pressed="true">Alle</button><button data-r="us" aria-pressed="false">USA</button><button data-r="ch" aria-pressed="false">Schweiz</button><button data-r="asia" aria-pressed="false">Asien</button><button data-r="adaptive" aria-pressed="false">Adaptiv</button>
+        </div>
+        <label class="sortl">Sortieren
+          <select class="select" id="sort">
+            <option value="top">Aktualität</option>
+            <option value="vol">Volatilität</option>
+            <option value="chg">Veränderung heute</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
     </div>
-    <label for="sort">Sortieren</label>
-    <select class="search" id="sort">
-      <option value="top">Aktualität</option>
-      <option value="vol">Volatilität</option>
-      <option value="chg">Veränderung heute</option>
-      <option value="name">Name</option>
-    </select>
-  </div>
+    <div class="wl-cols" aria-hidden="true"><span></span><span>Titel</span><span>Verlauf</span><span>Kurs</span><span>Heute</span><span title="Aktualität 0 bis 100">Akt.</span><span title="Volatilität 0 bis 100">Vol.</span></div>
+    <div class="wl-body" id="list"><div class="loading">Lade Kurse …</div></div>
+  </aside>
+</main>
 
-  <div id="list"><div class="loading">Lade Kurse …</div></div>
-
-  <footer class="foot">
-    Kurse von Yahoo Finance, alle 15 Minuten aktualisiert und je nach Börse bis zu 15 Minuten verzögert. Aktualität und Volatilität sind Ränge von 0 bis 100 innerhalb deiner Watchlist.
-    Analystendaten (Empfehlung und Kursziele) gibt es nur für Aktien. Keine Anlageberatung.
-  </footer>
-</div>
-
-<dialog class="detail" id="detail" aria-labelledby="dName">
-  <div class="dwrap" id="dBody"></div>
+<dialog class="sheet" id="sheet" aria-label="Details">
+  <div class="sheet-in" id="sheetBody"></div>
 </dialog>
+<script src="common.js"></script>
 <script src="kurse.js"></script>
 </body>
 </html>

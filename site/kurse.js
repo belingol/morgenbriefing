@@ -1,62 +1,39 @@
 (function () {
 'use strict';
-const ZRH = 'Europe/Zurich';
+const M = window.MB;
+const { esc, fmtP, fmtPct, cur, dir, label, badge, heat, HEAT_TOP, HEAT_VOL, spark, colorFor } = M;
 const CLASSES = [['stock', 'Aktien'], ['crypto', 'Krypto'], ['fx', 'Forex'], ['cmd', 'Rohstoffe']];
 const SECTOR_ORDER = ['Technologie', 'Gesundheit', 'Finanzen', 'Konsum', 'Kommunikation', 'Industrie', 'Energie & Material', 'Immobilien', 'Versorger', 'Sonstige'];
 const REGION = { us: 'USA', ch: 'Schweiz', asia: 'Asien' };
-const fmtHM = new Intl.DateTimeFormat('de-CH', { timeZone: ZRH, hour: '2-digit', minute: '2-digit' });
-const fmtDay = new Intl.DateTimeFormat('de-CH', { timeZone: ZRH, day: 'numeric', month: 'numeric' });
-const fmtDayY = new Intl.DateTimeFormat('de-CH', { timeZone: ZRH, day: 'numeric', month: 'numeric', year: '2-digit' });
-const fmtWD = new Intl.DateTimeFormat('de-CH', { timeZone: ZRH, weekday: 'short' });
-const keyZ = d => new Intl.DateTimeFormat('en-CA', { timeZone: ZRH }).format(d);
+const RANGES = ['1T', '5T', '1M', '3M', '6M', '1J'];
+const wide = window.matchMedia('(min-width: 1000px)');
 
 let BASIS = null, KURSE = null, NEWS = null, KORR = null;
-const state = { q: '', region: '', sort: 'top' };
-try { const s = JSON.parse(localStorage.getItem('mb-kurse') || 'null'); if (s) Object.assign(state, { region: s.region || '', sort: s.sort || 'top' }); } catch (e) { /* egal */ }
-function save() { try { localStorage.setItem('mb-kurse', JSON.stringify({ region: state.region, sort: state.sort })); } catch (e) { /* egal */ } }
-
-const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
-function dec(p, it) {
-  if (it && it.cls === 'fx') return 4;
-  const a = Math.abs(p);
-  return a >= 1000 ? 1 : a >= 1 ? 2 : 4;
-}
-function fmtP(p, it) { if (p == null) return '–'; const d = dec(p, it); return new Intl.NumberFormat('de-CH', { minimumFractionDigits: d, maximumFractionDigits: d }).format(p); }
-function fmtPct(c, digits = 2) { if (c == null || !isFinite(c)) return '–'; return (c > 0 ? '+' : '') + new Intl.NumberFormat('de-CH', { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(c) + ' %'; }
-const cur = it => it.cls === 'fx' ? '' : (it.cur || 'USD');
+const state = { q: '', region: '', sort: 'top', sel: null, range: '1T', closed: [] };
+try {
+  const s = JSON.parse(localStorage.getItem('mb-kurse') || 'null');
+  if (s) Object.assign(state, { region: s.region || '', sort: s.sort || 'top', sel: s.sel || null, range: RANGES.includes(s.range) ? s.range : '1T', closed: s.closed || [] });
+} catch (e) { /* egal */ }
+function save() { try { localStorage.setItem('mb-kurse', JSON.stringify({ region: state.region, sort: state.sort, sel: state.sel, range: state.range, closed: state.closed })); } catch (e) { /* egal */ } }
 
 function items() {
   if (!BASIS) return [];
   const q = (KURSE && KURSE.items) || {};
   return BASIS.items.map(b => Object.assign({}, b, { q: q[b.id] || {} }));
 }
-function sparkSvg(vals, prev, w = 112, h = 30) {
-  if (!vals || vals.length < 2) return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"></svg>`;
-  let lo = Math.min(...vals), hi = Math.max(...vals);
-  if (prev != null && prev >= lo - (hi - lo) * 0.5 && prev <= hi + (hi - lo) * 0.5) { lo = Math.min(lo, prev); hi = Math.max(hi, prev); }
-  if (hi === lo) { hi += 1; lo -= 1; }
-  const x = i => (i / (vals.length - 1) * (w - 2) + 1).toFixed(1);
-  const y = v => (h - 2 - (v - lo) / (hi - lo) * (h - 4)).toFixed(1);
-  const pts = vals.map((v, i) => x(i) + ',' + y(v)).join(' ');
-  const up = prev == null ? vals[vals.length - 1] >= vals[0] : vals[vals.length - 1] >= prev;
-  const base = prev != null ? `<line x1="0" x2="${w}" y1="${y(prev)}" y2="${y(prev)}" stroke="var(--line)" stroke-dasharray="2 3"/>` : '';
-  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">${base}<polyline points="${pts}" fill="none" stroke="var(${up ? '--up' : '--down'})" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>`;
-}
-function meter(v, cls, label) {
-  const n = v == null ? null : Math.round(v);
-  return `<span class="meter ${cls}" title="${label}: ${n == null ? 'keine Daten' : n + ' von 100'}"><span class="mlabel">${label}</span><i style="--v:${n == null ? 0 : n}%"></i><b>${n == null ? '–' : n}</b></span>`;
-}
+const byId = id => items().find(i => i.id === id);
+
+// ---------- Watchlist
 function rowHtml(it) {
-  const q = it.q; const c = q.c;
-  const tags = (it.tags || []).map(t => t === 'ai' ? '<span class="tag">AI</span>' : t === 'chips' ? '<span class="tag">Chips</span>' : t === 'adaptive' ? '<span class="tag ad">adaptiv</span>' : '').join('');
-  const sub = [it.id, it.region ? REGION[it.region] : ''].filter(Boolean).join(' · ');
-  return `<button class="trow" data-id="${esc(it.id)}">
-    <span class="tn"><strong>${esc(it.name)}${tags}</strong><small>${esc(sub)}</small></span>
-    ${sparkSvg(q.spark, q.prev)}
-    <span class="tp"><b>${fmtP(q.p, it)}</b><span class="${c > 0 ? 'up' : c < 0 ? 'down' : ''}">${fmtPct(c)}</span></span>
-    ${meter(q.top, 'top', 'Aktualität')}
-    ${meter(it.volRank, 'vol', 'Volatilität')}
+  const q = it.q;
+  const ad = (it.tags || []).includes('adaptive') ? '<span class="tag ad">adaptiv</span>' : '';
+  return `<button class="wr" data-id="${esc(it.id)}"${it.id === state.sel ? ' aria-current="true"' : ''}>
+    ${badge(it)}
+    <span class="wn"><b>${esc(label(it))}${ad}</b><small>${esc(it.name)}</small></span>
+    ${spark(q.spark, q.prev)}
+    <span class="wp">${fmtP(q.p, it)}</span>
+    <span class="wc ${dir(q.c)}">${fmtPct(q.c)}</span>
+    <span class="wks"><span class="wk" style="${heat(q.top, HEAT_TOP)}" title="Aktualität ${q.top ?? '–'} von 100"><i>Akt.</i>${q.top ?? '–'}</span><span class="wk" style="${heat(it.volRank, HEAT_VOL)}" title="Volatilität ${it.volRank ?? '–'} von 100"><i>Vol.</i>${it.volRank ?? '–'}</span></span>
   </button>`;
 }
 function sorter(a, b) {
@@ -68,25 +45,24 @@ function sorter(a, b) {
 function filtered() {
   const q = state.q.trim().toLowerCase();
   return items().filter(it => {
-    if (q && !(it.name.toLowerCase().includes(q) || it.id.toLowerCase().includes(q))) return false;
+    if (q && !(it.name.toLowerCase().includes(q) || it.id.toLowerCase().includes(q) || label(it).toLowerCase().includes(q))) return false;
     if (state.region === 'adaptive') return (it.tags || []).includes('adaptive');
     if (state.region && it.cls === 'stock' && it.region !== state.region) return false;
     if (state.region && it.cls !== 'stock') return false;
     return true;
   });
 }
-const openSectors = new Set();
 function renderList() {
-  const all = filtered();
   const el = document.getElementById('list');
   if (!BASIS) return;
+  const all = filtered();
+  document.getElementById('wlCount').textContent = `${all.length} Titel`;
   if (!all.length) { el.innerHTML = '<div class="empty">Keine Titel gefunden.</div>'; return; }
-  const head = '<div class="thead" aria-hidden="true"><span>Titel</span><span>Heute</span><span>Kurs</span><span>Aktualität</span><span>Volatilität</span></div>';
   let html = '';
-  for (const [cls, label] of CLASSES) {
+  for (const [cls, clsLabel] of CLASSES) {
     const ofCls = all.filter(i => i.cls === cls);
     if (!ofCls.length) continue;
-    html += `<section class="cls"><h2>${label}</h2>`;
+    html += `<div class="wl-cls">${clsLabel}<span>${ofCls.length}</span></div>`;
     const sectors = {};
     for (const it of ofCls) (sectors[it.sector || 'Sonstige'] = sectors[it.sector || 'Sonstige'] || []).push(it);
     const order = Object.keys(sectors).sort((a, b) => {
@@ -99,124 +75,57 @@ function renderList() {
       for (const it of list) (subs[it.sub || 'Sonstige'] = subs[it.sub || 'Sonstige'] || []).push(it);
       const subOrder = Object.keys(subs).sort((a, b) => subs[b].length - subs[a].length || a.localeCompare(b, 'de'));
       const key = cls + '|' + sec;
-      const open = openSectors.has(key) || state.q || cls !== 'stock' || openSectors.size === 0;
-      const avgTop = Math.round(list.reduce((s, i) => s + (i.q.top || 0), 0) / list.length);
-      const showSubHead = cls === 'stock' || subOrder.length > 1;
-      html += `<details class="sector" data-key="${esc(key)}"${open ? ' open' : ''}><summary>${esc(cls === 'stock' ? sec : label)}<span class="cnt">${list.length} Titel · Ø Aktualität ${avgTop}</span></summary>${head}`;
+      const open = state.q || !state.closed.includes(key);
+      const avg = list.filter(i => i.q.c != null);
+      const avgC = avg.length ? avg.reduce((s, i) => s + i.q.c, 0) / avg.length : null;
+      const title = cls === 'stock' ? sec : clsLabel;
+      html += `<details class="wl-sec" data-key="${esc(key)}"${open ? ' open' : ''} style="--b:${colorFor(list[0])}">
+        <summary><span class="dot"></span>${esc(title)}<span class="cnt">${list.length}</span><span class="avg ${dir(avgC)}" title="Durchschnitt heute">Ø ${fmtPct(avgC, 1)}</span></summary>`;
       for (const s of subOrder) {
-        html += `<div class="subg">${showSubHead ? `<h3>${esc(s)} · ${subs[s].length}</h3>` : ''}${subs[s].sort(sorter).map(rowHtml).join('')}</div>`;
+        if (cls === 'stock' || subOrder.length > 1) html += `<div class="wl-sub">${esc(s)}<span>${subs[s].length}</span></div>`;
+        html += subs[s].sort(sorter).map(rowHtml).join('');
       }
       html += '</details>';
     }
-    html += '</section>';
   }
   el.innerHTML = html;
 }
 document.getElementById('list').addEventListener('toggle', e => {
-  const d = e.target; if (!d.matches || !d.matches('details.sector')) return;
-  if (d.open) openSectors.add(d.dataset.key); else openSectors.delete(d.dataset.key);
+  const d = e.target; if (!d.matches || !d.matches('details.wl-sec') || state.q) return;
+  const k = d.dataset.key; state.closed = state.closed.filter(x => x !== k); if (!d.open) state.closed.push(k); save();
 }, true);
+
 function renderHot() {
-  const hot = items().filter(i => i.q.top != null).sort((a, b) => b.q.top - a.q.top).slice(0, 8);
-  document.getElementById('hot').innerHTML = hot.map(it => `<button data-id="${esc(it.id)}"><span class="hn">${esc(it.name)}</span>
-    <span class="hs">Aktualität <b>${it.q.top}</b> · <span class="${it.q.c > 0 ? 'up' : it.q.c < 0 ? 'down' : ''}">${fmtPct(it.q.c, 1)}</span></span></button>`).join('') || '<div class="empty">Noch keine Werte.</div>';
+  const hot = items().filter(i => i.q.top != null).sort((a, b) => b.q.top - a.q.top).slice(0, 10);
+  document.getElementById('hot').innerHTML = hot.map(it => `<button class="hc" data-id="${esc(it.id)}" style="--b:${colorFor(it)}">
+      <span class="hc-top">${badge(it, 'sm')}<b>${esc(label(it))}</b><span class="wk" style="${heat(it.q.top, HEAT_TOP)}" title="Aktualität">${it.q.top}</span></span>
+      <span class="hc-name">${esc(it.name)}</span>
+      ${spark(it.q.spark, it.q.prev, 150, 34)}
+      <span class="hc-p"><span>${fmtP(it.q.p, it)}</span><b class="${dir(it.q.c)}">${fmtPct(it.q.c, 1)}</b></span>
+    </button>`).join('') || '<div class="empty">Noch keine Werte.</div>';
 }
 function renderStamp() {
   const now = new Date();
-  document.getElementById('clock').textContent = fmtHM.format(now);
   if (KURSE && KURSE.generated) {
     const g = new Date(KURSE.generated);
-    const same = keyZ(g) === keyZ(now);
     const mins = Math.round((now - g) / 60000);
-    document.getElementById('stamp').textContent = `Kurse von ${same ? 'heute' : fmtWD.format(g).replace('.', '')} ${fmtHM.format(g)}` + (mins > 60 ? ' · Aktualisierung hängt gerade' : ` · vor ${Math.max(0, mins)} Min.`);
+    document.getElementById('stamp').textContent = `Stand ${M.stampOf(g / 1000)}` + (mins > 60 ? ' · Aktualisierung hängt gerade' : ` · vor ${Math.max(0, mins)} Min. · nächste in höchstens 15 Min.`);
   }
 }
-function renderAll() { renderHot(); renderList(); renderStamp(); }
 
-// ---------- Detailansicht
-const dlg = document.getElementById('detail');
-let current = null, range = '1T';
-function seriesFor(it, r) {
-  const q = it.q;
-  if (r === '1T' || r === '5T') {
-    const i = q.i; if (!i || !i.t || !i.t.length) return null;
-    const pts = i.t.map((m, k) => [(i.t0 + m) * 60000, i.c[k]]);
-    if (r === '5T') return { pts, intraday: true };
-    const last = pts[pts.length - 1][0];
-    const win = (it.cls === 'stock' ? 18 : 24) * 3600000;
-    return { pts: pts.filter(p => p[0] >= last - win), intraday: true, prev: q.prev };
-  }
-  const d = it.daily; if (!d || !d.t || !d.t.length) return null;
-  let pts = d.t.map((t, k) => [(d.d0 + t) * 86400000, d.c[k]]);
-  if (q.p != null && q.t) {
-    const lastDay = pts[pts.length - 1][0];
-    if (q.t * 1000 - lastDay > 20 * 3600000) pts.push([q.t * 1000, q.p]);
-    else pts[pts.length - 1] = [pts[pts.length - 1][0], q.p];
-  }
-  const days = { '1M': 31, '6M': 183, '1J': 366 }[r];
-  const cut = pts[pts.length - 1][0] - days * 86400000;
-  return { pts: pts.filter(p => p[0] >= cut), intraday: false };
+// ---------- Detail (rechts neben der Liste auf dem Computer, als Blatt auf dem Handy)
+function recClass(rec) { return /verkaufen/i.test(rec || '') ? 'sell' : /kaufen/i.test(rec || '') ? 'buy' : 'hold'; }
+function kpis(it) {
+  const a = it.an, t = it.trend, q = it.q;
+  const pot = a && a.tMean && q.p ? (a.tMean / q.p - 1) * 100 : null;
+  const tcls = t ? (t.label === 'Aufwärts' ? 'buy' : t.label === 'Abwärts' ? 'sell' : 'hold') : 'hold';
+  return `<div class="kpis">
+    <div class="kpi" style="${heat(q.top, HEAT_TOP)}"><span>Aktualität</span><b>${q.top ?? '–'}<small>/100</small></b></div>
+    <div class="kpi" style="${heat(it.volRank, HEAT_VOL)}"><span>Volatilität</span><b>${it.volRank ?? '–'}<small>/100</small></b></div>
+    <div class="kpi k-${a && a.rec ? recClass(a.rec) : 'none'}"><span>Analysten</span><b>${a && a.rec ? esc(a.rec) : '–'}</b>${pot != null ? `<small>Ziel Ø ${fmtP(a.tMean, it)} · ${fmtPct(pot, 1)}</small>` : ''}</div>
+    <div class="kpi k-${t ? tcls : 'none'}"><span>Trend</span><b>${t ? esc(t.label) : '–'}</b>${t && t.rsi != null ? `<small>RSI ${t.rsi}</small>` : ''}</div>
+  </div>`;
 }
-function niceTicks(lo, hi, n = 4) {
-  const span = hi - lo || 1; const step0 = span / n; const mag = Math.pow(10, Math.floor(Math.log10(step0)));
-  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= step0) || mag * 10;
-  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(v);
-  return out;
-}
-function drawChart(it) {
-  const box = document.getElementById('chartBox'); if (!box) return;
-  const s = seriesFor(it, range);
-  const svg = box.querySelector('svg'); const tip = box.querySelector('.tip');
-  if (!s || s.pts.length < 2) { svg.innerHTML = '<text x="50%" y="50%" text-anchor="middle" fill="var(--muted)" font-size="13">Für diesen Zeitraum gibt es keine Kursdaten.</text>'; tip.textContent = ''; return; }
-  const W = box.clientWidth - 12, H = 280, L = 8, R = 58, T = 26, B = 24;
-  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  const xs = s.pts.map(p => p[0]), ys = s.pts.map(p => p[1]);
-  let lo = Math.min(...ys), hi = Math.max(...ys);
-  if (s.prev != null) { lo = Math.min(lo, s.prev); hi = Math.max(hi, s.prev); }
-  const pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.01 || 1; lo -= pad; hi += pad;
-  // Intraday: Lücken (Nacht, Wochenende) zusammenschieben, damit die Linie nicht springt
-  const xi = s.intraday ? s.pts.map((p, k) => k) : xs;
-  const x0 = xi[0], x1 = xi[xi.length - 1];
-  const X = v => L + (v - x0) / (x1 - x0 || 1) * (W - L - R);
-  const Y = v => T + (hi - v) / (hi - lo) * (H - T - B);
-  const up = ys[ys.length - 1] >= (s.prev != null ? s.prev : ys[0]);
-  const col = up ? 'var(--up)' : 'var(--down)';
-  const line = s.pts.map((p, k) => `${k ? 'L' : 'M'}${X(xi[k]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('');
-  const area = line + `L${X(x1).toFixed(1)},${H - B}L${X(x0).toFixed(1)},${H - B}Z`;
-  let g = `<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".22"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`;
-  for (const t of niceTicks(lo, hi)) g += `<line x1="${L}" x2="${W - R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${W - R + 6}" y="${Y(t) + 4}" font-size="11" fill="var(--muted)" font-family="IBM Plex Mono, monospace">${fmtP(t, it)}</text>`;
-  const nl = 4;
-  for (let k = 0; k <= nl; k++) {
-    const idx = Math.round(k / nl * (s.pts.length - 1)); const t = s.pts[idx][0];
-    const lbl = s.intraday ? (range === '1T' ? fmtHM.format(new Date(t)) : fmtWD.format(new Date(t)).replace('.', '') + ' ' + fmtHM.format(new Date(t))) : (range === '1J' ? fmtDayY.format(new Date(t)) : fmtDay.format(new Date(t)));
-    const anchor = k === 0 ? 'start' : k === nl ? 'end' : 'middle';
-    g += `<text x="${X(xi[idx])}" y="${H - 6}" font-size="11" fill="var(--muted)" text-anchor="${anchor}">${lbl}</text>`;
-  }
-  if (s.prev != null) g += `<line x1="${L}" x2="${W - R}" y1="${Y(s.prev)}" y2="${Y(s.prev)}" stroke="var(--muted)" stroke-dasharray="3 4"/><text x="${L + 2}" y="${Y(s.prev) - 4}" font-size="10.5" fill="var(--muted)">Vortag ${fmtP(s.prev, it)}</text>`;
-  g += `<path d="${area}" fill="url(#ga)"/><path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
-  g += `<line id="hx" y1="${T}" y2="${H - B}" stroke="var(--muted)" stroke-width="1" visibility="hidden"/><circle id="hd" r="4" fill="${col}" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>`;
-  g += `<rect x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent" id="hz"/>`;
-  svg.innerHTML = g;
-  const first = ys[0], lastV = ys[ys.length - 1];
-  const base = s.prev != null ? s.prev : first;
-  const defTip = `${range}: ${fmtPct((lastV / base - 1) * 100)}`;
-  tip.textContent = defTip;
-  const hz = svg.querySelector('#hz'), hx = svg.querySelector('#hx'), hd = svg.querySelector('#hd');
-  const move = ev => {
-    const r = svg.getBoundingClientRect(); const px = (ev.clientX - r.left) / r.width * W;
-    let k = Math.round((px - L) / (W - L - R) * (s.pts.length - 1));
-    if (!s.intraday) { const tv = x0 + (px - L) / (W - L - R) * (x1 - x0); k = 0; let best = Infinity; xs.forEach((x, j) => { const d = Math.abs(x - tv); if (d < best) { best = d; k = j; } }); }
-    k = Math.max(0, Math.min(s.pts.length - 1, k));
-    const [t, v] = s.pts[k];
-    hx.setAttribute('x1', X(xi[k])); hx.setAttribute('x2', X(xi[k])); hx.setAttribute('visibility', 'visible');
-    hd.setAttribute('cx', X(xi[k])); hd.setAttribute('cy', Y(v)); hd.setAttribute('visibility', 'visible');
-    const when = s.intraday ? fmtWD.format(new Date(t)).replace('.', '') + ' ' + fmtHM.format(new Date(t)) : fmtDayY.format(new Date(t));
-    tip.textContent = `${when} · ${fmtP(v, it)} ${cur(it)} · ${fmtPct((v / base - 1) * 100)}`;
-  };
-  hz.addEventListener('pointermove', move); hz.addEventListener('pointerdown', move);
-  hz.addEventListener('pointerleave', () => { hx.setAttribute('visibility', 'hidden'); hd.setAttribute('visibility', 'hidden'); tip.textContent = defTip; });
-}
-function recClass(rec) { return /kaufen/i.test(rec || '') && !/verkaufen/i.test(rec) ? 'buy' : /verkaufen/i.test(rec || '') ? 'sell' : 'hold'; }
 function analystBox(it) {
   const a = it.an;
   if (!a) return `<div class="box"><h3>Analysten</h3><p>${it.cls === 'stock' ? 'Für diesen Titel liefert die Quelle gerade keine Analystendaten.' : 'Analystenempfehlungen und Kursziele gibt es nur für Aktien.'}</p></div>`;
@@ -226,13 +135,13 @@ function analystBox(it) {
   if (a.tLow && a.tHigh && p) {
     const lo = Math.min(a.tLow, p), hi = Math.max(a.tHigh, p); const pc = v => ((v - lo) / (hi - lo || 1) * 100).toFixed(1) + '%';
     bar = `<div class="tgt" aria-hidden="true"><div class="bar"></div><div class="rng" style="left:${pc(a.tLow)};width:calc(${pc(a.tHigh)} - ${pc(a.tLow)})"></div>
-      <div class="mk cur" style="left:${pc(p)}" title="Aktueller Kurs"></div>${a.tMean ? `<div class="mk mean" style="left:${pc(a.tMean)}" title="Kursziel Durchschnitt"></div>` : ''}</div>
-      <p class="note">Strich schwarz: aktueller Kurs · grün: Kursziel im Durchschnitt · Band: tiefstes bis höchstes Kursziel</p>`;
+      <div class="mk cur" style="left:${pc(p)}"></div>${a.tMean ? `<div class="mk mean" style="left:${pc(a.tMean)}"></div>` : ''}</div>
+      <p class="note"><i class="lgd cur"></i>aktueller Kurs <i class="lgd mean"></i>Kursziel Ø <i class="lgd rng"></i>tiefstes bis höchstes Ziel</p>`;
   }
   return `<div class="box"><h3>Analysten</h3>
     <div>${a.rec ? `<span class="pill ${recClass(a.rec)}">${esc(a.rec)}</span>` : ''} <span class="note">${a.n ? a.n + ' Analysten' : ''}${a.mean ? ' · Note ' + a.mean.toFixed(1) + ' (1 = stark kaufen, 5 = verkaufen)' : ''}</span></div>
     <dl class="kv"><dt>Kursziel Ø</dt><dd>${a.tMean ? fmtP(a.tMean, it) + ' ' + esc(cur(it)) : '–'}</dd>
-    <dt>Potenzial</dt><dd class="${pot > 0 ? 'up' : pot < 0 ? 'down' : ''}">${pot != null ? fmtPct(pot, 1) : '–'}</dd>
+    <dt>Potenzial</dt><dd class="${dir(pot)}">${pot != null ? fmtPct(pot, 1) : '–'}</dd>
     <dt>Höchstes Ziel</dt><dd>${a.tHigh ? fmtP(a.tHigh, it) : '–'}</dd><dt>Tiefstes Ziel</dt><dd>${a.tLow ? fmtP(a.tLow, it) : '–'}</dd></dl>${bar}</div>`;
 }
 function trendBox(it) {
@@ -245,70 +154,112 @@ function trendBox(it) {
     <dl class="kv"><dt>50-Tage-Linie</dt><dd>${fmtP(t.ma50, it)} ${t.above50 ? '<span class="up">darüber</span>' : '<span class="down">darunter</span>'}</dd>
     ${t.ma200 != null ? `<dt>200-Tage-Linie</dt><dd>${fmtP(t.ma200, it)} ${t.above200 ? '<span class="up">darüber</span>' : '<span class="down">darunter</span>'}</dd>` : ''}
     <dt>RSI (14 Tage)</dt><dd>${t.rsi ?? '–'} ${rsiTxt}</dd>
-    <dt>Heute</dt><dd class="${q.c > 0 ? 'up' : q.c < 0 ? 'down' : ''}">${fmtPct(q.c)}${dv != null ? ` · ${dv.toFixed(1)}× normal` : ''}</dd></dl>` : '<p>Zu wenig Kursverlauf für eine Trendaussage.</p>'}
+    <dt>Heute</dt><dd class="${dir(q.c)}">${fmtPct(q.c)}${dv != null ? ` · ${dv.toFixed(1)}× normal` : ''}</dd></dl>` : '<p>Zu wenig Kursverlauf für eine Trendaussage.</p>'}
     <p class="note">Technische Einschätzung aus dem Kursverlauf, kein Kauf- oder Verkaufssignal.</p></div>`;
 }
 function scoreBox(it) {
   const tp = it.q.topParts || {};
-  return `<div class="box"><h3>Aktualität</h3><div class="big">${it.q.top ?? '–'}<span class="note"> / 100</span></div>
-    <dl class="kv"><dt>Meldungen in 24 h</dt><dd>${tp.news ?? 0}</dd><dt>Bewegung heute</dt><dd>${tp.move ?? 0} / 100</dd><dt>Earnings in 2 Tagen</dt><dd>${tp.earn ? 'ja' : 'nein'}</dd></dl>
-    <h3 style="margin-top:8px">Volatilität</h3><div class="big">${it.volRank ?? '–'}<span class="note"> / 100</span></div>
-    <p>${it.vol30 != null ? `Schwankung der letzten 30 Tage: ${String(it.vol30)} % aufs Jahr gerechnet. 100 heißt: schwankt am stärksten in deiner Watchlist.` : 'Noch keine Daten.'}</p></div>`;
+  return `<div class="box"><h3>So entstehen die Werte</h3>
+    <dl class="kv"><dt>Meldungen in 24 h</dt><dd>${tp.news ?? 0}</dd><dt>Bewegung heute</dt><dd>${tp.move ?? 0} / 100</dd><dt>Earnings in 2 Tagen</dt><dd>${tp.earn ? 'ja' : 'nein'}</dd>
+    <dt>Schwankung 30 Tage</dt><dd>${it.vol30 != null ? String(it.vol30) + ' % p. a.' : '–'}</dd></dl>
+    <p class="note">Aktualität mischt News, Tagesbewegung und anstehende Earnings. Volatilität 100 heißt: schwankt am stärksten in deiner Watchlist.</p></div>`;
 }
 function newsBox(it) {
   const list = ((NEWS && NEWS.news) || []).filter(n => n.w && (n.w === it.news || n.w === it.name)).slice(0, 6);
-  return `<div class="box"><h3>Schlagzeilen</h3>${list.length ? `<ul>${list.map(n => {
-    const u = safeUrl(n.url); const t = fmtHM.format(new Date(n.t * 1000));
-    return `<li><span class="note">${t} · ${esc(n.src)}</span><br>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>` : esc(n.title)}</li>`;
+  return `<div class="box wide"><h3>Schlagzeilen</h3>${list.length ? `<ul class="news">${list.map(n => {
+    const u = M.safeUrl(n.url);
+    return `<li><span class="note">${M.fmtHM.format(new Date(n.t * 1000))} · ${esc(n.src)}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>` : `<span>${esc(n.title)}</span>`}</li>`;
   }).join('')}</ul>` : '<p>Keine Schlagzeilen in den letzten 30 Stunden.</p>'}</div>`;
 }
 function corrBox(it) {
   if (!KORR || !KORR.periods) return '';
   const per = KORR.periods.max || KORR.periods['10j'] || KORR.periods['3j'] || KORR.periods['1j']; if (!per) return '';
   const i = per.ids.indexOf(it.id); if (i < 0) return '';
-  const byId = {}; for (const b of BASIS.items) byId[b.id] = b;
+  const all = {}; for (const b of items()) all[b.id] = b;
   const row = per.m[i].map((r, j) => [r, j]).filter(([r, j]) => j !== i && r != null);
   const pos = row.slice().sort((a, b) => b[0] - a[0]).slice(0, 5);
   const neg = row.slice().sort((a, b) => a[0] - b[0]).filter(x => x[0] < -10).slice(0, 3);
-  const li = ([r, j]) => `<li><a href="netz.html#${encodeURIComponent(it.id)}">${esc((byId[per.ids[j]] || {}).name || per.ids[j])}</a> <span class="note">${(r / 100).toFixed(2)}</span></li>`;
-  return `<div class="box"><h3>Bewegt sich oft mit</h3><ul>${pos.map(li).join('')}</ul>
-    ${neg.length ? `<h3 style="margin-top:6px">Bewegt sich oft gegenläufig</h3><ul>${neg.map(li).join('')}</ul>` : ''}
-    <p class="note">Korrelation der Wochenkurse seit ${esc(per.from || '')}. <a href="netz.html#${encodeURIComponent(it.id)}">In Zusammenhänge ansehen</a></p></div>`;
+  const li = ([r, j]) => { const o = all[per.ids[j]] || { id: per.ids[j], name: per.ids[j] };
+    return `<li><button class="lnk" data-id="${esc(o.id)}">${badge(o, 'xs')}${esc(o.name)}</button><span class="rbar ${r < 0 ? 'neg' : ''}"><i style="width:${Math.abs(r)}%"></i></span><b class="${r < 0 ? 'down' : 'up'}">${(r > 0 ? '+' : '−') + M.num(Math.abs(r) / 100)}</b></li>`; };
+  return `<div class="box"><h3>Bewegt sich oft mit</h3><ul class="corr">${pos.map(li).join('')}</ul>
+    ${neg.length ? `<h3>Bewegt sich oft gegenläufig</h3><ul class="corr">${neg.map(li).join('')}</ul>` : ''}
+    <p class="note">Wochenkurse seit ${esc(per.from || '')}. <a href="netz.html#${encodeURIComponent(it.id)}">Im Netz ansehen →</a></p></div>`;
 }
-function openDetail(id) {
-  const it = items().find(i => i.id === id); if (!it) return;
-  current = it;
+function detailHtml(it, inSheet) {
   const q = it.q;
   const path = it.cls === 'stock' ? `Aktien › ${it.sector} › ${it.sub}` : `${CLASSES.find(c => c[0] === it.cls)[1]} › ${it.sub}`;
-  const stamp = q.t ? `${keyZ(new Date(q.t * 1000)) === keyZ(new Date()) ? 'heute' : fmtWD.format(new Date(q.t * 1000)).replace('.', '')} ${fmtHM.format(new Date(q.t * 1000))}` : '';
-  document.getElementById('dBody').innerHTML = `
-    <div class="dhead"><div><div class="dpath">${esc(path)}${it.region ? ' · ' + REGION[it.region] : ''}</div>
-      <h2 id="dName">${esc(it.name)} <span class="tk" style="font-family:var(--f-mono);font-size:14px;color:var(--muted)">${esc(it.id)}</span></h2>
-      <div><span class="dprice">${fmtP(q.p, it)}</span> <span class="note">${esc(cur(it))}</span> <b class="${q.c > 0 ? 'up' : q.c < 0 ? 'down' : ''}" style="font-family:var(--f-mono)">${fmtPct(q.c)}</b> <span class="note">${stamp ? 'Stand ' + stamp : ''}</span></div>
-      ${it.reason ? `<div class="note">Adaptiv auf der Watchlist: ${esc(it.reason)}</div>` : ''}</div>
-      <button class="close" id="dClose" aria-label="Schließen">✕</button></div>
-    <div class="seg-ctl" id="ranges" role="group" aria-label="Zeitraum">${['1T', '5T', '1M', '6M', '1J'].map(r => `<button data-r="${r}" aria-pressed="${r === range}">${r}</button>`).join('')}</div>
-    <div class="chart" id="chartBox"><div class="tip"></div><svg role="img" aria-label="Kursverlauf ${esc(it.name)}"></svg></div>
-    <div class="dgrid">${analystBox(it)}${trendBox(it)}${scoreBox(it)}${corrBox(it)}${newsBox(it)}</div>
+  return `
+    <div class="dh">
+      ${badge(it, 'lg')}
+      <div class="dh-t"><h2>${esc(it.name)}</h2><div class="dsub"><b>${esc(label(it))}</b> · ${esc(path)}${it.region ? ' · ' + REGION[it.region] : ''}</div></div>
+      ${inSheet ? '<button class="close" data-close aria-label="Schliessen">✕</button>' : ''}
+    </div>
+    <div class="dprice-row"><span class="dprice">${fmtP(q.p, it)}</span><span class="ccy">${esc(cur(it))}</span><span class="chg ${dir(q.c)}">${fmtPct(q.c)}</span><span class="note">${q.t ? 'Stand ' + M.stampOf(q.t) : ''}</span></div>
+    ${it.reason ? `<div class="note">Adaptiv auf der Watchlist: ${esc(it.reason)}</div>` : ''}
+    ${kpis(it)}
+    <div class="chartcard">
+      <div class="chart-top"><div class="seg-ctl ranges" role="group" aria-label="Zeitraum">${RANGES.map(r => `<button data-r="${r}" aria-pressed="${r === state.range}">${r}</button>`).join('')}</div><div class="tip"></div></div>
+      <div class="chart"><svg role="img" aria-label="Kursverlauf ${esc(it.name)}"></svg></div>
+    </div>
+    <div class="dgrid">${analystBox(it)}${trendBox(it)}${corrBox(it)}${scoreBox(it)}${newsBox(it)}</div>
     <p class="note">Keine Anlageberatung. Kurse und Analystendaten von Yahoo Finance, Schlagzeilen von Finnhub und Marketaux.</p>`;
-  if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
-  document.getElementById('dClose').addEventListener('click', closeDetail);
-  document.getElementById('ranges').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return; range = b.dataset.r;
-    for (const x of document.querySelectorAll('#ranges button')) x.setAttribute('aria-pressed', String(x.dataset.r === range));
-    drawChart(current);
+}
+function wire(root, it) {
+  const cc = root.querySelector('.chartcard');
+  const draw = () => M.chart(cc, it, state.range, wide.matches ? 360 : 240);
+  root.querySelector('.ranges').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return; state.range = b.dataset.r; save();
+    for (const x of root.querySelectorAll('.ranges button')) x.setAttribute('aria-pressed', String(x.dataset.r === state.range));
+    draw();
   });
-  requestAnimationFrame(() => drawChart(it));
+  root.addEventListener('click', e => { const l = e.target.closest('.lnk[data-id]'); if (l) select(l.dataset.id, true); });
+  requestAnimationFrame(draw);
+  root._draw = draw;
+}
+const focusEl = document.getElementById('focus');
+const sheet = document.getElementById('sheet'), sheetBody = document.getElementById('sheetBody');
+function showFocus(it) {
+  focusEl.innerHTML = detailHtml(it, false);
+  focusEl.classList.remove('in'); void focusEl.offsetWidth; focusEl.classList.add('in');
+  wire(focusEl, it);
+}
+function showSheet(it) {
+  sheetBody.innerHTML = detailHtml(it, true);
+  sheetBody.querySelector('[data-close]').addEventListener('click', () => sheet.close());
+  if (!sheet.open) { try { sheet.showModal(); } catch (e) { sheet.setAttribute('open', ''); } }
+  sheetBody.scrollTop = 0;
+  wire(sheetBody, it);
+}
+sheet.addEventListener('click', e => { if (e.target === sheet) sheet.close(); });
+sheet.addEventListener('close', () => { if (!wide.matches) { try { history.replaceState(null, '', location.pathname); } catch (e) { /* egal */ } } });
+
+function select(id, user) {
+  const it = byId(id); if (!it) return;
+  state.sel = id; save();
+  for (const r of document.querySelectorAll('.wr')) r.toggleAttribute('aria-current', r.dataset.id === id);
+  if (wide.matches) {
+    showFocus(it);
+    if (user) { const row = document.querySelector(`.wr[data-id="${CSS.escape(id)}"]`); if (row) row.scrollIntoView({ block: 'nearest' }); }
+  } else if (user) showSheet(it);
   try { history.replaceState(null, '', '#' + encodeURIComponent(id)); } catch (e) { /* egal */ }
 }
-function closeDetail() { if (dlg.open) dlg.close(); }
-dlg.addEventListener('close', () => { current = null; try { history.replaceState(null, '', location.pathname); } catch (e) { /* egal */ } });
-dlg.addEventListener('click', e => { if (e.target === dlg) closeDetail(); });
-window.addEventListener('resize', () => { if (current) drawChart(current); });
+function refreshOpen() {
+  if (!state.sel) return;
+  const it = byId(state.sel); if (!it) return;
+  if (wide.matches) showFocus(it);
+  else if (sheet.open) { const top = sheetBody.scrollTop; showSheet(it); sheetBody.scrollTop = top; }
+}
+wide.addEventListener('change', () => {
+  if (wide.matches) { if (sheet.open) sheet.close(); const it = byId(state.sel) || hottest(); if (it) { state.sel = it.id; showFocus(it); } }
+  else focusEl.innerHTML = '';
+});
+let rt = null;
+window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { const el = wide.matches ? focusEl : (sheet.open ? sheetBody : null); if (el && el._draw) el._draw(); }, 150); });
+const hottest = () => items().filter(i => i.q.top != null).sort((a, b) => b.q.top - a.q.top)[0];
 
 // ---------- Bedienung
-document.getElementById('list').addEventListener('click', e => { const b = e.target.closest('.trow'); if (b) openDetail(b.dataset.id); });
-document.getElementById('hot').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) openDetail(b.dataset.id); });
+document.getElementById('list').addEventListener('click', e => { const b = e.target.closest('.wr'); if (b) select(b.dataset.id, true); });
+document.getElementById('hot').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) select(b.dataset.id, true); });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; renderList(); });
 document.getElementById('sort').value = state.sort;
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; save(); renderList(); });
@@ -317,17 +268,19 @@ function syncRegion() { for (const b of regionEl.querySelectorAll('button')) b.s
 syncRegion();
 regionEl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.region = b.dataset.r; save(); syncRegion(); renderList(); });
 
-function getJSON(u) { return fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null); }
 function load(first) {
-  const jobs = [getJSON('kurse.json')];
-  if (first) jobs.push(getJSON('kurse-basis.json'), getJSON('data.json'), getJSON('korrelation.json'));
+  const jobs = [M.getJSON('kurse.json')];
+  if (first) jobs.push(M.getJSON('kurse-basis.json'), M.getJSON('data.json'), M.getJSON('korrelation.json'));
   return Promise.all(jobs).then(([k, b, d, c]) => {
     if (k) KURSE = k;
     if (first) { BASIS = b; NEWS = d; KORR = c; }
     if (!BASIS) { document.getElementById('list').innerHTML = '<div class="stale">Die Kursdaten fehlen gerade. Lade die Seite in ein paar Minuten neu.</div>'; return; }
-    renderAll();
-    if (first && location.hash.length > 1) openDetail(decodeURIComponent(location.hash.slice(1)));
-    else if (current) { const id = current.id; current = items().find(i => i.id === id); }
+    renderHot(); renderList(); renderStamp();
+    if (first) {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (h && byId(h)) { state.sel = h; if (wide.matches) select(h, false); else select(h, true); }
+      else if (wide.matches) { const it = byId(state.sel) || hottest(); if (it) select(it.id, false); }
+    } else refreshOpen();
   });
 }
 load(true);

@@ -14,71 +14,51 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="pg-netz">
 <header class="appbar">
   <div class="appbar-in">
     <a class="brand" href="./"><span class="flag" aria-hidden="true"></span>Morgenbriefing</a>
     <nav class="appnav" aria-label="Seiten"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M18 9h2v9a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg><span>Briefing</span></a><a href="kurse.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m4 15 5-5 4 4 7-8"/><path d="M15 6h5v5"/></svg><span>Kurse</span></a><a href="netz.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.4 7.6 15.6 6.4M7.3 9.2l3.5 6.6M16.8 8.2l-3.6 7.6"/></svg><span>Zusammenhänge</span></a></nav>
   </div>
 </header>
-<div class="wrap">
-  <header class="top">
-    <div>
-      <h1><span class="flag" aria-hidden="true"></span>Zusammenhänge</h1>
-      <div class="stamp" id="stamp">Daten werden geladen …</div>
-    </div>
-  </header>
 
-  <div class="ctl-row">
-    <input class="search" id="q" list="names" type="search" placeholder="Titel wählen, z. B. Nvidia" aria-label="Titel wählen">
-    <datalist id="names"></datalist>
-    <label>Gruppen</label>
-    <div class="seg-ctl" id="grouping" role="group" aria-label="Gruppierung">
-      <button data-g="corr" aria-pressed="true">Bewegen sich gemeinsam</button><button data-g="sector" aria-pressed="false">Branchen</button>
+<main class="nx" id="nx">
+  <svg id="net" role="img" aria-label="Alle Titel der Watchlist als Punkte, gruppiert nach gemeinsamer Bewegung"></svg>
+
+  <div class="nx-tools" id="tools">
+    <div class="nx-row">
+      <input class="search" id="q" list="names" type="search" placeholder="Titel suchen, z. B. Nvidia" aria-label="Titel suchen">
+      <div class="seg-ctl sign" id="sign" role="group" aria-label="Art der Pfeile">
+        <button data-s="pos" class="pos" aria-pressed="true">▲ <span class="l">Bewegen sich mit</span><span class="s">Mit</span></button><button data-s="neg" class="neg" aria-pressed="false">▼ <span class="l">Gegenläufig</span><span class="s">Gegen</span></button>
+      </div>
+      <button class="tbtn" id="more" aria-expanded="false" aria-controls="moreBox" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="l">Einstellungen</span></button>
     </div>
-    <label>Datenbasis</label>
-    <div class="seg-ctl" id="period" role="group" aria-label="Zeitraum">
-      <button data-p="1j" aria-pressed="false">1 Jahr</button><button data-p="3j" aria-pressed="false">3 Jahre</button><button data-p="10j" aria-pressed="false">10 Jahre</button><button data-p="max" aria-pressed="true">Alles</button>
+    <div class="nx-more" id="moreBox">
+      <div class="nx-field"><span>Gruppen</span>
+        <div class="seg-ctl" id="grouping" role="group" aria-label="Gruppierung">
+          <button data-g="corr" aria-pressed="true">Bewegen sich gemeinsam</button><button data-g="sector" aria-pressed="false">Branchen</button>
+        </div>
+      </div>
+      <div class="nx-field"><span>Datenbasis</span>
+        <div class="seg-ctl" id="period" role="group" aria-label="Zeitraum">
+          <button data-p="1j" aria-pressed="false">1 Jahr</button><button data-p="3j" aria-pressed="false">3 Jahre</button><button data-p="10j" aria-pressed="false">10 Jahre</button><button data-p="max" aria-pressed="true">Alles</button>
+        </div>
+      </div>
+      <label class="nx-field"><span>Mindeststärke <b id="thrV">0.50</b></span><input type="range" id="thr" min="0.1" max="0.9" step="0.05" value="0.5"></label>
+      <label class="nx-field"><span>Höchstens Pfeile <b id="cntV">12</b></span><input type="range" id="cnt" min="3" max="30" step="1" value="12"></label>
     </div>
   </div>
 
-  <div class="netwrap">
-    <div class="netbox">
-      <svg id="net" role="img" aria-label="Netz der Watchlist-Titel"></svg>
-      <div class="hint" id="hint">Tippe auf einen Titel. Ziehen verschiebt, zwei Finger oder Mausrad zoomen.</div>
-    </div>
-    <aside class="side">
-      <div class="card">
-        <div class="switch">
-          <span id="lblPos" class="on">Positive Korrelation</span>
-          <button class="track" id="sign" role="switch" aria-checked="false" aria-label="Zwischen positiver und negativer Korrelation wechseln"></button>
-          <span id="lblNeg">Negative</span>
-        </div>
-        <div style="margin-top:14px">
-          <label for="thr">Mindeststärke: <b id="thrV">0,50</b></label>
-          <input type="range" id="thr" min="0.1" max="0.9" step="0.05" value="0.5">
-        </div>
-        <div style="margin-top:8px">
-          <label for="cnt">Höchstens Pfeile: <b id="cntV">12</b></label>
-          <input type="range" id="cnt" min="3" max="30" step="1" value="12">
-        </div>
-      </div>
-      <div class="card" id="panel">
-        <h2 style="font-size:16px">Kein Titel gewählt</h2>
-        <p class="note">Wähle einen Titel im Netz oder oben im Suchfeld. Die Pfeile zeigen dann, welche Titel sich am stärksten mit ihm bewegen. Je dicker der Pfeil, desto enger der Zusammenhang.</p>
-      </div>
-      <div class="card">
-        <div class="legend-c" id="legend"></div>
-      </div>
-    </aside>
-  </div>
+  <div class="nx-hint" id="hint">Tippe auf einen Punkt. Pfeile zeigen, welche Titel sich mit ihm bewegen. Je dicker, desto enger.</div>
+  <div class="nx-stamp" id="stamp">Daten werden geladen …</div>
 
-  <footer class="foot" id="foot">
-    Grundlage sind Wochenkurse. Eine Korrelation von +1 heißt: bewegen sich immer gleich, −1: immer entgegengesetzt, 0: kein Zusammenhang.
-    Korrelation zeigt gemeinsame Bewegung, nicht Ursache und Wirkung. Keine Anlageberatung.
-  </footer>
-</div>
+  <aside class="nx-panel" id="panel" aria-hidden="true" aria-label="Details zum gewählten Titel">
+    <div class="np-in" id="panelBody"></div>
+  </aside>
+</main>
+<datalist id="names"></datalist>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="common.js"></script>
 <script src="netz.js"></script>
 </body>
 </html>
