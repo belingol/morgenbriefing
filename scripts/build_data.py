@@ -268,6 +268,7 @@ def holidays_ahead(cal):
 
 
 # ---------------------------------------------------------------- Krypto Top N
+TOKENIZED = {"xaut", "paxg", "wbtc", "weth", "steth", "wsteth", "weeth", "cbbtc", "bsc-usd", "buidl", "ousg", "usyc"}
 STABLE = {"usdt", "usdc", "usds", "dai", "usde", "fdusd", "tusd", "pyusd", "usd1", "busd", "frax", "usdd", "susds", "susde", "rlusd"}
 
 
@@ -279,8 +280,10 @@ def crypto_top3(n=3):
     out = []
     for c in data:
         sym, name = c.get("symbol", "").lower(), c.get("name", "")
-        if sym in STABLE or "wrapped" in name.lower() or "staked" in name.lower() or name.lower().startswith("wbt"):
+        if sym in STABLE or sym in TOKENIZED or "wrapped" in name.lower() or "staked" in name.lower() or name.lower().startswith("wbt"):
             continue
+        if not re.fullmatch(r"[a-z0-9]{2,6}", sym) or any(w in name.lower() for w in ("heloc", "tokenized", "treasury", "bridged")):
+            continue  # z. B. tokenisierte Kredite oder Anleihen, keine Kryptowährung im üblichen Sinn
         out.append({"id": sym.upper(), "name": name, "symbol": sym})
         if len(out) == n:
             break

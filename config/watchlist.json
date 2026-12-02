@@ -4349,19 +4349,19 @@
    "yq": "ZS"
   },
   {
-   "id": "PSTG",
-   "name": "Pure Storage",
+   "id": "LITE",
+   "name": "Lumentum",
    "market": "us",
-   "fh": "PSTG",
+   "fh": "LITE",
    "aliases": [
-    "Pure Storage"
+    "Lumentum"
    ],
    "groups": [
     "ai"
    ],
    "sector": "Technologie",
    "sub": "KI",
-   "yq": "PSTG"
+   "yq": "LITE"
   },
   {
    "id": "BTC",
