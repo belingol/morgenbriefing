@@ -25,7 +25,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,6 +44,8 @@ jobs:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
           MARKETAUX_KEY: ${{ secrets.MARKETAUX_KEY }}
           MARKETAUX_MAX: ${{ github.event_name == 'pull_request' && '0' || '' }}
+          # Testläufe von Pull Requests holen nur wenige Firmen-News, damit sie das Finnhub-Limit nicht aufbrauchen
+          NEWS_MAX: ${{ github.event_name == 'pull_request' && '15' || '' }}
       - name: Kursverlauf, Analystendaten und Korrelationen
         run: python scripts/build_kurse.py --basis
       - name: Aktuelle Kurse
