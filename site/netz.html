@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zusammenhänge · Morgenbriefing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#C8281C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Seiten"><a href="./">Briefing</a><a href="kurse.html">Kurse</a><a href="netz.html" aria-current="page">Zusammenhänge</a></nav>
+  <header class="top">
+    <div>
+      <h1><span class="flag" aria-hidden="true"></span>Zusammenhänge</h1>
+      <div class="stamp" id="stamp">Daten werden geladen …</div>
+    </div>
+  </header>
+
+  <div class="ctl-row">
+    <input class="search" id="q" list="names" type="search" placeholder="Titel wählen, z. B. Nvidia" aria-label="Titel wählen">
+    <datalist id="names"></datalist>
+    <label>Gruppen</label>
+    <div class="seg-ctl" id="grouping" role="group" aria-label="Gruppierung">
+      <button data-g="corr" aria-pressed="true">Bewegen sich gemeinsam</button><button data-g="sector" aria-pressed="false">Branchen</button>
+    </div>
+    <label>Datenbasis</label>
+    <div class="seg-ctl" id="period" role="group" aria-label="Zeitraum">
+      <button data-p="1j" aria-pressed="false">1 Jahr</button><button data-p="3j" aria-pressed="false">3 Jahre</button><button data-p="10j" aria-pressed="false">10 Jahre</button><button data-p="max" aria-pressed="true">Alles</button>
+    </div>
+  </div>
+
+  <div class="netwrap">
+    <div class="netbox">
+      <svg id="net" role="img" aria-label="Netz der Watchlist-Titel"></svg>
+      <div class="hint" id="hint">Tippe auf einen Titel. Ziehen verschiebt, zwei Finger oder Mausrad zoomen.</div>
+    </div>
+    <aside class="side">
+      <div class="card">
+        <div class="switch">
+          <span id="lblPos" class="on">Positive Korrelation</span>
+          <button class="track" id="sign" role="switch" aria-checked="false" aria-label="Zwischen positiver und negativer Korrelation wechseln"></button>
+          <span id="lblNeg">Negative</span>
+        </div>
+        <div style="margin-top:14px">
+          <label for="thr">Mindeststärke: <b id="thrV">0,50</b></label>
+          <input type="range" id="thr" min="0.1" max="0.9" step="0.05" value="0.5">
+        </div>
+        <div style="margin-top:8px">
+          <label for="cnt">Höchstens Pfeile: <b id="cntV">12</b></label>
+          <input type="range" id="cnt" min="3" max="30" step="1" value="12">
+        </div>
+      </div>
+      <div class="card" id="panel">
+        <h2 style="font-size:16px">Kein Titel gewählt</h2>
+        <p class="note">Wähle einen Titel im Netz oder oben im Suchfeld. Die Pfeile zeigen dann, welche Titel sich am stärksten mit ihm bewegen. Je dicker der Pfeil, desto enger der Zusammenhang.</p>
+      </div>
+      <div class="card">
+        <div class="legend-c" id="legend"></div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="foot" id="foot">
+    Grundlage sind Wochenkurse. Eine Korrelation von +1 heißt: bewegen sich immer gleich, −1: immer entgegengesetzt, 0: kein Zusammenhang.
+    Korrelation zeigt gemeinsame Bewegung, nicht Ursache und Wirkung. Keine Anlageberatung.
+  </footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="netz.js"></script>
+</body>
+</html>
