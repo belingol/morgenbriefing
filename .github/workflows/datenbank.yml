@@ -1,15 +1,16 @@
 name: Datenbank erweitern
 
-# Alle 5 Stunden kommen 300 Titel aus config/universum.json in die Datenbank (config/datenbank.json),
-# bis Watchlist und Datenbank zusammen die Obergrenze "max" erreichen. Danach frischt der Lauf nur noch
+# Läuft nur, wenn er von Hand gestartet wird (Actions > Datenbank erweitern > Run workflow).
+# Er nimmt die gewählte Anzahl Titel aus config/universum.json in die Datenbank (config/datenbank.json) auf,
+# bis Watchlist und Datenbank zusammen die Obergrenze "max" erreichen. Danach frischt er nur noch
 # Tagesverlauf, Analystendaten und Zusammenhänge der Datenbank auf und veröffentlicht die Seite.
 on:
-  schedule:
-    - cron: "40 */5 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["scripts/build_db.py", "config/universum.json", ".github/workflows/datenbank.yml"]
+    inputs:
+      anzahl:
+        description: "Wie viele neue Titel?"
+        type: number
+        default: 300
 
 permissions:
   contents: write
@@ -26,7 +27,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,9 +41,11 @@ jobs:
           for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
-      - name: 300 neue Titel aufnehmen
+      - name: Neue Titel aufnehmen
         run: python scripts/build_db.py --wachsen
-        timeout-minutes: 10
+        timeout-minutes: 20
+        env:
+          ANZAHL: ${{ inputs.anzahl }}
       - name: Datenbank speichern
         run: |
           git config user.name "github-actions[bot]"
