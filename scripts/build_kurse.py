@@ -95,14 +95,15 @@ def universe(cfg, data):
     return items
 
 
-def download(symbols, **kw):
+def download(symbols, retry=True, **kw):
     import yfinance as yf
     frames = {}
+    threads = retry  # Nachladen läuft ohne Threads, damit sich der Yahoo-Cache nicht sperrt
     for i in range(0, len(symbols), 60):
         chunk = symbols[i:i + 60]
         for attempt in range(3):
             try:
-                df = yf.download(chunk, group_by="ticker", auto_adjust=True, threads=True, progress=False, **kw)
+                df = yf.download(chunk, group_by="ticker", auto_adjust=True, threads=threads, progress=False, **kw)
                 break
             except Exception as e:  # Netz oder Rate-Limit
                 log(f"Download-Fehler ({attempt + 1}/3): {e}")
@@ -119,6 +120,11 @@ def download(symbols, **kw):
             except KeyError:
                 pass
         time.sleep(1)
+    missing = [s for s in symbols if s not in frames]
+    if retry and missing:
+        time.sleep(5)
+        frames.update(download(missing, retry=False, **kw))
+        log(f"Nachgeladen: {len([s for s in missing if s in frames])} von {len(missing)}")
     return frames
 
 
