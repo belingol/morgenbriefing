@@ -1,16 +1,17 @@
 {
- "_hinweis": "Fester Teil der Watchlist. Reihenfolge und Auswahl ungefähr nach Börsenwert (Stand Ende 2026, geschätzt). 'fh' ist das Kürzel für Finnhub-News (US-Kürzel oder ADR/OTC), 'mx' das Kürzel für Marketaux.",
+ "_hinweis": "Fester Teil der Watchlist (rund 300 Titel). Reihenfolge und Auswahl ungefähr nach Börsenwert (Stand Ende 2026, geschätzt). 'fh' ist das Kürzel für Finnhub-News (US-Kürzel oder ADR/OTC), 'mx' das Kürzel für Marketaux. Die Gruppen-Kürzel (us50, asia50, ch20, crypto3) bleiben aus Kompatibilitätsgründen, die Anzeige-Namen stehen in 'groups'.",
  "groups": {
-  "us50": "Top 50 USA",
-  "asia50": "Top 50 Asien",
-  "ch20": "Top 20 Schweiz",
-  "chips": "Top 3 Chips",
-  "ai": "Top 20 AI",
-  "crypto3": "Top 3 Krypto",
+  "us50": "Top 100 USA",
+  "asia50": "Top 100 Asien",
+  "ch20": "Top 40 Schweiz",
+  "chips": "Top 6 Chips",
+  "ai": "Top 40 AI",
+  "crypto3": "Top 6 Krypto",
   "fx": "Forex",
   "cmd": "Rohstoffe"
  },
- "adaptive_size": 15,
+ "adaptive_size": 30,
+ "crypto_count": 6,
  "marketaux_requests_per_run": 8,
  "items": [
   {
@@ -402,7 +403,8 @@
    ],
    "groups": [
     "us50",
-    "ai"
+    "ai",
+    "chips"
    ],
    "sector": "Technologie",
    "sub": "KI",
@@ -789,6 +791,762 @@
    "yq": "LIN"
   },
   {
+   "id": "TMO",
+   "name": "Thermo Fisher",
+   "market": "us",
+   "fh": "TMO",
+   "aliases": [
+    "Thermo Fisher"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "TMO"
+  },
+  {
+   "id": "ACN",
+   "name": "Accenture",
+   "market": "us",
+   "fh": "ACN",
+   "aliases": [
+    "Accenture"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "ACN"
+  },
+  {
+   "id": "DIS",
+   "name": "Disney",
+   "market": "us",
+   "fh": "DIS",
+   "aliases": [
+    "Disney"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Kommunikation",
+   "sub": "Medien & Gaming",
+   "yq": "DIS"
+  },
+  {
+   "id": "C",
+   "name": "Citigroup",
+   "market": "us",
+   "fh": "C",
+   "aliases": [
+    "Citigroup",
+    "Citi"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "C"
+  },
+  {
+   "id": "SCHW",
+   "name": "Charles Schwab",
+   "market": "us",
+   "fh": "SCHW",
+   "aliases": [
+    "Charles Schwab",
+    "Schwab"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "SCHW"
+  },
+  {
+   "id": "BX",
+   "name": "Blackstone",
+   "market": "us",
+   "fh": "BX",
+   "aliases": [
+    "Blackstone"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "BX"
+  },
+  {
+   "id": "T",
+   "name": "AT&T",
+   "market": "us",
+   "fh": "T",
+   "aliases": [
+    "AT&T"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "T"
+  },
+  {
+   "id": "VZ",
+   "name": "Verizon",
+   "market": "us",
+   "fh": "VZ",
+   "aliases": [
+    "Verizon"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "VZ"
+  },
+  {
+   "id": "APP",
+   "name": "AppLovin",
+   "market": "us",
+   "fh": "APP",
+   "aliases": [
+    "AppLovin"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "APP"
+  },
+  {
+   "id": "UBER",
+   "name": "Uber",
+   "market": "us",
+   "fh": "UBER",
+   "aliases": [
+    "Uber"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "UBER"
+  },
+  {
+   "id": "TXN",
+   "name": "Texas Instruments",
+   "market": "us",
+   "fh": "TXN",
+   "aliases": [
+    "Texas Instruments"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "TXN"
+  },
+  {
+   "id": "QCOM",
+   "name": "Qualcomm",
+   "market": "us",
+   "fh": "QCOM",
+   "aliases": [
+    "Qualcomm"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "QCOM"
+  },
+  {
+   "id": "ADBE",
+   "name": "Adobe",
+   "market": "us",
+   "fh": "ADBE",
+   "aliases": [
+    "Adobe"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "ADBE"
+  },
+  {
+   "id": "BKNG",
+   "name": "Booking Holdings",
+   "market": "us",
+   "fh": "BKNG",
+   "aliases": [
+    "Booking Holdings",
+    "Booking.com"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "BKNG"
+  },
+  {
+   "id": "SPGI",
+   "name": "S&P Global",
+   "market": "us",
+   "fh": "SPGI",
+   "aliases": [
+    "S&P Global"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Börsen & Finanzdaten",
+   "yq": "SPGI"
+  },
+  {
+   "id": "AMGN",
+   "name": "Amgen",
+   "market": "us",
+   "fh": "AMGN",
+   "aliases": [
+    "Amgen"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "AMGN"
+  },
+  {
+   "id": "BSX",
+   "name": "Boston Scientific",
+   "market": "us",
+   "fh": "BSX",
+   "aliases": [
+    "Boston Scientific"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "BSX"
+  },
+  {
+   "id": "GILD",
+   "name": "Gilead",
+   "market": "us",
+   "fh": "GILD",
+   "aliases": [
+    "Gilead"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "GILD"
+  },
+  {
+   "id": "PFE",
+   "name": "Pfizer",
+   "market": "us",
+   "fh": "PFE",
+   "aliases": [
+    "Pfizer"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "PFE"
+  },
+  {
+   "id": "HON",
+   "name": "Honeywell",
+   "market": "us",
+   "fh": "HON",
+   "aliases": [
+    "Honeywell"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "HON"
+  },
+  {
+   "id": "NEE",
+   "name": "NextEra Energy",
+   "market": "us",
+   "fh": "NEE",
+   "aliases": [
+    "NextEra"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Energie & Material",
+   "sub": "Strom & Versorger",
+   "yq": "NEE"
+  },
+  {
+   "id": "UNP",
+   "name": "Union Pacific",
+   "market": "us",
+   "fh": "UNP",
+   "aliases": [
+    "Union Pacific"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Logistik",
+   "yq": "UNP"
+  },
+  {
+   "id": "DHR",
+   "name": "Danaher",
+   "market": "us",
+   "fh": "DHR",
+   "aliases": [
+    "Danaher"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "DHR"
+  },
+  {
+   "id": "BA",
+   "name": "Boeing",
+   "market": "us",
+   "fh": "BA",
+   "aliases": [
+    "Boeing"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "BA"
+  },
+  {
+   "id": "LOW",
+   "name": "Lowe's",
+   "market": "us",
+   "fh": "LOW",
+   "aliases": [
+    "Lowe's"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "LOW"
+  },
+  {
+   "id": "PGR",
+   "name": "Progressive",
+   "market": "us",
+   "fh": "PGR",
+   "aliases": [
+    "Progressive Corp",
+    "Progressive Insurance"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "PGR"
+  },
+  {
+   "id": "KLAC",
+   "name": "KLA",
+   "market": "us",
+   "fh": "KLAC",
+   "aliases": [
+    "KLA Corp",
+    "KLA"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "KLAC"
+  },
+  {
+   "id": "ADI",
+   "name": "Analog Devices",
+   "market": "us",
+   "fh": "ADI",
+   "aliases": [
+    "Analog Devices"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "ADI"
+  },
+  {
+   "id": "PANW",
+   "name": "Palo Alto Networks",
+   "market": "us",
+   "fh": "PANW",
+   "aliases": [
+    "Palo Alto Networks"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "PANW"
+  },
+  {
+   "id": "CRWD",
+   "name": "CrowdStrike",
+   "market": "us",
+   "fh": "CRWD",
+   "aliases": [
+    "CrowdStrike"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "CRWD"
+  },
+  {
+   "id": "DE",
+   "name": "Deere",
+   "market": "us",
+   "fh": "DE",
+   "aliases": [
+    "Deere"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "DE"
+  },
+  {
+   "id": "SYK",
+   "name": "Stryker",
+   "market": "us",
+   "fh": "SYK",
+   "aliases": [
+    "Stryker"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "SYK"
+  },
+  {
+   "id": "TJX",
+   "name": "TJX",
+   "market": "us",
+   "fh": "TJX",
+   "aliases": [
+    "TJX"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "TJX"
+  },
+  {
+   "id": "COP",
+   "name": "ConocoPhillips",
+   "market": "us",
+   "fh": "COP",
+   "aliases": [
+    "ConocoPhillips"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "COP"
+  },
+  {
+   "id": "ETN",
+   "name": "Eaton",
+   "market": "us",
+   "fh": "ETN",
+   "aliases": [
+    "Eaton"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "ETN"
+  },
+  {
+   "id": "BLK",
+   "name": "BlackRock",
+   "market": "us",
+   "fh": "BLK",
+   "aliases": [
+    "BlackRock"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "BLK"
+  },
+  {
+   "id": "VRTX",
+   "name": "Vertex Pharmaceuticals",
+   "market": "us",
+   "fh": "VRTX",
+   "aliases": [
+    "Vertex Pharmaceuticals"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "VRTX"
+  },
+  {
+   "id": "CMCSA",
+   "name": "Comcast",
+   "market": "us",
+   "fh": "CMCSA",
+   "aliases": [
+    "Comcast"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "CMCSA"
+  },
+  {
+   "id": "LMT",
+   "name": "Lockheed Martin",
+   "market": "us",
+   "fh": "LMT",
+   "aliases": [
+    "Lockheed"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "LMT"
+  },
+  {
+   "id": "MO",
+   "name": "Altria",
+   "market": "us",
+   "fh": "MO",
+   "aliases": [
+    "Altria"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Konsum",
+   "sub": "Tabak",
+   "yq": "MO"
+  },
+  {
+   "id": "CB",
+   "name": "Chubb",
+   "market": "us",
+   "fh": "CB",
+   "aliases": [
+    "Chubb"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "CB"
+  },
+  {
+   "id": "ADP",
+   "name": "ADP",
+   "market": "us",
+   "fh": "ADP",
+   "aliases": [
+    "Automatic Data Processing",
+    "ADP"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "ADP"
+  },
+  {
+   "id": "HOOD",
+   "name": "Robinhood",
+   "market": "us",
+   "fh": "HOOD",
+   "aliases": [
+    "Robinhood"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Zahlungen",
+   "yq": "HOOD"
+  },
+  {
+   "id": "KKR",
+   "name": "KKR",
+   "market": "us",
+   "fh": "KKR",
+   "aliases": [
+    "KKR"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "KKR"
+  },
+  {
+   "id": "ICE",
+   "name": "Intercontinental Exchange",
+   "market": "us",
+   "fh": "ICE",
+   "aliases": [
+    "Intercontinental Exchange"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Börsen & Finanzdaten",
+   "yq": "ICE"
+  },
+  {
+   "id": "CME",
+   "name": "CME Group",
+   "market": "us",
+   "fh": "CME",
+   "aliases": [
+    "CME Group"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Finanzen",
+   "sub": "Börsen & Finanzdaten",
+   "yq": "CME"
+  },
+  {
+   "id": "GEV",
+   "name": "GE Vernova",
+   "market": "us",
+   "fh": "GEV",
+   "aliases": [
+    "GE Vernova"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "GEV"
+  },
+  {
+   "id": "APH",
+   "name": "Amphenol",
+   "market": "us",
+   "fh": "APH",
+   "aliases": [
+    "Amphenol"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "APH"
+  },
+  {
+   "id": "INTC",
+   "name": "Intel",
+   "market": "us",
+   "fh": "INTC",
+   "aliases": [
+    "Intel"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "INTC"
+  },
+  {
+   "id": "MDT",
+   "name": "Medtronic",
+   "market": "us",
+   "fh": "MDT",
+   "aliases": [
+    "Medtronic"
+   ],
+   "groups": [
+    "us50"
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "MDT"
+  },
+  {
    "id": "2330.TW",
    "name": "TSMC",
    "market": "asia",
@@ -832,7 +1590,8 @@
     "Samsung"
    ],
    "groups": [
-    "asia50"
+    "asia50",
+    "chips"
    ],
    "mx": "005930.KS",
    "sector": "Technologie",
@@ -866,7 +1625,8 @@
     "Hynix"
    ],
    "groups": [
-    "asia50"
+    "asia50",
+    "chips"
    ],
    "mx": "000660.KS",
    "sector": "Technologie",
@@ -1613,6 +2373,906 @@
    "yq": "9888.HK"
   },
   {
+   "id": "8001.T",
+   "name": "Itochu",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Itochu"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8001.T",
+   "sector": "Industrie",
+   "sub": "Handelshäuser",
+   "yq": "8001.T",
+   "short": "ITOCHU"
+  },
+  {
+   "id": "8031.T",
+   "name": "Mitsui & Co",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Mitsui & Co"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8031.T",
+   "sector": "Industrie",
+   "sub": "Handelshäuser",
+   "yq": "8031.T",
+   "short": "MITSUI"
+  },
+  {
+   "id": "7011.T",
+   "name": "Mitsubishi Heavy",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Mitsubishi Heavy"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "7011.T",
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "7011.T",
+   "short": "MHI"
+  },
+  {
+   "id": "4502.T",
+   "name": "Takeda",
+   "market": "asia",
+   "fh": "TAK",
+   "aliases": [
+    "Takeda"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "4502.T",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "4502.T",
+   "short": "TAKEDA"
+  },
+  {
+   "id": "6503.T",
+   "name": "Mitsubishi Electric",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Mitsubishi Electric"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6503.T",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "6503.T",
+   "short": "MELCO"
+  },
+  {
+   "id": "8766.T",
+   "name": "Tokio Marine",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Tokio Marine"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8766.T",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "8766.T",
+   "short": "TOKIOM"
+  },
+  {
+   "id": "9432.T",
+   "name": "NTT",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "NTT",
+    "Nippon Telegraph"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9432.T",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "9432.T",
+   "short": "NTT"
+  },
+  {
+   "id": "9433.T",
+   "name": "KDDI",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "KDDI"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9433.T",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "9433.T",
+   "short": "KDDI"
+  },
+  {
+   "id": "7267.T",
+   "name": "Honda",
+   "market": "asia",
+   "fh": "HMC",
+   "aliases": [
+    "Honda"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "7267.T",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "7267.T",
+   "short": "HONDA"
+  },
+  {
+   "id": "6367.T",
+   "name": "Daikin",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Daikin"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6367.T",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "6367.T",
+   "short": "DAIKIN"
+  },
+  {
+   "id": "6902.T",
+   "name": "Denso",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Denso"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6902.T",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "6902.T",
+   "short": "DENSO"
+  },
+  {
+   "id": "6273.T",
+   "name": "SMC",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "SMC Corp"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6273.T",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "6273.T",
+   "short": "SMC"
+  },
+  {
+   "id": "4568.T",
+   "name": "Daiichi Sankyo",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Daiichi Sankyo"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "4568.T",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "4568.T",
+   "short": "DAIICH"
+  },
+  {
+   "id": "6981.T",
+   "name": "Murata",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Murata"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6981.T",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "6981.T",
+   "short": "MURATA"
+  },
+  {
+   "id": "7741.T",
+   "name": "Hoya",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Hoya"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "7741.T",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "7741.T",
+   "short": "HOYA"
+  },
+  {
+   "id": "6702.T",
+   "name": "Fujitsu",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Fujitsu"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6702.T",
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "6702.T",
+   "short": "FUJITS"
+  },
+  {
+   "id": "1299.HK",
+   "name": "AIA Group",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "AIA Group"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1299.HK",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "1299.HK",
+   "short": "AIA"
+  },
+  {
+   "id": "0388.HK",
+   "name": "HKEX",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "HKEX",
+    "Hong Kong Exchanges"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0388.HK",
+   "sector": "Finanzen",
+   "sub": "Börsen & Finanzdaten",
+   "yq": "0388.HK",
+   "short": "HKEX"
+  },
+  {
+   "id": "0005.HK",
+   "name": "HSBC",
+   "market": "asia",
+   "fh": "HSBC",
+   "aliases": [
+    "HSBC"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0005.HK",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "0005.HK",
+   "short": "HSBC"
+  },
+  {
+   "id": "0981.HK",
+   "name": "SMIC",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "SMIC",
+    "Semiconductor Manufacturing International"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0981.HK",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "0981.HK",
+   "short": "SMIC"
+  },
+  {
+   "id": "1024.HK",
+   "name": "Kuaishou",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Kuaishou"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1024.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "1024.HK",
+   "short": "KUAI"
+  },
+  {
+   "id": "9961.HK",
+   "name": "Trip.com",
+   "market": "asia",
+   "fh": "TCOM",
+   "aliases": [
+    "Trip.com"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9961.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "9961.HK",
+   "short": "TRIP"
+  },
+  {
+   "id": "2020.HK",
+   "name": "Anta Sports",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Anta Sports"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2020.HK",
+   "sector": "Konsum",
+   "sub": "Luxus & Mode",
+   "yq": "2020.HK",
+   "short": "ANTA"
+  },
+  {
+   "id": "0386.HK",
+   "name": "Sinopec",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Sinopec"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0386.HK",
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "0386.HK",
+   "short": "SINOPC"
+  },
+  {
+   "id": "0016.HK",
+   "name": "Sun Hung Kai Properties",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Sun Hung Kai"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0016.HK",
+   "sector": "Finanzen",
+   "sub": "Immobilien",
+   "yq": "0016.HK",
+   "short": "SHKP"
+  },
+  {
+   "id": "600900.SS",
+   "name": "China Yangtze Power",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Yangtze Power"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "600900.SS",
+   "sector": "Energie & Material",
+   "sub": "Strom & Versorger",
+   "yq": "600900.SS",
+   "short": "CYPC"
+  },
+  {
+   "id": "000333.SZ",
+   "name": "Midea",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Midea"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "000333.SZ",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "000333.SZ",
+   "short": "MIDEA"
+  },
+  {
+   "id": "9868.HK",
+   "name": "XPeng",
+   "market": "asia",
+   "fh": "XPEV",
+   "aliases": [
+    "XPeng"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9868.HK",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "9868.HK",
+   "short": "XPENG"
+  },
+  {
+   "id": "2015.HK",
+   "name": "Li Auto",
+   "market": "asia",
+   "fh": "LI",
+   "aliases": [
+    "Li Auto"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2015.HK",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "2015.HK",
+   "short": "LIAUTO"
+  },
+  {
+   "id": "0175.HK",
+   "name": "Geely Auto",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Geely"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0175.HK",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "0175.HK",
+   "short": "GEELY"
+  },
+  {
+   "id": "0762.HK",
+   "name": "China Unicom",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "China Unicom"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0762.HK",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "0762.HK",
+   "short": "UNICOM"
+  },
+  {
+   "id": "600030.SS",
+   "name": "CITIC Securities",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "CITIC Securities"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "600030.SS",
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "600030.SS",
+   "short": "CITICS"
+  },
+  {
+   "id": "9633.HK",
+   "name": "Nongfu Spring",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Nongfu Spring"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9633.HK",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "9633.HK",
+   "short": "NONGFU"
+  },
+  {
+   "id": "2628.HK",
+   "name": "China Life",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "China Life"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2628.HK",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "2628.HK",
+   "short": "CHLIFE"
+  },
+  {
+   "id": "2308.TW",
+   "name": "Delta Electronics",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Delta Electronics"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2308.TW",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "2308.TW",
+   "short": "DELTA"
+  },
+  {
+   "id": "2382.TW",
+   "name": "Quanta Computer",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Quanta Computer"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2382.TW",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "2382.TW",
+   "short": "QUANTA"
+  },
+  {
+   "id": "3711.TW",
+   "name": "ASE Technology",
+   "market": "asia",
+   "fh": "ASX",
+   "aliases": [
+    "ASE Technology"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "3711.TW",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "3711.TW",
+   "short": "ASE"
+  },
+  {
+   "id": "2881.TW",
+   "name": "Fubon Financial",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Fubon"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2881.TW",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "2881.TW",
+   "short": "FUBON"
+  },
+  {
+   "id": "2412.TW",
+   "name": "Chunghwa Telecom",
+   "market": "asia",
+   "fh": "CHT",
+   "aliases": [
+    "Chunghwa Telecom"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2412.TW",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "2412.TW",
+   "short": "CHT"
+  },
+  {
+   "id": "373220.KS",
+   "name": "LG Energy Solution",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "LG Energy Solution"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "373220.KS",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "373220.KS",
+   "short": "LGES"
+  },
+  {
+   "id": "207940.KS",
+   "name": "Samsung Biologics",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Samsung Biologics"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "207940.KS",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "207940.KS",
+   "short": "SBIO"
+  },
+  {
+   "id": "035420.KS",
+   "name": "Naver",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Naver"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "035420.KS",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "035420.KS",
+   "short": "NAVER"
+  },
+  {
+   "id": "012450.KS",
+   "name": "Hanwha Aerospace",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Hanwha Aerospace"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "012450.KS",
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "012450.KS",
+   "short": "HANWHA"
+  },
+  {
+   "id": "105560.KS",
+   "name": "KB Financial",
+   "market": "asia",
+   "fh": "KB",
+   "aliases": [
+    "KB Financial"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "105560.KS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "105560.KS",
+   "short": "KB"
+  },
+  {
+   "id": "LT.NS",
+   "name": "Larsen & Toubro",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Larsen & Toubro"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "LT.NS",
+   "sector": "Industrie",
+   "sub": "Bau & Baustoffe",
+   "yq": "LT.NS"
+  },
+  {
+   "id": "HINDUNILVR.NS",
+   "name": "Hindustan Unilever",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Hindustan Unilever"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "HINDUNILVR.NS",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "HINDUNILVR.NS",
+   "short": "HUL"
+  },
+  {
+   "id": "ITC.NS",
+   "name": "ITC",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "ITC Ltd"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "ITC.NS",
+   "sector": "Konsum",
+   "sub": "Tabak",
+   "yq": "ITC.NS"
+  },
+  {
+   "id": "BAJFINANCE.NS",
+   "name": "Bajaj Finance",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Bajaj Finance"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "BAJFINANCE.NS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "BAJFINANCE.NS",
+   "short": "BAJFIN"
+  },
+  {
+   "id": "MARUTI.NS",
+   "name": "Maruti Suzuki",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Maruti Suzuki"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "MARUTI.NS",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "MARUTI.NS"
+  },
+  {
+   "id": "SUNPHARMA.NS",
+   "name": "Sun Pharma",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Sun Pharma"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "SUNPHARMA.NS",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "SUNPHARMA.NS",
+   "short": "SUNPH"
+  },
+  {
+   "id": "O39.SI",
+   "name": "OCBC",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "OCBC"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "O39.SI",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "O39.SI",
+   "short": "OCBC"
+  },
+  {
+   "id": "Z74.SI",
+   "name": "Singtel",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Singtel"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "Z74.SI",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "Z74.SI",
+   "short": "STEL"
+  },
+  {
+   "id": "SE",
+   "name": "Sea Limited",
+   "market": "asia",
+   "fh": "SE",
+   "aliases": [
+    "Sea Limited",
+    "Shopee"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "SE"
+  },
+  {
    "id": "NESN",
    "name": "Nestlé",
    "market": "ch",
@@ -1940,6 +3600,334 @@
    "yq": "SDZ.SW"
   },
   {
+   "id": "GALD",
+   "name": "Galderma",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Galderma"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "GALD.SW",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "GALD.SW"
+  },
+  {
+   "id": "SCHP",
+   "name": "Schindler",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Schindler"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SCHP.SW",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "SCHP.SW"
+  },
+  {
+   "id": "LISP",
+   "name": "Lindt & Sprüngli",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Lindt"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "LISP.SW",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "LISP.SW"
+  },
+  {
+   "id": "SGSN",
+   "name": "SGS",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "SGS"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SGSN.SW",
+   "sector": "Industrie",
+   "sub": "Dienstleistungen",
+   "yq": "SGSN.SW"
+  },
+  {
+   "id": "STMN",
+   "name": "Straumann",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Straumann"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "STMN.SW",
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "STMN.SW"
+  },
+  {
+   "id": "EMSN",
+   "name": "EMS-Chemie",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "EMS-Chemie"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "EMSN.SW",
+   "sector": "Energie & Material",
+   "sub": "Chemie",
+   "yq": "EMSN.SW"
+  },
+  {
+   "id": "SOON",
+   "name": "Sonova",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Sonova"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SOON.SW",
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "SOON.SW"
+  },
+  {
+   "id": "BAER",
+   "name": "Julius Bär",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Julius Baer",
+    "Julius Bär"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "BAER.SW",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "BAER.SW"
+  },
+  {
+   "id": "VACN",
+   "name": "VAT Group",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "VAT Group"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "VACN.SW",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "VACN.SW"
+  },
+  {
+   "id": "BEAN",
+   "name": "Belimo",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Belimo"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "BEAN.SW",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "BEAN.SW"
+  },
+  {
+   "id": "HBAN",
+   "name": "Helvetia Baloise",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Helvetia",
+    "Baloise"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "HBAN.SW",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "HBAN.SW",
+   "yq_alt": [
+    "HELN.SW",
+    "BALN.SW"
+   ]
+  },
+  {
+   "id": "BKW",
+   "name": "BKW",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "BKW"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "BKW.SW",
+   "sector": "Energie & Material",
+   "sub": "Strom & Versorger",
+   "yq": "BKW.SW"
+  },
+  {
+   "id": "SPSN",
+   "name": "Swiss Prime Site",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Swiss Prime Site"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SPSN.SW",
+   "sector": "Finanzen",
+   "sub": "Immobilien",
+   "yq": "SPSN.SW"
+  },
+  {
+   "id": "UHR",
+   "name": "Swatch",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Swatch"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "UHR.SW",
+   "sector": "Konsum",
+   "sub": "Luxus & Mode",
+   "yq": "UHR.SW"
+  },
+  {
+   "id": "SQN",
+   "name": "Swissquote",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Swissquote"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SQN.SW",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "SQN.SW"
+  },
+  {
+   "id": "AVOL",
+   "name": "Avolta",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Avolta",
+    "Dufry"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "AVOL.SW",
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "AVOL.SW"
+  },
+  {
+   "id": "ACLN",
+   "name": "Accelleron",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Accelleron"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "ACLN.SW",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "ACLN.SW"
+  },
+  {
+   "id": "FHZN",
+   "name": "Flughafen Zürich",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Flughafen Zürich",
+    "Zurich Airport"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "FHZN.SW",
+   "sector": "Industrie",
+   "sub": "Logistik",
+   "yq": "FHZN.SW"
+  },
+  {
+   "id": "PSPN",
+   "name": "PSP Swiss Property",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "PSP Swiss Property"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "PSPN.SW",
+   "sector": "Finanzen",
+   "sub": "Immobilien",
+   "yq": "PSPN.SW"
+  },
+  {
+   "id": "BARN",
+   "name": "Barry Callebaut",
+   "market": "ch",
+   "fh": null,
+   "aliases": [
+    "Barry Callebaut"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "BARN.SW",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "BARN.SW"
+  },
+  {
    "id": "ASML",
    "name": "ASML",
    "market": "us",
@@ -2076,6 +4064,306 @@
    "yq": "SMCI"
   },
   {
+   "id": "MRVL",
+   "name": "Marvell",
+   "market": "us",
+   "fh": "MRVL",
+   "aliases": [
+    "Marvell"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "MRVL"
+  },
+  {
+   "id": "SNPS",
+   "name": "Synopsys",
+   "market": "us",
+   "fh": "SNPS",
+   "aliases": [
+    "Synopsys"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "SNPS"
+  },
+  {
+   "id": "CDNS",
+   "name": "Cadence Design",
+   "market": "us",
+   "fh": "CDNS",
+   "aliases": [
+    "Cadence Design"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "CDNS"
+  },
+  {
+   "id": "NET",
+   "name": "Cloudflare",
+   "market": "us",
+   "fh": "NET",
+   "aliases": [
+    "Cloudflare"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "NET"
+  },
+  {
+   "id": "DDOG",
+   "name": "Datadog",
+   "market": "us",
+   "fh": "DDOG",
+   "aliases": [
+    "Datadog"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "DDOG"
+  },
+  {
+   "id": "MDB",
+   "name": "MongoDB",
+   "market": "us",
+   "fh": "MDB",
+   "aliases": [
+    "MongoDB"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "MDB"
+  },
+  {
+   "id": "ALAB",
+   "name": "Astera Labs",
+   "market": "us",
+   "fh": "ALAB",
+   "aliases": [
+    "Astera Labs"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ALAB"
+  },
+  {
+   "id": "CRDO",
+   "name": "Credo Technology",
+   "market": "us",
+   "fh": "CRDO",
+   "aliases": [
+    "Credo Technology"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "CRDO"
+  },
+  {
+   "id": "NBIS",
+   "name": "Nebius",
+   "market": "us",
+   "fh": "NBIS",
+   "aliases": [
+    "Nebius"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "NBIS"
+  },
+  {
+   "id": "VST",
+   "name": "Vistra",
+   "market": "us",
+   "fh": "VST",
+   "aliases": [
+    "Vistra"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Energie & Material",
+   "sub": "Strom & Versorger",
+   "yq": "VST"
+  },
+  {
+   "id": "CEG",
+   "name": "Constellation Energy",
+   "market": "us",
+   "fh": "CEG",
+   "aliases": [
+    "Constellation Energy"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Energie & Material",
+   "sub": "Strom & Versorger",
+   "yq": "CEG"
+  },
+  {
+   "id": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "market": "us",
+   "fh": "HPE",
+   "aliases": [
+    "Hewlett Packard Enterprise"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "HPE"
+  },
+  {
+   "id": "STX",
+   "name": "Seagate",
+   "market": "us",
+   "fh": "STX",
+   "aliases": [
+    "Seagate"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "STX"
+  },
+  {
+   "id": "WDC",
+   "name": "Western Digital",
+   "market": "us",
+   "fh": "WDC",
+   "aliases": [
+    "Western Digital"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "WDC"
+  },
+  {
+   "id": "COHR",
+   "name": "Coherent",
+   "market": "us",
+   "fh": "COHR",
+   "aliases": [
+    "Coherent Corp"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "COHR"
+  },
+  {
+   "id": "CIEN",
+   "name": "Ciena",
+   "market": "us",
+   "fh": "CIEN",
+   "aliases": [
+    "Ciena"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "CIEN"
+  },
+  {
+   "id": "TEM",
+   "name": "Tempus AI",
+   "market": "us",
+   "fh": "TEM",
+   "aliases": [
+    "Tempus AI"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "TEM"
+  },
+  {
+   "id": "IONQ",
+   "name": "IonQ",
+   "market": "us",
+   "fh": "IONQ",
+   "aliases": [
+    "IonQ"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "IONQ"
+  },
+  {
+   "id": "ZS",
+   "name": "Zscaler",
+   "market": "us",
+   "fh": "ZS",
+   "aliases": [
+    "Zscaler"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ZS"
+  },
+  {
+   "id": "PSTG",
+   "name": "Pure Storage",
+   "market": "us",
+   "fh": "PSTG",
+   "aliases": [
+    "Pure Storage"
+   ],
+   "groups": [
+    "ai"
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "PSTG"
+  },
+  {
    "id": "BTC",
    "name": "Bitcoin",
    "market": "crypto",
@@ -2107,6 +4395,44 @@
    "kw": [
     "xrp",
     "ripple"
+   ],
+   "groups": [
+    "crypto3"
+   ],
+   "crypto_fallback": true
+  },
+  {
+   "id": "BNB",
+   "name": "BNB",
+   "market": "crypto",
+   "kw": [
+    "bnb",
+    "binance coin"
+   ],
+   "groups": [
+    "crypto3"
+   ],
+   "crypto_fallback": true
+  },
+  {
+   "id": "SOL",
+   "name": "Solana",
+   "market": "crypto",
+   "kw": [
+    "solana"
+   ],
+   "groups": [
+    "crypto3"
+   ],
+   "crypto_fallback": true
+  },
+  {
+   "id": "DOGE",
+   "name": "Dogecoin",
+   "market": "crypto",
+   "kw": [
+    "dogecoin",
+    "doge"
    ],
    "groups": [
     "crypto3"
@@ -2163,6 +4489,48 @@
    ]
   },
   {
+   "id": "GBP",
+   "name": "Pfund",
+   "market": "fx",
+   "kw": [
+    "pound",
+    "sterling",
+    "gbp/usd",
+    "bank of england"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
+   "id": "JPY",
+   "name": "Yen",
+   "market": "fx",
+   "kw": [
+    "yen",
+    "usd/jpy",
+    "bank of japan",
+    "boj"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
+   "id": "CNY",
+   "name": "Yuan",
+   "market": "fx",
+   "kw": [
+    "yuan",
+    "renminbi",
+    "pboc",
+    "people's bank of china"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
    "id": "OIL",
    "name": "Öl",
    "market": "cmd",
@@ -2195,6 +4563,40 @@
    "market": "cmd",
    "kw": [
     "silver"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  },
+  {
+   "id": "COPPER",
+   "name": "Kupfer",
+   "market": "cmd",
+   "kw": [
+    "copper"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  },
+  {
+   "id": "NATGAS",
+   "name": "Erdgas",
+   "market": "cmd",
+   "kw": [
+    "natural gas",
+    "lng"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  },
+  {
+   "id": "PLATINUM",
+   "name": "Platin",
+   "market": "cmd",
+   "kw": [
+    "platinum"
    ],
    "groups": [
     "cmd"
@@ -2235,6 +4637,70 @@
    "news": "Franken"
   },
   {
+   "id": "GBPUSD",
+   "yq": "GBPUSD=X",
+   "name": "GBP/USD",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Pfund"
+  },
+  {
+   "id": "USDJPY",
+   "yq": "JPY=X",
+   "name": "USD/JPY",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Yen"
+  },
+  {
+   "id": "USDCNY",
+   "yq": "CNY=X",
+   "name": "USD/CNY",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Yuan"
+  },
+  {
+   "id": "USDHKD",
+   "yq": "HKD=X",
+   "name": "USD/HKD",
+   "cls": "fx",
+   "sub": "Währungen Asien",
+   "news": "Hongkong-Dollar"
+  },
+  {
+   "id": "USDKRW",
+   "yq": "KRW=X",
+   "name": "USD/KRW",
+   "cls": "fx",
+   "sub": "Währungen Asien",
+   "news": "Won"
+  },
+  {
+   "id": "USDTWD",
+   "yq": "TWD=X",
+   "name": "USD/TWD",
+   "cls": "fx",
+   "sub": "Währungen Asien",
+   "news": "Taiwan-Dollar"
+  },
+  {
+   "id": "USDINR",
+   "yq": "INR=X",
+   "name": "USD/INR",
+   "cls": "fx",
+   "sub": "Währungen Asien",
+   "news": "Rupie"
+  },
+  {
+   "id": "USDSGD",
+   "yq": "SGD=X",
+   "name": "USD/SGD",
+   "cls": "fx",
+   "sub": "Währungen Asien",
+   "news": "Singapur-Dollar"
+  },
+  {
    "id": "BRENT",
    "yq": "BZ=F",
    "name": "Öl (Brent)",
@@ -2267,6 +4733,33 @@
    "sub": "Edelmetalle",
    "news": "Silber",
    "short": "SILBER"
+  },
+  {
+   "id": "COPPERF",
+   "yq": "HG=F",
+   "name": "Kupfer",
+   "cls": "cmd",
+   "sub": "Industriemetalle",
+   "news": "Kupfer",
+   "short": "KUPFER"
+  },
+  {
+   "id": "NGASF",
+   "yq": "NG=F",
+   "name": "Erdgas",
+   "cls": "cmd",
+   "sub": "Energie",
+   "news": "Erdgas",
+   "short": "GAS"
+  },
+  {
+   "id": "PLATF",
+   "yq": "PL=F",
+   "name": "Platin",
+   "cls": "cmd",
+   "sub": "Edelmetalle",
+   "news": "Platin",
+   "short": "PLATIN"
   }
  ]
 }
