@@ -751,7 +751,7 @@ fileIn.addEventListener('change', () => { if (fileIn.files && fileIn.files[0]) d
 function loadExample() {
   const ex = EXAMPLE.filter(e => e.cash || BYID[e.id]).map(e => cleanPos(Object.assign({ uid: uid(), ex: true }, e)));
   store.positions = store.positions.filter(p => !p.ex).concat(ex);
-  save(); render(); toast('Beispiel-Portfolio geladen. Oben kannst du es wieder entfernen.');
+  save(); render(); window.scrollTo(0, 0); toast('Beispiel-Portfolio geladen. Oben kannst du es wieder entfernen.');
 }
 document.getElementById('app').addEventListener('click', e => {
   const a = e.target.closest('[data-act]');
