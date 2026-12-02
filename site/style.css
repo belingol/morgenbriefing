@@ -479,3 +479,86 @@ input[type=range]{width:100%; accent-color:var(--chart); min-height:28px}
 @media (prefers-reduced-motion: reduce){
   .node.sel .halo{animation:none} .np-in.in > *,.focus.in,.c-line,.c-area,.c-dot,dialog.sheet[open]{animation:none}
 }
+
+/* ---------- Earnings-Details */
+.ev.ev-earn{cursor:pointer; position:relative; padding-right:30px; margin:0 -10px; padding-left:10px; border-radius:10px; transition:background .15s}
+.ev.ev-earn + .ev, .ev + .ev.ev-earn{border-top-color:var(--line)}
+.ev.ev-earn::after{content:""; position:absolute; right:12px; top:50%; width:8px; height:8px; border-right:2px solid var(--muted); border-top:2px solid var(--muted); transform:translateY(-50%) rotate(45deg); transition:transform .15s, border-color .15s}
+.ev.ev-earn:hover{background:var(--hover)}
+.ev.ev-earn:hover::after{border-color:var(--chart); transform:translate(3px,-50%) rotate(45deg)}
+.ev.ev-earn:focus-visible{outline:2px solid var(--chart); outline-offset:-2px}
+.ev.ev-earn .ev-title{padding-right:4px}
+.ed-v{display:inline-block; font-family:var(--f-body); font-style:normal; font-size:11.5px; font-weight:700; border-radius:999px; padding:1px 9px; margin-left:8px; vertical-align:1px; white-space:nowrap}
+.ed-v.beat{background:var(--up-soft); color:var(--up)} .ed-v.miss{background:var(--down-soft); color:var(--down)} .ed-v.meet{background:var(--pre-soft); color:var(--pre)}
+/* Dialog: auf dem Handy Blatt von unten, auf dem Computer in der Mitte */
+dialog.ed-dlg{height:auto; max-height:92dvh}
+.ed-dlg .sheet-in{height:auto; max-height:92dvh; gap:14px}
+.ed-dlg .dh h2{font-size:clamp(21px,2.4vw,27px)}
+.ed-when{display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; font-size:14.5px}
+.ed-when b{font-weight:600}
+.ed-st{display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:700; padding:4px 12px; border-radius:999px; background:var(--accent-soft); color:var(--accent); white-space:nowrap}
+.ed-st::before{content:""; width:7px; height:7px; border-radius:50%; background:currentColor}
+.ed-st.done{background:var(--sel); color:var(--chart)}
+.ed-tm{margin-top:-6px}
+.ed-sec{gap:10px}
+.ed-sec .dprice{font-size:clamp(26px,3vw,32px)}
+.ed-chart{padding:8px 8px 2px; box-shadow:none; background:var(--surface)}
+.ed-chart .chart-top{margin-bottom:2px}
+.ed-tiles{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+.ed-tile{border-radius:14px; padding:12px 14px; background:var(--surface-2); display:flex; flex-direction:column; gap:2px; min-width:0}
+.ed-tile > span{font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted)}
+.ed-tile b{font-family:var(--f-display); font-size:21px; font-weight:800; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ed-tile small{font-size:12.5px; color:var(--muted); font-family:var(--f-mono)}
+.ed-tile .ed-v{margin:6px 0 0; align-self:flex-start; font-size:12px; padding:3px 10px}
+.ed-tile .ed-v.beat{background:var(--up); color:#fff} .ed-tile .ed-v.miss{background:var(--down); color:#fff} .ed-tile .ed-v.meet{background:var(--pre); color:#fff}
+.ed-tile.beat{background:var(--up-soft)} .ed-tile.miss{background:var(--down-soft)} .ed-tile.meet{background:var(--pre-soft)}
+.ed-tile.beat b{color:var(--up)} .ed-tile.miss b{color:var(--down)} .ed-tile.meet b{color:var(--pre)}
+.ed-sec .kv,.ed-next .kv{grid-template-columns:minmax(0,1fr) auto} .ed-sec .kv dd,.ed-next .kv dd{white-space:nowrap}
+.ed-lead{color:var(--fg)!important; font-weight:500}
+.ed-m{display:flex; flex-direction:column; gap:6px}
+.ed-m-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-weight:600; font-size:14px}
+.ed-m-top b{font-family:var(--f-display); font-size:28px; font-weight:800; line-height:1}
+.ed-m-top b.pre,.ed-bar i.pre{color:var(--pre)}
+.ed-bar{position:relative; height:12px; border-radius:6px; background:var(--track)}
+.ed-bar i{display:block; height:100%; border-radius:6px; background:currentColor; animation:edGrow .8s cubic-bezier(.2,.8,.2,1) both; transform-origin:left}
+.ed-bar i.up{color:var(--up)} .ed-bar i.down{color:var(--down)}
+.ed-bar s{position:absolute; top:-4px; bottom:-4px; width:2px; margin-left:-1px; background:var(--fg); border-radius:1px; opacity:.55}
+@keyframes edGrow{from{transform:scaleX(0)} to{transform:none}}
+.ed-txt{color:var(--fg)!important; font-size:14px!important; line-height:1.5}
+.ed-txt b{font-weight:700}
+.ed-hist{display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:10px; align-items:end}
+.ed-hc{display:flex; flex-direction:column; align-items:stretch; gap:0; min-width:0; text-align:center}
+.ed-pos,.ed-neg{height:78px; display:flex; flex-direction:column; align-items:center; position:relative}
+.ed-hist.both .ed-pos,.ed-hist.both .ed-neg{height:58px}
+.ed-pos{justify-content:flex-end; border-bottom:1.5px solid var(--muted)}
+.ed-neg{justify-content:flex-start}
+.ed-hist:not(.both) .ed-neg{border-top:1.5px solid var(--muted)}
+.ed-hc i{display:block; width:min(44px,70%); background:var(--up); border-radius:6px 6px 0 0; order:2}
+.ed-neg i{border-radius:0 0 6px 6px; order:1}
+.ed-hc b{font-family:var(--f-mono); font-size:12px; font-weight:600; order:1; padding:2px 0; white-space:nowrap}
+.ed-neg b{order:2}
+.ed-hc.beat i{background:var(--up)} .ed-hc.beat b{color:var(--up)}
+.ed-hc.meet i{background:var(--pre)} .ed-hc.meet b{color:var(--pre)}
+.ed-hc.miss i{background:var(--down)} .ed-hc.miss b{color:var(--down)}
+.ed-hl{font-size:12.5px; font-weight:600; margin-top:6px}
+.ed-hn{font-size:11px; color:var(--muted); font-family:var(--f-mono); line-height:1.35; white-space:nowrap}
+.ed-foot{display:flex; flex-direction:column; gap:10px; align-items:flex-start}
+.ed-go{min-width:160px}
+.ed-next .ed-when{font-size:13.5px}
+.ed-next .ed-m-top b{font-size:22px}
+.ed-next .ed-m-top span{font-size:13px; color:var(--muted); font-weight:500}
+.ed-open{margin-top:4px; width:100%}
+@media (min-width:640px){
+  dialog.ed-dlg{margin:auto; width:min(680px, calc(100% - 48px)); border-radius:22px; box-shadow:0 20px 60px rgb(0 0 0 / .3)}
+  dialog.ed-dlg[open]{animation:edPop .28s cubic-bezier(.2,.8,.2,1)}
+  .ed-dlg .sheet-in{padding:22px 24px 26px}
+  .ed-dlg .sheet-in::before{display:none}
+}
+@keyframes edPop{from{opacity:0; transform:translateY(14px) scale(.98)} to{opacity:1; transform:none}}
+@media (max-width:420px){
+  .ev.ev-earn{padding-right:26px}
+  .ed-tile{padding:11px 12px}
+  .ed-tile b{font-size:18px; white-space:normal; overflow:visible}
+  .ed-hist{gap:6px}
+}
+@media (prefers-reduced-motion: reduce){ dialog.ed-dlg[open],.ed-bar i{animation:none} }
