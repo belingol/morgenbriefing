@@ -329,6 +329,11 @@ def volume_block(m, src, d, sess, local_today, prof, now_ts):
     hist = v.iloc[:-1].tail(20)
     avg20 = float(hist.mean()) if len(hist) else None
     today = float(v.iloc[-1])
+    med = float(hist.median()) if len(hist) else None
+    if med and today / med > 8:
+        # Yahoo liefert bei manchen Indizes den letzten Tag in anderen Einheiten (z. B. Shanghai): Quelle verwerfen
+        log(f"{m['name']}: Volumen von {src} unplausibel ({today / med:.0f}x Median), nächste Quelle")
+        return None
     res = {"src": src, "proxy": src != m["yq"], "unit": m.get("unit", "Stück"), "day": last_day.isoformat(),
            "today": rnd(today, 4), "avg20": rnd(avg20, 4), "ratio": round(today / avg20, 2) if avg20 else None, "partial": bool(partial)}
     if partial and prof and prof.get("slots") and avg20:
