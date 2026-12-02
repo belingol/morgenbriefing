@@ -23,7 +23,7 @@
 </header>
 
 <main class="nx" id="nx">
-  <svg id="net" role="img" aria-label="Alle Titel der Watchlist als Punkte, gruppiert nach gemeinsamer Bewegung"></svg>
+  <svg id="net" role="img" aria-label="Alle Titel der Watchlist als Punkte auf der Weltkarte am Hauptsitz, gefärbt nach gemeinsamer Bewegung"></svg>
 
   <div class="nx-tools" id="tools">
     <div class="nx-row">
@@ -32,6 +32,14 @@
         <button data-s="pos" class="pos" aria-pressed="true">▲ <span class="l">Bewegen sich mit</span><span class="s">Mit</span></button><button data-s="neg" class="neg" aria-pressed="false">▼ <span class="l">Gegenläufig</span><span class="s">Gegen</span></button>
       </div>
       <button class="tbtn" id="more" aria-expanded="false" aria-controls="moreBox" aria-label="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="l">Einstellungen</span></button>
+    </div>
+    <div class="nx-row r2">
+      <div class="seg-ctl view" id="mode" role="group" aria-label="Ansicht">
+        <button data-m="map" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Karte</button><button data-m="cluster" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="4.5"/><circle cx="16.5" cy="15" r="4.5"/></svg>Cluster</button>
+      </div>
+      <div class="seg-ctl geo" id="geo" role="group" aria-label="Kartenausschnitt">
+        <button data-r="welt" aria-pressed="true">Welt</button><button data-r="usa" aria-pressed="false">USA</button><button data-r="europa" aria-pressed="false">Europa</button><button data-r="asien" aria-pressed="false">Asien</button>
+      </div>
     </div>
     <div class="nx-more" id="moreBox">
       <div class="nx-field"><span>Gruppen</span>
@@ -49,7 +57,8 @@
     </div>
   </div>
 
-  <div class="nx-hint" id="hint">Tippe auf einen Punkt. Pfeile zeigen, welche Titel sich mit ihm bewegen. Je dicker, desto enger.</div>
+  <div class="nx-lgd" id="lgd" aria-label="Farben der Gruppen"></div>
+  <div class="nx-hint" id="hint">Jeder Punkt sitzt ungefähr am Hauptsitz der Firma. Tippe auf einen Punkt: Pfeile zeigen, welche Titel sich mit ihm bewegen.</div>
   <div class="nx-stamp" id="stamp">Daten werden geladen …</div>
 
   <aside class="nx-panel" id="panel" aria-hidden="true" aria-label="Details zum gewählten Titel">
