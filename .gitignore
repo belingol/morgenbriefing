@@ -4,3 +4,7 @@ __pycache__/
 site/kurse.json
 site/kurse-basis.json
 site/korrelation.json
+site/maerkte.json
+site/copytrading.json
+site/datenbank.json
+site/db/

@@ -30,11 +30,16 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Aktuelle Seite übernehmen
         run: |
-          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json; do
+          mkdir -p site/db
+          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Aktuelle Kurse
         run: python scripts/build_kurse.py
+      - name: Kurse der Datenbank
+        run: python scripts/build_db.py --kurse
+        continue-on-error: true
+        timeout-minutes: 5
       - name: Märkte und Tagesvolumen
         run: python scripts/build_maerkte.py
         continue-on-error: true
