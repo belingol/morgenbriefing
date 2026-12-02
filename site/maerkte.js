@@ -197,7 +197,7 @@ function volBox(m) {
     if (v.pace != null) lead += ` Nach ${v.done} % der üblichen Tagesmenge hochgerechnet: <b>${fmtX(v.pace)}</b> des Durchschnitts.`;
   } else lead = `Am ${fmtDL.format(day)} wurden ${fmtVol(v.today, v.unit)} gehandelt: <b>${fmtX(v.ratio)}</b> des Durchschnitts der 20 Tage davor (${fmtVol(v.avg20, v.unit)}).`;
   const mood = r == null ? '' : r >= 1.5 ? 'Deutlich mehr Betrieb als sonst: oft wegen Nachrichten, Zahlen oder einem Verfallstag.' : r >= 1.15 ? 'Etwas mehr Betrieb als üblich.' : r <= 0.7 ? 'Ruhiger Handel, viele warten ab (oder es ist ein Feiertag in der Nähe).' : 'Ein ganz normaler Umsatz.';
-  const witch = v.witch ? `<p>Am letzten Hexensabbat (${fmtDM.format(isoDay(v.witch.d))}) lag das Volumen bei <b>${fmtX(v.witch.x)}</b> der 20 Tage davor.</p>` : '';
+  const witch = v.witch && m.cls !== 'crypto' ? `<p>Am letzten Hexensabbat (${fmtDM.format(isoDay(v.witch.d))}) lag das Volumen bei <b>${fmtX(v.witch.x)}</b> der 20 Tage davor.</p>` : '';
   return `<div class="box vbox"><h3>Volumen</h3>
     <div class="big ${r >= 1.15 ? 'hot' : r <= 0.8 ? 'cold' : ''}">${fmtX(r)} <small>Ø${v.partial ? (v.pace != null ? ' (hochgerechnet)' : ' (bis jetzt)') : ''}</small></div>
     <p>${lead} ${mood}</p>${srcNote}
@@ -221,7 +221,7 @@ function profBox(m) {
     : `Die erste halbe Stunde bringt <b>${num(p.first, 1)} %</b> des Tagesvolumens, die letzte <b>${num(p.last, 1)} %</b>. Wäre der Handel gleichmässig verteilt, wären es je ${num(p.even, 1)} % (gestrichelte Linie). Am ruhigsten ist es um ${low.z} Uhr.`;
   return `<div class="box wide pbox"><div class="pb-head"><h3>Wann wird am meisten gehandelt?</h3>
       <span class="chip ${st.cls}">${esc(st.txt)}</span><span class="note">${esc(st.sub)}</span></div>
-    <div class="pb-meta"><span>Handelszeit heute: <b>${esc(hoursTxt(m))}</b> Schweizer Zeit</span><span>Jetzt: <b>${fmtHM.format(new Date())}</b></span></div>
+    <div class="pb-meta"><span>${m.h24 ? 'Handel: <b>rund um die Uhr</b>' : `Handelszeit: <b>${esc(hoursTxt(m))}</b> Schweizer Zeit`}</span><span>Jetzt: <b>${fmtHM.format(new Date())}</b></span></div>
     <div class="svgslot" data-svg="prof"></div>
     <div class="lgd-row"><span><i class="lg edge"></i>${crypto ? 'stärkste halbe Stunde' : 'Eröffnung und Schluss'}</span><span><i class="lg"></i>übrige halbe Stunden</span><span><i class="lg nowl"></i>jetzt</span></div>
     <p>${txt}</p>
@@ -250,12 +250,13 @@ function breadthBox(m) {
   const b = m.breadth;
   if (!b || b.n < 3) return '';
   const share = b.up / b.n * 100;
+  const best = (b.best || []).filter(x => x.c > 0), worst = (b.worst || []).filter(x => x.c < 0);
   const li = x => `<li><span>${esc(x.name)}</span><b class="${dir(x.c)}">${fmtPct(x.c, 1)}</b></li>`;
   return `<div class="box"><h3>Deine Watchlist heute</h3>
     <div class="big">${b.up} <small>von ${b.n} ${BREADTH_NAME[m.breadthKey] || 'Titeln'} im Plus</small></div>
     <div class="brd"><i class="u" style="width:${share.toFixed(0)}%"></i><i class="d" style="width:${(b.down / b.n * 100).toFixed(0)}%"></i></div>
-    <h3>Am besten</h3><ul class="tl3">${b.best.map(li).join('')}</ul>
-    <h3>Am schwächsten</h3><ul class="tl3">${b.worst.map(li).join('')}</ul></div>`;
+    ${best.length ? `<h3>Am besten</h3><ul class="tl3">${best.map(li).join('')}</ul>` : ''}
+    ${worst.length ? `<h3>Am schwächsten</h3><ul class="tl3">${worst.map(li).join('')}</ul>` : ''}</div>`;
 }
 const BKEY = { spx: 'us', ndx: 'us', dji: 'us', rut: 'us', smi: 'ch', n225: 'T', hsi: 'HK', sse: 'CN', kospi: 'KS', twii: 'TW', nifty: 'NS', btc: 'crypto' };
 
