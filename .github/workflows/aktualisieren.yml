@@ -35,7 +35,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Bisherige Kursdaten übernehmen
         run: |
-          for f in kurse-basis.json kurse.json korrelation.json; do
+          for f in kurse-basis.json kurse.json korrelation.json maerkte.json; do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Briefing-Daten holen
@@ -48,6 +48,10 @@ jobs:
         run: python scripts/build_kurse.py --basis
       - name: Aktuelle Kurse
         run: python scripts/build_kurse.py
+      - name: Märkte, Volumen und Handelszeiten
+        run: python scripts/build_maerkte.py --profil
+        continue-on-error: true
+        timeout-minutes: 5
       - name: Dateigrößen
         run: ls -la site/*.json
       - name: Watchlist-Zustand speichern
