@@ -35,7 +35,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Bisherige Kursdaten übernehmen
         run: |
-          for f in kurse-basis.json kurse.json korrelation.json maerkte.json; do
+          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json; do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Briefing-Daten holen
@@ -52,6 +52,12 @@ jobs:
         run: python scripts/build_maerkte.py --profil
         continue-on-error: true
         timeout-minutes: 5
+      - name: Copytrading (13F-Meldungen der SEC)
+        run: python scripts/build_13f.py
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
       - name: Dateigrößen
         run: ls -la site/*.json
       - name: Watchlist-Zustand speichern
