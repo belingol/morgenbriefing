@@ -1,9 +1,9 @@
 """Wachsende Datenbank neben der Watchlist.
 
   python scripts/build_db.py --wachsen   nimmt die nächsten Titel aus config/universum.json in config/datenbank.json auf
-                                         (alle 5 Stunden, .github/workflows/datenbank.yml)
+                                         (von Hand gestartet, .github/workflows/datenbank.yml)
   python scripts/build_db.py --basis     Tagesverlauf, Trend, Volatilität, Analystendaten (reihum) und die stärksten
-                                         Zusammenhänge je Titel -> site/db/b0.json … b31.json (morgens und mittags)
+                                         Zusammenhänge je Titel -> site/db/b0.json … b31.json (bei jedem Lauf der Datenbank)
   python scripts/build_db.py --kurse     aktuelle Kurse für alle Titel der Datenbank -> site/datenbank.json (alle 15 Minuten)
 
 Auswahl beim Wachsen: pro Lauf `pro_lauf` Titel im Verhältnis `anteil` (USA, Asien, Schweiz), innerhalb eines Markts
@@ -12,6 +12,7 @@ Datenquelle Kurse: Yahoo Finance über yfinance (ohne Key).
 """
 import json
 import math
+import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -36,8 +37,8 @@ log = bk.log
 # Nur für die Rangfolge nach Handelsvolumen, darum grobe Kurse genügen
 FX_USD = {"USD": 1, "CHF": 1.25, "EUR": 1.16, "GBP": 1.33, "GBp": 0.0133, "JPY": 0.0066, "HKD": 0.128, "CNY": 0.14,
           "KRW": 0.00071, "TWD": 0.031, "INR": 0.0114, "SGD": 0.77}
-DEFAULT = {"_hinweis": "Wachsende Datenbank. Wird von .github/workflows/datenbank.yml alle 5 Stunden ergänzt. "
-                       "max = Obergrenze aller Titel inklusive Watchlist, pro_lauf = neue Titel pro Lauf, anteil = Verhältnis der Märkte.",
+DEFAULT = {"_hinweis": "Wachsende Datenbank. Wird ergänzt, wenn .github/workflows/datenbank.yml von Hand gestartet wird. "
+                       "max = Obergrenze aller Titel inklusive Watchlist, pro_lauf = neue Titel pro Lauf (wenn beim Start keine Anzahl gewählt wird), anteil = Verhältnis der Märkte.",
            "max": 3000, "pro_lauf": 300, "anteil": {"us": 0.42, "asia": 0.42, "ch": 0.16}, "ohne_daten": [], "titel": []}
 
 
@@ -50,6 +51,7 @@ def chunk_of(sym):
 
 def load_db():
     db = bk.load_json(DBCFG) or {}
+    db["_hinweis"] = DEFAULT["_hinweis"]
     for k, v in DEFAULT.items():
         db.setdefault(k, v if not isinstance(v, (list, dict)) else json.loads(json.dumps(v)))
     return db
@@ -126,7 +128,7 @@ def grow():
         log("config/universum.json fehlt, nichts zu tun.")
         return
     room = int(db["max"]) - core_count() - len(db["titel"])
-    n = min(int(db["pro_lauf"]), room)
+    n = min(int(os.environ.get("ANZAHL") or db["pro_lauf"]), room)  # ANZAHL: beim Start von Hand gewählt
     if n <= 0:
         log(f"Datenbank voll: {len(db['titel'])} Titel plus Watchlist, Obergrenze {db['max']}.")
         return

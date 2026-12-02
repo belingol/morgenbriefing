@@ -1,4 +1,4 @@
-"""Erzeugt config/universum.json: der Vorrat an Titeln, aus dem die Datenbank alle 5 Stunden wächst.
+"""Erzeugt config/universum.json: der Vorrat an Titeln, aus dem die Datenbank wächst.
 
 Quelle: FinanceDatabase (MIT-Lizenz, https://github.com/JerBouma/FinanceDatabase), Spalten Name, Branche,
 Börse, Sitz (Stadt, Land) und Grössenklasse. Sitz-Koordinaten aus GeoNames (über das Paket geonamescache,

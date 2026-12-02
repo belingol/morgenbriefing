@@ -102,7 +102,7 @@ function renderDb(el) {
   const all = dbFiltered();
   const nNew = DBI.filter(isNew).length;
   document.getElementById('wlCount').textContent = `${M.num(all.length, 0)} Titel`;
-  let html = `<div class="db-note">${DB ? `Wächst alle 5 Stunden um ${DB.pro_lauf || 300} Titel, bis Watchlist und Datenbank zusammen rund ${M.num(DB.max || 3000, 0)} Titel haben.${nNew ? ` <b>${nNew} neu</b> seit gestern.` : ''} Sortiert nach Handelsvolumen.` : 'Die Datenbank wird geladen …'}</div>`;
+  let html = `<div class="db-note">${DB ? `Wird auf Wunsch um weitere Titel ergänzt, bis Watchlist und Datenbank zusammen rund ${M.num(DB.max || 3000, 0)} Titel haben.${nNew ? ` <b>${nNew} neu</b> seit gestern.` : ''} Sortiert nach Handelsvolumen.` : 'Die Datenbank wird geladen …'}</div>`;
   if (DB && !DBI.length) html += '<div class="empty">Die Datenbank ist noch leer. Der erste Lauf füllt sie mit 300 Titeln.</div>';
   else if (DB && !all.length) html += '<div class="empty">Keine Titel gefunden.</div>';
   const groups = dbSections(all);
