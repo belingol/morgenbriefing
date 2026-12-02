@@ -156,10 +156,13 @@ function dinfo(key) { const [y, m, d] = key.split('-').map(Number); const dt = n
 const SORT = { 1: '12:00', 2: '16:00', 3: '22:00', 4: '23:58' };
 function sortKey(e) { return e.k === 'earnings' ? SORT[e.sk] || '23:58' : (e.t || '00:00'); }
 function evRow(e) {
-  const kind = e.k === 'earnings' ? '<span class="kind earnings">Earnings</span>' : '<span class="kind trading">Handelstag</span>';
-  const tcls = e.k === 'earnings' ? ' class="k"' : '';
-  return `<li class="ev"><time${tcls}>${esc(e.t || '–')}</time>
-    <div><div class="ev-title">${esc(e.title)}${e.tk ? `<span class="tk">${esc(e.tk)}</span>` : ''}${star(e.w, e.adaptive)}</div>
+  const earn = e.k === 'earnings';
+  const kind = earn ? '<span class="kind earnings">Earnings</span>' : '<span class="kind trading">Handelstag</span>';
+  const tcls = earn ? ' class="k"' : '';
+  const open = earn && window.MBE && e._i != null;
+  const attrs = open ? ` ev-earn" tabindex="0" role="button" data-ei="${e._i}" aria-label="${esc(e.title)}: Details zu den Quartalszahlen` : '';
+  return `<li class="ev${attrs}"><time${tcls}>${esc(e.t || '–')}</time>
+    <div><div class="ev-title">${esc(e.title)}${e.tk ? `<span class="tk">${esc(e.tk)}</span>` : ''}${star(e.w, e.adaptive)}${open ? window.MBE.chip(e) : ''}</div>
     <div class="ev-sub">${kind} · ${esc(e.sub)}</div></div>
     <span class="mtag">${MARKETS[e.m] ? MARKETS[e.m].short : ''}</span></li>`;
 }
@@ -199,6 +202,10 @@ function renderNews(now) {
   more.textContent = `Mehr Schlagzeilen anzeigen (${all.length - list.length} weitere)`;
 }
 document.getElementById('moreNews').addEventListener('click', () => { newsShown += PAGE; renderNews(new Date()); });
+// Earnings antippen: Details mit Stand, Erwartung und Wahrscheinlichkeit
+function openEarn(el) { const ev = DATA && DATA.events && DATA.events[+el.dataset.ei]; if (ev && window.MBE) window.MBE.open(ev); }
+document.addEventListener('click', e => { const li = e.target.closest('.ev-earn'); if (li && !e.target.closest('a')) openEarn(li); });
+document.addEventListener('keydown', e => { const li = e.target.closest && e.target.closest('.ev-earn'); if (li && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openEarn(li); } });
 
 const CAL_SHORT = { XNYS: 'US', XSWX: 'CH', XTKS: 'Tokio', XHKG: 'HK', XSHG: 'Shanghai' };
 function dayChips(key, dow) {
@@ -332,7 +339,7 @@ renderAll();
 setInterval(tick, 30000);
 fetch('data.json?t=' + Date.now(), { cache: 'no-store' })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { DATA = d; renderAll(); })
+  .then(d => { DATA = d; (DATA.events || []).forEach((e, i) => { e._i = i; }); renderAll(); })
   .catch(() => {
     document.getElementById('stamp').textContent = 'Daten konnten nicht geladen werden.';
     document.getElementById('twoDays').innerHTML = '<div class="stale">Die Daten fehlen gerade. Lade die Seite in ein paar Minuten neu.</div>';

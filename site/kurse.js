@@ -185,6 +185,12 @@ function corrBox(it) {
     ${neg.length ? `<h3>Bewegt sich oft gegenläufig</h3><ul class="corr">${neg.map(li).join('')}</ul>` : ''}
     <p class="note">Wochenkurse seit ${esc(per.from || '')}. <a href="netz.html#${encodeURIComponent(it.id)}">Im Netz ansehen →</a></p></div>`;
 }
+// Nächste Quartalszahlen aus data.json (Briefing), Details im gemeinsamen Dialog (earnings.js)
+function nextEarn(it) {
+  const evs = ((NEWS && NEWS.events) || []).filter(e => e.k === 'earnings' && (e.id === it.id || e.tk === it.id));
+  return evs.sort((a, b) => a.d.localeCompare(b.d))[0] || null;
+}
+function earnBox(it) { const ev = nextEarn(it); return ev && window.MBE ? window.MBE.nextBox(ev) : ''; }
 function detailHtml(it, inSheet) {
   const q = it.q;
   const path = it.cls === 'stock' ? `Aktien › ${it.sector} › ${it.sub}` : `${CLASSES.find(c => c[0] === it.cls)[1]} › ${it.sub}`;
@@ -201,7 +207,7 @@ function detailHtml(it, inSheet) {
       <div class="chart-top"><div class="seg-ctl ranges" role="group" aria-label="Zeitraum">${RANGES.map(r => `<button data-r="${r}" aria-pressed="${r === state.range}">${r}</button>`).join('')}</div><div class="tip"></div></div>
       <div class="chart"><svg role="img" aria-label="Kursverlauf ${esc(it.name)}"></svg></div>
     </div>
-    <div class="dgrid">${analystBox(it)}${trendBox(it)}${corrBox(it)}${scoreBox(it)}${newsBox(it)}</div>
+    <div class="dgrid">${earnBox(it)}${analystBox(it)}${trendBox(it)}${corrBox(it)}${scoreBox(it)}${newsBox(it)}</div>
     <p class="note">Keine Anlageberatung. Kurse und Analystendaten von Yahoo Finance, Schlagzeilen von Finnhub und Marketaux.</p>`;
 }
 function wire(root, it) {
@@ -212,7 +218,11 @@ function wire(root, it) {
     for (const x of root.querySelectorAll('.ranges button')) x.setAttribute('aria-pressed', String(x.dataset.r === state.range));
     draw();
   });
-  root.addEventListener('click', e => { const l = e.target.closest('.lnk[data-id]'); if (l) select(l.dataset.id, true); });
+  root.addEventListener('click', e => {
+    const l = e.target.closest('.lnk[data-id]'); if (l) select(l.dataset.id, true);
+    const eb = e.target.closest('[data-earn]'); const ev = eb && nextEarn(it);
+    if (ev && window.MBE) { window.MBE.setKurse(BASIS, KURSE); window.MBE.open(ev, { noLink: true }); }
+  });
   requestAnimationFrame(draw);
   root._draw = draw;
 }
