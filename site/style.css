@@ -219,6 +219,9 @@ a{color:inherit}
   .appnav:has(a:nth-child(5)) svg{width:20px; height:20px}
   .appnav a[href="netz.html"]{flex-grow:1.6}
   .appnav a[href="copytrading.html"]{flex-grow:1.2}
+  .appnav:has(a:nth-child(7)) a{font-size:10.5px; letter-spacing:-0.02em}
+  .appnav:has(a:nth-child(7)) svg{width:19px; height:19px}
+  .appnav a[href="etfs.html"]{flex-grow:.75}
 }
 @media (max-width:380px){ .appnav a{font-size:11px; letter-spacing:-0.01em} }
 /* Mittlere Breiten: mehr Seiten in der Leiste */
