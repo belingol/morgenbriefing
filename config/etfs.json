@@ -1,0 +1,54 @@
+{
+ "_hinweis": "ETF-Seite. Pro Gruppe zeigt die Seite die 'anzahl' grössten Kandidaten nach Fondsvermögen. Yahoo liefert das Fondsvermögen meist mit; fehlt es, gilt der Schätzwert 'aum' (Mrd. USD, Stand Ende 2025). 'ter' ist die ungefähre jährliche Gebühr in Prozent, falls Yahoo keine liefert.",
+ "gruppen": [
+  {"id": "welt", "name": "Die grössten der Welt", "anzahl": 20, "kandidaten": [
+   {"id": "VOO", "name": "Vanguard S&P 500", "index": "S&P 500", "art": "Aktien USA", "aum": 750, "ter": 0.03},
+   {"id": "IVV", "name": "iShares Core S&P 500", "index": "S&P 500", "art": "Aktien USA", "aum": 700, "ter": 0.03},
+   {"id": "SPY", "name": "SPDR S&P 500", "index": "S&P 500", "art": "Aktien USA", "aum": 680, "ter": 0.09},
+   {"id": "VTI", "name": "Vanguard Total Stock Market", "index": "CRSP US Total Market", "art": "Aktien USA", "aum": 550, "ter": 0.03},
+   {"id": "QQQ", "name": "Invesco QQQ", "index": "Nasdaq-100", "art": "Aktien USA Technologie", "aum": 390, "ter": 0.20},
+   {"id": "VUG", "name": "Vanguard Growth", "index": "CRSP US Large Cap Growth", "art": "Aktien USA Wachstum", "aum": 200, "ter": 0.04},
+   {"id": "VEA", "name": "Vanguard FTSE Developed Markets", "index": "FTSE Developed All Cap ex US", "art": "Aktien Industrieländer ohne USA", "aum": 180, "ter": 0.03},
+   {"id": "IEFA", "name": "iShares Core MSCI EAFE", "index": "MSCI EAFE IMI", "art": "Aktien Europa, Asien, Pazifik", "aum": 155, "ter": 0.07},
+   {"id": "VTV", "name": "Vanguard Value", "index": "CRSP US Large Cap Value", "art": "Aktien USA Substanz", "aum": 150, "ter": 0.04},
+   {"id": "GLD", "name": "SPDR Gold Shares", "index": "Goldpreis", "art": "Gold", "aum": 140, "ter": 0.40},
+   {"id": "BND", "name": "Vanguard Total Bond Market", "index": "Bloomberg US Aggregate", "art": "Anleihen USA", "aum": 140, "ter": 0.03},
+   {"id": "AGG", "name": "iShares Core US Aggregate Bond", "index": "Bloomberg US Aggregate", "art": "Anleihen USA", "aum": 130, "ter": 0.03},
+   {"id": "IWF", "name": "iShares Russell 1000 Growth", "index": "Russell 1000 Growth", "art": "Aktien USA Wachstum", "aum": 120, "ter": 0.18},
+   {"id": "IEMG", "name": "iShares Core MSCI Emerging Markets", "index": "MSCI Emerging Markets IMI", "art": "Aktien Schwellenländer", "aum": 110, "ter": 0.09},
+   {"id": "VXUS", "name": "Vanguard Total International Stock", "index": "FTSE Global All Cap ex US", "art": "Aktien Welt ohne USA", "aum": 110, "ter": 0.05},
+   {"id": "VGT", "name": "Vanguard Information Technology", "index": "MSCI US IMI IT", "art": "Aktien USA Technologie", "aum": 105, "ter": 0.09},
+   {"id": "IJH", "name": "iShares Core S&P Mid-Cap", "index": "S&P MidCap 400", "art": "Aktien USA mittelgross", "aum": 100, "ter": 0.05},
+   {"id": "VWO", "name": "Vanguard FTSE Emerging Markets", "index": "FTSE Emerging Markets", "art": "Aktien Schwellenländer", "aum": 100, "ter": 0.07},
+   {"id": "VIG", "name": "Vanguard Dividend Appreciation", "index": "S&P US Dividend Growers", "art": "Aktien USA Dividenden", "aum": 95, "ter": 0.05},
+   {"id": "IJR", "name": "iShares Core S&P Small-Cap", "index": "S&P SmallCap 600", "art": "Aktien USA klein", "aum": 90, "ter": 0.06},
+   {"id": "XLK", "name": "Technology Select Sector SPDR", "index": "S&P Technology Select Sector", "art": "Aktien USA Technologie", "aum": 90, "ter": 0.08},
+   {"id": "VO", "name": "Vanguard Mid-Cap", "index": "CRSP US Mid Cap", "art": "Aktien USA mittelgross", "aum": 90, "ter": 0.04},
+   {"id": "IBIT", "name": "iShares Bitcoin Trust", "index": "Bitcoin-Preis", "art": "Krypto", "aum": 85, "ter": 0.25},
+   {"id": "SCHD", "name": "Schwab US Dividend Equity", "index": "Dow Jones US Dividend 100", "art": "Aktien USA Dividenden", "aum": 70, "ter": 0.06},
+   {"id": "BNDX", "name": "Vanguard Total International Bond", "index": "Bloomberg Global Agg ex USD", "art": "Anleihen Welt ohne USA", "aum": 70, "ter": 0.07}
+  ]},
+  {"id": "ch", "name": "Die grössten der Schweiz", "anzahl": 5, "kandidaten": [
+   {"id": "ZGLD.SW", "name": "ZKB Gold ETF", "index": "Goldpreis, physisch in Zürich", "art": "Gold", "aum": 14, "ter": 0.40},
+   {"id": "AUUSI.SW", "name": "UBS ETF (CH) Gold", "index": "Goldpreis, physisch", "art": "Gold", "aum": 5, "ter": 0.23},
+   {"id": "CSSMI.SW", "name": "iShares SMI (CH)", "index": "SMI", "art": "Aktien Schweiz", "aum": 4, "ter": 0.10},
+   {"id": "CHSPI.SW", "name": "iShares Core SPI (CH)", "index": "SPI", "art": "Aktien Schweiz", "aum": 4, "ter": 0.10},
+   {"id": "SMICHA.SW", "name": "UBS ETF (CH) SMI", "index": "SMI", "art": "Aktien Schweiz", "aum": 2.5, "ter": 0.20},
+   {"id": "ZSIL.SW", "name": "ZKB Silver ETF", "index": "Silberpreis, physisch in Zürich", "art": "Silber", "aum": 1.5, "ter": 0.60},
+   {"id": "CSSLI.SW", "name": "iShares SLI (CH)", "index": "SLI", "art": "Aktien Schweiz", "aum": 1.2, "ter": 0.35}
+  ]},
+  {"id": "europa", "name": "Die grössten in Europa", "anzahl": 10, "kandidaten": [
+   {"id": "SXR8.DE", "yq_alt": ["CSPX.L"], "short": "CSPX", "name": "iShares Core S&P 500 UCITS", "index": "S&P 500", "art": "Aktien USA", "aum": 120, "ter": 0.07},
+   {"id": "EUNL.DE", "yq_alt": ["IWDA.AS", "SWDA.L"], "short": "IWDA", "name": "iShares Core MSCI World UCITS", "index": "MSCI World", "art": "Aktien Welt", "aum": 110, "ter": 0.20},
+   {"id": "VUSA.DE", "yq_alt": ["VUSA.L", "VUSA.AS"], "short": "VUSA", "name": "Vanguard S&P 500 UCITS", "index": "S&P 500", "art": "Aktien USA", "aum": 60, "ter": 0.07},
+   {"id": "VGWL.DE", "yq_alt": ["VWRL.L", "VWRL.AS"], "short": "VWRL", "name": "Vanguard FTSE All-World UCITS", "index": "FTSE All-World", "art": "Aktien Welt", "aum": 45, "ter": 0.19},
+   {"id": "SPXS.L", "yq_alt": ["SPXP.L"], "short": "SPXS", "name": "Invesco S&P 500 UCITS", "index": "S&P 500", "art": "Aktien USA", "aum": 35, "ter": 0.05},
+   {"id": "IS3N.DE", "yq_alt": ["EIMI.L"], "short": "EIMI", "name": "iShares Core MSCI EM IMI UCITS", "index": "MSCI Emerging Markets IMI", "art": "Aktien Schwellenländer", "aum": 30, "ter": 0.18},
+   {"id": "SXRV.DE", "yq_alt": ["CNDX.L"], "short": "CNDX", "name": "iShares Nasdaq 100 UCITS", "index": "Nasdaq-100", "art": "Aktien USA Technologie", "aum": 22, "ter": 0.30},
+   {"id": "XDWD.DE", "yq_alt": ["XDWL.L"], "short": "XDWD", "name": "Xtrackers MSCI World UCITS", "index": "MSCI World", "art": "Aktien Welt", "aum": 20, "ter": 0.12},
+   {"id": "IUSQ.DE", "yq_alt": ["SSAC.L"], "short": "IUSQ", "name": "iShares MSCI ACWI UCITS", "index": "MSCI ACWI", "art": "Aktien Welt", "aum": 20, "ter": 0.20},
+   {"id": "IMAE.AS", "yq_alt": ["IMEU.L"], "short": "IMEU", "name": "iShares Core MSCI Europe UCITS", "index": "MSCI Europe", "art": "Aktien Europa", "aum": 13, "ter": 0.12},
+   {"id": "SXRT.DE", "yq_alt": ["CSX5.AS"], "short": "CSX5", "name": "iShares Core EURO STOXX 50 UCITS", "index": "EURO STOXX 50", "art": "Aktien Eurozone", "aum": 6, "ter": 0.10}
+  ]}
+ ]
+}

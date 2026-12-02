@@ -31,11 +31,15 @@ jobs:
       - name: Aktuelle Seite übernehmen
         run: |
           mkdir -p site/db
-          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
+          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Aktuelle Kurse
         run: python scripts/build_kurse.py
+      - name: ETF-Kurse
+        run: python scripts/build_etf.py
+        continue-on-error: true
+        timeout-minutes: 4
       - name: Kurse der Datenbank
         run: python scripts/build_db.py --kurse
         continue-on-error: true

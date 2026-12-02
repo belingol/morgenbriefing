@@ -1,0 +1,45 @@
+/* ETF-Seite: baut auf dem Aufbau der Seite Kurse auf (style.css) */
+.wl-cols.etf,.wr.etf{grid-template-columns:32px minmax(0,1fr) 64px 82px 74px 58px}
+.wl-cols.etf span:nth-child(n+4){text-align:right}
+.wr.etf .rk{font-style:normal; font-family:var(--f-body); font-size:11px; font-weight:700; color:var(--muted); margin-right:6px}
+.wl-cls .up{color:var(--up)} .wl-cls .down{color:var(--down)}
+
+.etf-sum{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px}
+.es{all:unset; box-sizing:border-box; cursor:pointer; display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; padding:14px 16px; background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); transition:border-color .15s, background .15s}
+.es:hover{background:var(--hover)}
+.es[aria-pressed="true"]{border-color:var(--chart); box-shadow:0 0 0 2px color-mix(in srgb, var(--chart) 25%, transparent)}
+.es:focus-visible{outline:2px solid var(--chart); outline-offset:2px}
+.es-h{grid-column:1 / -1; font-family:var(--f-display); font-weight:800; font-size:15.5px; display:flex; flex-direction:column; gap:2px}
+.es-s{display:none}
+.es-h small{font-family:var(--f-body); font-weight:500; font-size:12.5px; color:var(--muted)}
+.es-v{display:flex; flex-direction:column}
+.es-v b{font-family:var(--f-mono); font-size:19px; font-weight:600}
+.es-v small{font-size:12px; color:var(--muted)}
+.es-t{grid-column:1 / -1; font-size:12.5px; color:var(--muted); border-top:1px solid var(--line-soft); padding-top:8px}
+.es-t b{font-family:var(--f-mono); color:var(--fg)} .es-t span{font-family:var(--f-mono); font-weight:600}
+
+.eperf{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px}
+.eperf div{display:flex; flex-direction:column; gap:2px; background:var(--surface-2); border-radius:10px; padding:8px 10px}
+.eperf span{font-size:11.5px; color:var(--muted); font-weight:600}
+.eperf b{font-family:var(--f-mono); font-size:16px; font-weight:600}
+.ebars li{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(40px,1fr) 52px; gap:10px; align-items:center; font-size:13.5px}
+.ebars .en{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ebars .eb{height:8px; border-radius:4px; background:var(--track); overflow:hidden}
+.ebars .eb i{display:block; height:100%; border-radius:4px; background:var(--chart)}
+.ebars b{font-family:var(--f-mono); font-size:12.5px; font-weight:600; text-align:right}
+
+@media (max-width:999px){
+  .pg-etf .etf-sum{order:0}
+}
+@media (max-width:760px){
+  .etf-sum{gap:8px}
+  .es{display:flex; flex-direction:column; gap:2px; padding:10px 12px; border-radius:14px}
+  .es-h,.es-t,.es-y{display:none}
+  .es-s{display:block; font-family:var(--f-display); font-weight:800; font-size:14px}
+  .es-v b{font-size:16px}
+}
+@media (max-width:599px){
+  .wr.etf{grid-template-columns:34px minmax(0,1fr) 58px auto; grid-template-areas:"a n s p" "a k s c"}
+  .wr.etf .y1{grid-area:k; text-align:left; font-size:12px; font-weight:500}
+  .wr.etf .y1::before{content:"1 Jahr "; color:var(--muted)}
+}

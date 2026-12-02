@@ -41,7 +41,7 @@ jobs:
       - name: Aktuelle Seite übernehmen
         run: |
           mkdir -p site/db
-          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
+          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Neue Titel aufnehmen
