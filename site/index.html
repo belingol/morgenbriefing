@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Morgenbriefing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#C8281C">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Morgenbriefing">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1><span class="flag" aria-hidden="true"></span>Morgenbriefing</h1>
+      <div class="date" id="briefDate"></div>
+      <div class="stamp" id="stamp">Daten werden geladen …</div>
+    </div>
+    <div class="clock">
+      <div class="t" id="clock">--:--</div>
+      <div class="z">Zürich · Schweizer Zeit</div>
+    </div>
+  </header>
+
+  <div id="staleNote" hidden></div>
+  <div class="summary" id="summary"></div>
+
+  <section class="card" aria-labelledby="tlh">
+    <div class="card-head">
+      <h2 id="tlh">Börsenzeiten heute</h2>
+      <div class="legend">
+        <span><i style="background:var(--bar)"></i>Handel</span>
+        <span><i style="background:var(--bar-ext)"></i>Vor-/Nachbörse</span>
+        <span><i style="background:var(--bar-hot)"></i>London/NY gleichzeitig</span>
+        <span><i style="background:var(--accent);width:2px"></i>Jetzt</span>
+      </div>
+    </div>
+    <div class="tl" id="timeline"></div>
+    <div class="tl-note">Alle Zeiten in Schweizer Zeit. Feiertage und verkürzte Handelstage sind berücksichtigt.</div>
+  </section>
+
+  <div class="filters" role="group" aria-label="Märkte filtern" id="filters"></div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-heute" aria-controls="view-heute" data-view="heute">Heute &amp; Morgen</button>
+    <button class="tab" role="tab" id="tab-woche" aria-controls="view-woche" data-view="woche">Nächste 7 Tage</button>
+    <button class="tab" role="tab" id="tab-watchlist" aria-controls="view-watchlist" data-view="watchlist">Watchlist</button>
+  </div>
+
+  <section id="view-heute" role="tabpanel" aria-labelledby="tab-heute">
+    <div class="two" id="twoDays"><div class="loading">Lade Termine …</div></div>
+    <div class="card news" style="margin-top:16px">
+      <div class="card-head"><h2>Schlagzeilen der letzten 30 Stunden</h2><span class="legend">★ feste Watchlist · <span style="color:var(--pre)">★</span> adaptive Watchlist</span></div>
+      <ul class="evs" id="news"></ul>
+      <button class="more" id="moreNews" hidden>Mehr Schlagzeilen anzeigen</button>
+    </div>
+  </section>
+
+  <section id="view-woche" role="tabpanel" aria-labelledby="tab-woche" hidden>
+    <div class="week" id="week"></div>
+    <div class="card ahead" style="margin-top:16px">
+      <h2>Danach: Feiertage und verkürzte Handelstage</h2>
+      <ul id="ahead"></ul>
+    </div>
+  </section>
+
+  <section id="view-watchlist" role="tabpanel" aria-labelledby="tab-watchlist" hidden>
+    <div class="card">
+      <div class="card-head"><h2>Adaptiv: gerade in den News</h2><span class="legend">wird bei jeder Aktualisierung neu berechnet</span></div>
+      <ul class="evs adapt" id="adaptive"></ul>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="card-head"><h2>Fester Teil</h2><span class="legend" id="fixedCount"></span></div>
+      <div class="wl-grid" id="fixed"></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Quellen: Earnings und Schlagzeilen von Finnhub und Marketaux, Handelstage aus offiziellen Börsenkalendern, Krypto-Rangliste von CoinGecko.
+    Schlagzeilen im Original. Aktualisierung automatisch jeden Morgen gegen 05:15 und mittags gegen 12:30. Keine Anlageberatung.
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

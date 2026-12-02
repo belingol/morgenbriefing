@@ -1,0 +1,566 @@
+"""Holt jeden Morgen Earnings, Handelstage und Schlagzeilen und schreibt site/data.json.
+
+Quellen: Finnhub (Earnings, News), Marketaux (News zu Schweiz/Asien, adaptive Watchlist),
+exchange_calendars (Handelstage und Feiertage, offline), CoinGecko (Top-3-Krypto, ohne Key).
+Keys kommen aus den Umgebungsvariablen FINNHUB_KEY und MARKETAUX_KEY.
+"""
+import json
+import math
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config" / "watchlist.json"
+STATE = ROOT / "data" / "state.json"
+OUT = ROOT / "site" / "data.json"
+
+ZRH = ZoneInfo("Europe/Zurich")
+FH_KEY = os.environ.get("FINNHUB_KEY", "")
+MX_KEY = os.environ.get("MARKETAUX_KEY", "")
+NOW = datetime.now(timezone.utc)
+TODAY = NOW.astimezone(ZRH).date()
+DAYS = [TODAY + timedelta(days=i) for i in range(7)]
+NEWS_HOURS = 30
+
+EXCH = {  # Kalender-ID -> (Anzeigename, Markt)
+    "XNYS": ("New York", "us"),
+    "XSWX": ("SIX", "ch"),
+    "XTKS": ("Tokio", "asia"),
+    "XHKG": ("Hongkong", "asia"),
+    "XSHG": ("Shanghai", "asia"),
+}
+HOLIDAY_DE = {
+    "new year": "Neujahr", "christmas eve": "Heiligabend", "christmas": "Weihnachten",
+    "boxing": "Stephanstag", "st. stephen": "Stephanstag", "new year's eve": "Silvester",
+    "good friday": "Karfreitag", "easter monday": "Ostermontag", "ascension": "Auffahrt",
+    "whit monday": "Pfingstmontag", "labour": "Tag der Arbeit", "labor day": "Labor Day",
+    "national day": "Nationalfeiertag", "thanksgiving": "Thanksgiving",
+}
+NOT_TICKERS = {"CEO", "CFO", "AI", "ETF", "IPO", "US", "USA", "EU", "UK", "GDP", "CPI", "ECB", "SNB", "FED", "SEC", "DOJ", "FDA", "EPS",
+               "ESG", "EV", "IT", "PE", "OK", "A", "I", "Q", "NYSE", "FTC", "IMF", "OPEC", "BOJ", "ATH", "YOY", "API", "AGM",
+               "AWS", "GPU", "GPUS", "CPU", "TPU", "CAGR", "AP", "ROI", "EBITDA", "TAM", "LLM", "HBM", "DRAM", "NAND", "YTD", "QOQ", "DCBBS",
+               "ADR", "ADRS", "REIT", "NAV", "AUM", "CEOS", "M", "B", "K", "TV", "PC", "AR", "VR", "IOT", "SAAS", "OTC", "ETH", "BTC", "USD", "EUR", "CHF"}
+WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+
+log_lines = []
+
+
+def log(msg):
+    print(msg, flush=True)
+    log_lines.append(msg)
+
+
+# ---------------------------------------------------------------- HTTP
+_last_fh = [0.0]
+
+
+def get_json(url, params, *, finnhub=False, tries=3):
+    if finnhub:  # Finnhub frei: 60 Abrufe pro Minute
+        wait = 1.05 - (time.time() - _last_fh[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last_fh[0] = time.time()
+    full = url + "?" + urllib.parse.urlencode(params)
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(full, headers={"User-Agent": "morgenbriefing/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < tries - 1:
+                time.sleep(20)
+                continue
+            body = e.read()[:200].decode("utf-8", "replace")
+            log(f"HTTP {e.code} bei {url}: {body}")
+            return None
+        except Exception as e:  # Netzwerkfehler
+            if i < tries - 1:
+                time.sleep(3)
+                continue
+            log(f"Fehler bei {url}: {e}")
+            return None
+
+
+def fh(path, **params):
+    if not FH_KEY:
+        return None
+    params["token"] = FH_KEY
+    return get_json("https://finnhub.io/api/v1/" + path, params, finnhub=True)
+
+
+mx_used = [0]
+
+
+def mx(path, budget, **params):
+    if not MX_KEY or mx_used[0] >= budget:
+        return None
+    mx_used[0] += 1
+    params["api_token"] = MX_KEY
+    return get_json("https://api.marketaux.com/v1/" + path, params)
+
+
+# ---------------------------------------------------------------- Watchlist-Abgleich
+def alias_regex(aliases, case_sensitive=True):
+    parts = [re.escape(a) for a in aliases if a]
+    if not parts:
+        return None
+    return re.compile(r"(?<![\w$])(?:" + "|".join(parts) + r")(?![\w])", 0 if case_sensitive else re.I)
+
+
+class Matcher:
+    def __init__(self, items):
+        self.items = []
+        for it in items:
+            rx = []
+            if it.get("aliases"):
+                rx.append(alias_regex(it["aliases"], True))
+            if it.get("kw"):
+                rx.append(alias_regex(it["kw"], False))
+            tick = it.get("fh") or (it["id"] if re.fullmatch(r"[A-Z.]{1,6}", it["id"]) else None)
+            if tick:
+                rx.append(re.compile(r"(?:\$|\(|:\s?)" + re.escape(tick) + r"\b"))
+            self.items.append((it, [r for r in rx if r]))
+
+    def match(self, text):
+        for it, rxs in self.items:
+            for r in rxs:
+                if r.search(text):
+                    return it
+        return None
+
+
+KW = {
+    "crypto": alias_regex(["bitcoin", "crypto", "cryptocurrency", "ethereum", "stablecoin", "blockchain", "btc", "xrp", "solana", "coinbase", "binance"], False),
+    "cmd": alias_regex(["oil", "crude", "brent", "wti", "opec", "gold", "silver", "copper", "commodity", "commodities", "natural gas", "bullion"], False),
+    "ch": alias_regex(["swiss", "switzerland", "smi", "zurich", "snb", "franc"], False),
+    "asia": alias_regex(["china", "chinese", "japan", "japanese", "nikkei", "hang seng", "hong kong", "tokyo", "korea", "korean", "kospi",
+                         "taiwan", "taiwanese", "india", "indian", "sensex", "nifty", "shanghai", "beijing", "boj", "bank of japan", "pboc",
+                         "yen", "yuan", "asia", "asian", "singapore"], False),
+    "fx": alias_regex(["forex", "currency", "currencies", "dollar index", "eur/usd", "usd/chf", "eur/chf", "usd/jpy", "sterling"], False),
+}
+PRIO = re.compile(r"\b(Fed|FOMC|ECB|SNB|BOJ|Bank of Japan|PBOC|rate (?:cut|hike|decision)s?|interest rates?|inflation|CPI|jobs report|payrolls|"
+                  r"tariffs?|sanctions?|guidance|outlook|beats?|miss(?:es|ed)?|profit warning|downgrades?d?|upgrades?d?|acqui(?:re|res|sition)|"
+                  r"merger|takeover|buyout|bankrupt\w*|lawsuit|probe|antitrust|recall|record high|plunges?d?|soars?|surges?d?|crash\w*|halts?)\b", re.I)
+
+
+def classify(text, category, watch):
+    if watch:
+        return watch["market"]
+    if category == "crypto":
+        return "crypto"
+    if category == "forex":
+        return "fx"
+    for m in ("crypto", "cmd", "ch", "asia", "fx"):
+        if KW[m].search(text):
+            return m
+    return "us"
+
+
+# ---------------------------------------------------------------- Handelstage
+def trading_calendar():
+    import exchange_calendars as xc
+    import pandas as pd
+
+    start, end = DAYS[0], DAYS[0] + timedelta(days=60)
+    out = {}  # cal -> {iso: {"status": open|closed|early, "close": "HH:MM", "name": str}}
+    for cid in EXCH:
+        cal = xc.get_calendar(cid)
+        names = {}
+        try:
+            ser = cal.regular_holidays.holidays(pd.Timestamp(start), pd.Timestamp(end), return_name=True)
+            for ts, nm in ser.items():
+                names[ts.date().isoformat()] = de_name(nm)
+        except Exception:
+            pass
+        last = cal.last_session.date()
+        early = {d.date() for d in cal.early_closes if start <= d.date() <= end}
+        days = {}
+        d = start
+        while d <= end:
+            iso = d.isoformat()
+            if d.weekday() < 5:
+                if d > last:
+                    days[iso] = {"status": "unknown"}
+                elif not cal.is_session(pd.Timestamp(d)):
+                    days[iso] = {"status": "closed", "name": names.get(iso, "Feiertag")}
+                elif d in early:
+                    close = cal.session_close(pd.Timestamp(d)).tz_convert(ZRH).strftime("%H:%M")
+                    days[iso] = {"status": "early", "close": close, "name": names.get(iso, "")}
+                else:
+                    days[iso] = {"status": "open"}
+            d += timedelta(days=1)
+        out[cid] = days
+    return out
+
+
+def de_name(nm):
+    nm = re.sub(r"\s*\(.*?\)", "", str(nm)).strip()
+    low = nm.lower()
+    for k in sorted(HOLIDAY_DE, key=len, reverse=True):
+        if k in low:
+            return HOLIDAY_DE[k]
+    return str(nm)
+
+
+def fmt_day(d):
+    return f"{WD[d.weekday()]} {d.day}.{d.month}."
+
+
+def trading_events(cal):
+    ev = []
+    for d in DAYS:
+        iso = d.isoformat()
+        for cid, (name, m) in EXCH.items():
+            x = cal[cid].get(iso)
+            if not x:
+                continue
+            if x["status"] == "closed":
+                ev.append({"d": iso, "t": "", "m": m, "k": "trading", "title": f"{name} geschlossen", "sub": x.get("name") or "Feiertag"})
+            elif x["status"] == "early":
+                ev.append({"d": iso, "t": x["close"], "m": m, "k": "trading", "title": f"{name} schließt früher um {x['close']}",
+                           "sub": x.get("name") or "verkürzter Handelstag"})
+        wd = d.weekday()
+        if wd == 4:
+            ev.append({"d": iso, "t": "23:00", "m": "fx", "k": "trading", "title": "Forex schließt fürs Wochenende", "sub": "Wiedereröffnung So 23:00"})
+            ev.append({"d": iso, "t": "23:00", "m": "cmd", "k": "trading", "title": "Gold und Öl: Wochenschluss an der CME", "sub": "Wiedereröffnung Mo 00:00"})
+        elif wd == 5:
+            ev.append({"d": iso, "t": "", "m": "crypto", "k": "trading", "title": "Nur Krypto handelt", "sub": "Aktienbörsen, Forex und Rohstoffe geschlossen"})
+        elif wd == 6:
+            ev.append({"d": iso, "t": "23:00", "m": "fx", "k": "trading", "title": "Forex öffnet in Sydney", "sub": "Start in die neue Handelswoche"})
+        elif wd == 0:
+            ev.append({"d": iso, "t": "00:00", "m": "cmd", "k": "trading", "title": "Gold und Öl: CME öffnet", "sub": "Start in die neue Handelswoche"})
+    return ev
+
+
+def holidays_ahead(cal):
+    rows = []
+    d = DAYS[-1] + timedelta(days=1)
+    end = DAYS[0] + timedelta(days=60)
+    while d <= end:
+        iso = d.isoformat()
+        parts, markets, names = [], set(), set()
+        for cid, (name, m) in EXCH.items():
+            x = cal[cid].get(iso)
+            if not x:
+                continue
+            if x["status"] == "closed":
+                parts.append(f"{name} geschlossen")
+            elif x["status"] == "early":
+                parts.append(f"{name} bis {x['close']}")
+            else:
+                continue
+            markets.add(m)
+            if x.get("name") and x["name"] != "Feiertag":
+                names.add(x["name"])
+        if parts:
+            label = (" / ".join(sorted(names)) + ": " if names else "") + " · ".join(parts)
+            rows.append({"d": iso, "label": fmt_day(d), "text": label, "m": sorted(markets)})
+        d += timedelta(days=1)
+    return rows
+
+
+# ---------------------------------------------------------------- Krypto Top 3
+STABLE = {"usdt", "usdc", "usds", "dai", "usde", "fdusd", "tusd", "pyusd", "usd1", "busd", "frax", "usdd", "susds", "susde", "rlusd"}
+
+
+def crypto_top3():
+    data = get_json("https://api.coingecko.com/api/v3/coins/markets",
+                    {"vs_currency": "usd", "order": "market_cap_desc", "per_page": 25, "page": 1})
+    if not isinstance(data, list):
+        return None
+    out = []
+    for c in data:
+        sym, name = c.get("symbol", "").lower(), c.get("name", "")
+        if sym in STABLE or "wrapped" in name.lower() or "staked" in name.lower() or name.lower().startswith("wbt"):
+            continue
+        out.append({"id": sym.upper(), "name": name, "symbol": sym})
+        if len(out) == 3:
+            break
+    return out
+
+
+# ---------------------------------------------------------------- Hauptablauf
+def main():
+    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    names_cache = state.get("names", {})
+    prev_scores = state.get("scores", {})
+    budget = int(os.environ.get("MARKETAUX_MAX") or cfg.get("marketaux_requests_per_run", 8))
+    if not FH_KEY:
+        log("Kein FINNHUB_KEY gesetzt: Earnings und die meisten News fehlen.")
+    if not MX_KEY:
+        log("Kein MARKETAUX_KEY gesetzt: Schweiz/Asien-News und Teile der adaptiven Watchlist fehlen.")
+
+    fixed = cfg["items"]
+    # Krypto: die 3 größten (ohne Stablecoins), sonst Rückfall auf die Konfiguration
+    top3 = crypto_top3()
+    if top3:
+        kw_extra = {"BTC": ["bitcoin", "btc"], "ETH": ["ethereum", "ether", "eth"], "XRP": ["xrp", "ripple"], "BNB": ["bnb", "binance coin"],
+                    "SOL": ["solana", "sol"]}
+        fixed = [i for i in fixed if "crypto3" not in i["groups"]] + [
+            {"id": c["id"], "name": c["name"], "market": "crypto", "kw": kw_extra.get(c["id"], [c["name"].lower(), c["symbol"]]), "groups": ["crypto3"]}
+            for c in top3]
+    else:
+        log("CoinGecko nicht erreichbar, Krypto-Top-3 aus der Konfiguration.")
+    fixed_ids = {i["id"] for i in fixed} | {i.get("fh") for i in fixed if i.get("fh")}
+
+    since = NOW - timedelta(hours=NEWS_HOURS)
+    raw_news = []  # dicts: t, title, summary, src, url, cat, hint(watch item)
+
+    def add_news(t, title, summary, src, url, cat, hint=None):
+        if t < since.timestamp() or not title:
+            return
+        raw_news.append({"t": int(t), "title": title.strip(), "summary": (summary or "").strip()[:300], "src": src or "", "url": url or "",
+                         "cat": cat, "hint": hint})
+
+    # 1) Allgemeine Finnhub-News
+    for cat in ("general", "forex", "crypto", "merger"):
+        res = fh("news", category=cat) or []
+        for n in res:
+            add_news(n.get("datetime", 0), n.get("headline"), n.get("summary"), n.get("source"), n.get("url"),
+                     "top" if n.get("category") == "top news" else cat)
+        log(f"Finnhub news/{cat}: {len(res)}")
+
+    # 2) Earnings der nächsten 7 Tage (Finnhub, nur USA im Gratis-Plan)
+    earn = (fh("calendar/earnings", **{"from": DAYS[0].isoformat(), "to": DAYS[-1].isoformat()}) or {}).get("earningsCalendar", [])
+    log(f"Earnings im Zeitraum: {len(earn)}")
+
+    # 3) Adaptive Watchlist: Kandidaten sammeln
+    new_scores, reasons = {}, {}
+
+    def bump(sym, pts, why):
+        if not sym or sym in fixed_ids:
+            return
+        new_scores[sym] = new_scores.get(sym, 0) + pts
+        reasons.setdefault(sym, {}).setdefault(why, 0)
+        reasons[sym][why] += 1
+
+    # Gültige US-Kürzel (Stammaktien und ADRs), um Fehltreffer wie "(CEO)" auszuschließen
+    syms = fh("stock/symbol", exchange="US") or []
+    valid = {x["symbol"] for x in syms if x.get("type") in ("Common Stock", "ADR")}
+    desc = {x["symbol"]: x["description"] for x in syms if x.get("symbol") in valid and x.get("description")}
+    log(f"US-Kürzel geladen: {len(valid)}")
+    tick_rx = re.compile(r"\((?:(?:NYSE|NASDAQ|Nasdaq|NYSE American)\s*:\s*)?\$?([A-Z]{1,5})\)|\$([A-Z]{2,5})\b")
+    for e in earn:
+        try:
+            ed = date.fromisoformat(e["date"])
+        except Exception:
+            continue
+        rev = e.get("revenueEstimate") or 0
+        if (ed - TODAY).days <= 2 and rev >= 5e9:
+            bump(e["symbol"], 1.5 + math.log10(rev / 5e9), "earnings:" + e["date"])
+
+    # Marketaux: zuerst Schweiz und Asien (feste Liste), dann Entdeckung neuer Titel
+    pub_after = since.strftime("%Y-%m-%dT%H:%M")
+    mx_groups = [[i for i in fixed if i.get("mx") and i["market"] == "ch"]]
+    asia_mx = [i for i in fixed if i.get("mx") and i["market"] == "asia"]
+    mx_groups += [asia_mx[:25], asia_mx[25:]]
+    mx_by_sym = {i["mx"]: i for i in fixed if i.get("mx")}
+    mx_articles = []
+    for grp in mx_groups:
+        if not grp:
+            continue
+        res = mx("news/all", budget, symbols=",".join(i["mx"] for i in grp), filter_entities="true", language="en", published_after=pub_after)
+        if res and res.get("data"):
+            mx_articles += [(a, "watch") for a in res["data"]]
+    page = 1
+    while mx_used[0] < budget:
+        res = mx("news/all", budget, filter_entities="true", must_have_entities="true", entity_types="equity", language="en",
+                 published_after=pub_after, page=page)
+        if not res or not res.get("data"):
+            break
+        mx_articles += [(a, "discover") for a in res["data"]]
+        page += 1
+    log(f"Marketaux: {mx_used[0]} Abrufe, {len(mx_articles)} Artikel")
+    for a, kind in mx_articles:
+        try:
+            t = datetime.fromisoformat(a["published_at"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            t = NOW.timestamp()
+        hint = None
+        for ent in a.get("entities", []):
+            if ent.get("symbol") in mx_by_sym:
+                hint = mx_by_sym[ent["symbol"]]
+                break
+        add_news(t, a.get("title"), a.get("description") or a.get("snippet"), a.get("source"), a.get("url"), "mx", hint)
+        if kind == "discover":
+            for ent in a.get("entities", []):
+                sym = ent.get("symbol", "")
+                if ent.get("type") == "equity" and ent.get("country") == "us" and re.fullmatch(r"[A-Z]{1,5}", sym):
+                    bump(sym, 1 + abs(ent.get("sentiment_score") or 0), "news")
+
+    # 4a) Firmen-News zur festen Watchlist (Finnhub company-news, US-Kürzel und ADRs).
+    # Alle gelieferten Artikel werden zusätzlich nach erwähnten Kürzeln durchsucht (Entdeckung).
+    frm, to = (NOW - timedelta(days=1)).date().isoformat(), NOW.date().isoformat()
+    scan = {}
+
+    def company_news(it):
+        res = fh("company-news", symbol=it["fh"], **{"from": frm, "to": to})
+        if not isinstance(res, list):
+            return
+        own = alias_regex(it.get("aliases") or [it["name"]], True)
+        kept = 0
+        for n in sorted(res, key=lambda n: -n.get("datetime", 0)):
+            head = n.get("headline") or ""
+            if n.get("datetime", 0) >= since.timestamp():
+                scan.setdefault(re.sub(r"\W+", "", head.lower())[:70], head + " " + (n.get("summary") or ""))
+            if kept >= 3 or (own and not own.search(head) and not own.search((head + " " + (n.get("summary") or ""))[:220])):
+                continue
+            add_news(n.get("datetime", 0), head, n.get("summary"), n.get("source"), n.get("url"), "company", it)
+            kept += 1
+
+    for it in [i for i in fixed if i.get("fh")]:
+        company_news(it)
+    for n in raw_news:
+        scan.setdefault(re.sub(r"\W+", "", n["title"].lower())[:70], n["title"] + " " + n["summary"])
+    for text in scan.values():
+        found = set()
+        for a, b in tick_rx.findall(text):
+            sym = a or b
+            if sym not in NOT_TICKERS and (sym in valid or (not valid and len(sym) >= 2)):
+                found.add(sym)
+        for sym in found:
+            bump(sym, 1.0, "news")
+    log(f"Artikel nach Kürzeln durchsucht: {len(scan)}")
+
+    scores = {}
+    for s in set(prev_scores) | set(new_scores):
+        if s in fixed_ids:
+            continue
+        v = 0.5 * prev_scores.get(s, 0) + new_scores.get(s, 0)
+        if v >= 0.3:
+            scores[s] = round(v, 3)
+    size = int(cfg.get("adaptive_size", 15))
+    adaptive_syms = [s for s, _ in sorted(scores.items(), key=lambda kv: -kv[1])][:size]
+
+    # Namen für adaptive Titel und große Earnings nachschlagen (Finnhub profile2, nur USA)
+    big_earn = sorted(earn, key=lambda e: -(e.get("revenueEstimate") or 0))
+    need_names = adaptive_syms + [e["symbol"] for e in big_earn[:60]]
+    looked = 0
+    for s in need_names:
+        if s in names_cache:
+            continue
+        if looked >= 45:
+            if s in desc:
+                names_cache[s] = desc[s]
+            continue
+        p = fh("stock/profile2", symbol=s) or {}
+        names_cache[s] = p.get("name") or s
+        looked += 1
+
+    def short_name(n):
+        n = re.sub(r",?\s+(Inc|Incorporated|Corp|Corporation|Co|Company|Ltd|Limited|Holdings?|Group|plc|PLC|SA|AG|NV|LLC|LP|Class [A-Z])\.?$", "", n or "").strip()
+        n = re.sub(r",?\s+(Inc|Corp|Co|Ltd|Holdings?)\.?$", "", n).strip()
+        n = re.sub(r"\s*[&,]$", "", n).strip()
+        return n.title() if n.isupper() and len(n) > 4 else n
+
+    adaptive = []
+    for s in adaptive_syms:
+        nm = short_name(names_cache.get(s, s))
+        r = reasons.get(s, {})
+        bits = []
+        for k in r:
+            if k.startswith("earnings:"):
+                bits.append("Earnings " + fmt_day(date.fromisoformat(k.split(":", 1)[1])))
+        if r.get("news"):
+            bits.append(f"{r['news']} Meldung{'en' if r['news'] != 1 else ''} in 24 h")
+        if not bits:
+            bits.append("in den letzten Tagen oft in den News")
+        adaptive.append({"id": s, "name": nm, "market": "us", "fh": s, "aliases": [nm] if len(nm) > 2 else [], "groups": ["adaptive"],
+                         "reason": " · ".join(bits), "score": scores[s]})
+
+    # 4b) Firmen-News für die adaptiven Titel
+    for it in adaptive:
+        company_news(it)
+
+    # 5) Schlagzeilen zusammenführen
+    matcher_fixed = Matcher(fixed)
+    matcher_adapt = Matcher(adaptive)
+    seen, news = set(), []
+    for n in sorted(raw_news, key=lambda n: -n["t"]):
+        key = re.sub(r"\W+", "", n["title"].lower())[:70]
+        if key in seen:
+            continue
+        seen.add(key)
+        text = n["title"] + " " + n["summary"][:160]
+        w = n["hint"] or matcher_fixed.match(n["title"]) or matcher_adapt.match(n["title"]) or matcher_fixed.match(text)
+        m = classify(text, n["cat"], w)
+        prio = bool(PRIO.search(n["title"])) and (w is not None or n["cat"] == "top")
+        news.append({"t": n["t"], "m": m, "title": n["title"], "sub": n["summary"][:220], "src": n["src"], "url": n["url"],
+                     "w": w["name"] if w else None, "adaptive": bool(w and "adaptive" in w.get("groups", [])), "prio": prio})
+    # Watchlist-Treffer bevorzugen, dann neueste
+    watch_news = [n for n in news if n["w"]]
+    other_news = [n for n in news if not n["w"]]
+    news = sorted(watch_news[:220] + other_news[:120], key=lambda n: -n["t"])
+    log(f"Schlagzeilen: {len(news)} (davon {len(watch_news)} zur Watchlist)")
+
+    # 6) Earnings-Termine aufbereiten
+    watch_by_tick = {}
+    for it in fixed + adaptive:
+        for k in (it["id"], it.get("fh")):
+            if k:
+                watch_by_tick[k] = it
+    hour_txt = {"bmo": ("VOR", 1, "vor Börseneröffnung"), "amc": ("NACH", 3, "nach Börsenschluss"), "dmh": ("TAG", 2, "während des Handels")}
+    per_day = {}
+    for e in big_earn:
+        sym, d = e["symbol"], e["date"]
+        w = watch_by_tick.get(sym)
+        rev = e.get("revenueEstimate") or 0
+        if not w and rev < 1e9:
+            continue
+        per_day.setdefault(d, [])
+        if not w and sum(1 for x in per_day[d] if not x["w"]) >= 10:
+            continue
+        t, sk, when = hour_txt.get(e.get("hour") or "", ("–", 4, "Zeitpunkt offen"))
+        sub = f"{when}"
+        if rev:
+            sub += f" · Umsatz erwartet {rev / 1e9:.1f} Mrd. $" if rev >= 1e9 else f" · Umsatz erwartet {rev / 1e6:.0f} Mio. $"
+        if e.get("epsEstimate") is not None:
+            sub += f" · Gewinn/Aktie erwartet {e['epsEstimate']:.2f} $"
+        name = w["name"] if w else short_name(names_cache.get(sym, sym))
+        per_day[d].append({"d": d, "t": t, "sk": sk, "m": "us", "k": "earnings", "title": name, "tk": sym, "sub": sub,
+                           "w": w["name"] if w else None, "adaptive": bool(w and "adaptive" in w.get("groups", []))})
+
+    cal = trading_calendar()
+    events = [e for lst in per_day.values() for e in lst] + trading_events(cal)
+
+    # 7) Ausgabe
+    exch_days = {cid: {iso: v for iso, v in cal[cid].items() if v["status"] in ("closed", "early")} for cid in cal}
+    out = {
+        "generated": NOW.isoformat(timespec="seconds"),
+        "days": [d.isoformat() for d in DAYS],
+        "events": events,
+        "calendar": {cid: {d.isoformat(): cal[cid].get(d.isoformat(), {"status": "weekend"}) for d in DAYS} for cid in cal},
+        "overrides": exch_days,
+        "ahead": holidays_ahead(cal),
+        "news": news,
+        "watchlist": {
+            "groups": cfg["groups"],
+            "fixed": [{"id": i["id"], "name": i["name"], "market": i["market"], "groups": i["groups"]} for i in fixed],
+            "adaptive": [{"id": a["id"], "name": a["name"], "market": a["market"], "reason": a["reason"]} for a in adaptive],
+        },
+        "log": log_lines,
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    # Zustand für morgen (adaptive Punkte zerfallen jeden Lauf um die Hälfte)
+    keep_names = {s: names_cache[s] for s in list(names_cache)[-600:]}
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps({"updated": out["generated"], "scores": dict(sorted(scores.items(), key=lambda kv: -kv[1])[:200]),
+                                 "adaptive": adaptive_syms, "names": keep_names}, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"Fertig: {len(events)} Termine, {len(news)} Schlagzeilen, adaptive Watchlist: {', '.join(adaptive_syms) or '-'}")
+    if not FH_KEY:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

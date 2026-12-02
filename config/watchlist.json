@@ -1,0 +1,1803 @@
+{
+ "_hinweis": "Fester Teil der Watchlist. Reihenfolge und Auswahl ungefähr nach Börsenwert (Stand Ende 2026, geschätzt). 'fh' ist das Kürzel für Finnhub-News (US-Kürzel oder ADR/OTC), 'mx' das Kürzel für Marketaux.",
+ "groups": {
+  "us50": "Top 50 USA",
+  "asia50": "Top 50 Asien",
+  "ch20": "Top 20 Schweiz",
+  "chips": "Top 3 Chips",
+  "ai": "Top 20 AI",
+  "crypto3": "Top 3 Krypto",
+  "fx": "Forex",
+  "cmd": "Rohstoffe"
+ },
+ "adaptive_size": 15,
+ "marketaux_requests_per_run": 8,
+ "items": [
+  {
+   "id": "NVDA",
+   "name": "Nvidia",
+   "market": "us",
+   "fh": "NVDA",
+   "aliases": [
+    "Nvidia"
+   ],
+   "groups": [
+    "us50",
+    "ai",
+    "chips"
+   ]
+  },
+  {
+   "id": "AAPL",
+   "name": "Apple",
+   "market": "us",
+   "fh": "AAPL",
+   "aliases": [
+    "Apple"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MSFT",
+   "name": "Microsoft",
+   "market": "us",
+   "fh": "MSFT",
+   "aliases": [
+    "Microsoft"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "GOOGL",
+   "name": "Alphabet",
+   "market": "us",
+   "fh": "GOOGL",
+   "aliases": [
+    "Alphabet",
+    "Google"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "AMZN",
+   "name": "Amazon",
+   "market": "us",
+   "fh": "AMZN",
+   "aliases": [
+    "Amazon"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "META",
+   "name": "Meta Platforms",
+   "market": "us",
+   "fh": "META",
+   "aliases": [
+    "Meta Platforms",
+    "Meta's",
+    "Facebook",
+    "Instagram"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "AVGO",
+   "name": "Broadcom",
+   "market": "us",
+   "fh": "AVGO",
+   "aliases": [
+    "Broadcom"
+   ],
+   "groups": [
+    "us50",
+    "ai",
+    "chips"
+   ]
+  },
+  {
+   "id": "TSLA",
+   "name": "Tesla",
+   "market": "us",
+   "fh": "TSLA",
+   "aliases": [
+    "Tesla"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "market": "us",
+   "fh": "BRK.B",
+   "aliases": [
+    "Berkshire"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "JPM",
+   "name": "JPMorgan Chase",
+   "market": "us",
+   "fh": "JPM",
+   "aliases": [
+    "JPMorgan"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "LLY",
+   "name": "Eli Lilly",
+   "market": "us",
+   "fh": "LLY",
+   "aliases": [
+    "Eli Lilly",
+    "Lilly"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "WMT",
+   "name": "Walmart",
+   "market": "us",
+   "fh": "WMT",
+   "aliases": [
+    "Walmart"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "ORCL",
+   "name": "Oracle",
+   "market": "us",
+   "fh": "ORCL",
+   "aliases": [
+    "Oracle"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "V",
+   "name": "Visa",
+   "market": "us",
+   "fh": "V",
+   "aliases": [
+    "Visa"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MA",
+   "name": "Mastercard",
+   "market": "us",
+   "fh": "MA",
+   "aliases": [
+    "Mastercard"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "XOM",
+   "name": "ExxonMobil",
+   "market": "us",
+   "fh": "XOM",
+   "aliases": [
+    "Exxon"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "NFLX",
+   "name": "Netflix",
+   "market": "us",
+   "fh": "NFLX",
+   "aliases": [
+    "Netflix"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "COST",
+   "name": "Costco",
+   "market": "us",
+   "fh": "COST",
+   "aliases": [
+    "Costco"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "JNJ",
+   "name": "Johnson & Johnson",
+   "market": "us",
+   "fh": "JNJ",
+   "aliases": [
+    "Johnson & Johnson",
+    "J&J"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "PLTR",
+   "name": "Palantir",
+   "market": "us",
+   "fh": "PLTR",
+   "aliases": [
+    "Palantir"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "HD",
+   "name": "Home Depot",
+   "market": "us",
+   "fh": "HD",
+   "aliases": [
+    "Home Depot"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "ABBV",
+   "name": "AbbVie",
+   "market": "us",
+   "fh": "ABBV",
+   "aliases": [
+    "AbbVie"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "BAC",
+   "name": "Bank of America",
+   "market": "us",
+   "fh": "BAC",
+   "aliases": [
+    "Bank of America",
+    "BofA"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "PG",
+   "name": "Procter & Gamble",
+   "market": "us",
+   "fh": "PG",
+   "aliases": [
+    "Procter & Gamble",
+    "P&G"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "AMD",
+   "name": "AMD",
+   "market": "us",
+   "fh": "AMD",
+   "aliases": [
+    "AMD",
+    "Advanced Micro Devices"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "UNH",
+   "name": "UnitedHealth",
+   "market": "us",
+   "fh": "UNH",
+   "aliases": [
+    "UnitedHealth"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "GE",
+   "name": "GE Aerospace",
+   "market": "us",
+   "fh": "GE",
+   "aliases": [
+    "GE Aerospace"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "CVX",
+   "name": "Chevron",
+   "market": "us",
+   "fh": "CVX",
+   "aliases": [
+    "Chevron"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "KO",
+   "name": "Coca-Cola",
+   "market": "us",
+   "fh": "KO",
+   "aliases": [
+    "Coca-Cola"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "CSCO",
+   "name": "Cisco",
+   "market": "us",
+   "fh": "CSCO",
+   "aliases": [
+    "Cisco"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "WFC",
+   "name": "Wells Fargo",
+   "market": "us",
+   "fh": "WFC",
+   "aliases": [
+    "Wells Fargo"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "IBM",
+   "name": "IBM",
+   "market": "us",
+   "fh": "IBM",
+   "aliases": [
+    "IBM"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MS",
+   "name": "Morgan Stanley",
+   "market": "us",
+   "fh": "MS",
+   "aliases": [
+    "Morgan Stanley"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "GS",
+   "name": "Goldman Sachs",
+   "market": "us",
+   "fh": "GS",
+   "aliases": [
+    "Goldman Sachs",
+    "Goldman"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "TMUS",
+   "name": "T-Mobile US",
+   "market": "us",
+   "fh": "TMUS",
+   "aliases": [
+    "T-Mobile"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "PM",
+   "name": "Philip Morris",
+   "market": "us",
+   "fh": "PM",
+   "aliases": [
+    "Philip Morris"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "CAT",
+   "name": "Caterpillar",
+   "market": "us",
+   "fh": "CAT",
+   "aliases": [
+    "Caterpillar"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MU",
+   "name": "Micron",
+   "market": "us",
+   "fh": "MU",
+   "aliases": [
+    "Micron"
+   ],
+   "groups": [
+    "us50",
+    "ai"
+   ]
+  },
+  {
+   "id": "AXP",
+   "name": "American Express",
+   "market": "us",
+   "fh": "AXP",
+   "aliases": [
+    "American Express",
+    "Amex"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "CRM",
+   "name": "Salesforce",
+   "market": "us",
+   "fh": "CRM",
+   "aliases": [
+    "Salesforce"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "RTX",
+   "name": "RTX",
+   "market": "us",
+   "fh": "RTX",
+   "aliases": [
+    "RTX",
+    "Raytheon"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "ABT",
+   "name": "Abbott",
+   "market": "us",
+   "fh": "ABT",
+   "aliases": [
+    "Abbott"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MRK",
+   "name": "Merck & Co.",
+   "market": "us",
+   "fh": "MRK",
+   "aliases": [
+    "Merck"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "LRCX",
+   "name": "Lam Research",
+   "market": "us",
+   "fh": "LRCX",
+   "aliases": [
+    "Lam Research"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "AMAT",
+   "name": "Applied Materials",
+   "market": "us",
+   "fh": "AMAT",
+   "aliases": [
+    "Applied Materials"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "MCD",
+   "name": "McDonald's",
+   "market": "us",
+   "fh": "MCD",
+   "aliases": [
+    "McDonald's"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "PEP",
+   "name": "PepsiCo",
+   "market": "us",
+   "fh": "PEP",
+   "aliases": [
+    "PepsiCo",
+    "Pepsi"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "INTU",
+   "name": "Intuit",
+   "market": "us",
+   "fh": "INTU",
+   "aliases": [
+    "Intuit"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "ISRG",
+   "name": "Intuitive Surgical",
+   "market": "us",
+   "fh": "ISRG",
+   "aliases": [
+    "Intuitive Surgical"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "LIN",
+   "name": "Linde",
+   "market": "us",
+   "fh": "LIN",
+   "aliases": [
+    "Linde"
+   ],
+   "groups": [
+    "us50"
+   ]
+  },
+  {
+   "id": "2330.TW",
+   "name": "TSMC",
+   "market": "asia",
+   "fh": "TSM",
+   "aliases": [
+    "TSMC",
+    "Taiwan Semiconductor"
+   ],
+   "groups": [
+    "asia50",
+    "ai",
+    "chips"
+   ],
+   "mx": "2330.TW"
+  },
+  {
+   "id": "0700.HK",
+   "name": "Tencent",
+   "market": "asia",
+   "fh": "TCEHY",
+   "aliases": [
+    "Tencent"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0700.HK"
+  },
+  {
+   "id": "005930.KS",
+   "name": "Samsung Electronics",
+   "market": "asia",
+   "fh": "SSNLF",
+   "aliases": [
+    "Samsung"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "005930.KS"
+  },
+  {
+   "id": "9988.HK",
+   "name": "Alibaba",
+   "market": "asia",
+   "fh": "BABA",
+   "aliases": [
+    "Alibaba"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9988.HK"
+  },
+  {
+   "id": "000660.KS",
+   "name": "SK Hynix",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "SK Hynix",
+    "Hynix"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "000660.KS"
+  },
+  {
+   "id": "7203.T",
+   "name": "Toyota",
+   "market": "asia",
+   "fh": "TM",
+   "aliases": [
+    "Toyota"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "7203.T"
+  },
+  {
+   "id": "600519.SS",
+   "name": "Kweichow Moutai",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Moutai"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "600519.SS"
+  },
+  {
+   "id": "1398.HK",
+   "name": "ICBC",
+   "market": "asia",
+   "fh": "IDCBY",
+   "aliases": [
+    "ICBC",
+    "Industrial and Commercial Bank of China"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1398.HK"
+  },
+  {
+   "id": "0939.HK",
+   "name": "China Construction Bank",
+   "market": "asia",
+   "fh": "CICHY",
+   "aliases": [
+    "China Construction Bank"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0939.HK"
+  },
+  {
+   "id": "1288.HK",
+   "name": "Agricultural Bank of China",
+   "market": "asia",
+   "fh": "ACGBY",
+   "aliases": [
+    "Agricultural Bank of China"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1288.HK"
+  },
+  {
+   "id": "3988.HK",
+   "name": "Bank of China",
+   "market": "asia",
+   "fh": "BACHY",
+   "aliases": [
+    "Bank of China"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "3988.HK"
+  },
+  {
+   "id": "0941.HK",
+   "name": "China Mobile",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "China Mobile"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0941.HK"
+  },
+  {
+   "id": "0857.HK",
+   "name": "PetroChina",
+   "market": "asia",
+   "fh": "PCCYF",
+   "aliases": [
+    "PetroChina"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0857.HK"
+  },
+  {
+   "id": "1810.HK",
+   "name": "Xiaomi",
+   "market": "asia",
+   "fh": "XIACY",
+   "aliases": [
+    "Xiaomi"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1810.HK"
+  },
+  {
+   "id": "300750.SZ",
+   "name": "CATL",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "CATL",
+    "Contemporary Amperex"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "300750.SZ"
+  },
+  {
+   "id": "1211.HK",
+   "name": "BYD",
+   "market": "asia",
+   "fh": "BYDDY",
+   "aliases": [
+    "BYD"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "1211.HK"
+  },
+  {
+   "id": "3690.HK",
+   "name": "Meituan",
+   "market": "asia",
+   "fh": "MPNGY",
+   "aliases": [
+    "Meituan"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "3690.HK"
+  },
+  {
+   "id": "PDD",
+   "name": "PDD Holdings",
+   "market": "asia",
+   "fh": "PDD",
+   "aliases": [
+    "PDD Holdings",
+    "Pinduoduo",
+    "Temu"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "PDD"
+  },
+  {
+   "id": "2318.HK",
+   "name": "Ping An",
+   "market": "asia",
+   "fh": "PNGAY",
+   "aliases": [
+    "Ping An"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2318.HK"
+  },
+  {
+   "id": "600036.SS",
+   "name": "China Merchants Bank",
+   "market": "asia",
+   "fh": "CIHKY",
+   "aliases": [
+    "China Merchants Bank"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "600036.SS"
+  },
+  {
+   "id": "9999.HK",
+   "name": "NetEase",
+   "market": "asia",
+   "fh": "NTES",
+   "aliases": [
+    "NetEase"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9999.HK"
+  },
+  {
+   "id": "9618.HK",
+   "name": "JD.com",
+   "market": "asia",
+   "fh": "JD",
+   "aliases": [
+    "JD.com"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9618.HK"
+  },
+  {
+   "id": "2317.TW",
+   "name": "Foxconn (Hon Hai)",
+   "market": "asia",
+   "fh": "HNHPF",
+   "aliases": [
+    "Foxconn",
+    "Hon Hai"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2317.TW"
+  },
+  {
+   "id": "2454.TW",
+   "name": "MediaTek",
+   "market": "asia",
+   "fh": "MDTKF",
+   "aliases": [
+    "MediaTek"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2454.TW"
+  },
+  {
+   "id": "8306.T",
+   "name": "Mitsubishi UFJ",
+   "market": "asia",
+   "fh": "MUFG",
+   "aliases": [
+    "Mitsubishi UFJ",
+    "MUFG"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8306.T"
+  },
+  {
+   "id": "6758.T",
+   "name": "Sony",
+   "market": "asia",
+   "fh": "SONY",
+   "aliases": [
+    "Sony"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6758.T"
+  },
+  {
+   "id": "6501.T",
+   "name": "Hitachi",
+   "market": "asia",
+   "fh": "HTHIY",
+   "aliases": [
+    "Hitachi"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6501.T"
+  },
+  {
+   "id": "9984.T",
+   "name": "SoftBank Group",
+   "market": "asia",
+   "fh": "SFTBY",
+   "aliases": [
+    "SoftBank"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9984.T"
+  },
+  {
+   "id": "9983.T",
+   "name": "Fast Retailing (Uniqlo)",
+   "market": "asia",
+   "fh": "FRCOY",
+   "aliases": [
+    "Fast Retailing",
+    "Uniqlo"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9983.T"
+  },
+  {
+   "id": "6861.T",
+   "name": "Keyence",
+   "market": "asia",
+   "fh": "KYCCF",
+   "aliases": [
+    "Keyence"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6861.T"
+  },
+  {
+   "id": "8035.T",
+   "name": "Tokyo Electron",
+   "market": "asia",
+   "fh": "TOELY",
+   "aliases": [
+    "Tokyo Electron"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8035.T"
+  },
+  {
+   "id": "6857.T",
+   "name": "Advantest",
+   "market": "asia",
+   "fh": "ATEYY",
+   "aliases": [
+    "Advantest"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6857.T"
+  },
+  {
+   "id": "8316.T",
+   "name": "Sumitomo Mitsui",
+   "market": "asia",
+   "fh": "SMFG",
+   "aliases": [
+    "Sumitomo Mitsui",
+    "SMFG"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8316.T"
+  },
+  {
+   "id": "8411.T",
+   "name": "Mizuho",
+   "market": "asia",
+   "fh": "MFG",
+   "aliases": [
+    "Mizuho"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8411.T"
+  },
+  {
+   "id": "7974.T",
+   "name": "Nintendo",
+   "market": "asia",
+   "fh": "NTDOY",
+   "aliases": [
+    "Nintendo"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "7974.T"
+  },
+  {
+   "id": "8058.T",
+   "name": "Mitsubishi Corp.",
+   "market": "asia",
+   "fh": "MSBHF",
+   "aliases": [
+    "Mitsubishi Corp"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "8058.T"
+  },
+  {
+   "id": "6098.T",
+   "name": "Recruit Holdings",
+   "market": "asia",
+   "fh": "RCRUY",
+   "aliases": [
+    "Recruit Holdings"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "6098.T"
+  },
+  {
+   "id": "4063.T",
+   "name": "Shin-Etsu Chemical",
+   "market": "asia",
+   "fh": "SHECY",
+   "aliases": [
+    "Shin-Etsu"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "4063.T"
+  },
+  {
+   "id": "RELIANCE.NS",
+   "name": "Reliance Industries",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Reliance Industries"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "RELIANCE.NS"
+  },
+  {
+   "id": "HDFCBANK.NS",
+   "name": "HDFC Bank",
+   "market": "asia",
+   "fh": "HDB",
+   "aliases": [
+    "HDFC Bank"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "HDFCBANK.NS"
+  },
+  {
+   "id": "ICICIBANK.NS",
+   "name": "ICICI Bank",
+   "market": "asia",
+   "fh": "IBN",
+   "aliases": [
+    "ICICI"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "ICICIBANK.NS"
+  },
+  {
+   "id": "INFY.NS",
+   "name": "Infosys",
+   "market": "asia",
+   "fh": "INFY",
+   "aliases": [
+    "Infosys"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "INFY.NS"
+  },
+  {
+   "id": "TCS.NS",
+   "name": "Tata Consultancy Services",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Tata Consultancy",
+    "TCS"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "TCS.NS"
+  },
+  {
+   "id": "BHARTIARTL.NS",
+   "name": "Bharti Airtel",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Bharti Airtel",
+    "Airtel"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "BHARTIARTL.NS"
+  },
+  {
+   "id": "SBIN.NS",
+   "name": "State Bank of India",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "State Bank of India"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "SBIN.NS"
+  },
+  {
+   "id": "D05.SI",
+   "name": "DBS Group",
+   "market": "asia",
+   "fh": "DBSDY",
+   "aliases": [
+    "DBS"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "D05.SI"
+  },
+  {
+   "id": "005380.KS",
+   "name": "Hyundai Motor",
+   "market": "asia",
+   "fh": null,
+   "aliases": [
+    "Hyundai"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "005380.KS"
+  },
+  {
+   "id": "2899.HK",
+   "name": "Zijin Mining",
+   "market": "asia",
+   "fh": "ZIJMY",
+   "aliases": [
+    "Zijin"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "2899.HK"
+  },
+  {
+   "id": "0883.HK",
+   "name": "CNOOC",
+   "market": "asia",
+   "fh": "CEOHF",
+   "aliases": [
+    "CNOOC"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "0883.HK"
+  },
+  {
+   "id": "9888.HK",
+   "name": "Baidu",
+   "market": "asia",
+   "fh": "BIDU",
+   "aliases": [
+    "Baidu"
+   ],
+   "groups": [
+    "asia50"
+   ],
+   "mx": "9888.HK"
+  },
+  {
+   "id": "NESN",
+   "name": "Nestlé",
+   "market": "ch",
+   "fh": "NSRGY",
+   "aliases": [
+    "Nestlé",
+    "Nestle"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "NESN.SW"
+  },
+  {
+   "id": "ROG",
+   "name": "Roche",
+   "market": "ch",
+   "fh": "RHHBY",
+   "aliases": [
+    "Roche"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "ROG.SW"
+  },
+  {
+   "id": "NOVN",
+   "name": "Novartis",
+   "market": "ch",
+   "fh": "NVS",
+   "aliases": [
+    "Novartis"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "NOVN.SW"
+  },
+  {
+   "id": "UBSG",
+   "name": "UBS",
+   "market": "ch",
+   "fh": "UBS",
+   "aliases": [
+    "UBS"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "UBSG.SW"
+  },
+  {
+   "id": "ABBN",
+   "name": "ABB",
+   "market": "ch",
+   "fh": "ABBNY",
+   "aliases": [
+    "ABB"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "ABBN.SW"
+  },
+  {
+   "id": "CFR",
+   "name": "Richemont",
+   "market": "ch",
+   "fh": "CFRUY",
+   "aliases": [
+    "Richemont",
+    "Cartier"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "CFR.SW"
+  },
+  {
+   "id": "ZURN",
+   "name": "Zurich Insurance",
+   "market": "ch",
+   "fh": "ZURVY",
+   "aliases": [
+    "Zurich Insurance"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "ZURN.SW"
+  },
+  {
+   "id": "HOLN",
+   "name": "Holcim",
+   "market": "ch",
+   "fh": "HCMLY",
+   "aliases": [
+    "Holcim"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "HOLN.SW"
+  },
+  {
+   "id": "SREN",
+   "name": "Swiss Re",
+   "market": "ch",
+   "fh": "SSREY",
+   "aliases": [
+    "Swiss Re"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SREN.SW"
+  },
+  {
+   "id": "LONN",
+   "name": "Lonza",
+   "market": "ch",
+   "fh": "LZAGY",
+   "aliases": [
+    "Lonza"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "LONN.SW"
+  },
+  {
+   "id": "ALC",
+   "name": "Alcon",
+   "market": "ch",
+   "fh": "ALC",
+   "aliases": [
+    "Alcon"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "ALC.SW"
+  },
+  {
+   "id": "SIKA",
+   "name": "Sika",
+   "market": "ch",
+   "fh": "SXYAY",
+   "aliases": [
+    "Sika"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SIKA.SW"
+  },
+  {
+   "id": "GIVN",
+   "name": "Givaudan",
+   "market": "ch",
+   "fh": "GVDNY",
+   "aliases": [
+    "Givaudan"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "GIVN.SW"
+  },
+  {
+   "id": "PGHN",
+   "name": "Partners Group",
+   "market": "ch",
+   "fh": "PGPHF",
+   "aliases": [
+    "Partners Group"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "PGHN.SW"
+  },
+  {
+   "id": "SCMN",
+   "name": "Swisscom",
+   "market": "ch",
+   "fh": "SCMWY",
+   "aliases": [
+    "Swisscom"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SCMN.SW"
+  },
+  {
+   "id": "GEBN",
+   "name": "Geberit",
+   "market": "ch",
+   "fh": "GBERY",
+   "aliases": [
+    "Geberit"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "GEBN.SW"
+  },
+  {
+   "id": "SLHN",
+   "name": "Swiss Life",
+   "market": "ch",
+   "fh": "SZLMY",
+   "aliases": [
+    "Swiss Life"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SLHN.SW"
+  },
+  {
+   "id": "LOGN",
+   "name": "Logitech",
+   "market": "ch",
+   "fh": "LOGI",
+   "aliases": [
+    "Logitech"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "LOGN.SW"
+  },
+  {
+   "id": "KNIN",
+   "name": "Kühne+Nagel",
+   "market": "ch",
+   "fh": "KHNGY",
+   "aliases": [
+    "Kuehne",
+    "Kühne"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "KNIN.SW"
+  },
+  {
+   "id": "SDZ",
+   "name": "Sandoz",
+   "market": "ch",
+   "fh": "SDZNY",
+   "aliases": [
+    "Sandoz"
+   ],
+   "groups": [
+    "ch20"
+   ],
+   "mx": "SDZ.SW"
+  },
+  {
+   "id": "ASML",
+   "name": "ASML",
+   "market": "us",
+   "fh": "ASML",
+   "aliases": [
+    "ASML"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "ARM",
+   "name": "Arm Holdings",
+   "market": "us",
+   "fh": "ARM",
+   "aliases": [
+    "Arm Holdings"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "ANET",
+   "name": "Arista Networks",
+   "market": "us",
+   "fh": "ANET",
+   "aliases": [
+    "Arista"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "CRWV",
+   "name": "CoreWeave",
+   "market": "us",
+   "fh": "CRWV",
+   "aliases": [
+    "CoreWeave"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "VRT",
+   "name": "Vertiv",
+   "market": "us",
+   "fh": "VRT",
+   "aliases": [
+    "Vertiv"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "DELL",
+   "name": "Dell",
+   "market": "us",
+   "fh": "DELL",
+   "aliases": [
+    "Dell"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "SNOW",
+   "name": "Snowflake",
+   "market": "us",
+   "fh": "SNOW",
+   "aliases": [
+    "Snowflake"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "NOW",
+   "name": "ServiceNow",
+   "market": "us",
+   "fh": "NOW",
+   "aliases": [
+    "ServiceNow"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "SMCI",
+   "name": "Super Micro Computer",
+   "market": "us",
+   "fh": "SMCI",
+   "aliases": [
+    "Super Micro",
+    "Supermicro"
+   ],
+   "groups": [
+    "ai"
+   ]
+  },
+  {
+   "id": "BTC",
+   "name": "Bitcoin",
+   "market": "crypto",
+   "kw": [
+    "bitcoin",
+    "btc"
+   ],
+   "groups": [
+    "crypto3"
+   ]
+  },
+  {
+   "id": "ETH",
+   "name": "Ethereum",
+   "market": "crypto",
+   "kw": [
+    "ethereum",
+    "ether",
+    "eth"
+   ],
+   "groups": [
+    "crypto3"
+   ]
+  },
+  {
+   "id": "XRP",
+   "name": "XRP",
+   "market": "crypto",
+   "kw": [
+    "xrp",
+    "ripple"
+   ],
+   "groups": [
+    "crypto3"
+   ],
+   "crypto_fallback": true
+  },
+  {
+   "id": "USD",
+   "name": "US-Dollar",
+   "market": "fx",
+   "kw": [
+    "dollar",
+    "greenback",
+    "federal reserve",
+    "fomc",
+    "powell",
+    "treasury yields"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
+   "id": "EUR",
+   "name": "Euro",
+   "market": "fx",
+   "kw": [
+    "euro",
+    "eur/usd",
+    "eur/chf",
+    "ecb",
+    "eurozone",
+    "euro zone",
+    "lagarde"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
+   "id": "CHF",
+   "name": "Franken",
+   "market": "fx",
+   "kw": [
+    "swiss franc",
+    "franc",
+    "usd/chf",
+    "eur/chf",
+    "snb",
+    "swiss national bank"
+   ],
+   "groups": [
+    "fx"
+   ]
+  },
+  {
+   "id": "OIL",
+   "name": "Öl",
+   "market": "cmd",
+   "kw": [
+    "oil",
+    "crude",
+    "brent",
+    "wti",
+    "opec"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  },
+  {
+   "id": "GOLD",
+   "name": "Gold",
+   "market": "cmd",
+   "kw": [
+    "gold",
+    "bullion"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  },
+  {
+   "id": "SILVER",
+   "name": "Silber",
+   "market": "cmd",
+   "kw": [
+    "silver"
+   ],
+   "groups": [
+    "cmd"
+   ]
+  }
+ ]
+}
