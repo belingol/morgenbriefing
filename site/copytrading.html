@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Copytrading · Morgenbriefing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#C8281C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="copytrading.css">
+</head>
+<body class="pg-copy">
+<header class="appbar">
+  <div class="appbar-in">
+    <a class="brand" href="./"><span class="flag" aria-hidden="true"></span>Morgenbriefing</a>
+    <nav class="appnav" aria-label="Seiten"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M18 9h2v9a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg><span>Briefing</span></a><a href="kurse.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m4 15 5-5 4 4 7-8"/><path d="M15 6h5v5"/></svg><span>Kurse</span></a><a href="netz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.4 7.6 15.6 6.4M7.3 9.2l3.5 6.6M16.8 8.2l-3.6 7.6"/></svg><span>Zusammenhänge</span></a><a href="copytrading.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copytrading</span></a></nav>
+  </div>
+</header>
+
+<main class="cp">
+  <div class="cp-head">
+    <div class="cp-ht">
+      <h1 class="ptitle">Copytrading</h1>
+      <p class="cp-lead">Was grosse Banken, Fonds und Investoren an der US-Börse halten und im letzten Quartal gekauft oder verkauft haben, aus ihren Pflichtmeldungen an die US-Börsenaufsicht (Formular 13F).</p>
+    </div>
+    <div class="stamp" id="stamp">Daten werden geladen …</div>
+  </div>
+  <ul class="cp-limits" aria-label="Gut zu wissen">
+    <li><b>Nur ein Ausschnitt</b><span>US-Aktien und Optionen. Leerverkäufe, Anleihen, Cash und Aktien ausserhalb der USA fehlen.</span></li>
+    <li><b>Verzögert</b><span>Gemeldet bis 45 Tage nach Quartalsende, die Positionen sind also 1½ bis 4½ Monate alt.</span></li>
+    <li><b>Banken</b><span>Ihre Meldungen mischen Kundengelder, Handel und Absicherungen. Das ist keine Wette der Bank.</span></li>
+    <li><b>Nachmachen heisst nachlaufen</b><span>Wer 13F kopiert, folgt mit Verspätung. Keine Anlageberatung.</span></li>
+  </ul>
+  <div class="cp-bar">
+    <div class="seg-ctl cp-tabs" id="view" role="group" aria-label="Ansicht">
+      <button data-v="haeuser" aria-pressed="true">Die Häuser</button><button data-v="gemeinsam" aria-pressed="false">Gemeinsam</button><button data-v="wer" aria-pressed="false">Wer hält …?</button>
+    </div>
+  </div>
+
+  <section class="cp-view" id="v-haeuser" aria-label="Die Häuser">
+    <div class="cp-split">
+      <div class="cp-left">
+        <div class="seg-ctl cp-type" id="type" role="group" aria-label="Art">
+          <button data-t="" aria-pressed="true">Alle</button><button data-t="Bank" aria-pressed="false">Banken</button><button data-t="Vermögensverwalter" aria-pressed="false">Verwalter</button><button data-t="Hedgefonds" aria-pressed="false">Hedgefonds</button><button data-t="Investor" aria-pressed="false">Investoren</button>
+        </div>
+        <div class="fgrid" id="cards"><div class="loading">Lade Meldungen …</div></div>
+      </div>
+      <div class="cp-detail" id="detail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="cp-view" id="v-gemeinsam" aria-label="Gemeinsam" hidden></section>
+
+  <section class="cp-view" id="v-wer" aria-label="Wer hält?" hidden>
+    <div class="who-tools">
+      <input class="search" id="q" type="search" placeholder="Titel suchen, z. B. Apple oder NVDA" aria-label="Titel suchen" autocomplete="off">
+      <span class="note" id="whoNote"></span>
+    </div>
+    <div id="who"></div>
+  </section>
+
+  <p class="foot">
+    Quelle: 13F-HR-Meldungen bei SEC EDGAR, zweimal täglich geprüft. Werte in US-Dollar zum Quartalsende, Käufe und Verkäufe aus dem Vergleich der Stückzahlen mit dem Vorquartal.
+    Nachträge (13F-HR/A) zählen nur, wenn das Original fehlt. Keine Anlageberatung.
+  </p>
+</main>
+
+<dialog class="sheet" id="sheet" aria-label="Details">
+  <div class="sheet-in" id="sheetBody"></div>
+</dialog>
+<script src="common.js"></script>
+<script src="copytrading.js"></script>
+</body>
+</html>
