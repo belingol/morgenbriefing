@@ -837,7 +837,8 @@
    "mx": "005930.KS",
    "sector": "Technologie",
    "sub": "Halbleiter",
-   "yq": "005930.KS"
+   "yq": "005930.KS",
+   "short": "SMSN"
   },
   {
    "id": "9988.HK",
@@ -870,7 +871,8 @@
    "mx": "000660.KS",
    "sector": "Technologie",
    "sub": "Halbleiter",
-   "yq": "000660.KS"
+   "yq": "000660.KS",
+   "short": "HYNIX"
   },
   {
    "id": "7203.T",
@@ -902,7 +904,8 @@
    "mx": "600519.SS",
    "sector": "Konsum",
    "sub": "Lebensmittel & Haushalt",
-   "yq": "600519.SS"
+   "yq": "600519.SS",
+   "short": "MOUTAI"
   },
   {
    "id": "1398.HK",
@@ -1032,7 +1035,8 @@
    "mx": "300750.SZ",
    "sector": "Industrie",
    "sub": "Maschinen & Elektrotechnik",
-   "yq": "300750.SZ"
+   "yq": "300750.SZ",
+   "short": "CATL"
   },
   {
    "id": "1211.HK",
@@ -1114,7 +1118,8 @@
    "mx": "600036.SS",
    "sector": "Finanzen",
    "sub": "Banken",
-   "yq": "600036.SS"
+   "yq": "600036.SS",
+   "short": "CMB"
   },
   {
    "id": "9999.HK",
@@ -1422,7 +1427,8 @@
    "mx": "RELIANCE.NS",
    "sector": "Energie & Material",
    "sub": "Öl & Gas",
-   "yq": "RELIANCE.NS"
+   "yq": "RELIANCE.NS",
+   "short": "RELI"
   },
   {
    "id": "HDFCBANK.NS",
@@ -1438,7 +1444,8 @@
    "mx": "HDFCBANK.NS",
    "sector": "Finanzen",
    "sub": "Banken",
-   "yq": "HDFCBANK.NS"
+   "yq": "HDFCBANK.NS",
+   "short": "HDFC"
   },
   {
    "id": "ICICIBANK.NS",
@@ -1454,7 +1461,8 @@
    "mx": "ICICIBANK.NS",
    "sector": "Finanzen",
    "sub": "Banken",
-   "yq": "ICICIBANK.NS"
+   "yq": "ICICIBANK.NS",
+   "short": "ICICI"
   },
   {
    "id": "INFY.NS",
@@ -1504,7 +1512,8 @@
    "mx": "BHARTIARTL.NS",
    "sector": "Kommunikation",
    "sub": "Telekom",
-   "yq": "BHARTIARTL.NS"
+   "yq": "BHARTIARTL.NS",
+   "short": "BHARTI"
   },
   {
    "id": "SBIN.NS",
@@ -1552,7 +1561,8 @@
    "mx": "005380.KS",
    "sector": "Konsum",
    "sub": "Auto",
-   "yq": "005380.KS"
+   "yq": "005380.KS",
+   "short": "HYUN"
   },
   {
    "id": "2899.HK",
@@ -2246,7 +2256,8 @@
    "name": "Gold",
    "cls": "cmd",
    "sub": "Edelmetalle",
-   "news": "Gold"
+   "news": "Gold",
+   "short": "GOLD"
   },
   {
    "id": "SILVERF",
@@ -2254,7 +2265,8 @@
    "name": "Silber",
    "cls": "cmd",
    "sub": "Edelmetalle",
-   "news": "Silber"
+   "news": "Silber",
+   "short": "SILBER"
   }
  ]
 }

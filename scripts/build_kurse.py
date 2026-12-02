@@ -76,7 +76,7 @@ def universe(cfg, data):
         if it.get("yq"):
             items.append({"id": it["id"], "yq": it["yq"], "name": it["name"], "cls": "stock", "region": it["market"],
                           "sector": it["sector"], "sub": it["sub"], "tags": [g for g in it["groups"] if g in ("ai", "chips")],
-                          "news": it["name"], "yq_alt": it.get("yq_alt", [])})
+                          "news": it["name"], "yq_alt": it.get("yq_alt", []), "short": it.get("short")})
     fixed_ids = {i["id"] for i in items}
     wl = (data or {}).get("watchlist", {})
     crypto = [i for i in wl.get("fixed", []) if "crypto3" in i.get("groups", [])] or \
@@ -86,7 +86,8 @@ def universe(cfg, data):
                       "sector": "Krypto", "sub": "Kryptowährungen", "tags": [], "news": c["name"]})
     for x in cfg.get("quotes_extra", []):
         items.append({"id": x["id"], "yq": x["yq"], "name": x["name"], "cls": x["cls"], "region": None,
-                      "sector": "Forex" if x["cls"] == "fx" else "Rohstoffe", "sub": x["sub"], "tags": [], "news": x["news"]})
+                      "sector": "Forex" if x["cls"] == "fx" else "Rohstoffe", "sub": x["sub"], "tags": [], "news": x["news"],
+                      "short": x.get("short")})
     for a in wl.get("adaptive", []):
         if a["id"] in fixed_ids:
             continue
@@ -383,7 +384,7 @@ def build_basis():
     out_items = []
     for it in items:
         keep = {k: it.get(k) for k in ("id", "yq", "name", "cls", "region", "sector", "sub", "tags", "cur", "an", "vol30", "volRank",
-                                         "dvol", "trend", "daily", "reason", "news", "since")}
+                                         "dvol", "trend", "daily", "reason", "news", "since", "short")}
         if keep["sector"] is None:
             keep["sector"], keep["sub"] = "Sonstige", "Sonstige"
         if keep["dvol"] is not None:
