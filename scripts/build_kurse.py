@@ -70,6 +70,10 @@ def load_json(p):
 
 
 # ---------------------------------------------------------------- Universum
+# Yahoo führt manche Coins unter einem Kürzel mit Nummer
+CRYPTO_YQ = {"HYPE": "HYPE32196-USD", "SUI": "SUI20947-USD", "TON": "TON11419-USD", "UNI": "UNI7083-USD"}
+
+
 def universe(cfg, data):
     items = []
     for it in cfg["items"]:
@@ -82,7 +86,7 @@ def universe(cfg, data):
     crypto = [i for i in wl.get("fixed", []) if "crypto3" in i.get("groups", [])] or \
              [i for i in cfg["items"] if "crypto3" in i.get("groups", [])]
     for c in crypto:
-        items.append({"id": c["id"], "yq": f"{c['id']}-USD", "name": c["name"], "cls": "crypto", "region": None,
+        items.append({"id": c["id"], "yq": CRYPTO_YQ.get(c["id"], f"{c['id']}-USD"), "name": c["name"], "cls": "crypto", "region": None,
                       "sector": "Krypto", "sub": "Kryptowährungen", "tags": [], "news": c["name"]})
     for x in cfg.get("quotes_extra", []):
         items.append({"id": x["id"], "yq": x["yq"], "name": x["name"], "cls": x["cls"], "region": None,

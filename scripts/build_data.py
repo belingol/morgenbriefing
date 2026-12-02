@@ -267,11 +267,11 @@ def holidays_ahead(cal):
     return rows
 
 
-# ---------------------------------------------------------------- Krypto Top 3
+# ---------------------------------------------------------------- Krypto Top N
 STABLE = {"usdt", "usdc", "usds", "dai", "usde", "fdusd", "tusd", "pyusd", "usd1", "busd", "frax", "usdd", "susds", "susde", "rlusd"}
 
 
-def crypto_top3():
+def crypto_top3(n=3):
     data = get_json("https://api.coingecko.com/api/v3/coins/markets",
                     {"vs_currency": "usd", "order": "market_cap_desc", "per_page": 25, "page": 1})
     if not isinstance(data, list):
@@ -282,7 +282,7 @@ def crypto_top3():
         if sym in STABLE or "wrapped" in name.lower() or "staked" in name.lower() or name.lower().startswith("wbt"):
             continue
         out.append({"id": sym.upper(), "name": name, "symbol": sym})
-        if len(out) == 3:
+        if len(out) == n:
             break
     return out
 
@@ -300,16 +300,17 @@ def main():
         log("Kein MARKETAUX_KEY gesetzt: Schweiz/Asien-News und Teile der adaptiven Watchlist fehlen.")
 
     fixed = cfg["items"]
-    # Krypto: die 3 größten (ohne Stablecoins), sonst Rückfall auf die Konfiguration
-    top3 = crypto_top3()
+    # Krypto: die N größten (ohne Stablecoins, N = crypto_count), sonst Rückfall auf die Konfiguration
+    top3 = crypto_top3(int(cfg.get("crypto_count", 3)))
     if top3:
         kw_extra = {"BTC": ["bitcoin", "btc"], "ETH": ["ethereum", "ether", "eth"], "XRP": ["xrp", "ripple"], "BNB": ["bnb", "binance coin"],
-                    "SOL": ["solana", "sol"]}
+                    "SOL": ["solana"], "DOGE": ["dogecoin", "doge"], "TRX": ["tron", "trx"], "ADA": ["cardano"],
+                    "HYPE": ["hyperliquid"], "LINK": ["chainlink"], "SUI": ["sui network"], "XLM": ["stellar", "xlm"], "TON": ["toncoin"]}
         fixed = [i for i in fixed if "crypto3" not in i["groups"]] + [
             {"id": c["id"], "name": c["name"], "market": "crypto", "kw": kw_extra.get(c["id"], [c["name"].lower(), c["symbol"]]), "groups": ["crypto3"]}
             for c in top3]
     else:
-        log("CoinGecko nicht erreichbar, Krypto-Top-3 aus der Konfiguration.")
+        log("CoinGecko nicht erreichbar, Krypto-Top-Liste aus der Konfiguration.")
     fixed_ids = {i["id"] for i in fixed} | {i.get("fh") for i in fixed if i.get("fh")}
 
     since = NOW - timedelta(hours=NEWS_HOURS)
