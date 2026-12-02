@@ -1,0 +1,61 @@
+name: Morgenbriefing aktualisieren
+
+on:
+  schedule:
+    - cron: "15 4 * * *"   # 05:15 Schweizer Winterzeit (06:15 Sommerzeit)
+    - cron: "30 11 * * *"  # 12:30 Winterzeit, vor der US-Vorbörse
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", "config/**", "requirements.txt", ".github/workflows/**"]
+  pull_request:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: morgenbriefing-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Daten holen
+        run: python scripts/build_data.py
+        env:
+          FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
+          MARKETAUX_KEY: ${{ secrets.MARKETAUX_KEY }}
+          MARKETAUX_MAX: ${{ github.event_name == 'pull_request' && '2' || '' }}
+      - name: Watchlist-Zustand speichern
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          git diff --cached --quiet || git commit -m "Watchlist-Zustand aktualisieren"
+          git pull --rebase --autostash && git push || echo "Zustand konnte nicht gespeichert werden"
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
