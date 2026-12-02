@@ -41,7 +41,7 @@ jobs:
       - name: Aktuelle Seite übernehmen
         run: |
           mkdir -p site/db
-          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
+          for f in data.json kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json fundamental.json screener.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Neue Titel aufnehmen
@@ -66,6 +66,10 @@ jobs:
         run: python scripts/build_db.py --kurse
         continue-on-error: true
         timeout-minutes: 6
+      - name: Screener
+        run: python scripts/build_screener.py
+        continue-on-error: true
+        timeout-minutes: 3
       - name: Dateigrössen
         run: ls -la site/*.json && du -sh site/db
       - uses: actions/upload-pages-artifact@v3

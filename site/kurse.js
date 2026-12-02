@@ -12,6 +12,7 @@ const wide = window.matchMedia('(min-width: 1000px)');
 
 let BASIS = null, KURSE = null, NEWS = null, KORR = null;
 let DB = null, DBI = [], DBMAP = {}; const CHUNK = {}, CHUNK_LOADING = {};
+let FUND = null, SCR = null, fundLoading = null;
 const state = { q: '', region: '', sort: 'top', sel: null, range: '1T', closed: [], dbOpen: [] };
 try {
   const s = JSON.parse(localStorage.getItem('mb-kurse') || 'null');
@@ -33,7 +34,7 @@ function dbItem(r) {
   const k = chunkOf(r.i), b = (CHUNK[k] || {})[r.i] || {};
   return { id: r.i, name: r.n, cls: 'stock', region: r.m, sector: r.s || 'Sonstige', sub: r.u || 'Sonstige', cur: r.k, city: r.city, seit: r.seit, dv: r.dv,
     tags: ['db'], db: true, loaded: !!CHUNK[k], volRank: r.vr, an: b.an || null, anT: b.anT, trend: b.trend || null, vol30: b.vol30, dvol: b.dvol,
-    daily: b.daily, links: b.links, q: { p: r.p, prev: r.pv, c: r.c, t: r.t, spark: r.sp } };
+    daily: b.daily, links: b.links, kz: b.kz, q: { p: r.p, prev: r.pv, c: r.c, t: r.t, spark: r.sp } };
 }
 function dbBuild() { DBMAP = {}; DBI = ((DB && DB.items) || []).map(r => (DBMAP[r.i] = dbItem(r))); }
 function loadChunk(id) {
@@ -286,6 +287,63 @@ function corrBox(it) {
     ${neg.length ? `<h3>Bewegt sich oft gegenläufig</h3><ul class="corr">${neg.map(li).join('')}</ul>` : ''}
     <p class="note">Wochenkurse seit ${esc(per.from || '')}. <a href="netz.html#${encodeURIComponent(it.id)}">Im Netz ansehen →</a></p></div>`;
 }
+// ---------- Fundamentaldaten: Kennzahlen (Yahoo, mit Branchen-Median aus screener.json) und Verlauf (fundamental.json)
+function loadFund() {
+  if (!fundLoading) fundLoading = Promise.all([M.getJSON('fundamental.json'), M.getJSON('screener.json')]).then(([f, sc]) => { FUND = f || { items: {} }; SCR = sc || { med: {} }; });
+  return fundLoading;
+}
+const fmtMio = v => v == null ? '–' : Math.abs(v) >= 1e6 ? M.num(v / 1e6, 2) + ' Bio.' : Math.abs(v) >= 1000 ? M.num(v / 1000, 1) + ' Mrd.' : M.num(v, 0) + ' Mio.';
+const KZ_ROWS = [['pe', 'KGV', 1, -1], ['fpe', 'KGV erwartet', 1, -1], ['pb', 'Kurs-Buchwert', 2, -1], ['dy', 'Dividende', 2, 1, ' %'],
+  ['rg', 'Umsatzwachstum', 1, 1, ' %'], ['eg', 'Gewinnwachstum', 1, 1, ' %'], ['pm', 'Nettomarge', 1, 1, ' %'], ['om', 'Operative Marge', 1, 1, ' %'],
+  ['roe', 'Eigenkapitalrendite', 1, 1, ' %'], ['de', 'Schulden / Eigenkapital', 2, -1]];
+function finBars(rows) {
+  // Umsatz und Gewinn pro Jahr als Säulen
+  const W = 300, H = 120, B = 18, n = rows.length; if (!n) return '';
+  const vals = rows.flatMap(r => [r[1], r[2]]).filter(v => v != null);
+  const hi = Math.max(...vals, 0), lo = Math.min(...vals, 0), span = hi - lo || 1;
+  const y = v => 6 + (hi - v) / span * (H - B - 6);
+  const gw = W / n, bw = Math.min(26, gw / 3);
+  let g = `<line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  rows.forEach((r, k) => {
+    const x = k * gw + gw / 2;
+    [[r[1], 'var(--chart)', -bw - 1], [r[2], r[2] < 0 ? 'var(--down)' : 'var(--up)', 1]].forEach(([v, col, dx]) => {
+      if (v == null) return;
+      const top = Math.min(y(v), y(0)), h = Math.max(1.5, Math.abs(y(v) - y(0)));
+      g += `<rect x="${(x + dx).toFixed(1)}" y="${top.toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="3" fill="${col}"><title>${r[0]}: ${fmtMio(v)}</title></rect>`;
+    });
+    g += `<text x="${x}" y="${H - 4}" text-anchor="middle" font-size="11" fill="var(--muted)">${esc(String(r[0]))}</text>`;
+  });
+  return `<svg class="fbars" viewBox="0 0 ${W} ${H}" role="img" aria-label="Umsatz und Gewinn pro Jahr">${g}</svg>`;
+}
+function fundBox(it) {
+  if (it.cls !== 'stock') return '';
+  if (!FUND) return '<div class="box wide"><h3>Fundamentaldaten</h3><p>Werden geladen …</p></div>';
+  const kz = it.kz || {}, f = (FUND.items || {})[it.id] || {}, md = ((SCR && SCR.med) || {})[it.sector] || {};
+  const fc = kz.fcur || cur(it);
+  const rows = KZ_ROWS.filter(r => kz[r[0]] != null).map(([k, l, d, better, unit = '']) => {
+    const v = kz[k], m = md[k];
+    const good = m == null ? '' : (better > 0 ? v > m : (v > 0 && v < m)) ? 'up' : 'down';
+    return `<tr><th scope="row">${l}</th><td class="${good}">${M.num(v, d)}${unit}</td><td>${m != null ? M.num(m, d) + unit : '–'}</td></tr>`;
+  }).join('');
+  const y = f.y || [], q = f.q || [], bs = f.bs;
+  const last = y[y.length - 1];
+  const yRows = y.map(r => `<tr><th scope="row">${r[0]}</th><td>${fmtMio(r[1])}</td><td class="${dir(r[2])}">${fmtMio(r[2])}</td><td>${r[5] != null ? M.num(r[5], 2) : '–'}</td></tr>`).join('');
+  const qRows = q.map(r => `<span><b>${esc(r[0].slice(5))}/${esc(r[0].slice(2, 4))}</b>${fmtMio(r[1])}<i class="${dir(r[2])}">${fmtMio(r[2])}</i></span>`).join('');
+  const any = rows || y.length || bs;
+  if (!any) return `<div class="box wide"><h3>Fundamentaldaten</h3><p>${it.db ? 'Für Titel der Datenbank kommen die Fundamentaldaten reihum dazu.' : 'Für diesen Titel liefert die Quelle gerade keine Fundamentaldaten.'}</p></div>`;
+  return `<div class="box wide fund"><h3>Fundamentaldaten</h3><div class="fgrid">
+    ${rows ? `<div><h4>Kennzahlen im Branchenvergleich</h4><table class="ftab"><thead><tr><th></th><th>${esc(label(it))}</th><th>Branche</th></tr></thead><tbody>${rows}</tbody></table>
+      <p class="note">Branche: Median aller Aktien aus „${esc(it.sector)}“ in Watchlist und Datenbank${md.n ? ` (${md.n} Titel)` : ''}. Grün heisst günstiger bzw. besser als der Schnitt.</p></div>` : ''}
+    ${y.length ? `<div><h4>Umsatz und Gewinn pro Jahr</h4>${finBars(y)}<p class="note"><i class="lgd" style="background:var(--chart)"></i>Umsatz <i class="lgd" style="background:var(--up)"></i>Gewinn, in ${esc(fc)}</p>
+      <table class="ftab"><thead><tr><th>Jahr</th><th>Umsatz</th><th>Gewinn</th><th>Gewinn/Aktie</th></tr></thead><tbody>${yRows}</tbody></table></div>` : ''}
+    ${qRows || bs ? `<div>${qRows ? `<h4>Letzte Quartale (Umsatz · Gewinn)</h4><div class="fq">${qRows}</div>` : ''}
+    ${bs ? `<h4>Bilanz ${bs.y || ''}</h4><dl class="kv"><dt>Bilanzsumme</dt><dd>${fmtMio(bs.ta)}</dd><dt>Eigenkapital</dt><dd>${fmtMio(bs.eq)}</dd>
+      <dt>Schulden</dt><dd>${fmtMio(bs.td)}</dd><dt>Flüssige Mittel</dt><dd>${fmtMio(bs.cash)}</dd>
+      ${bs.td != null && bs.cash != null ? `<dt>Nettoschulden</dt><dd class="${bs.td - bs.cash > 0 ? '' : 'up'}">${fmtMio(bs.td - bs.cash)}</dd>` : ''}
+      ${last && last[1] && last[2] != null ? `<dt>Nettomarge ${last[0]}</dt><dd>${M.num(last[2] / last[1] * 100, 1)} %</dd>` : ''}</dl>
+      <p class="note">In ${esc(fc)}. Werte aus dem letzten Jahresabschluss.</p>` : ''}</div>` : ''}
+  </div><p class="note">Daten von Yahoo Finance${f.t ? `, Abschlüsse geholt am ${esc(new Date(f.t).toLocaleDateString('de-CH'))}` : ''}.</p></div>`;
+}
 // Nächste Quartalszahlen aus data.json (Briefing), Details im gemeinsamen Dialog (earnings.js)
 function nextEarn(it) {
   const evs = ((NEWS && NEWS.events) || []).filter(e => e.k === 'earnings' && (e.id === it.id || e.tk === it.id));
@@ -311,7 +369,7 @@ function detailHtml(it, inSheet) {
       <div class="chart-top"><div class="seg-ctl ranges" role="group" aria-label="Zeitraum">${rangesFor(it).map(r => `<button data-r="${r}" aria-pressed="${r === rangeFor(it)}">${r}</button>`).join('')}</div><div class="tip"></div></div>
       <div class="chart"><svg role="img" aria-label="Kursverlauf ${esc(it.name)}"></svg></div>
     </div>
-    <div class="dgrid">${it.db ? analystBox(it) + trendBox(it) + corrBox(it) + dbBox(it) : earnBox(it) + analystBox(it) + trendBox(it) + corrBox(it) + scoreBox(it) + newsBox(it)}</div>
+    <div class="dgrid">${it.db ? analystBox(it) + trendBox(it) + corrBox(it) + dbBox(it) + fundBox(it) : earnBox(it) + analystBox(it) + trendBox(it) + corrBox(it) + fundBox(it) + scoreBox(it) + newsBox(it)}</div>
     <p class="note">Keine Anlageberatung. Kurse und Analystendaten von Yahoo Finance, Schlagzeilen von Finnhub und Marketaux.</p>`;
 }
 function wire(root, it) {
@@ -351,6 +409,7 @@ function select(id, user) {
   const it = byId(id); if (!it) return;
   state.sel = id; save();
   if (it.db && !it.loaded) loadChunk(id).then(() => { if (state.sel === id) refreshOpen(); });
+  if (it.cls === 'stock' && !FUND) loadFund().then(() => { if (state.sel === id) refreshOpen(); });
   for (const r of document.querySelectorAll('.wr')) r.toggleAttribute('aria-current', r.dataset.id === id);
   if (wide.matches) {
     showFocus(it);

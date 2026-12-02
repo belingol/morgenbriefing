@@ -25,7 +25,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +36,7 @@ jobs:
       - name: Bisherige Kursdaten übernehmen
         run: |
           mkdir -p site/db
-          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
+          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json datenbank.json fundamental.json screener.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Briefing-Daten holen
@@ -66,6 +66,11 @@ jobs:
         run: python scripts/build_db.py --wachsen && python scripts/build_db.py --basis
         continue-on-error: true
         timeout-minutes: 15
+      - name: Datenbank auffrischen (Verlauf, Analysten, Kennzahlen, Zusammenhänge)
+        if: github.event_name != 'pull_request'
+        run: python scripts/build_db.py --basis
+        continue-on-error: true
+        timeout-minutes: 15
       - name: ETFs (Fondsdaten und Verlauf)
         run: python scripts/build_etf.py --basis
         continue-on-error: true
@@ -78,6 +83,16 @@ jobs:
         run: python scripts/build_db.py --kurse
         continue-on-error: true
         timeout-minutes: 6
+      - name: Fundamentaldaten (reihum, Umsatz, Gewinn, Bilanz)
+        run: python scripts/build_fund.py
+        continue-on-error: true
+        timeout-minutes: 14
+        env:
+          FUND_MAX: ${{ github.event_name == 'pull_request' && '20' || '' }}
+      - name: Screener
+        run: python scripts/build_screener.py
+        continue-on-error: true
+        timeout-minutes: 3
       - name: Dateigrößen
         run: ls -la site/*.json && du -sh site/db
       - name: Watchlist-Zustand speichern

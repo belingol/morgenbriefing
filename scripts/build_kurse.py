@@ -180,6 +180,36 @@ def industry_de(ind):
     return ind or "Sonstige"
 
 
+def num(v, mult=1.0, nd=1, lo=None, hi=None):
+    if not isinstance(v, (int, float)) or isinstance(v, bool) or not math.isfinite(v):
+        return None
+    v = v * mult
+    if (lo is not None and v < lo) or (hi is not None and v > hi):
+        return None
+    return round(v, nd)
+
+
+def kennzahlen(info):
+    """Bewertung, Dividende, Wachstum, Rentabilität und Verschuldung aus Yahoo, in Prozent wo sinnvoll."""
+    p = info.get("currentPrice") or info.get("regularMarketPrice")
+    dy = None
+    if isinstance(info.get("dividendRate"), (int, float)) and p:
+        dy = num(info["dividendRate"] / p, 100, 2, 0, 25)
+    if dy is None:
+        dy = num(info.get("trailingAnnualDividendYield"), 100, 2, 0, 25)
+    kz = {"pe": num(info.get("trailingPE"), 1, 1, 0, 2000), "fpe": num(info.get("forwardPE"), 1, 1, 0, 2000),
+          "pb": num(info.get("priceToBook"), 1, 2, 0, 500), "ps": num(info.get("priceToSalesTrailing12Months"), 1, 2, 0, 500),
+          "dy": dy, "pay": num(info.get("payoutRatio"), 100, 0, 0, 1000),
+          "rg": num(info.get("revenueGrowth"), 100, 1, -100, 10000), "eg": num(info.get("earningsGrowth"), 100, 1, -1000, 10000),
+          "gm": num(info.get("grossMargins"), 100, 1, -1000, 100), "om": num(info.get("operatingMargins"), 100, 1, -1000, 100),
+          "pm": num(info.get("profitMargins"), 100, 1, -1000, 100), "roe": num(info.get("returnOnEquity"), 100, 1, -1000, 1000),
+          "de": num(info.get("debtToEquity"), 0.01, 2, 0, 100), "beta": num(info.get("beta"), 1, 2, -5, 10),
+          "eps": num(info.get("trailingEps"), 1, 2), "feps": num(info.get("forwardEps"), 1, 2),
+          "mc": num(info.get("marketCap"), 1e-9, 2, 0), "fcur": info.get("financialCurrency")}
+    kz = {k: v for k, v in kz.items() if v is not None}
+    return kz if len(kz) > 2 else None
+
+
 def analyst_info(items, prev):
     import yfinance as yf
     prev_an = {i["id"]: i for i in (prev or {}).get("items", [])}
@@ -204,6 +234,8 @@ def analyst_info(items, prev):
                     it[k] = old[k]
             if old.get("an"):
                 it["an"] = old["an"]
+            if old.get("kz"):
+                it["kz"] = old["kz"]
             continue
         ok += 1
         it["cur"] = info.get("currency") or old.get("cur")
@@ -217,6 +249,7 @@ def analyst_info(items, prev):
               "tMean": info.get("targetMeanPrice"), "tHigh": info.get("targetHighPrice"), "tLow": info.get("targetLowPrice"),
               "tCur": info.get("financialCurrency") if info.get("financialCurrency") == info.get("currency") else info.get("currency")}
         it["an"] = an if (n or an["tMean"]) else None
+        it["kz"] = kennzahlen(info) or old.get("kz")
     log(f"Analystendaten: {ok} von {sum(1 for i in items if i['cls'] == 'stock')}")
 
 
@@ -397,7 +430,7 @@ def build_basis():
     out_items = []
     for it in items:
         keep = {k: it.get(k) for k in ("id", "yq", "name", "cls", "region", "sector", "sub", "tags", "cur", "an", "vol30", "volRank",
-                                         "dvol", "trend", "daily", "reason", "news", "since", "short")}
+                                         "dvol", "trend", "daily", "reason", "news", "since", "short", "kz")}
         if keep["sector"] is None:
             keep["sector"], keep["sub"] = "Sonstige", "Sonstige"
         if keep["dvol"] is not None:

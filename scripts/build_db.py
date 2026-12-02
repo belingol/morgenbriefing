@@ -196,7 +196,7 @@ def info_for(sym):
     n = info.get("numberOfAnalystOpinions") or 0
     an = {"rec": bk.rec_de(info.get("recommendationKey")), "mean": info.get("recommendationMean"), "n": n,
           "tMean": info.get("targetMeanPrice"), "tHigh": info.get("targetHighPrice"), "tLow": info.get("targetLowPrice")}
-    return {"cur": info.get("currency"), "an": an if (n or an["tMean"]) else None}
+    return {"cur": info.get("currency"), "an": an if (n or an["tMean"]) else None, "kz": bk.kennzahlen(info)}
 
 
 def corr_links(ids_db, weekly, core_frames):
@@ -280,7 +280,7 @@ def build_basis():
         rec["vol30"] = round(float(np.std(lr[-30:], ddof=1) * math.sqrt(252) * 100), 1) if len(lr) >= 20 else None
         rec["dvol"] = round(float(np.std(lr[-60:], ddof=1)), 5) if len(lr) >= 20 else None
         rec["trend"] = bk.trend(s.values)
-        for k in ("an", "cur", "links", "since", "anT"):
+        for k in ("an", "cur", "links", "since", "anT", "kz"):
             if old.get(k) is not None:
                 rec[k] = old[k]
         recs[sym] = rec
@@ -295,6 +295,8 @@ def build_basis():
         if inf:
             ok += 1
             recs[sym]["an"] = inf["an"]
+            if inf.get("kz"):
+                recs[sym]["kz"] = inf["kz"]
             if inf.get("cur"):
                 recs[sym]["cur"] = inf["cur"]
     log(f"Datenbank Analystendaten: {ok} von {min(per, len(order))} abgefragt ({time.time() - t0:.0f} s)")
