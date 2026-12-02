@@ -1633,7 +1633,11 @@
    "mx": "ROG.SW",
    "sector": "Gesundheit",
    "sub": "Pharma",
-   "yq": "ROG.SW"
+   "yq": "ROG.SW",
+   "yq_alt": [
+    "RO.SW",
+    "RHHBY"
+   ]
   },
   {
    "id": "NOVN",

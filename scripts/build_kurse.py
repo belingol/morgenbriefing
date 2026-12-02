@@ -76,7 +76,7 @@ def universe(cfg, data):
         if it.get("yq"):
             items.append({"id": it["id"], "yq": it["yq"], "name": it["name"], "cls": "stock", "region": it["market"],
                           "sector": it["sector"], "sub": it["sub"], "tags": [g for g in it["groups"] if g in ("ai", "chips")],
-                          "news": it["name"]})
+                          "news": it["name"], "yq_alt": it.get("yq_alt", [])})
     fixed_ids = {i["id"] for i in items}
     wl = (data or {}).get("watchlist", {})
     crypto = [i for i in wl.get("fixed", []) if "crypto3" in i.get("groups", [])] or \
@@ -120,6 +120,20 @@ def download(symbols, **kw):
                 pass
         time.sleep(1)
     return frames
+
+
+def fill_alternates(items, frames, **kw):
+    """Probiert für fehlende Titel die Ersatz-Kürzel aus der Konfiguration (z. B. andere Börse oder ADR)."""
+    for it in items:
+        if it["yq"] in frames:
+            continue
+        for alt in it.get("yq_alt") or []:
+            got = download([alt], **kw)
+            if alt in got:
+                log(f"{it['yq']} nicht gefunden, nehme {alt}")
+                frames[alt] = got[alt]
+                it["yq"] = alt
+                break
 
 
 def to_utc_index(df):
@@ -252,6 +266,31 @@ def clusters_from_corr(C, cut=0.5, min_size=3):
     return labels, len(big)
 
 
+REGION_DE = {"us": "USA", "ch": "Schweiz", "asia": "Asien"}
+
+
+def cluster_names(k, labels, ids, by_id):
+    raw, regions = [], []
+    for c in range(k):
+        members = [by_id[ids[j]] for j in range(len(ids)) if labels[j] == c]
+        subs = pd.Series([m["sub"] or m["sector"] or "Sonstige" for m in members]).value_counts()
+        top = subs.index[0]
+        raw.append(top if subs.iloc[0] >= len(members) / 2 else f"{top} & Co.")
+        reg = pd.Series([m.get("region") or "" for m in members]).value_counts()
+        regions.append(REGION_DE.get(reg.index[0]) if reg.iloc[0] >= len(members) * 0.6 and reg.index[0] else None)
+    names = []
+    for c, n in enumerate(raw):
+        if raw.count(n) > 1 and regions[c]:
+            n = f"{n} ({regions[c]})"
+        names.append(n)
+    for c, n in enumerate(names):  # falls immer noch doppelt: durchnummerieren
+        if names.count(n) > 1:
+            same = [i for i, x in enumerate(names) if x == n]
+            for num, i in enumerate(same, 1):
+                names[i] = f"{n} {num}"
+    return names
+
+
 def build_basis():
     cfg = load_json(CONFIG)
     data = load_json(DATA)
@@ -259,6 +298,8 @@ def build_basis():
     items = universe(cfg, data)
     syms = [i["yq"] for i in items]
     frames = download(syms, period="2y", interval="1d")
+    fill_alternates(items, frames, period="2y", interval="1d")
+    syms = [i["yq"] for i in items]
     log(f"Tagesverlauf: {len(frames)} von {len(syms)} Titeln")
     if len(frames) < len(syms) * 0.5 and prev:
         log("Zu wenige Kurse von Yahoo, die alte Basis bleibt bestehen.")
@@ -303,7 +344,7 @@ def build_basis():
             continue
         w = to_utc_index(w)["Close"].astype(float)
         w = w[w > 0]
-        w.index = w.index.normalize() - pd.to_timedelta(w.index.weekday, unit="D")  # Wochenbeginn, für alle Börsen gleich
+        w.index = w.index.normalize() - pd.to_timedelta(w.index.day_of_week, unit="D")  # Wochenbeginn, für alle Börsen gleich
         w = w[~w.index.duplicated(keep="last")]
         if len(w) >= 45:
             W[it["id"]] = w
@@ -321,12 +362,7 @@ def build_basis():
         C = Rk.corr(min_periods=minp).values
         wsd = Rk.std().values
         labels, k = clusters_from_corr(C, cut=0.5)
-        names = []
-        for c in range(k):
-            members = [by_id[ids[j]] for j in range(len(ids)) if labels[j] == c]
-            subs = pd.Series([m["sub"] or m["sector"] or "Sonstige" for m in members]).value_counts()
-            top = subs.index[0]
-            names.append(top if subs.iloc[0] >= len(members) / 2 else f"{top} & Co.")
+        names = cluster_names(k, labels, ids, by_id)
         first = Rk.dropna(how="all").index
         korr["periods"][key] = {
             "ids": ids, "m": [[None if not math.isfinite(x) else int(round(x * 100)) for x in row] for row in C],
