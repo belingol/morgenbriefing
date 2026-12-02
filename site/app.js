@@ -153,7 +153,7 @@ function renderTimeline(now) {
 
 // ---------- Termine
 function dinfo(key) { const [y, m, d] = key.split('-').map(Number); const dt = new Date(Date.UTC(y, m - 1, d)); return { dow: dt.getUTCDay(), d, m: m - 1 }; }
-const SORT = { 1: '12:00', 2: '16:00', 3: '22:00', 4: '23:58' };
+const SORT = { 0: '00:00', 1: '12:00', 2: '16:00', 3: '22:00', 4: '23:58' };
 function sortKey(e) { return e.k === 'earnings' ? SORT[e.sk] || '23:58' : (e.t || '00:00'); }
 function evRow(e) {
   const earn = e.k === 'earnings';
@@ -166,7 +166,11 @@ function evRow(e) {
     <div class="ev-sub">${kind} · ${esc(e.sub)}</div></div>
     <span class="mtag">${MARKETS[e.m] ? MARKETS[e.m].short : ''}</span></li>`;
 }
-function eventsFor(key) { return (DATA.events || []).filter(e => e.d === key && pass(e.m, e.w)).sort((a, b) => sortKey(a).localeCompare(sortKey(b))); }
+// Gestern gemeldete Earnings erscheinen oben bei heute, solange die Daten von heute sind
+function eventsFor(key) {
+  const first = (DATA.days || [])[0] === key;
+  return (DATA.events || []).filter(e => (e.late ? first : e.d === key) && pass(e.m, e.w)).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+}
 function emptyText() { return state.watch ? 'Keine Termine zu deiner Watchlist.' : 'Keine Termine für die gewählten Märkte.'; }
 function dayKeys(now) {
   const days = DATA.days || [];
@@ -267,7 +271,7 @@ function renderWatchlist() {
 function renderSummary(now) {
   const keys = dayKeys(now);
   const today = keys.length ? eventsFor(keys[0]) : [];
-  const earn = today.filter(e => e.k === 'earnings').length;
+  const earn = today.filter(e => e.k === 'earnings' && !e.late).length;
   const news = (DATA.news || []).filter(n => pass(n.m, n.w));
   const imp = news.filter(n => n.prio).length;
   const open = EXCHANGES.filter(ex => state.markets.has(ex.market) && phase(ex, now.getTime(), now) === 'open').length;

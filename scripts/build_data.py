@@ -408,7 +408,9 @@ def main():
         log(f"Finnhub news/{cat}: {len(res)}")
 
     # 2) Earnings der nächsten 7 Tage (Finnhub, nur USA im Gratis-Plan)
-    earn = (fh("calendar/earnings", **{"from": DAYS[0].isoformat(), "to": DAYS[-1].isoformat()}) or {}).get("earningsCalendar", [])
+    # ab gestern, damit die Zahlen von gestern Abend (nach Börsenschluss) am Morgen mit Ergebnis erscheinen
+    yday = (DAYS[0] - timedelta(days=1)).isoformat()
+    earn = (fh("calendar/earnings", **{"from": yday, "to": DAYS[-1].isoformat()}) or {}).get("earningsCalendar", [])
     log(f"Earnings im Zeitraum: {len(earn)}")
 
     # 3) Adaptive Watchlist: Kandidaten sammeln
@@ -433,7 +435,7 @@ def main():
         except Exception:
             continue
         rev = e.get("revenueEstimate") or 0
-        if (ed - TODAY).days <= 2 and rev >= 5e9:
+        if 0 <= (ed - TODAY).days <= 2 and rev >= 5e9:
             bump(e["symbol"], 1.5 + math.log10(rev / 5e9), "earnings:" + e["date"])
 
     # Marketaux: zuerst Schweiz und Asien (feste Liste), dann Entdeckung neuer Titel
@@ -594,10 +596,15 @@ def main():
         rev = e.get("revenueEstimate") or 0
         if not w and rev < 1e9:
             continue
+        late = d == yday
+        if late and e.get("epsActual") is None and e.get("revenueActual") is None:
+            continue  # von gestern nur, was schon gemeldet ist
         per_day.setdefault(d, [])
         if not w and sum(1 for x in per_day[d] if not x["w"]) >= 10:
             continue
         t, sk, when = hour_txt.get(e.get("hour") or "", ("–", 4, "Zeitpunkt offen"))
+        if late:
+            t, sk, when = "GEST.", 0, "gestern gemeldet"
         sub = f"{when}"
         if rev:
             sub += f" · Umsatz erwartet {rev / 1e9:.1f} Mrd. $" if rev >= 1e9 else f" · Umsatz erwartet {rev / 1e6:.0f} Mio. $"
@@ -610,6 +617,8 @@ def main():
               "id": w["id"] if w else sym, "est": est}
         if act:
             ev["act"] = act
+        if late:
+            ev["late"] = True
         per_day[d].append(ev)
     earn_cache = state.get("earn", {}) if isinstance(state.get("earn"), dict) else {}
     try:
