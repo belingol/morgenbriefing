@@ -25,7 +25,10 @@
     "us50",
     "ai",
     "chips"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "NVDA"
   },
   {
    "id": "AAPL",
@@ -37,7 +40,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "AAPL"
   },
   {
    "id": "MSFT",
@@ -50,7 +56,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "MSFT"
   },
   {
    "id": "GOOGL",
@@ -64,7 +73,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "GOOGL"
   },
   {
    "id": "AMZN",
@@ -77,7 +89,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "AMZN"
   },
   {
    "id": "META",
@@ -93,7 +108,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "META"
   },
   {
    "id": "AVGO",
@@ -107,7 +125,10 @@
     "us50",
     "ai",
     "chips"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "AVGO"
   },
   {
    "id": "TSLA",
@@ -119,7 +140,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "TSLA"
   },
   {
    "id": "BRK.B",
@@ -131,7 +155,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "BRK-B"
   },
   {
    "id": "JPM",
@@ -143,7 +170,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "JPM"
   },
   {
    "id": "LLY",
@@ -156,7 +186,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "LLY"
   },
   {
    "id": "WMT",
@@ -168,7 +201,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "WMT"
   },
   {
    "id": "ORCL",
@@ -181,7 +217,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ORCL"
   },
   {
    "id": "V",
@@ -193,7 +232,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Zahlungen",
+   "yq": "V"
   },
   {
    "id": "MA",
@@ -205,7 +247,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Zahlungen",
+   "yq": "MA"
   },
   {
    "id": "XOM",
@@ -217,7 +262,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "XOM"
   },
   {
    "id": "NFLX",
@@ -229,7 +277,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Kommunikation",
+   "sub": "Medien & Gaming",
+   "yq": "NFLX"
   },
   {
    "id": "COST",
@@ -241,7 +292,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "COST"
   },
   {
    "id": "JNJ",
@@ -254,7 +308,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "JNJ"
   },
   {
    "id": "PLTR",
@@ -267,7 +324,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "PLTR"
   },
   {
    "id": "HD",
@@ -279,7 +339,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Handel",
+   "yq": "HD"
   },
   {
    "id": "ABBV",
@@ -291,7 +354,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "ABBV"
   },
   {
    "id": "BAC",
@@ -304,7 +370,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "BAC"
   },
   {
    "id": "PG",
@@ -317,7 +386,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "PG"
   },
   {
    "id": "AMD",
@@ -331,7 +403,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "AMD"
   },
   {
    "id": "UNH",
@@ -343,7 +418,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Krankenversicherung",
+   "yq": "UNH"
   },
   {
    "id": "GE",
@@ -355,7 +433,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "GE"
   },
   {
    "id": "CVX",
@@ -367,7 +448,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "CVX"
   },
   {
    "id": "KO",
@@ -379,7 +463,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "KO"
   },
   {
    "id": "CSCO",
@@ -391,7 +478,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "CSCO"
   },
   {
    "id": "WFC",
@@ -403,7 +493,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "WFC"
   },
   {
    "id": "IBM",
@@ -415,7 +508,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "IBM"
   },
   {
    "id": "MS",
@@ -427,7 +523,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "MS"
   },
   {
    "id": "GS",
@@ -440,7 +539,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "GS"
   },
   {
    "id": "TMUS",
@@ -452,7 +554,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "TMUS"
   },
   {
    "id": "PM",
@@ -464,7 +569,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Tabak",
+   "yq": "PM"
   },
   {
    "id": "CAT",
@@ -476,7 +584,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "CAT"
   },
   {
    "id": "MU",
@@ -489,7 +600,10 @@
    "groups": [
     "us50",
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "MU"
   },
   {
    "id": "AXP",
@@ -502,7 +616,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Finanzen",
+   "sub": "Zahlungen",
+   "yq": "AXP"
   },
   {
    "id": "CRM",
@@ -514,7 +631,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "CRM"
   },
   {
    "id": "RTX",
@@ -527,7 +647,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Industrie",
+   "sub": "Luft- & Raumfahrt",
+   "yq": "RTX"
   },
   {
    "id": "ABT",
@@ -539,7 +662,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "ABT"
   },
   {
    "id": "MRK",
@@ -551,7 +677,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "MRK"
   },
   {
    "id": "LRCX",
@@ -563,7 +692,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "LRCX"
   },
   {
    "id": "AMAT",
@@ -575,7 +707,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "AMAT"
   },
   {
    "id": "MCD",
@@ -587,7 +722,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Restaurants",
+   "yq": "MCD"
   },
   {
    "id": "PEP",
@@ -600,7 +738,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "PEP"
   },
   {
    "id": "INTU",
@@ -612,7 +753,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "INTU"
   },
   {
    "id": "ISRG",
@@ -624,7 +768,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "ISRG"
   },
   {
    "id": "LIN",
@@ -636,7 +783,10 @@
    ],
    "groups": [
     "us50"
-   ]
+   ],
+   "sector": "Energie & Material",
+   "sub": "Chemie",
+   "yq": "LIN"
   },
   {
    "id": "2330.TW",
@@ -652,7 +802,10 @@
     "ai",
     "chips"
    ],
-   "mx": "2330.TW"
+   "mx": "2330.TW",
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "2330.TW"
   },
   {
    "id": "0700.HK",
@@ -665,7 +818,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "0700.HK"
+   "mx": "0700.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "0700.HK"
   },
   {
    "id": "005930.KS",
@@ -678,7 +834,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "005930.KS"
+   "mx": "005930.KS",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "005930.KS"
   },
   {
    "id": "9988.HK",
@@ -691,7 +850,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9988.HK"
+   "mx": "9988.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "9988.HK"
   },
   {
    "id": "000660.KS",
@@ -705,7 +867,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "000660.KS"
+   "mx": "000660.KS",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "000660.KS"
   },
   {
    "id": "7203.T",
@@ -718,7 +883,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "7203.T"
+   "mx": "7203.T",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "7203.T"
   },
   {
    "id": "600519.SS",
@@ -731,7 +899,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "600519.SS"
+   "mx": "600519.SS",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "600519.SS"
   },
   {
    "id": "1398.HK",
@@ -745,7 +916,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "1398.HK"
+   "mx": "1398.HK",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "1398.HK"
   },
   {
    "id": "0939.HK",
@@ -758,7 +932,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "0939.HK"
+   "mx": "0939.HK",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "0939.HK"
   },
   {
    "id": "1288.HK",
@@ -771,7 +948,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "1288.HK"
+   "mx": "1288.HK",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "1288.HK"
   },
   {
    "id": "3988.HK",
@@ -784,7 +964,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "3988.HK"
+   "mx": "3988.HK",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "3988.HK"
   },
   {
    "id": "0941.HK",
@@ -797,7 +980,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "0941.HK"
+   "mx": "0941.HK",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "0941.HK"
   },
   {
    "id": "0857.HK",
@@ -810,7 +996,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "0857.HK"
+   "mx": "0857.HK",
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "0857.HK"
   },
   {
    "id": "1810.HK",
@@ -823,7 +1012,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "1810.HK"
+   "mx": "1810.HK",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "1810.HK"
   },
   {
    "id": "300750.SZ",
@@ -837,7 +1029,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "300750.SZ"
+   "mx": "300750.SZ",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "300750.SZ"
   },
   {
    "id": "1211.HK",
@@ -850,7 +1045,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "1211.HK"
+   "mx": "1211.HK",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "1211.HK"
   },
   {
    "id": "3690.HK",
@@ -863,7 +1061,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "3690.HK"
+   "mx": "3690.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "3690.HK"
   },
   {
    "id": "PDD",
@@ -878,7 +1079,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "PDD"
+   "mx": "PDD",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "PDD"
   },
   {
    "id": "2318.HK",
@@ -891,7 +1095,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "2318.HK"
+   "mx": "2318.HK",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "2318.HK"
   },
   {
    "id": "600036.SS",
@@ -904,7 +1111,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "600036.SS"
+   "mx": "600036.SS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "600036.SS"
   },
   {
    "id": "9999.HK",
@@ -917,7 +1127,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9999.HK"
+   "mx": "9999.HK",
+   "sector": "Kommunikation",
+   "sub": "Medien & Gaming",
+   "yq": "9999.HK"
   },
   {
    "id": "9618.HK",
@@ -930,7 +1143,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9618.HK"
+   "mx": "9618.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "9618.HK"
   },
   {
    "id": "2317.TW",
@@ -944,7 +1160,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "2317.TW"
+   "mx": "2317.TW",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "2317.TW"
   },
   {
    "id": "2454.TW",
@@ -957,7 +1176,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "2454.TW"
+   "mx": "2454.TW",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "2454.TW"
   },
   {
    "id": "8306.T",
@@ -971,7 +1193,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "8306.T"
+   "mx": "8306.T",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "8306.T"
   },
   {
    "id": "6758.T",
@@ -984,7 +1209,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "6758.T"
+   "mx": "6758.T",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "6758.T"
   },
   {
    "id": "6501.T",
@@ -997,7 +1225,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "6501.T"
+   "mx": "6501.T",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "6501.T"
   },
   {
    "id": "9984.T",
@@ -1010,7 +1241,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9984.T"
+   "mx": "9984.T",
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "9984.T"
   },
   {
    "id": "9983.T",
@@ -1024,7 +1258,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9983.T"
+   "mx": "9983.T",
+   "sector": "Konsum",
+   "sub": "Luxus & Mode",
+   "yq": "9983.T"
   },
   {
    "id": "6861.T",
@@ -1037,7 +1274,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "6861.T"
+   "mx": "6861.T",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "6861.T"
   },
   {
    "id": "8035.T",
@@ -1050,7 +1290,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "8035.T"
+   "mx": "8035.T",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "8035.T"
   },
   {
    "id": "6857.T",
@@ -1063,7 +1306,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "6857.T"
+   "mx": "6857.T",
+   "sector": "Technologie",
+   "sub": "Halbleiter",
+   "yq": "6857.T"
   },
   {
    "id": "8316.T",
@@ -1077,7 +1323,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "8316.T"
+   "mx": "8316.T",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "8316.T"
   },
   {
    "id": "8411.T",
@@ -1090,7 +1339,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "8411.T"
+   "mx": "8411.T",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "8411.T"
   },
   {
    "id": "7974.T",
@@ -1103,7 +1355,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "7974.T"
+   "mx": "7974.T",
+   "sector": "Kommunikation",
+   "sub": "Medien & Gaming",
+   "yq": "7974.T"
   },
   {
    "id": "8058.T",
@@ -1116,7 +1371,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "8058.T"
+   "mx": "8058.T",
+   "sector": "Industrie",
+   "sub": "Handelshäuser",
+   "yq": "8058.T"
   },
   {
    "id": "6098.T",
@@ -1129,7 +1387,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "6098.T"
+   "mx": "6098.T",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "6098.T"
   },
   {
    "id": "4063.T",
@@ -1142,7 +1403,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "4063.T"
+   "mx": "4063.T",
+   "sector": "Energie & Material",
+   "sub": "Chemie",
+   "yq": "4063.T"
   },
   {
    "id": "RELIANCE.NS",
@@ -1155,7 +1419,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "RELIANCE.NS"
+   "mx": "RELIANCE.NS",
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "RELIANCE.NS"
   },
   {
    "id": "HDFCBANK.NS",
@@ -1168,7 +1435,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "HDFCBANK.NS"
+   "mx": "HDFCBANK.NS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "HDFCBANK.NS"
   },
   {
    "id": "ICICIBANK.NS",
@@ -1181,7 +1451,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "ICICIBANK.NS"
+   "mx": "ICICIBANK.NS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "ICICIBANK.NS"
   },
   {
    "id": "INFY.NS",
@@ -1194,7 +1467,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "INFY.NS"
+   "mx": "INFY.NS",
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "INFY.NS"
   },
   {
    "id": "TCS.NS",
@@ -1208,7 +1484,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "TCS.NS"
+   "mx": "TCS.NS",
+   "sector": "Technologie",
+   "sub": "Software & IT-Dienste",
+   "yq": "TCS.NS"
   },
   {
    "id": "BHARTIARTL.NS",
@@ -1222,7 +1501,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "BHARTIARTL.NS"
+   "mx": "BHARTIARTL.NS",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "BHARTIARTL.NS"
   },
   {
    "id": "SBIN.NS",
@@ -1235,7 +1517,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "SBIN.NS"
+   "mx": "SBIN.NS",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "SBIN.NS"
   },
   {
    "id": "D05.SI",
@@ -1248,7 +1533,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "D05.SI"
+   "mx": "D05.SI",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "D05.SI"
   },
   {
    "id": "005380.KS",
@@ -1261,7 +1549,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "005380.KS"
+   "mx": "005380.KS",
+   "sector": "Konsum",
+   "sub": "Auto",
+   "yq": "005380.KS"
   },
   {
    "id": "2899.HK",
@@ -1274,7 +1565,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "2899.HK"
+   "mx": "2899.HK",
+   "sector": "Energie & Material",
+   "sub": "Bergbau",
+   "yq": "2899.HK"
   },
   {
    "id": "0883.HK",
@@ -1287,7 +1581,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "0883.HK"
+   "mx": "0883.HK",
+   "sector": "Energie & Material",
+   "sub": "Öl & Gas",
+   "yq": "0883.HK"
   },
   {
    "id": "9888.HK",
@@ -1300,7 +1597,10 @@
    "groups": [
     "asia50"
    ],
-   "mx": "9888.HK"
+   "mx": "9888.HK",
+   "sector": "Technologie",
+   "sub": "Internet & E-Commerce",
+   "yq": "9888.HK"
   },
   {
    "id": "NESN",
@@ -1314,7 +1614,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "NESN.SW"
+   "mx": "NESN.SW",
+   "sector": "Konsum",
+   "sub": "Lebensmittel & Haushalt",
+   "yq": "NESN.SW"
   },
   {
    "id": "ROG",
@@ -1327,7 +1630,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "ROG.SW"
+   "mx": "ROG.SW",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "ROG.SW"
   },
   {
    "id": "NOVN",
@@ -1340,7 +1646,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "NOVN.SW"
+   "mx": "NOVN.SW",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "NOVN.SW"
   },
   {
    "id": "UBSG",
@@ -1353,7 +1662,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "UBSG.SW"
+   "mx": "UBSG.SW",
+   "sector": "Finanzen",
+   "sub": "Banken",
+   "yq": "UBSG.SW"
   },
   {
    "id": "ABBN",
@@ -1366,7 +1678,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "ABBN.SW"
+   "mx": "ABBN.SW",
+   "sector": "Industrie",
+   "sub": "Maschinen & Elektrotechnik",
+   "yq": "ABBN.SW"
   },
   {
    "id": "CFR",
@@ -1380,7 +1695,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "CFR.SW"
+   "mx": "CFR.SW",
+   "sector": "Konsum",
+   "sub": "Luxus & Mode",
+   "yq": "CFR.SW"
   },
   {
    "id": "ZURN",
@@ -1393,7 +1711,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "ZURN.SW"
+   "mx": "ZURN.SW",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "ZURN.SW"
   },
   {
    "id": "HOLN",
@@ -1406,7 +1727,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "HOLN.SW"
+   "mx": "HOLN.SW",
+   "sector": "Industrie",
+   "sub": "Bau & Baustoffe",
+   "yq": "HOLN.SW"
   },
   {
    "id": "SREN",
@@ -1419,7 +1743,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "SREN.SW"
+   "mx": "SREN.SW",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "SREN.SW"
   },
   {
    "id": "LONN",
@@ -1432,7 +1759,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "LONN.SW"
+   "mx": "LONN.SW",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "LONN.SW"
   },
   {
    "id": "ALC",
@@ -1445,7 +1775,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "ALC.SW"
+   "mx": "ALC.SW",
+   "sector": "Gesundheit",
+   "sub": "Medizintechnik",
+   "yq": "ALC.SW"
   },
   {
    "id": "SIKA",
@@ -1458,7 +1791,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "SIKA.SW"
+   "mx": "SIKA.SW",
+   "sector": "Industrie",
+   "sub": "Bau & Baustoffe",
+   "yq": "SIKA.SW"
   },
   {
    "id": "GIVN",
@@ -1471,7 +1807,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "GIVN.SW"
+   "mx": "GIVN.SW",
+   "sector": "Energie & Material",
+   "sub": "Chemie",
+   "yq": "GIVN.SW"
   },
   {
    "id": "PGHN",
@@ -1484,7 +1823,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "PGHN.SW"
+   "mx": "PGHN.SW",
+   "sector": "Finanzen",
+   "sub": "Vermögensverwaltung & Holdings",
+   "yq": "PGHN.SW"
   },
   {
    "id": "SCMN",
@@ -1497,7 +1839,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "SCMN.SW"
+   "mx": "SCMN.SW",
+   "sector": "Kommunikation",
+   "sub": "Telekom",
+   "yq": "SCMN.SW"
   },
   {
    "id": "GEBN",
@@ -1510,7 +1855,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "GEBN.SW"
+   "mx": "GEBN.SW",
+   "sector": "Industrie",
+   "sub": "Bau & Baustoffe",
+   "yq": "GEBN.SW"
   },
   {
    "id": "SLHN",
@@ -1523,7 +1871,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "SLHN.SW"
+   "mx": "SLHN.SW",
+   "sector": "Finanzen",
+   "sub": "Versicherungen",
+   "yq": "SLHN.SW"
   },
   {
    "id": "LOGN",
@@ -1536,7 +1887,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "LOGN.SW"
+   "mx": "LOGN.SW",
+   "sector": "Technologie",
+   "sub": "Hardware & Elektronik",
+   "yq": "LOGN.SW"
   },
   {
    "id": "KNIN",
@@ -1550,7 +1904,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "KNIN.SW"
+   "mx": "KNIN.SW",
+   "sector": "Industrie",
+   "sub": "Logistik",
+   "yq": "KNIN.SW"
   },
   {
    "id": "SDZ",
@@ -1563,7 +1920,10 @@
    "groups": [
     "ch20"
    ],
-   "mx": "SDZ.SW"
+   "mx": "SDZ.SW",
+   "sector": "Gesundheit",
+   "sub": "Pharma",
+   "yq": "SDZ.SW"
   },
   {
    "id": "ASML",
@@ -1575,7 +1935,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ASML"
   },
   {
    "id": "ARM",
@@ -1587,7 +1950,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ARM"
   },
   {
    "id": "ANET",
@@ -1599,7 +1965,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "ANET"
   },
   {
    "id": "CRWV",
@@ -1611,7 +1980,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "CRWV"
   },
   {
    "id": "VRT",
@@ -1623,7 +1995,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "VRT"
   },
   {
    "id": "DELL",
@@ -1635,7 +2010,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "DELL"
   },
   {
    "id": "SNOW",
@@ -1647,7 +2025,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "SNOW"
   },
   {
    "id": "NOW",
@@ -1659,7 +2040,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "NOW"
   },
   {
    "id": "SMCI",
@@ -1672,7 +2056,10 @@
    ],
    "groups": [
     "ai"
-   ]
+   ],
+   "sector": "Technologie",
+   "sub": "KI",
+   "yq": "SMCI"
   },
   {
    "id": "BTC",
@@ -1798,6 +2185,72 @@
    "groups": [
     "cmd"
    ]
+  }
+ ],
+ "quotes_extra": [
+  {
+   "id": "DXY",
+   "yq": "DX-Y.NYB",
+   "name": "Dollar-Index",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "US-Dollar"
+  },
+  {
+   "id": "EURUSD",
+   "yq": "EURUSD=X",
+   "name": "EUR/USD",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Euro"
+  },
+  {
+   "id": "USDCHF",
+   "yq": "USDCHF=X",
+   "name": "USD/CHF",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Franken"
+  },
+  {
+   "id": "EURCHF",
+   "yq": "EURCHF=X",
+   "name": "EUR/CHF",
+   "cls": "fx",
+   "sub": "Währungen",
+   "news": "Franken"
+  },
+  {
+   "id": "BRENT",
+   "yq": "BZ=F",
+   "name": "Öl (Brent)",
+   "cls": "cmd",
+   "sub": "Energie",
+   "news": "Öl"
+  },
+  {
+   "id": "WTI",
+   "yq": "CL=F",
+   "name": "Öl (WTI)",
+   "cls": "cmd",
+   "sub": "Energie",
+   "news": "Öl"
+  },
+  {
+   "id": "GOLDF",
+   "yq": "GC=F",
+   "name": "Gold",
+   "cls": "cmd",
+   "sub": "Edelmetalle",
+   "news": "Gold"
+  },
+  {
+   "id": "SILVERF",
+   "yq": "SI=F",
+   "name": "Silber",
+   "cls": "cmd",
+   "sub": "Edelmetalle",
+   "news": "Silber"
   }
  ]
 }

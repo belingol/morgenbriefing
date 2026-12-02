@@ -1,3 +1,6 @@
 site/data.json
 __pycache__/
 *.pyc
+site/kurse.json
+site/kurse-basis.json
+site/korrelation.json

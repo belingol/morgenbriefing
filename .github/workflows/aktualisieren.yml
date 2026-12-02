@@ -16,13 +16,16 @@ permissions:
   id-token: write
 
 concurrency:
-  group: morgenbriefing-${{ github.ref }}
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages-deploy' }}
   cancel-in-progress: false
+
+env:
+  SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,12 +33,23 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Daten holen
+      - name: Bisherige Kursdaten übernehmen
+        run: |
+          for f in kurse-basis.json kurse.json korrelation.json; do
+            curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
+          done
+      - name: Briefing-Daten holen
         run: python scripts/build_data.py
         env:
           FINNHUB_KEY: ${{ secrets.FINNHUB_KEY }}
           MARKETAUX_KEY: ${{ secrets.MARKETAUX_KEY }}
-          MARKETAUX_MAX: ${{ github.event_name == 'pull_request' && '2' || '' }}
+          MARKETAUX_MAX: ${{ github.event_name == 'pull_request' && '0' || '' }}
+      - name: Kursverlauf, Analystendaten und Korrelationen
+        run: python scripts/build_kurse.py --basis
+      - name: Aktuelle Kurse
+        run: python scripts/build_kurse.py
+      - name: Dateigrößen
+        run: ls -la site/*.json
       - name: Watchlist-Zustand speichern
         if: github.ref == 'refs/heads/main'
         run: |

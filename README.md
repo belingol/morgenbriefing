@@ -13,6 +13,17 @@ für heute, morgen und die nächsten 7 Tage.
 - `config/watchlist.json` ist der feste Teil der Watchlist. Der adaptive Teil wird bei jedem Lauf
   aus den News und den anstehenden Earnings neu berechnet und in `data/state.json` gespeichert.
 
+## Seiten
+
+- `index.html` Briefing: Börsenzeiten, Earnings, Handelstage, Schlagzeilen
+- `kurse.html` Kurse der Watchlist, gruppiert nach Bereich › Branche › Untergruppe, mit Mini-Graph,
+  Aktualität und Volatilität (je 0–100) und Detailansicht mit Chart, Analysten und Trend
+- `netz.html` Zusammenhänge: Korrelationen der Wochenkurse als Netz mit Pfeilen
+
+`scripts/build_kurse.py --basis` holt Tagesverlauf, Analystendaten und Wochenkurse (so weit zurück wie
+verfügbar) für die Korrelationen. Ohne `--basis` holt es nur die aktuellen Kurse; das läuft über
+`.github/workflows/kurse.yml` alle 15 Minuten.
+
 ## Keys
 
 Die API-Keys liegen als geheime Einstellungen im Repository (**Settings → Secrets and variables → Actions**):
