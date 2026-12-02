@@ -35,7 +35,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Bisherige Kursdaten übernehmen
         run: |
-          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json; do
+          mkdir -p site/db
+          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json datenbank.json $(seq -f 'db/b%g.json' 0 31); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Briefing-Daten holen
@@ -60,8 +61,17 @@ jobs:
         timeout-minutes: 20
         env:
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      - name: "Datenbank-Test: 300 Titel probeweise (nur Pull Requests, wird nicht gespeichert)"
+        if: github.event_name == 'pull_request'
+        run: python scripts/build_db.py --wachsen && python scripts/build_db.py --basis
+        continue-on-error: true
+        timeout-minutes: 15
+      - name: Kurse der Datenbank
+        run: python scripts/build_db.py --kurse
+        continue-on-error: true
+        timeout-minutes: 6
       - name: Dateigrößen
-        run: ls -la site/*.json
+        run: ls -la site/*.json && du -sh site/db
       - name: Watchlist-Zustand speichern
         if: github.ref == 'refs/heads/main'
         run: |

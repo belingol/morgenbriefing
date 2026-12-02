@@ -1,0 +1,14 @@
+{
+ "_hinweis": "Wachsende Datenbank. Wird von .github/workflows/datenbank.yml alle 5 Stunden ergänzt. max = Obergrenze aller Titel inklusive Watchlist, pro_lauf = neue Titel pro Lauf, anteil = Verhältnis der Märkte.",
+ "max": 3000,
+ "pro_lauf": 300,
+ "anteil": {
+  "us": 0.42,
+  "asia": 0.42,
+  "ch": 0.16
+ },
+ "ohne_daten": [],
+ "titel": [
+
+ ]
+}

@@ -147,6 +147,15 @@ def fill_alternates(items, frames, **kw):
                 break
 
 
+def week_start(idx):
+    """Montag der Handelswoche nach lokalem Börsendatum. Über UTC würden Zürich und Asien (Montag 00:00 Ortszeit
+    ist in UTC noch Sonntag) eine Woche früher einsortiert als New York."""
+    if idx.tz is not None:
+        idx = idx.tz_localize(None)
+    idx = idx.normalize()
+    return idx - pd.to_timedelta(idx.day_of_week, unit="D")
+
+
 def to_utc_index(df):
     idx = df.index
     if idx.tz is None:
@@ -353,9 +362,9 @@ def build_basis():
         w = weekly.get(it["yq"])
         if w is None:
             continue
-        w = to_utc_index(w)["Close"].astype(float)
+        w = w["Close"].astype(float)
         w = w[w > 0]
-        w.index = w.index.normalize() - pd.to_timedelta(w.index.day_of_week, unit="D")  # Wochenbeginn, für alle Börsen gleich
+        w.index = week_start(w.index)  # Wochenbeginn, für alle Börsen gleich
         w = w[~w.index.duplicated(keep="last")]
         if len(w) >= 45:
             W[it["id"]] = w
@@ -364,7 +373,7 @@ def build_basis():
     Rall = np.log(Wdf).diff()
     korr = {"generated": NOW.isoformat(timespec="seconds"), "periods": {}}
     for key, years, minp in KORR_PERIODS:
-        R = Rall[Rall.index >= NOW - timedelta(days=int(365.25 * years))]
+        R = Rall[Rall.index >= (NOW - timedelta(days=int(365.25 * years))).replace(tzinfo=None)]
         counts = R.notna().sum()
         ids = [c for c in R.columns if counts[c] >= minp]
         if len(ids) < 5:
