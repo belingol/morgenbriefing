@@ -412,6 +412,37 @@ dialog.sheet::backdrop{background:rgb(10 16 22 / .55); animation:fadeIn .3s}
 .node.sel .halo{animation:halo 1.8s ease-out infinite}
 @keyframes halo{0%{opacity:.7; transform:scale(.85)} 100%{opacity:0; transform:scale(1.35)}}
 .arrow .ln{stroke-opacity:.85}
+/* Weltkarte */
+.nx{--map-land:color-mix(in srgb, var(--fg) 7%, var(--bg)); --map-line:color-mix(in srgb, var(--fg) 20%, var(--bg)); --map-grat:color-mix(in srgb, var(--fg) 6%, transparent)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .nx{--map-land:color-mix(in srgb, var(--fg) 9%, var(--bg)); --map-line:color-mix(in srgb, var(--fg) 22%, var(--bg)); --map-grat:color-mix(in srgb, var(--fg) 7%, transparent)} }
+:root[data-theme="dark"] .nx{--map-land:color-mix(in srgb, var(--fg) 9%, var(--bg)); --map-line:color-mix(in srgb, var(--fg) 22%, var(--bg)); --map-grat:color-mix(in srgb, var(--fg) 7%, transparent)}
+.map{transition:opacity .4s}
+.map .land{fill:var(--map-land); stroke:none}
+.map .brd{fill:none; stroke:var(--map-line); stroke-width:.7px; vector-effect:non-scaling-stroke; stroke-linejoin:round}
+.map .grat{fill:none; stroke:var(--map-grat); stroke-width:1px; vector-effect:non-scaling-stroke}
+.nx.m-cluster .map{opacity:0}
+.nx.m-cluster .geo{display:none}
+.mlbl{font-family:var(--f-display); font-weight:800; font-size:12px; fill:var(--muted); paint-order:stroke; stroke:var(--bg); stroke-width:4px; stroke-linejoin:round; text-anchor:middle; pointer-events:none; letter-spacing:.08em; text-transform:uppercase}
+.nx.has-sel .mlbl{opacity:.3}
+.nx.tiny .node:not(.sel):not(.hit) .tk{display:none}
+.node.lo{opacity:.12}
+.nx-row.r2 .seg-ctl button{min-height:34px; padding:4px 12px; font-size:13.5px; display:inline-flex; align-items:center; gap:6px}
+.nx-row.r2 .seg-ctl svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round}
+.nx-row.r2 .seg-ctl{flex-wrap:nowrap}
+.nx-lgd{position:absolute; left:12px; right:12px; bottom:30px; z-index:3; display:flex; gap:6px; align-items:center; overflow-x:auto; scrollbar-width:none; padding:2px 0}
+.nx-lgd::-webkit-scrollbar{display:none}
+.nx-lgd .lt{flex:none; font-size:12px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-right:2px}
+.nx-lgd button{flex:none; display:inline-flex; align-items:center; gap:6px; border:1px solid var(--line); background:color-mix(in srgb, var(--surface) 90%, transparent); border-radius:999px; min-height:34px; padding:3px 11px 3px 9px; font-size:12.5px; font-weight:600; cursor:pointer; color:var(--fg); white-space:nowrap}
+.nx-lgd button:hover{background:var(--hover)}
+.nx-lgd i{width:11px; height:11px; border-radius:50%; background:var(--cc); flex:none}
+.nx-lgd small{color:var(--muted); font-family:var(--f-mono); font-size:11.5px}
+.nx-lgd button[aria-pressed="true"]{background:var(--cc); color:#fff; border-color:var(--cc)}
+.nx-lgd button[aria-pressed="true"] small{color:#fff} .nx-lgd button[aria-pressed="true"] i{background:#fff}
+.np-tags{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+.np-hq{display:inline-flex; align-items:center; gap:5px; font-size:13px; font-weight:600; color:var(--muted); background:var(--surface-2); padding:4px 11px; border-radius:999px}
+.np-hq svg{width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2}
+@media (min-width:761px){ .nx.has-sel .nx-lgd{right:436px} }
+
 .arrow{cursor:help}
 .nx-tools{position:absolute; top:12px; left:12px; z-index:5; max-width:min(760px, calc(100% - 24px)); background:color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter:blur(10px); border:1px solid var(--line); border-radius:16px; padding:12px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:12px}
 .nx-row{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
@@ -428,7 +459,7 @@ dialog.sheet::backdrop{background:rgb(10 16 22 / .55); animation:fadeIn .3s}
 .nx-field b{color:var(--fg); font-family:var(--f-mono)}
 .nx-field .seg-ctl button{min-height:32px; padding:4px 11px; font-size:13px}
 input[type=range]{width:100%; accent-color:var(--chart); min-height:28px}
-.nx-hint{position:absolute; left:50%; bottom:40px; transform:translateX(-50%); z-index:4; background:var(--fg); color:var(--bg); font-size:13.5px; font-weight:500; padding:10px 16px; border-radius:999px; box-shadow:var(--shadow); pointer-events:none; transition:opacity .4s, transform .4s; max-width:calc(100% - 32px); text-align:center}
+.nx-hint{position:absolute; left:50%; bottom:84px; transform:translateX(-50%); z-index:4; background:var(--fg); color:var(--bg); font-size:13.5px; font-weight:500; padding:10px 16px; border-radius:999px; box-shadow:var(--shadow); pointer-events:none; transition:opacity .4s, transform .4s; max-width:calc(100% - 32px); text-align:center}
 .nx-hint.gone{opacity:0; transform:translate(-50%, 10px)}
 .nx-stamp{position:absolute; left:14px; bottom:10px; font-size:12px; color:var(--muted); z-index:3; pointer-events:none; max-width:calc(100% - 28px)}
 .nx-panel{position:absolute; z-index:6; top:12px; right:12px; bottom:12px; width:400px; max-width:calc(100% - 24px); background:var(--bg); border:1px solid var(--line); border-radius:18px; box-shadow:0 10px 40px rgb(0 0 0 / .18);
@@ -441,7 +472,7 @@ input[type=range]{width:100%; accent-color:var(--chart); min-height:28px}
 .np-in .close{position:absolute; top:14px; right:14px; z-index:1}
 .np-h{display:flex; align-items:center; gap:14px; padding-right:48px}
 .np-h h2{font-size:24px}
-.np-grp{align-self:flex-start; font-size:13px; font-weight:700; color:var(--cc); background:color-mix(in srgb, var(--cc) 14%, transparent); padding:4px 12px; border-radius:999px}
+.np-grp{ font-size:13px; font-weight:700; color:var(--cc); background:color-mix(in srgb, var(--cc) 14%, transparent); padding:4px 12px; border-radius:999px}
 .np-in .dprice{font-size:30px}
 .np-sec{font-size:13px; font-family:var(--f-body); font-weight:800; letter-spacing:.05em; text-transform:uppercase; margin-top:4px}
 .conn{list-style:none; margin:0; padding:0; display:flex; flex-direction:column}
@@ -466,8 +497,12 @@ input[type=range]{width:100%; accent-color:var(--chart); min-height:28px}
   .nx-panel::before{content:""; position:absolute; top:7px; left:50%; width:44px; height:5px; margin-left:-22px; border-radius:3px; background:var(--line); z-index:2}
   .np-in{padding:20px 16px 26px}
   .np-h h2{font-size:21px}
-  .nx-hint{bottom:36px; font-size:12.5px}
+  .nx-hint{bottom:74px; font-size:12.5px}
   .nx-stamp{font-size:11px}
+  .nx-row.r2{overflow-x:auto; scrollbar-width:none}
+  .nx-row.r2 .seg-ctl{flex:none; padding:3px; gap:2px} .nx-row.r2 .seg-ctl button{padding:4px 8px; font-size:13px; min-height:34px}
+  .nx-row.r2 .view svg{display:none}
+  .nx-lgd{left:0; right:0; padding:2px 8px; bottom:28px}
 }
 @media (prefers-reduced-motion: reduce){
   .node.sel .halo{animation:none} .np-in.in > *,.focus.in,.c-line,.c-area,.c-dot,dialog.sheet[open]{animation:none}
