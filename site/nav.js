@@ -10,7 +10,7 @@ const NAV = [
     { label: 'Kurse', icon: 'chart', color: 'blue', desc: 'Kurse, Charts und Analysten', sub: [
       { label: 'Aktien', href: 'kurse.html', color: 'blue', icon: 'chart' },
       { label: 'ETFs', href: 'etfs.html', color: 'teal', icon: 'layers' },
-      { label: 'Rohstoffe', href: 'kurse.html#Rohstoffe', color: 'amber', icon: 'drop' }
+      { label: 'Rohstoffe', href: 'rohstoffe.html', color: 'amber', icon: 'drop' }
     ] },
     { label: 'Screener', href: 'screener.html', color: 'pink', icon: 'filter', desc: 'Titel nach Kennzahlen filtern' },
     { label: 'Zusammenhänge', href: 'netz.html', color: 'cyan', icon: 'net', desc: 'Was zusammen steigt und fällt' },
