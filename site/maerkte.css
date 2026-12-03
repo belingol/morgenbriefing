@@ -156,3 +156,5 @@
   .evid b{font-size:20px}
   .tml li{grid-template-columns:60px minmax(0,1fr); gap:10px}
 }
+.mx-panel{display:flex; flex-direction:column; gap:16px}
+.mx-panel[hidden]{display:none}

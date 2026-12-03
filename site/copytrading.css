@@ -166,3 +166,4 @@ a.tt:hover .tn{color:var(--chart); text-decoration:underline}
   .who-tools .search{width:100%}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.cp-info .cp-limits{margin-bottom:2px}
