@@ -19,7 +19,8 @@
 <header class="appbar">
   <div class="appbar-in">
     <a class="brand" href="./"><img class="logo" src="icon.svg" alt="" width="28" height="28">Morgenbriefing</a>
-    <nav class="appnav" aria-label="Seiten"><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1Z"/><path d="M18 9h2v9a2 2 0 0 1-2 2"/><path d="M8 8h6M8 12h6M8 16h4"/></svg><span>Briefing</span></a><a href="kurse.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="m4 15 5-5 4 4 7-8"/><path d="M15 6h5v5"/></svg><span>Kurse</span></a><a href="etfs.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span>ETFs</span></a><a href="screener.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4 2v-7.5Z"/></svg><span>Screener</span></a><a href="netz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.4 7.6 15.6 6.4M7.3 9.2l3.5 6.6M16.8 8.2l-3.6 7.6"/></svg><span>Zusammenhänge</span></a><a href="maerkte.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M6 16V11M10 16V6M14 16v-4M18 16V8"/></svg><span>Märkte</span></a><a href="portfolio.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9Z"/><path d="M15 3.4A9 9 0 0 1 20.6 9H15Z"/></svg><span>Portfolio</span></a><a href="copytrading.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg><span>Copytrading</span></a></nav>
+    <nav class="appnav" id="appnav" aria-label="Seiten"></nav>
+    <script src="nav.js"></script>
   </div>
 </header>
 
@@ -29,9 +30,16 @@
     <div class="stamp" id="stamp">Märkte werden geladen …</div>
   </div>
   <p class="mx-lead">Wie laufen die grossen Börsen der Welt, wie viel wird gehandelt und wann? Tippe auf einen Markt für die Details.</p>
-  <div class="mcards" id="cards"><div class="loading">Lade Märkte …</div></div>
-  <section class="mdet" id="det" aria-live="polite"></section>
-  <section class="box wide termine" id="termine"></section>
+  <div class="subtabs" data-subtabs="m" data-hash aria-label="Ansicht">
+    <button type="button" data-tab="boersen" style="--tc:var(--c-green)">Börsen</button><button type="button" data-tab="termine" style="--tc:var(--c-amber)">Termine der Grossen</button>
+  </div>
+  <div class="mx-panel" data-panel="boersen">
+    <div class="mcards" id="cards"><div class="loading">Lade Märkte …</div></div>
+    <section class="mdet" id="det" aria-live="polite"></section>
+  </div>
+  <div class="mx-panel" data-panel="termine" hidden>
+    <section class="box wide termine" id="termine"></section>
+  </div>
   <p class="foot" id="foot">
     Daten von Yahoo Finance, alle 15 Minuten aktualisiert und je nach Börse bis zu 15 Minuten verzögert.
     Manche Indizes melden kein Volumen; dann zählt ein ETF auf den Index, das ist angeschrieben.
