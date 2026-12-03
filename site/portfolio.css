@@ -171,13 +171,16 @@
 .slump{border-top:4px solid var(--pc-blue); background-image:linear-gradient(180deg, color-mix(in srgb, var(--pc-blue) 6%, transparent), transparent 120px)}
 .pc-h h2{display:flex; align-items:center}
 .mvs{display:flex; flex-direction:column}
-.mv{all:unset; box-sizing:border-box; cursor:pointer; display:grid; grid-template-columns:28px minmax(0,1fr) 64px 92px; gap:10px; align-items:center; padding:8px; border-radius:12px; min-height:56px; border-top:1px solid var(--line-soft)}
+.hype,.slump{overflow:hidden}
+.mv{all:unset; box-sizing:border-box; width:100%; min-width:0; overflow:hidden; cursor:pointer; display:grid; grid-template-columns:28px minmax(0,1fr) 64px minmax(84px,max-content); gap:10px; align-items:center; padding:8px; border-radius:12px; min-height:56px; border-top:1px solid var(--line-soft)}
 .mv:first-child{border-top:0}
 .mv:hover,.mv:focus-visible{background:var(--hover)}
 .mv-n{display:flex; flex-direction:column; min-width:0; line-height:1.3}
 .mv-n b{font-weight:600; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 .mv-n small{font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
-.mv-p{display:flex; flex-direction:column; align-items:flex-end; font-family:var(--f-mono); font-size:12.5px; line-height:1.3; white-space:nowrap}
+.mv .spark{width:64px; height:26px; max-width:100%; overflow:hidden}
+.mv .av{--s:28px}
+.mv-p{min-width:0; display:flex; flex-direction:column; align-items:flex-end; font-family:var(--f-mono); font-size:12.5px; line-height:1.3; white-space:nowrap}
 .mv-p span{font-weight:700; font-size:14px}
 .mv-p small{color:var(--muted); font-size:11.5px}
 .up{color:var(--up)} .down{color:var(--down)}
