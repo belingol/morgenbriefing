@@ -62,6 +62,9 @@ def log(msg):
 _last_fh = [0.0]
 
 
+_last_http = [None]
+
+
 def get_json(url, params, *, finnhub=False, tries=3):
     if finnhub:  # Finnhub frei: 60 Abrufe pro Minute
         wait = 1.05 - (time.time() - _last_fh[0])
@@ -75,6 +78,7 @@ def get_json(url, params, *, finnhub=False, tries=3):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
+            _last_http[0] = e.code
             if e.code == 429 and i < tries - 1:
                 time.sleep(20)
                 continue
@@ -97,14 +101,27 @@ def fh(path, **params):
 
 
 mx_used = [0]
+mx_blocked = [False]
 
 
 def mx(path, budget, **params):
-    if not MX_KEY or mx_used[0] >= budget:
+    if not MX_KEY or mx_used[0] >= budget or mx_blocked[0]:
         return None
     mx_used[0] += 1
     params["api_token"] = MX_KEY
-    return get_json("https://api.marketaux.com/v1/" + path, params)
+    _last_http[0] = None
+    res = get_json("https://api.marketaux.com/v1/" + path, params, tries=1)
+    if _last_http[0] in (402, 429):
+        # Tageslimit erreicht: keine weiteren Abrufe in diesem Lauf, die bisherigen Artikel bleiben
+        mx_blocked[0] = True
+    return res
+
+
+def mx_slim(a):
+    """Nur die Felder, die das Briefing braucht, damit der Zwischenspeicher in state.json klein bleibt."""
+    return {"published_at": a.get("published_at"), "title": a.get("title"), "description": (a.get("description") or a.get("snippet") or "")[:300],
+            "source": a.get("source"), "url": a.get("url"),
+            "entities": [{k: e.get(k) for k in ("symbol", "type", "country", "sentiment_score")} for e in a.get("entities") or []]}
 
 
 # ---------------------------------------------------------------- Wirtschaftskalender
@@ -536,7 +553,22 @@ def main():
         if 0 <= (ed - TODAY).days <= 2 and rev >= 5e9:
             bump(e["symbol"], 1.5 + math.log10(rev / 5e9), "earnings:" + e["date"])
 
-    # Marketaux: zuerst Schweiz und Asien (feste Liste), dann Entdeckung neuer Titel
+    # Marketaux: zuerst Schweiz und Asien (feste Liste), dann Entdeckung neuer Titel.
+    # Das Gratis-Limit ist klein: höchstens alle MX_MIN_H Stunden neu holen (Merges und Testläufe starten viele Läufe),
+    # dazwischen und nach erreichtem Tageslimit die Artikel aus state.json verwenden.
+    mx_cache = state.get("mx") if isinstance(state.get("mx"), dict) else {}
+    min_h = float(os.environ.get("MARKETAUX_MIN_H") or cfg.get("marketaux_min_hours", 6))
+    try:
+        mx_age_h = (NOW - datetime.fromisoformat(mx_cache["t"])).total_seconds() / 3600
+    except Exception:
+        mx_age_h = 1e9
+    today_utc = NOW.strftime("%Y-%m-%d")
+    if mx_cache.get("block") == today_utc:
+        log("Marketaux: Tageslimit heute schon erreicht, nehme die gespeicherten Artikel.")
+        budget = 0
+    elif mx_age_h < min_h:
+        log(f"Marketaux: letzter Abruf vor {mx_age_h:.1f} h, nehme die gespeicherten Artikel (neu frühestens nach {min_h:g} h).")
+        budget = 0
     pub_after = since.strftime("%Y-%m-%dT%H:%M")
     mx_groups = [[i for i in fixed if i.get("mx") and i["market"] == "ch"]]
     asia_mx = [i for i in fixed if i.get("mx") and i["market"] == "asia"]
@@ -557,7 +589,14 @@ def main():
             break
         mx_articles += [(a, "discover") for a in res["data"]]
         page += 1
-    log(f"Marketaux: {mx_used[0]} Abrufe, {len(mx_articles)} Artikel")
+    if mx_articles:
+        mx_cache = {"t": NOW.isoformat(timespec="seconds"), "a": [[k, mx_slim(a)] for a, k in mx_articles]}
+    elif mx_cache.get("a"):
+        mx_articles = [(a, k) for k, a in mx_cache["a"]]
+    if mx_blocked[0]:
+        mx_cache["block"] = today_utc
+        log("Marketaux: Tageslimit erreicht, weitere Abrufe erst morgen.")
+    log(f"Marketaux: {mx_used[0]} Abrufe, {len(mx_articles)} Artikel" + ("" if mx_used[0] else " aus dem Zwischenspeicher"))
     for a, kind in mx_articles:
         try:
             t = datetime.fromisoformat(a["published_at"].replace("Z", "+00:00")).timestamp()
@@ -764,7 +803,7 @@ def main():
     keep_names = {s: names_cache[s] for s in list(names_cache)[-600:]}
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps({"updated": out["generated"], "scores": dict(sorted(scores.items(), key=lambda kv: -kv[1])[:200]),
-                                 "adaptive": adaptive_syms, "names": keep_names, "earn": earn_cache}, ensure_ascii=False, indent=1), encoding="utf-8")
+                                 "adaptive": adaptive_syms, "names": keep_names, "earn": earn_cache, "mx": mx_cache}, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"Fertig: {len(events)} Termine, {len(news)} Schlagzeilen, adaptive Watchlist: {', '.join(adaptive_syms) or '-'}")
     if not FH_KEY:
         sys.exit(1)
