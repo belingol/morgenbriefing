@@ -35,8 +35,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Bisherige Kursdaten übernehmen
         run: |
-          mkdir -p site/db
-          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json rohstoffe.json etf-liste.json datenbank.json fundamental.json screener.json $(seq -f 'db/b%g.json' 0 31); do
+          mkdir -p site/db site/etfl
+          for f in kurse-basis.json kurse.json korrelation.json maerkte.json copytrading.json etf.json rohstoffe.json etf-liste.json datenbank.json fundamental.json screener.json $(seq -f 'db/b%g.json' 0 31) $(seq -f 'etfl/b%g.json' 0 15); do
             curl -fsSL "$SITE_URL/$f" -o "site/$f" || rm -f "site/$f"
           done
       - name: Briefing-Daten holen
@@ -79,7 +79,7 @@ jobs:
         run: python scripts/build_etf.py
         continue-on-error: true
         timeout-minutes: 5
-      - name: Alle ETFs an der SIX (Schlusskurse für Suche und Portfolio)
+      - name: Alle ETFs an der SIX (Kurse und Verlauf für Suche, Portfolio und Grossansicht)
         run: python scripts/build_etf_liste.py
         continue-on-error: true
         timeout-minutes: 10
@@ -98,7 +98,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 3
       - name: Dateigrößen
-        run: ls -la site/*.json && du -sh site/db
+        run: ls -la site/*.json && du -sh site/db site/etfl
       - name: Watchlist-Zustand speichern
         if: github.ref == 'refs/heads/main'
         run: |

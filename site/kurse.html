@@ -41,10 +41,13 @@
   <aside class="wl" aria-label="Watchlist">
     <div class="wl-tools">
       <div class="wl-title"><h2 id="wlHead">Watchlist</h2><span class="note" id="wlCount"></span></div>
-      <input class="search" id="q" type="search" placeholder="Suchen, z. B. Nvidia oder UBS" aria-label="Titel suchen">
+      <div class="seg-ctl wl-view" id="view" role="group" aria-label="Ansicht">
+        <button data-v="wl" aria-pressed="true">Watchlist</button><button data-v="alle" aria-pressed="false">Alle Titel <small id="allN"></small></button>
+      </div>
+      <input class="search" id="q" type="search" placeholder="Suchen: Aktie, ETF, Rohstoff oder ISIN" aria-label="Titel suchen">
       <div class="wl-filter">
         <div class="seg-ctl" id="region" role="group" aria-label="Region">
-          <button data-r="" aria-pressed="true">Alle</button><button data-r="us" aria-pressed="false">USA</button><button data-r="ch" aria-pressed="false">Schweiz</button><button data-r="asia" aria-pressed="false">Asien</button><button data-r="adaptive" aria-pressed="false">Adaptiv</button><button data-r="db" aria-pressed="false">Datenbank</button>
+          <button data-r="" aria-pressed="true">Alle</button><button data-r="us" aria-pressed="false">USA</button><button data-r="ch" aria-pressed="false">Schweiz</button><button data-r="asia" aria-pressed="false">Asien</button><button data-r="adaptive" aria-pressed="false">Adaptiv</button>
         </div>
         <label class="sortl">Sortieren
           <select class="select" id="sort">

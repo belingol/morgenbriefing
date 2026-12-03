@@ -133,7 +133,7 @@ function kzHtml(h) {
     const ms = m => m != null ? 'Branche ' + num(m, 1) : '';
     out += `<h3>Bewertung und Qualität <small class="note">farbig = besser oder schlechter als der Branchenschnitt</small></h3><div class="kts">
       ${tile('KGV', cmp(kz.pe, med.pe, true, f1), ms(med.pe))}${tile('KGV erwartet', cmp(kz.fpe, med.fpe, true, f1), ms(med.fpe))}${tile('Kurs/Buchwert', cmp(kz.pb, med.pb, true, f1), ms(med.pb))}
-      ${tile('Dividende', kz.dy != null ? fp(kz.dy) : '–', kz.pay != null ? 'Ausschüttung ' + num(kz.pay, 0) + ' %' : '')}${tile('Umsatzwachstum', cmp(kz.rg, med.rg, false, fp), ms(med.rg))}${tile('Gewinnwachstum', cmp(kz.eg, med.eg, false, fp), ms(med.eg))}
+      ${tile('Dividende', kz.dy != null ? fp(kz.dy) : '–', kz.pay != null ? 'Ausschüttung ' + num(kz.pay, 0) + ' %' : '')}${tile('Umsatz Quartal ggü. Vorjahr', cmp(kz.rg, med.rg, false, fp), ms(med.rg))}${tile('Gewinn Quartal ggü. Vorjahr', cmp(kz.eg, med.eg, false, fp), ms(med.eg))}
       ${tile('Gewinnmarge', cmp(kz.pm, med.pm, false, fp), ms(med.pm))}${tile('Eigenkapitalrendite', cmp(kz.roe, med.roe, false, fp), ms(med.roe))}${tile('Verschuldung', kz.de != null ? num(kz.de, 2) : '–', 'Schulden / Eigenkapital')}
       ${tile('Beta', kz.beta != null ? num(kz.beta, 2) : '–', 'Schwankung zum Markt')}${tile('Börsenwert', kz.mc != null ? num(kz.mc, kz.mc >= 100 ? 0 : 1) + ' Mrd.' : '–', kz.fcur || '')}</div>`;
   }
