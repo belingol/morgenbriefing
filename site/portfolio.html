@@ -32,13 +32,14 @@
     </div>
     <div class="pf-actions">
       <button class="pbtn primary" id="addBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Position</button>
-      <button class="pbtn" data-act="bulk" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m21 15-5-5-8 9"/></svg>Screenshot</button>
+      <button class="pbtn imp" data-act="bulk" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>CSV importieren</button>
       <button class="pbtn" id="cashBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6.5 9.5v5M17.5 9.5v5"/></svg>Bargeld</button>
       <div class="pf-menu">
-        <button class="pbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Daten: exportieren, importieren, löschen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5"/><path d="M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg><span class="l">Daten</span></button>
+        <button class="pbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Daten: sichern, laden, löschen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5"/><path d="M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg><span class="l">Daten</span></button>
         <div class="pf-pop" id="menu" hidden>
-          <button type="button" data-act="export"><b>Exportieren</b><small>Als Datei speichern</small></button>
-          <button type="button" data-act="import"><b>Importieren</b><small>Datei von einem anderen Gerät laden</small></button>
+          <button type="button" data-act="export"><b>Sichern</b><small>Portfolio als Datei speichern</small></button>
+          <button type="button" data-act="import"><b>Sicherung laden</b><small>Datei von einem anderen Gerät laden</small></button>
+          <button type="button" data-act="bulk"><b>Broker-CSV importieren</b><small>Positionen aus dem Export deines Brokers</small></button>
           <button type="button" data-act="clear" class="danger"><b>Alles löschen</b><small>Alle Positionen auf diesem Gerät entfernen</small></button>
         </div>
       </div>
@@ -48,15 +49,14 @@
   <div id="confirm" class="pf-confirm" hidden role="alertdialog" aria-live="polite"></div>
   <div id="toast" class="pf-toast" role="status" aria-live="polite"></div>
 
-  <div class="pf-grid" id="grid">
-    <section class="pf-left" id="left" aria-label="Übersicht und Positionen"></section>
-    <aside class="pf-right" id="right" aria-label="Diversifikation und Vorschläge"></aside>
-  </div>
+  <div class="ptabs-wrap" id="tabs"></div>
+  <div id="view" class="pf-view"></div>
 
   <p class="foot">
     <svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-    Deine Positionen bleiben nur auf diesem Gerät gespeichert. Mit Export und Import nimmst du sie auf ein anderes Gerät mit.
-    Kurse von Yahoo Finance, je nach Börse bis zu 15 Minuten verzögert, in Franken umgerechnet. Schwankung und Korrelation sind grobe Schätzungen aus Wochenkursen. Keine Anlageberatung.
+    Deine Positionen bleiben nur auf diesem Gerät gespeichert. Mit «Daten › Sichern» nimmst du sie auf ein anderes Gerät mit.
+    Kurse von Yahoo Finance, je nach Börse bis zu 15 Minuten verzögert, in Franken umgerechnet. Schwankung, Korrelation und Empfehlungen sind rechnerische Schätzungen aus Kursen, Analystendaten und Kennzahlen.
+    <b>Keine Anlageberatung.</b> Entscheide selbst und informiere dich zusätzlich.
   </p>
 </main>
 
@@ -66,8 +66,12 @@
 <dialog class="pf-dlg pfi" id="imp" aria-labelledby="impTitle">
   <div class="pf-form" id="impBody"></div>
 </dialog>
+<dialog class="pf-dlg pfd" id="det" aria-labelledby="detTitle">
+  <div class="pd" id="detBody"></div>
+</dialog>
 <script src="common.js"></script>
 <script src="portfolio.js"></script>
+<script src="portfolio-detail.js"></script>
 <script src="portfolio-import.js"></script>
 </body>
 </html>

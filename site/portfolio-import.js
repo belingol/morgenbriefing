@@ -1,19 +1,20 @@
-// Portfolio: mehrere Positionen auf einmal eintragen, aus einem Screenshot (Texterkennung im Browser) oder eingefügtem Text / CSV
+// Portfolio: Depot aus dem CSV-Export eines Brokers importieren (oder eingefügten Text). Läuft nur im Browser.
 (function () {
 'use strict';
 const M = window.MB, P = window.MBPF;
 if (!M || !P) return;
-const { esc, badge, label, fmtP } = M;
-// Texterkennung: Tesseract.js, wird erst beim ersten Bild geladen. Das Bild bleibt auf dem Gerät.
-const TESS_URL = 'https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js';
+const { esc, label, fmtP } = M;
+const fold = P.fold;
 
 const dlg = document.getElementById('imp'), body = document.getElementById('impBody');
-const S = { stage: 'in', text: '', rows: [], skipped: [], src: '', plat: null, other: '', replace: false, err: '', busy: '', pct: 0, run: 0 };
+const S = { stage: 'in', text: '', file: '', table: null, map: null, rows: [], skipped: [], plat: null, other: '', replace: false, err: '' };
 
 // ---------- Zahlen
-const NUM_RE = /[+\-−]?\d{1,3}(?:['’  ]\d{3})+(?:[.,]\d+)?|[+\-−]?\d+(?:[.,]\d+)?/g;
+const NUM_RE = /[+\-−]?\d{1,3}(?:['’  ]\d{3})+(?:[.,]\d+)?|[+\-−]?\d+(?:[.,]\d+)?/g;
 function toNum(s) {
-  let t = String(s).replace(/−/g, '-').replace(/['’  \s]/g, '');
+  if (s == null) return null;
+  let t = String(s).replace(/−/g, '-').replace(/[A-Za-z$€£%\s'’  ]/g, '').replace(/^\((.*)\)$/, '-$1');
+  if (!t || t === '-' || !/\d/.test(t)) return null;
   const c = t.lastIndexOf(','), d = t.lastIndexOf('.');
   if (c >= 0 && d >= 0) t = c > d ? t.replace(/\./g, '').replace(',', '.') : t.replace(/,/g, '');
   else if (c >= 0) {
@@ -23,49 +24,31 @@ function toNum(s) {
   const v = parseFloat(t);
   return isFinite(v) ? v : null;
 }
-const QTY_BEFORE = /(?:stk|stück|stueck|anzahl|menge|qty|quantity|shares|units|bestand|nominal|pcs)\.?\s*:?\s*$/i;
-const QTY_AFTER = /^\s*(?:x\b|×|stk|stück|stueck|st\.|shares|units|pcs|aktien|anteile|titel)/i;
-const COST_BEFORE = /(?:@|einstand\w*|kaufkurs|kaufpreis|ø|avg\.?|average|durchschn\w*|cost|gekauft zu|kauf)\s*:?\s*$/i;
-const MONEY_BEFORE = /(?:chf|usd|eur|gbp|\$|€|£|fr\.?)\s*$/i;
-const MONEY_AFTER = /^\s*(?:chf|usd|eur|gbp|hkd|jpy|\$|€|£|fr\b)/i;
-// Datum, Uhrzeit, ISIN und Börsenkürzel mit Ziffern (0700.HK, 7203.T) zuerst entfernen
-function scrub(line) {
-  return line
-    .replace(/\b\d{1,2}[./]\d{1,2}[./]\d{2,4}\b/g, ' ')
-    .replace(/\b\d{4}-\d{2}-\d{2}\b/g, ' ')
-    .replace(/\b\d{1,2}:\d{2}(?::\d{2})?\b/g, ' ')
-    .replace(/\b[A-Z]{2}[A-Z0-9]{9}\d\b/g, ' ')
-    .replace(/\b\d{3,6}\.(?:HK|T|KS|KQ|SS|SZ|TW|TWO|NS|BO|SI|AX)\b/gi, ' ');
-}
 function numsIn(line) {
-  const out = [], re = new RegExp(NUM_RE.source, 'g');
-  let m;
-  while ((m = re.exec(line))) {
-    const raw = m[0], i = m.index, before = line.slice(Math.max(0, i - 16), i), after = line.slice(i + raw.length, i + raw.length + 8);
-    if (/[A-Za-zÄÖÜäöü]$/.test(before)) continue;             // Teil eines Wortes, z. B. B2
-    if (/^[A-WYZa-wyz]/.test(after)) continue;                // 3M, 5G … (x für «12x» bleibt)
-    const v = toNum(raw);
-    if (v == null) continue;
-    out.push({ v: Math.abs(v), raw, pct: /^\s*%/.test(after), signed: /^[+\-−]/.test(raw),
-      qtyL: QTY_BEFORE.test(before) || QTY_AFTER.test(after), costL: COST_BEFORE.test(before),
-      money: MONEY_BEFORE.test(before) || MONEY_AFTER.test(after) });
+  const out = []; let m; NUM_RE.lastIndex = 0;
+  while ((m = NUM_RE.exec(line))) {
+    const v = toNum(m[0]); if (v == null) continue;
+    const after = line.slice(m.index + m[0].length, m.index + m[0].length + 2);
+    out.push({ v: Math.abs(v), pct: /^\s?%/.test(after) });
   }
   return out;
 }
+const ISIN_RE = /\b([A-Z]{2}[A-Z0-9]{9}\d)\b/;
+const CUR_RE = /\b(CHF|USD|EUR|GBP|GBX|GBp|JPY|HKD|CAD|AUD|SEK|NOK|DKK|SGD|CNY)\b/;
 
-// ---------- Titel erkennen
-const fold = P.fold;
-const STOP = new Set('USD CHF EUR GBP JPY HKD CNY AG SA INC CORP CO LTD PLC NV SE ETF ADR KAUF BUY SELL TOTAL WERT GESAMT DEPOT CASH AKTIEN AKTIE STK PCS ISIN OK THE AND FOR ALL NEW ONE ON OFF PL GV KURS PREIS MARKT HEUTE TAG YTD MAX MIN DE CH US EU IN AM PM NOW BUY HOLD'.split(' '));
-const SUFFIX = /\b(?:inc|incorporated|pbc|llc|lp|gmbh|kgaa|bhd|tbk|pcl|corp|corporation|co|company|ltd|limited|plc|ag|sa|nv|se|spa|asa|ab|oyj|holding|holdings|group|gruppe|the|class [abc]|cl [abc]|reg|namen|inhaber|adr|ord|shs|registered|aktie|aktien|n)\b/g;
+// ---------- Titel finden
+const STOP = new Set('USD CHF EUR GBP JPY HKD CNY AG SA INC CORP CO LTD PLC NV SE ETF ETC ADR KAUF BUY SELL TOTAL WERT GESAMT DEPOT CASH AKTIEN AKTIE STK PCS ISIN OK THE AND FOR ALL NEW ONE ON OFF PL GV KURS PREIS MARKT HEUTE TAG YTD MAX MIN DE CH US EU IN AM PM NOW HOLD ACC DIST UCITS'.split(' '));
+const SUFFIX = /\b(?:inc|incorporated|pbc|llc|lp|gmbh|kgaa|bhd|tbk|pcl|corp|corporation|co|company|ltd|limited|plc|ag|sa|nv|se|spa|asa|ab|oyj|holding|holdings|group|gruppe|the|class [abc]|cl [abc]|reg|namen|inhaber|adr|ord|shs|registered|aktie|aktien|n|ucits|etf|acc|dist|usd|chf|eur)\b/g;
 const core = n => fold(n).replace(/[^a-z0-9& ]+/g, ' ').replace(SUFFIX, ' ').replace(/\s+/g, ' ').trim();
 let IDX = null, IDX_N = 0;
 function index() {
   const items = P.items();
   if (IDX && IDX_N === items.length) return IDX;
   const names = new Map(), ticks = new Map();
-  const put = (map, k, it) => { if (!k) return; const o = map.get(k); if (!o || (o.db && !it.db)) map.set(k, it); };
+  const rank = it => (it.db || it.list ? 1 : 0);
+  const put = (map, k, it) => { if (!k) return; const o = map.get(k); if (!o || rank(it) < rank(o)) map.set(k, it); };
   for (const it of items) {
-    if (it.cls === 'fx') continue;
+    if (it.cls === 'fx' || it.man) continue;
     const c = core(it.name);
     if (c.length >= 3) put(names, c, it);
     const f = fold(it.name).replace(/[^a-z0-9& ]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -77,80 +60,65 @@ function index() {
   IDX_N = items.length;
   return IDX;
 }
-// Bester Titel in einer Zeile; loose = auch kleingeschriebene Kürzel (getippter Text)
-function matchLine(line, loose) {
+function bySymbol(sym, isin) {
+  if (!sym) return null;
+  const s = String(sym).trim().toUpperCase();
+  const X = index();
+  const direct = P.byId(s) || P.byId(s.replace(/\s+/g, '.'));
+  if (direct && !direct.man && direct.cls !== 'fx') return direct;
+  const cc = isin ? isin.slice(0, 2) : '';
+  // Börsenkürzel mit Endung: NESN.SW, NESN SW, NESN:SW, SIX:NESN
+  const m = s.match(/^(?:[A-Z]{2,5}:)?([A-Z0-9]{1,8})(?:[.\s:\-]([A-Z]{1,4}))?$/);
+  if (m) {
+    const base = m[1];
+    if (cc === 'CH' || m[2] === 'SW' || m[2] === 'VX' || m[2] === 'SE' && cc === 'CH') { const it = P.byId(base + '.SW'); if (it) return it; }
+    const it = X.ticks.get(base);
+    if (it && !STOP.has(base)) return it;
+  }
+  return null;
+}
+function byName(name) {
+  if (!name) return null;
+  const X = index();
+  const c = core(name);
+  if (c.length >= 3) {
+    const exact = X.names.find(([k]) => k === c);
+    if (exact) return exact[1];
+  }
+  const L = ' ' + fold(name).replace(/[^a-z0-9& ]+/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+  let best = null;
+  for (const [k, it] of X.names) {
+    if (best && k.length < best.k.length) break;
+    if (k.length >= 4 && L.includes(' ' + k + ' ')) { if (!best || (it.db || it.list ? 1 : 0) < (best.it.db || best.it.list ? 1 : 0)) best = { k, it }; }
+  }
+  return best && best.k.length >= Math.min(8, c.length * 0.5) ? best.it : null;
+}
+// Bester Titel in einer Zeile mit freiem Text (eingefügte Liste)
+function matchLine(line) {
   const X = index();
   const L = ' ' + fold(line).replace(/[^a-z0-9& ]+/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
   let best = null;
+  const isin = (line.match(ISIN_RE) || [])[1];
+  if (isin && P.byIsin(isin)) return { it: P.byIsin(isin), tok: isin };
   for (const [k, it] of X.names) {
     if (best && k.length * 1.5 + 2 < best.score) break;
-    if (L.includes(' ' + k + ' ')) {
-      const sc = k.length * 1.5 + (it.db ? 0 : 1);
-      if (!best || sc > best.score) best = { it, score: sc, tok: null };
-    }
+    if (L.includes(' ' + k + ' ')) { const sc = k.length * 1.5 + (it.db || it.list ? 0 : 1); if (!best || sc > best.score) best = { it, score: sc, tok: null }; }
   }
-  const toks = line.match(/[A-Za-z0-9][A-Za-z0-9.\-&]*/g) || [];
-  for (const raw of toks) {
+  for (const raw of line.match(/[A-Za-z0-9][A-Za-z0-9.\-&]*/g) || []) {
     const t = raw.replace(/[.\-](?:SW|US|HK|T|DE|L|PA|AS|MI|N|O|Q|UN|UW|VX|SE|EB)$/i, '');
     if (t.length < 2 || t.length > 7) continue;
-    if (!loose && t !== t.toUpperCase()) continue;
-    if (loose && t.length < 3 && t !== t.toUpperCase()) continue;
+    if (t.length < 3 && t !== t.toUpperCase()) continue;
     const u = t.toUpperCase();
     if (STOP.has(u) || /^\d/.test(u)) continue;
-    const it = X.ticks.get(u);
-    if (!it) continue;
-    const sc = u.length + 1.5 + (it.db ? 0 : 1);
+    const it = X.ticks.get(u); if (!it) continue;
+    const sc = u.length + 1.5 + (it.db || it.list ? 0 : 1);
     if (!best || sc > best.score) best = { it, score: sc, tok: raw };
   }
   return best;
 }
-const CASH_RE = /\b(?:bargeld|cash|guthaben|kontostand|konto|saldo|liquiditat|liquiditaet|verfugbar|verfuegbar|available|buying power|kaufkraft)\b/;
-function cashOf(line) {
-  const f = fold(line);
-  if (!CASH_RE.test(f)) return null;
-  const cur = (line.match(/\b(CHF|USD|EUR)\b/i) || [])[1];
-  const n = numsIn(scrub(line)).filter(x => !x.pct);
-  if (!n.length) return null;
-  return { cash: cur ? cur.toUpperCase() : 'CHF', qty: n[0].v };
-}
+const CASH_RE = /\b(?:bargeld|cash|guthaben|kontostand|konto|saldo|liquiditat|liquiditaet|liquidity|verfugbar|verfuegbar|available|buying power|kaufkraft|geldmarktkonto|devisen)\b/;
 
-// Anzahl in einem Block wählen: beschriftet, sonst Anzahl × Kurs ≈ ein anderer Betrag im Block, sonst erste Zahl
-function pickQty(it, nums, typed) {
-  const c = nums.filter(n => !n.pct && n.v > 0);
-  const lab = c.find(n => n.qtyL);
-  const costN = c.find(n => n.costL);
-  const res = { qty: null, cost: costN ? costN.v : null, sure: false };
-  if (lab) { res.qty = lab.v; res.sure = true; return res; }
-  const price = it && it.q && it.q.p > 0 ? it.q.p : null;
-  if (price) {
-    const r = P.toCHF(P.curOf(it));
-    const prices = [price]; if (r && r.rate) prices.push(price * r.rate);
-    let bestPair = null;
-    for (const a of c) {
-      if (a.signed || a === costN) continue;
-      for (const b of c) {
-        if (a === b || b.v <= 0) continue;
-        for (const pr of prices) {
-          const e = Math.abs(a.v * pr - b.v) / b.v;
-          if (e < 0.07 && a.v * pr > 0 && (!bestPair || e < bestPair.e)) bestPair = { a, e };
-        }
-      }
-    }
-    if (bestPair) { res.qty = bestPair.a.v; res.sure = true; return res; }
-  }
-  const free = c.filter(n => !n.signed && !n.money && n !== costN);
-  if (typed) {
-    if (free[0]) res.qty = free[0].v;
-    if (res.cost == null && free[1] && price && free[1].v > price * 0.1 && free[1].v < price * 10) res.cost = free[1].v;
-    res.sure = !!free[0];
-    return res;
-  }
-  const notPrice = free.filter(n => !price || Math.abs(n.v - price) / price > 0.04);
-  if (notPrice[0]) res.qty = notPrice[0].v;
-  return res;
-}
-
-// ---------- CSV / Tabelle
+// ---------- CSV lesen
 function splitRow(line, d) {
   const out = []; let cur = '', q = false;
   for (let i = 0; i < line.length; i++) {
@@ -162,225 +130,282 @@ function splitRow(line, d) {
   out.push(cur.trim());
   return out;
 }
-function parseTable(lines) {
-  const head = lines[0];
-  let d = null;
-  for (const c of ['\t', ';', ',', '|']) if (splitRow(head, c).length >= 3) { d = c; break; }
+function delimOf(lines) {
+  let best = null;
+  for (const d of [';', '\t', ',', '|']) {
+    const counts = lines.slice(0, 40).map(l => splitRow(l, d).length).filter(n => n >= 3);
+    if (counts.length < 2) continue;
+    const freq = {}; for (const n of counts) freq[n] = (freq[n] || 0) + 1;
+    const top = Math.max(...Object.values(freq));
+    const sc = top * 10 + counts.length;
+    if (!best || sc > best.sc) best = { d, sc };
+  }
+  return best ? best.d : null;
+}
+// Spalten-Rollen: Erkennung über die Überschrift (deutsch, englisch, französisch, italienisch)
+const ROLES = [
+  ['isin', 'ISIN', /^isin$|\bisin\b/],
+  ['sym', 'Symbol', /^(symbol|ticker|kurzel|kuerzel|code|ticker symbol|symbole|simbolo|wkn|valor|valorennummer|valoren nr|valorennr|security id|symbol\/isin)$|\bsymbol\b|\bticker\b/],
+  ['name', 'Name', /^(name|titel|bezeichnung|instrument|wertpapier|description|produkt|product|security|asset|beschreibung|libelle|titolo|designation|denomination|position|anlage|financial instrument|instrument name|wertschrift|valeur|titre)$|bezeichnung|wertpapier|description|beschreibung|instrument|produkt|security name|asset name|^name|titel$/],
+  ['qty', 'Anzahl', /^(anzahl|menge|stuck|stueck|stk|bestand|quantity|qty|shares|units|nominal|quantite|quantita|anteile|bestand stuck|amount|position)$|anzahl|menge|quantit|stuck|stueck|nominal|bestand|shares|\bunits\b|\bqty\b/],
+  ['costT', 'Einstandswert', /einstandswert|kaufwert|cost basis|investiert|anschaffungswert|total cost|kostenbasis|einstand total|einstandskosten|valeur d.acquisition|book cost/],
+  ['cost', 'Einstandspreis', /einstand|kaufkurs|kaufpreis|avg|average|durchschn|cost price|ø|prix de revient|prix moyen|prezzo medio|purchase price|open price|gak|mittlerer/],
+  ['price', 'Kurs', /^(kurs|preis|price|cours|prezzo|last|close|schlusskurs|letzter kurs|aktueller kurs|marktkurs|market price|current price|last price|close price|mark price|quote|kurs aktuell)$|\bkurs\b|schlusskurs|price$|^price|cours/],
+  ['value', 'Marktwert', /marktwert|kurswert|market value|position value|lokaler wert|current value|bewertung|totalwert|gesamtwert|^wert$|^value$|wert in|valeur de marche|valore|valeur|montant|wert$/],
+  ['cur', 'Währung', /^(wahrung|waehrung|currency|whg|ccy|devise|valuta|curr|cur)$|wahrung|waehrung|currency|devise/],
+  ['type', 'Art', /^(art|typ|type|anlageklasse|asset class|asset category|asset type|kategorie|category|instrumenttyp|product type|security type|gattung|anlageart|wertschriftenart)$|anlageklasse|asset class|asset categ|asset type|security type|instrument type/],
+];
+const ROLE_NAME = Object.fromEntries(ROLES.map(r => [r[0], r[1]]));
+function mapHeader(H) {
+  const f = H.map(h => fold(h).replace(/[_*:]+/g, ' ').replace(/\s+/g, ' ').trim());
+  const map = {};
+  const used = new Set();
+  for (const [role, , re] of ROLES) {
+    for (let i = 0; i < f.length; i++) {
+      if (used.has(i) || !f[i]) continue;
+      if (role === 'price' && /einstand|kauf|avg|average|cost|durchschn|prix de revient|purchase/.test(f[i])) continue;
+      if (role === 'value' && /einstand|kauf|cost|gewinn|g\/v|p\/l|profit|unrealized|change|veranderung|perf/.test(f[i])) continue;
+      if (role === 'qty' && /wert|value|preis|price|kurs/.test(f[i])) continue;
+      if (re.test(f[i])) { map[role] = i; used.add(i); break; }
+    }
+  }
+  // Degiro: «Symbol/ISIN» in einer Spalte
+  if (map.sym != null && map.isin == null && /isin/.test(f[map.sym])) map.isin = map.sym;
+  // Lokaler Wert vor Wert in Basiswährung
+  const loc = f.findIndex(h => /lokal|local|in kurswahrung|local value/.test(h));
+  if (loc >= 0) map.value = loc;
+  return map;
+}
+function headerScore(row, sec) {
+  const map = mapHeader(row);
+  let s = Object.keys(map).length;
+  if (map.qty == null) s -= 5;
+  if (map.name == null && map.sym == null && map.isin == null) s -= 5;
+  if (sec && /position|holding|portfolio|bestand|depot|offene/.test(fold(sec))) s += 2;
+  return s;
+}
+// ganze Tabelle lesen, Kopfzeile finden (auch mit Vorspann und Abschnitten wie bei Interactive Brokers)
+function readTable(text) {
+  const lines = String(text || '').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split('\n').filter(l => l.trim());
+  if (lines.length < 2) return null;
+  const d = delimOf(lines);
   if (!d) return null;
-  const H = splitRow(head, d).map(h => fold(h));
-  const find = re => H.findIndex(h => re.test(h));
-  const iQty = find(/anzahl|menge|quantit|qty|stuck|stueck|bestand|shares|units|nominal|position$/);
-  if (iQty < 0) return null;
-  const iSym = find(/symbol|ticker|kurzel|kuerzel|code|valor/);
-  const iName = find(/name|titel|bezeichnung|instrument|wertpapier|description|produkt|security|asset|beschreibung/);
-  const iCost = find(/einstand|kaufkurs|kaufpreis|avg|average|durchschn|cost/);
-  const iIsin = find(/isin/);
+  const R = lines.map(l => splitRow(l, d));
+  let best = null;
+  for (let i = 0; i < Math.min(R.length - 1, 400); i++) {
+    const r = R[i];
+    if (r.filter(Boolean).length < 3) continue;
+    // Abschnitt + "Header" in den ersten Spalten (z. B. "Open Positions,Header,...")
+    let off = 0, sec = '';
+    if (r.length > 3 && /^(header|kopf)$/i.test(r[1])) { off = 2; sec = r[0]; }
+    const sc = headerScore(r.slice(off), sec);
+    if (!best || sc > best.sc) best = { i, sc, off, sec };
+  }
+  if (!best || best.sc < 1) return null;
+  const head = R[best.i].slice(best.off);
+  const data = [];
+  for (let j = best.i + 1; j < R.length; j++) {
+    const r = R[j];
+    if (best.sec) {
+      if (r[0] !== best.sec) continue;
+      if (/^(header|kopf)$/i.test(r[1])) continue;
+      if (!/^data$/i.test(r[1])) continue;
+      if (/total|summe/i.test(r[2] || '') && r.length > 3 && /total|summe/i.test(r.slice(2, 5).join(' '))) continue;
+      data.push(r.slice(best.off));
+    } else {
+      if (r.length < Math.max(2, head.length - 3)) continue;
+      if (headerScore(r, '') >= best.sc && j > best.i + 1) continue; // wiederholte Kopfzeile
+      data.push(r);
+    }
+  }
+  return { d, head, data, sec: best.sec };
+}
+function kindFrom(type, name, isin) {
+  const t = fold(type + ' ' + name);
+  if (/\betf\b|\betc\b|\betn\b|fonds|fund|ucits|ishares|vanguard|xtrackers|spdr|amundi|lyxor|wisdomtree|invesco|swisscanto|zkb gold|ubs etf|\bsicav\b/.test(t)) return 'etf';
+  if (/anleihe|obligation|bond|note|treasury|kassenobli/.test(t)) return 'bond';
+  if (/krypto|crypto|bitcoin|ethereum|coin/.test(t)) return 'crypto';
+  if (/rohstoff|commodit|gold|silber|silver|platin|palladium|future/.test(t)) return 'cmd';
+  if (/aktie|stock|share|equity|action|azione|titel|common/.test(t)) return 'stock';
+  return isin ? 'stock' : 'other';
+}
+function curGuess(isin, cell) {
+  const m = String(cell || '').match(CUR_RE);
+  if (m) return m[1] === 'GBX' || m[1] === 'GBp' ? 'GBp' : m[1];
+  if (!isin) return null;
+  return { CH: 'CHF', US: 'USD', DE: 'EUR', FR: 'EUR', NL: 'EUR', IT: 'EUR', ES: 'EUR', AT: 'EUR', BE: 'EUR', FI: 'EUR', GB: 'GBP', JP: 'JPY', HK: 'HKD', CA: 'CAD', SE: 'SEK', NO: 'NOK', DK: 'DKK' }[isin.slice(0, 2)] || null;
+}
+// Zeilen der Tabelle in Positionen übersetzen
+function fromTable(T, map) {
   const rows = [], skipped = [];
-  for (const line of lines.slice(1)) {
-    const f = splitRow(line, d);
-    if (f.length < 2 || !f.some(Boolean)) continue;
-    const sym = iSym >= 0 ? f[iSym] : '', name = iName >= 0 ? f[iName] : '';
-    let m = sym ? matchLine(sym, true) : null;
-    if (!m && name) m = matchLine(name, true);
-    if (!m) m = matchLine(f.filter((_, i) => i !== iQty && i !== iCost && i !== iIsin).join(' '), false);
-    const qty = toNum(f[iQty]);
-    const cost = iCost >= 0 ? toNum(f[iCost]) : null;
-    const src = [sym, name].filter(Boolean).join(' · ') || line;
-    if (!m) { const c = cashOf(line); if (c) { rows.push(Object.assign(c, { src })); continue; } }
-    if (!m && !(qty > 0)) { skipped.push(line); continue; }
-    rows.push({ id: m ? m.it.id : null, q: m ? '' : (name || sym), qty: qty != null ? Math.abs(qty) : null, cost: cost > 0 ? cost : null, src, sure: !!m && qty > 0 });
+  const g = (r, k) => map[k] != null ? String(r[map[k]] == null ? '' : r[map[k]]).trim() : '';
+  for (const r of T.data) {
+    const name = g(r, 'name'), symRaw = g(r, 'sym'), type = g(r, 'type');
+    const isin = ((g(r, 'isin') || symRaw || name).toUpperCase().match(ISIN_RE) || [])[1] || null;
+    const sym = symRaw && !ISIN_RE.test(symRaw.toUpperCase()) ? symRaw : '';
+    const qtyV = toNum(g(r, 'qty'));
+    const price = toNum(g(r, 'price'));
+    const value = toNum(g(r, 'value'));
+    let cost = toNum(g(r, 'cost'));
+    const costT = toNum(g(r, 'costT'));
+    const cur = curGuess(null, g(r, 'cur')) || curGuess(null, g(r, 'price')) || curGuess(null, g(r, 'value')) || curGuess(null, (name.match(/\(([A-Z]{3})\)/) || [])[1]) || curGuess(isin, '');
+    const src = [name, sym, isin].filter(Boolean).join(' · ') || r.filter(Boolean).slice(0, 4).join(' · ');
+    const all = fold(r.join(' '));
+    if (!name && !sym && !isin) { if (r.some(Boolean)) skipped.push(r.filter(Boolean).join(' · ')); continue; }
+    if (/^(total|summe|gesamt|subtotal|zwischensumme)\b/.test(fold(name || sym))) continue;
+    // Bargeld-Zeile
+    if ((CASH_RE.test(fold(name + ' ' + symRaw + ' ' + type)) || /^(cash|bargeld|liquiditat)/.test(fold(type))) && !isin) {
+      const amt = value != null ? value : qtyV;
+      if (amt != null && amt > 0) rows.push({ cash: (cur && cur !== 'GBp') ? cur : 'CHF', qty: amt, src, sure: true });
+      else skipped.push(src);
+      continue;
+    }
+    const qty = qtyV != null ? Math.abs(qtyV) : null;
+    if (cost == null && costT != null && qty > 0) cost = Math.abs(costT) / qty;
+    let it = (isin && P.byIsin(isin)) || bySymbol(sym, isin) || byName(name);
+    if (it && it.man) it = null;
+    const filePrice = price != null && price > 0 ? price : value != null && qty > 0 ? Math.abs(value) / qty : null;
+    let warn = '';
+    if (it && filePrice && it.q && it.q.p > 0) {
+      const ratio = filePrice / it.q.p;
+      const sub = P.normCur(P.curOf(it)).div;
+      if (!(ratio > 0.6 && ratio < 1.6) && !(sub > 1 && ratio * sub > 0.6 && ratio * sub < 1.6) && !(ratio > 0.6 / 1.35 && ratio < 1.6 * 1.35)) warn = `Kurs in der Datei ${fmtP(filePrice)} ${cur || ''}, hier ${fmtP(it.q.p, it)} ${P.normCur(P.curOf(it)).cur}. Stimmt der Titel?`;
+    }
+    const base = { qty, cost: cost > 0 ? cost : null, src, all };
+    if (it) rows.push(Object.assign(base, { id: it.id, sure: qty > 0 && !warn, warn }));
+    else rows.push(Object.assign(base, { id: null, man: { n: name || sym || isin, k: kindFrom(type, name, isin), cur: cur || 'CHF', isin: isin || undefined, sym: sym || undefined }, price: filePrice, sure: false }));
   }
   return { rows, skipped };
 }
 
-// ---------- Zeilen (Screenshot-Text oder getippt)
-function parseText(text, fromImage) {
-  let lines = String(text || '').replace(/\r/g, '').split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  if (!lines.length) return { rows: [], skipped: [] };
-  if (!fromImage && lines.length >= 2) { const t = parseTable(lines); if (t) return t; }
-  if (!fromImage) lines = lines.flatMap(l => l.split(/\s*;\s*|,\s+(?=[A-Za-zÀ-ÿ])/)).filter(Boolean);
+// ---------- eingefügter Text ohne Tabelle: eine Position pro Zeile
+function fromLines(text) {
+  const lines = String(text || '').replace(/\r/g, '').split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(Boolean)
+    .flatMap(l => l.split(/\s*;\s*|,\s+(?=[A-Za-zÀ-ÿ])/)).filter(Boolean);
   const rows = [], skipped = [];
-  let cur = null;
-  const flush = () => {
-    if (!cur) return;
-    const r = pickQty(cur.it, cur.nums, !fromImage);
-    rows.push({ id: cur.it.id, qty: r.qty, cost: r.cost, src: cur.lines.join(' · '), sure: r.sure });
-    cur = null;
-  };
   for (const line of lines) {
-    const c = cashOf(line);
-    const m = c ? null : matchLine(line, !fromImage);
-    if (c) { flush(); rows.push(Object.assign(c, { src: line, sure: true })); continue; }
-    if (m) {
-      let rest = scrub(line);
-      if (m.tok) rest = rest.replace(m.tok, ' ');
-      const nums = numsIn(rest);
-      if (cur && cur.it === m.it && fromImage) { cur.lines.push(line); cur.nums.push(...nums); continue; }
-      flush();
-      cur = { it: m.it, lines: [line], nums };
-      if (!fromImage) flush();
-      continue;
+    const f = fold(line);
+    if (CASH_RE.test(f)) {
+      const cur = (line.match(/\b(CHF|USD|EUR|GBP)\b/i) || [])[1];
+      const n = numsIn(line).filter(x => !x.pct);
+      if (n.length) { rows.push({ cash: cur ? cur.toUpperCase() : 'CHF', qty: n[0].v, src: line, sure: true }); continue; }
     }
-    // Zeile ohne Titel: im Screenshot gehören Zahlen darunter oft noch zur Position darüber
-    if (fromImage && cur && cur.lines.length < 4 && /\d/.test(line)) { cur.lines.push(line); cur.nums.push(...numsIn(scrub(line))); continue; }
-    flush();
-    if (!fromImage && /\d/.test(line)) {
-      const nums = numsIn(scrub(line)).filter(n => !n.pct);
+    const m = matchLine(line);
+    let rest = line.replace(ISIN_RE, ' ');
+    if (m && m.tok) rest = rest.replace(m.tok, ' ');
+    const nums = numsIn(rest.replace(/\b\d{1,2}[./]\d{1,2}[./]\d{2,4}\b/g, ' ')).filter(n => !n.pct && n.v > 0);
+    const at = rest.match(/(?:@|zu|à|a)\s*([\d'’.,]+)/i);
+    const cost = at ? toNum(at[1]) : null;
+    const qty = nums.length ? nums[0].v : null;
+    if (m) { rows.push({ id: m.it.id, qty, cost: cost > 0 && cost !== qty ? cost : null, src: line, sure: qty > 0 }); continue; }
+    if (/\d/.test(line) && /[A-Za-z]{3}/.test(line)) {
       const word = line.replace(NUM_RE, ' ').replace(/[@x×]/g, ' ').replace(/\s+/g, ' ').trim();
-      rows.push({ id: null, q: word, qty: nums[0] ? nums[0].v : null, cost: nums[1] && nums[1].costL ? nums[1].v : null, src: line, sure: false });
+      rows.push({ id: null, q: word, qty, cost: null, src: line, sure: false });
       continue;
     }
-    if (/[A-Za-z]{2}/.test(line) && line.length > 2) skipped.push(line);
+    skipped.push(line);
   }
-  flush();
   return { rows, skipped };
 }
-
-// ---------- Texterkennung
-let tessP = null, worker = null;
-function loadTess() {
-  if (window.Tesseract) return Promise.resolve();
-  if (!tessP) tessP = new Promise((res, rej) => {
-    const s = document.createElement('script');
-    s.src = TESS_URL; s.async = true;
-    s.onload = res; s.onerror = () => { tessP = null; rej(new Error('load')); };
-    document.head.appendChild(s);
-  });
-  return tessP;
-}
-// Bild vorbereiten: Graustufen, dunkler Modus wird invertiert, kleine Bilder vergrössert
-async function prep(file) {
-  const img = await (window.createImageBitmap ? createImageBitmap(file) : new Promise((res, rej) => {
-    const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file);
-  }));
-  const w0 = img.width, h0 = img.height;
-  const sc = w0 < 900 ? 2 : w0 > 2400 ? 2400 / w0 : 1;
-  const w = Math.round(w0 * sc), h = Math.round(h0 * sc);
-  const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
-  const cx = cv.getContext('2d', { willReadFrequently: true });
-  cx.drawImage(img, 0, 0, w, h);
-  const d = cx.getImageData(0, 0, w, h), px = d.data;
-  let sum = 0;
-  for (let i = 0; i < px.length; i += 4) { const g = 0.299 * px[i] + 0.587 * px[i + 1] + 0.114 * px[i + 2]; px[i] = g; sum += g; }
-  const dark = sum / (px.length / 4) < 110;
-  for (let i = 0; i < px.length; i += 4) { let g = px[i]; if (dark) g = 255 - g; px[i] = px[i + 1] = px[i + 2] = g; }
-  cx.putImageData(d, 0, 0);
-  return cv;
-}
-async function ocr(files) {
-  const run = ++S.run;
-  const gone = () => S.run !== run || S.stage !== 'busy';
-  S.stage = 'busy'; S.busy = 'Texterkennung wird geladen …'; S.pct = 0.03; draw();
-  try { await loadTess(); } catch (e) { if (gone()) return; return fail('Die Texterkennung liess sich nicht laden. Prüf die Internetverbindung, oder füge den Text unten ein.'); }
-  let n = 0;
-  const total = files.length;
-  try {
-    if (!worker) {
-      worker = await window.Tesseract.createWorker('eng', 1, { logger: m => {
-        if (gone()) return;
-        if (m.status === 'recognizing text') { S.busy = total > 1 ? `Bild ${n + 1} von ${total} wird gelesen …` : 'Bild wird gelesen …'; S.pct = 0.25 + 0.75 * ((n + (m.progress || 0)) / total); }
-        else { S.busy = 'Texterkennung wird geladen (nur beim ersten Mal) …'; S.pct = Math.max(S.pct, 0.03 + 0.2 * (m.progress || 0)); }
-        drawBusy();
-      } });
-      await worker.setParameters({ tessedit_pageseg_mode: '6', preserve_interword_spaces: '1' });
-    }
-    let text = '';
-    for (const f of files) {
-      if (gone()) return;
-      const cv = await prep(f);
-      const { data } = await worker.recognize(cv);
-      text += (data && data.text ? data.text : '') + '\n';
-      n++;
-    }
-    if (gone()) return;
-    S.src = text;
-    const R = parseText(text, true);
-    if (!R.rows.length) { S.text = text.trim(); return fail('Im Bild habe ich keine bekannten Titel gefunden. Unten steht der gelesene Text: korrigiere ihn und tippe auf «Erkennen», oder versuch einen schärferen Screenshot der Positionsliste.'); }
-    show(R);
-  } catch (e) {
-    if (gone()) return;
-    fail('Das Bild liess sich nicht lesen. Versuch einen anderen Screenshot oder füge den Text ein.');
+function parseAny(text) {
+  const T = readTable(text);
+  if (T && T.data.length) {
+    const map = mapHeader(T.head);
+    if (map.qty != null && (map.name != null || map.sym != null || map.isin != null)) return { T, map, R: fromTable(T, map) };
   }
+  return { T: null, map: null, R: fromLines(text) };
 }
-function fail(msg) { S.stage = 'in'; S.err = msg; draw(); }
 
 // ---------- Ansicht
 const own = () => P.positions();
-function show(R) {
-  S.rows = R.rows.map((r, i) => Object.assign({ k: 'r' + i + Date.now().toString(36), on: true }, r));
-  S.skipped = R.skipped.slice(0, 40);
+let seq = 0;
+function show(res) {
+  S.table = res.T; S.map = res.map;
+  S.rows = res.R.rows.map(r => Object.assign({ k: 'r' + (seq++), on: !!(r.cash || r.id || (r.man && r.price > 0)) && r.qty > 0 }, r));
+  S.skipped = res.R.skipped.slice(0, 60);
   S.stage = 'list'; S.err = '';
   draw();
 }
-const qtyStr = v => v == null ? '' : String(+v.toFixed(8));
+const qtyStr = v => v == null ? '' : String(+(+v).toFixed(8));
+const ok = r => r.qty > 0 && (r.cash || r.id || (r.man && r.price > 0 && r.man.n));
 function rowHtml(r) {
   const it = r.id ? P.byId(r.id) : null;
-  const cur = r.cash ? r.cash : it ? P.curOf(it) : '';
-  const left = r.cash
-    ? `<span class="av cash" aria-hidden="true">${esc(r.cash === 'CHF' ? 'Fr' : r.cash === 'EUR' ? '€' : '$')}</span><span class="ir-n"><b>Bargeld ${esc(r.cash)}</b><small>${esc(r.src || '')}</small></span>`
-    : it ? `${badge(it, 'sm')}<button type="button" class="ir-n ir-chg" data-chg="${esc(r.k)}" title="Anderen Titel wählen"><b>${esc(it.name)} <span class="ir-t">${esc(label(it))}</span></b><small>${it.q && it.q.p != null ? fmtP(it.q.p, it) + ' ' + esc(cur) : ''}${r.src ? ' · gelesen: ' + esc(r.src) : ''}</small></button>`
-    : `<span class="av" style="--b:#94A3B8" aria-hidden="true">?</span><div class="ir-n ac"><input class="search ir-q" data-q="${esc(r.k)}" type="search" placeholder="Titel suchen" value="${esc(r.q || '')}" aria-label="Titel suchen" autocomplete="off"><small>${r.src ? 'gelesen: ' + esc(r.src) : 'Titel aus der Liste wählen'}</small><div class="ac-list ir-ac" hidden role="listbox"></div></div>`;
-  const miss = r.on && (!(r.qty > 0) || (!r.cash && !r.id));
-  return `<div class="ir${r.on ? '' : ' off'}${miss ? ' miss' : ''}${!r.sure && r.on ? ' unsure' : ''}" data-k="${esc(r.k)}">
+  const cur = r.cash ? r.cash : it ? P.normCur(P.curOf(it)).cur : r.man ? r.man.cur : '';
+  let left;
+  if (r.cash) left = `<span class="av cash" aria-hidden="true">${esc(r.cash === 'CHF' ? 'Fr' : r.cash === 'EUR' ? '€' : r.cash === 'GBP' ? '£' : '$')}</span><span class="ir-n"><b>Bargeld ${esc(r.cash)}</b><small>${esc(r.src || '')}</small></span>`;
+  else if (it) left = `${P.badge(it, 'sm')}<button type="button" class="ir-n ir-chg" data-chg="${esc(r.k)}" title="Anderen Titel wählen"><b>${esc(it.name)} <span class="ir-t">${esc(label(it))}</span></b><small>${it.q && it.q.p != null ? fmtP(it.q.p, it) + ' ' + esc(cur) + ' live' : ''}${r.src ? ' · Datei: ' + esc(r.src) : ''}</small>${r.warn ? `<small class="ir-warn">${esc(r.warn)}</small>` : ''}</button>`;
+  else if (r.man) left = `<span class="av" style="--b:${P.colorFor({ man: true, cls: r.man.k })}" aria-hidden="true">${esc((r.man.n || '?').slice(0, 2).toUpperCase())}</span><div class="ir-n"><b>${esc(r.man.n)} <span class="ctag c-andere">eigener Titel</span></b><small>${esc(P.KIND[r.man.k] || '')}${r.man.isin ? ' · ' + esc(r.man.isin) : ''} · ${r.price > 0 ? 'Kurs ' + fmtP(r.price) + ' ' + esc(r.man.cur) + ' aus der Datei' : 'kein Kurs in der Datei'}</small><button type="button" class="lnk sm" data-find="${esc(r.k)}">Doch in der Liste suchen</button></div>`;
+  else left = `<span class="av" style="--b:#94A3B8" aria-hidden="true">?</span><div class="ir-n ac"><input class="search ir-q" data-q="${esc(r.k)}" type="search" placeholder="Titel suchen" value="${esc(r.q || '')}" aria-label="Titel suchen" autocomplete="off"><small>${r.src ? 'Datei: ' + esc(r.src) : 'Titel aus der Liste wählen'}</small><div class="ac-list ir-ac" hidden role="listbox"></div></div>`;
+  const miss = r.on && !ok(r);
+  return `<div class="ir${r.on ? '' : ' off'}${miss ? ' miss' : ''}${(!r.sure || r.warn) && r.on ? ' unsure' : ''}" data-k="${esc(r.k)}">
     <label class="ir-on"><input type="checkbox" data-on="${esc(r.k)}"${r.on ? ' checked' : ''} aria-label="Übernehmen"></label>
     <div class="ir-l">${left}</div>
     <label class="ir-f ir-qf"><span>${r.cash ? 'Betrag' : 'Anzahl'}</span><input class="search" data-qty="${esc(r.k)}" inputmode="decimal" value="${esc(qtyStr(r.qty))}" placeholder="fehlt"></label>
-    ${r.cash ? '<span class="ir-f ir-cf"></span>' : `<label class="ir-f ir-cf"><span>Einstand <em>${esc(cur)}</em></span><input class="search" data-cost="${esc(r.k)}" inputmode="decimal" value="${esc(qtyStr(r.cost))}" placeholder="optional"></label>`}
+    ${r.cash ? '<span class="ir-f ir-cf"></span>' : r.man && !(r.price > 0) ? `<label class="ir-f ir-cf"><span>Kurs <em>${esc(cur)}</em></span><input class="search" data-price="${esc(r.k)}" inputmode="decimal" value="" placeholder="fehlt"></label>` : `<label class="ir-f ir-cf"><span>Einstand <em>${esc(cur)}</em></span><input class="search" data-cost="${esc(r.k)}" inputmode="decimal" value="${esc(qtyStr(r.cost))}" placeholder="optional"></label>`}
     <button type="button" class="ir-x" data-rm="${esc(r.k)}" aria-label="Zeile entfernen">✕</button>
   </div>`;
 }
-function platSel() {
-  const plat = S.plat || P.platforms()[0] || 'Swissquote';
-  return `<select class="select" id="iPlat">${P.platOptions(plat)}</select>`;
+function platSel() { return `<select class="select" id="iPlat">${P.platOptions(S.plat || guessPlat() || P.platforms()[0] || 'Swissquote')}</select>`; }
+function guessPlat() {
+  const t = fold(S.file + ' ' + (S.text || '').slice(0, 3000));
+  const known = [['swissquote', 'Swissquote'], ['postfinance', 'PostFinance'], ['yuh', 'Yuh'], ['neon', 'neon'], ['saxo', 'Saxo'], ['interactive brokers', 'Interactive Brokers'], ['ibkr', 'Interactive Brokers'], ['open positions', 'Interactive Brokers'],
+    ['degiro', 'DEGIRO'], ['trading 212', 'Trading 212'], ['trading212', 'Trading 212'], ['revolut', 'Revolut'], ['raiffeisen', 'Raiffeisen'], ['zkb', 'ZKB'], ['ubs', 'UBS'], ['coinbase', 'Coinbase'], ['binance', 'Binance']];
+  for (const [k, v] of known) if (t.includes(k)) return v;
+  return null;
 }
 function curPlat() {
-  const v = S.plat || P.platforms()[0] || 'Swissquote';
+  const v = S.plat || guessPlat() || P.platforms()[0] || 'Swissquote';
   return v === '__other' ? S.other.trim() : v;
 }
+function mapHtml() {
+  if (!S.table) return '';
+  const H = S.table.head;
+  const opt = role => `<select class="select sm" data-map="${role}" aria-label="Spalte für ${esc(ROLE_NAME[role])}"><option value="">–</option>${H.map((h, i) => `<option value="${i}"${S.map[role] === i ? ' selected' : ''}>${esc(h || 'Spalte ' + (i + 1))}</option>`).join('')}</select>`;
+  const found = ROLES.filter(([k]) => S.map[k] != null).map(([k, l]) => `${l} ← «${esc(H[S.map[k]])}»`).join(', ');
+  return `<details class="imp-map"><summary>Erkannte Spalten: ${found || 'keine'}</summary>
+    <p class="note">Falls etwas falsch zugeordnet ist, hier die richtige Spalte wählen. Die Liste wird sofort neu gelesen.</p>
+    <div class="imp-mg">${['name', 'sym', 'isin', 'qty', 'cost', 'costT', 'price', 'value', 'cur', 'type'].map(k => `<label class="fld"><span>${esc(ROLE_NAME[k])}</span>${opt(k)}</label>`).join('')}</div></details>`;
+}
 function draw() {
-  const mob = window.matchMedia('(max-width: 760px)').matches;
-  let h = `<div class="fm-h"><h2 id="impTitle">Mehrere auf einmal</h2><button type="button" class="close" data-ix aria-label="Schliessen">✕</button></div>`;
+  let h = `<div class="fm-h"><h2 id="impTitle">Depot importieren</h2><button type="button" class="close" data-ix aria-label="Schliessen">✕</button></div>`;
   if (S.stage === 'in') {
     h += `<label class="imp-drop" id="iDrop">
-        <input type="file" id="iFile" accept="image/*" multiple hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m21 15-5-5-8 9"/></svg>
-        <b>Screenshot wählen</b>
-        <small>Mach in deiner Broker-App einen Screenshot der Positionsliste (Titel und Stückzahl sichtbar). Mehrere Bilder gehen auch.${mob ? '' : ' Du kannst ein Bild auch hierher ziehen oder mit Ctrl+V einfügen.'}</small>
+        <input type="file" id="iFile" accept=".csv,.txt,.tsv,text/csv,text/plain,text/tab-separated-values" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M12 18v-6M9.5 14.5 12 12l2.5 2.5"/></svg>
+        <b>CSV-Datei deines Brokers wählen</b>
+        <small>Funktioniert mit den meisten Brokern und Banken, die Spalten werden automatisch erkannt: Name, Symbol oder ISIN, Anzahl, Einstandspreis, Kurs, Währung. Du kannst die Datei auch hierher ziehen.</small>
       </label>
-      <p class="imp-or"><span>oder Text einfügen</span></p>
-      <textarea class="search imp-ta" id="iText" rows="6" placeholder="Eine Position pro Zeile, z. B.&#10;NVDA 12&#10;Nestlé 30 @ 86.50&#10;Bitcoin 0.05&#10;Bargeld CHF 2500&#10;&#10;Oder die Tabelle aus dem Broker-Export (CSV, Excel) hierher kopieren.">${esc(S.text)}</textarea>
+      <details class="imp-how"><summary>Wo finde ich die CSV-Datei?</summary>
+        <p>In der Broker-App oder im E-Banking im Depot bzw. in der Positionsübersicht nach <b>Export</b>, <b>Herunterladen</b> oder <b>CSV</b> suchen. Am Computer geht das meist einfacher als auf dem Handy. Bei Interactive Brokers geht auch der Kontoauszug als CSV, der Abschnitt «Open Positions» wird erkannt. Eine Excel-Datei vorher als CSV speichern.</p></details>
+      <p class="imp-or"><span>oder Tabelle oder Liste einfügen</span></p>
+      <textarea class="search imp-ta" id="iText" rows="5" placeholder="Tabelle aus Excel oder dem E-Banking hierher kopieren, oder eine Position pro Zeile:&#10;NVDA 12&#10;Nestlé 30 @ 86.50&#10;IE00B4L5Y983 15&#10;Gold 0.5&#10;Bargeld CHF 2500">${esc(S.text)}</textarea>
       <p class="fm-err" role="alert">${esc(S.err)}</p>
-      <div class="fm-btns"><span class="sp"></span><button type="button" class="pbtn" data-ix>Abbrechen</button><button type="button" class="pbtn primary" id="iGo">Erkennen</button></div>
-      <p class="note fm-note"><svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Die Texterkennung läuft in deinem Browser. Bilder und Text verlassen dein Gerät nicht.</p>`;
-  } else if (S.stage === 'busy') {
-    h += `<div class="imp-busy"><div class="imp-spin" aria-hidden="true"></div><b id="iBusy">${esc(S.busy)}</b><div class="imp-bar"><i id="iBar" style="width:${(S.pct * 100).toFixed(0)}%"></i></div><button type="button" class="pbtn" id="iStop">Abbrechen</button></div>`;
+      <div class="fm-btns"><span class="sp"></span><button type="button" class="pbtn" data-ix>Abbrechen</button><button type="button" class="pbtn primary" id="iGo">Einlesen</button></div>
+      <p class="note fm-note"><svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Die Datei wird nur in deinem Browser gelesen und nirgends hochgeladen.</p>`;
   } else {
     const on = S.rows.filter(r => r.on);
     const plat = curPlat();
     const onPlat = own().filter(p => p.plat === plat && !p.ex).length;
-    const missN = on.filter(r => !(r.qty > 0) || (!r.cash && !r.id)).length;
-    const unsure = on.filter(r => !r.sure && r.qty > 0 && (r.cash || r.id)).length;
-    const hint = [unsure ? `Bei ${unsure} bin ich unsicher (gelb), bitte die Anzahl prüfen.` : '', missN ? `${missN === 1 ? 'Einer Zeile fehlt' : missN + ' Zeilen fehlt'} der Titel oder die Anzahl (rot).` : ''].filter(Boolean).join(' ') || 'Kurz prüfen, dann übernehmen.';
-    h += `<p class="imp-sum">${S.rows.length ? `<b>${S.rows.length} ${S.rows.length === 1 ? 'Position' : 'Positionen'} erkannt.</b> ${hint}` : 'Noch keine Zeilen. Füge unten eine hinzu.'}</p>
+    const missN = on.filter(r => !ok(r)).length;
+    const unsure = on.filter(r => (!r.sure || r.warn) && ok(r)).length;
+    const nMan = on.filter(r => r.man && !r.id).length, nLive = on.filter(r => r.id).length;
+    const hint = [nLive ? `${nLive} mit Live-Kursen.` : '', nMan ? `${nMan} als eigener Titel mit dem Kurs aus der Datei, weil ich sie nicht in den Kursdaten finde.` : '',
+      unsure ? `Bei ${unsure} bitte kurz prüfen (gelb).` : '', missN ? `${missN === 1 ? 'Einer Zeile fehlt' : missN + ' Zeilen fehlt'} der Titel, die Anzahl oder der Kurs (rot).` : ''].filter(Boolean).join(' ');
+    h += `<p class="imp-sum">${S.rows.length ? `<b>${S.rows.length} ${S.rows.length === 1 ? 'Position' : 'Positionen'} gefunden${S.file ? ' in ' + esc(S.file) : ''}.</b> ${hint}` : 'Noch keine Zeilen. Füge unten eine hinzu.'}</p>
+      ${mapHtml()}
       <div class="fm-row imp-plat">
         <label class="fld"><span>Plattform für alle</span>${platSel()}</label>
         <label class="fld" id="iOtherW"${(S.plat === '__other') ? '' : ' hidden'}><span>Name der Plattform</span><input class="search" id="iOther" maxlength="40" placeholder="z. B. Cornèrtrader" value="${esc(S.other)}"></label>
       </div>
-      ${onPlat ? `<label class="imp-rep"><input type="checkbox" id="iRep"${S.replace ? ' checked' : ''}> Meine ${onPlat} bisherigen Positionen auf ${esc(plat)} durch diese Liste ersetzen <small>(für ein Update mit einem neuen Screenshot)</small></label>` : ''}
+      ${onPlat ? `<label class="imp-rep"><input type="checkbox" id="iRep"${S.replace ? ' checked' : ''}> Meine ${onPlat} bisherigen Positionen auf ${esc(plat)} durch diese Liste ersetzen <small>(für ein Update mit einem neuen Export)</small></label>` : ''}
       <div class="ir-list">${S.rows.map(rowHtml).join('')}</div>
       <button type="button" class="pbtn sm imp-add" id="iAdd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Zeile hinzufügen</button>
-      ${S.skipped.length ? `<details class="imp-skip"><summary>${S.skipped.length} Zeilen ohne erkannten Titel</summary><ul>${S.skipped.map((l, i) => `<li><span>${esc(l)}</span><button type="button" class="pbtn sm" data-sk="${i}">Als Position</button></li>`).join('')}</ul></details>` : ''}
-      ${S.src ? `<details class="imp-skip"><summary>Gelesenen Text anzeigen</summary><pre>${esc(S.src.trim())}</pre></details>` : ''}
+      ${S.skipped.length ? `<details class="imp-skip"><summary>${S.skipped.length} Zeilen übersprungen</summary><ul>${S.skipped.map((l, i) => `<li><span>${esc(l)}</span><button type="button" class="pbtn sm" data-sk="${i}">Als Position</button></li>`).join('')}</ul></details>` : ''}
       <p class="fm-err" role="alert">${esc(S.err)}</p>
       <div class="fm-btns"><button type="button" class="pbtn" id="iBack">Zurück</button><span class="sp"></span><button type="button" class="pbtn primary" id="iSave"${on.length ? '' : ' disabled'}>${on.length} übernehmen</button></div>`;
   }
   body.innerHTML = h;
   wire();
-}
-function drawBusy() {
-  const b = document.getElementById('iBusy'), bar = document.getElementById('iBar');
-  if (b) b.textContent = S.busy;
-  if (bar) bar.style.width = (S.pct * 100).toFixed(0) + '%';
 }
 const rowOf = k => S.rows.find(r => r.k === k);
 function refreshCounts() {
@@ -390,35 +415,44 @@ function refreshCounts() {
   for (const el of body.querySelectorAll('.ir')) {
     const r = rowOf(el.dataset.k); if (!r) continue;
     el.classList.toggle('off', !r.on);
-    el.classList.toggle('miss', r.on && (!(r.qty > 0) || (!r.cash && !r.id)));
+    el.classList.toggle('miss', r.on && !ok(r));
   }
+}
+function readFile(f) {
+  S.file = f.name || '';
+  const rd = new FileReader();
+  rd.onload = () => {
+    let t = String(rd.result || '');
+    // Viele Schweizer Banken exportieren in Windows-1252: dann noch einmal so lesen
+    if ((t.match(/\uFFFD/g) || []).length > 2) {
+      const r2 = new FileReader();
+      r2.onload = () => go(String(r2.result || ''));
+      r2.readAsText(f, 'windows-1252');
+      return;
+    }
+    go(t);
+  };
+  rd.onerror = () => { S.err = 'Die Datei liess sich nicht lesen.'; draw(); };
+  rd.readAsText(f, 'utf-8');
+}
+function go(text) {
+  S.text = text.length > 200000 ? text.slice(0, 200000) : text;
+  if (!S.text.trim()) { S.err = 'Wähle eine Datei oder füge eine Tabelle ein.'; draw(); return; }
+  const res = parseAny(S.text);
+  if (!res.R.rows.length) { S.err = 'Ich habe keine Positionen gefunden. Hat die Datei eine Spalte mit der Anzahl und eine mit Name, Symbol oder ISIN?'; S.stage = 'in'; draw(); return; }
+  show(res);
 }
 function wire() {
   body.querySelectorAll('[data-ix]').forEach(b => b.addEventListener('click', close));
   if (S.stage === 'in') {
     const fi = document.getElementById('iFile'), drop = document.getElementById('iDrop');
-    fi.addEventListener('change', () => { const f = [...(fi.files || [])].filter(x => /^image\//.test(x.type)); if (f.length) ocr(f); });
+    fi.addEventListener('change', () => { const f = fi.files && fi.files[0]; if (f) readFile(f); });
     drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); });
     drop.addEventListener('dragleave', () => drop.classList.remove('over'));
-    drop.addEventListener('drop', e => {
-      e.preventDefault(); drop.classList.remove('over');
-      const f = [...(e.dataTransfer.files || [])].filter(x => /^image\//.test(x.type));
-      if (f.length) ocr(f);
-    });
+    drop.addEventListener('drop', e => { e.preventDefault(); drop.classList.remove('over'); const f = e.dataTransfer.files && e.dataTransfer.files[0]; if (f) readFile(f); });
     const ta = document.getElementById('iText');
     ta.addEventListener('input', () => { S.text = ta.value; });
-    document.getElementById('iGo').addEventListener('click', () => {
-      S.text = ta.value;
-      if (!S.text.trim()) { S.err = 'Wähle einen Screenshot oder füge Text ein.'; draw(); return; }
-      S.src = '';
-      const R = parseText(S.text, false);
-      if (!R.rows.length) { S.err = 'Ich habe keine Positionen erkannt. Schreib pro Zeile einen Titel und eine Zahl, z. B. «AAPL 10».'; draw(); return; }
-      show(R);
-    });
-    return;
-  }
-  if (S.stage === 'busy') {
-    document.getElementById('iStop').addEventListener('click', () => { S.run++; S.stage = 'in'; draw(); });
+    document.getElementById('iGo').addEventListener('click', () => { S.file = ''; go(ta.value); });
     return;
   }
   const ps = document.getElementById('iPlat');
@@ -427,34 +461,51 @@ function wire() {
   if (oi) oi.addEventListener('change', () => { S.other = oi.value; draw(); });
   const rep = document.getElementById('iRep');
   if (rep) rep.addEventListener('change', () => { S.replace = rep.checked; });
+  body.querySelectorAll('[data-map]').forEach(s => s.addEventListener('change', () => {
+    const v = s.value === '' ? null : +s.value;
+    for (const k in S.map) if (S.map[k] === v && k !== s.dataset.map) delete S.map[k];
+    if (v == null) delete S.map[s.dataset.map]; else S.map[s.dataset.map] = v;
+    const R = fromTable(S.table, S.map);
+    S.rows = R.rows.map(r => Object.assign({ k: 'r' + (seq++), on: !!(r.cash || r.id || (r.man && r.price > 0)) && r.qty > 0 }, r));
+    S.skipped = R.skipped.slice(0, 60);
+    draw(); const d = body.querySelector('.imp-map'); if (d) d.open = true;
+  }));
   document.getElementById('iBack').addEventListener('click', () => { S.stage = 'in'; S.err = ''; draw(); });
   document.getElementById('iAdd').addEventListener('click', () => {
-    const k = 'n' + Date.now().toString(36);
+    const k = 'n' + (seq++);
     S.rows.push({ k, id: null, q: '', qty: null, cost: null, on: true, sure: true });
     draw(); const q = body.querySelector(`[data-q="${k}"]`); if (q) q.focus();
   });
   body.querySelectorAll('[data-sk]').forEach(b => b.addEventListener('click', () => {
     const i = +b.dataset.sk, line = S.skipped[i];
-    const nums = numsIn(scrub(line)).filter(n => !n.pct);
-    const k = 'n' + Date.now().toString(36);
-    S.rows.push({ k, id: null, q: line.replace(NUM_RE, ' ').replace(/\s+/g, ' ').trim().slice(0, 40), qty: nums[0] ? nums[0].v : null, cost: null, src: line, on: true, sure: false });
+    const nums = numsIn(line).filter(n => !n.pct);
+    const k = 'n' + (seq++);
+    S.rows.push({ k, id: null, q: line.replace(NUM_RE, ' ').replace(/[·]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40), qty: nums[0] ? nums[0].v : null, cost: null, src: line, on: true, sure: false });
     S.skipped.splice(i, 1);
     draw(); const q = body.querySelector(`[data-q="${k}"]`); if (q) q.focus();
   }));
-  body.querySelector('.ir-list').addEventListener('click', e => {
+  const list = body.querySelector('.ir-list');
+  list.addEventListener('click', e => {
     const rm = e.target.closest('[data-rm]');
     if (rm) { S.rows = S.rows.filter(r => r.k !== rm.dataset.rm); draw(); return; }
-    const ch = e.target.closest('[data-chg]');
-    if (ch) { const r = rowOf(ch.dataset.chg); if (r) { const it = P.byId(r.id); r.q = it ? it.name : ''; r.id = null; draw(); const q = body.querySelector(`[data-q="${r.k}"]`); if (q) { q.focus(); q.select(); openAc(q); } } }
+    const ch = e.target.closest('[data-chg],[data-find]');
+    if (ch) {
+      const r = rowOf(ch.dataset.chg || ch.dataset.find); if (!r) return;
+      const it = r.id ? P.byId(r.id) : null;
+      r.keepMan = r.man || r.keepMan; r.q = it ? it.name : r.man ? r.man.n : ''; r.id = null; r.man = null;
+      draw(); const q = body.querySelector(`[data-q="${r.k}"]`); if (q) { q.focus(); q.select(); openAc(q); }
+    }
   });
-  body.querySelector('.ir-list').addEventListener('change', e => {
+  list.addEventListener('change', e => {
     const t = e.target;
     if (t.dataset.on) { const r = rowOf(t.dataset.on); if (r) r.on = t.checked; refreshCounts(); }
   });
-  body.querySelector('.ir-list').addEventListener('input', e => {
+  list.addEventListener('input', e => {
     const t = e.target;
-    if (t.dataset.qty) { const r = rowOf(t.dataset.qty); if (r) { const v = P.parseNum(t.value); r.qty = v != null && !isNaN(v) && v > 0 ? v : null; r.sure = true; t.closest('.ir').classList.remove('unsure'); } refreshCounts(); }
-    else if (t.dataset.cost) { const r = rowOf(t.dataset.cost); if (r) { const v = P.parseNum(t.value); r.cost = v != null && !isNaN(v) && v > 0 ? v : null; } }
+    const val = () => { const v = P.parseNum(t.value); return v != null && !isNaN(v) && v > 0 ? v : null; };
+    if (t.dataset.qty) { const r = rowOf(t.dataset.qty); if (r) { r.qty = val(); r.sure = true; t.closest('.ir').classList.remove('unsure'); } refreshCounts(); }
+    else if (t.dataset.cost) { const r = rowOf(t.dataset.cost); if (r) r.cost = val(); }
+    else if (t.dataset.price) { const r = rowOf(t.dataset.price); if (r) r.price = val(); refreshCounts(); }
     else if (t.dataset.q) { const r = rowOf(t.dataset.q); if (r) r.q = t.value; openAc(t); }
   });
   body.querySelectorAll('.ir-q').forEach(q => {
@@ -472,6 +523,8 @@ function wire() {
     });
   });
   body.querySelectorAll('.ir-ac').forEach(l => l.addEventListener('pointerdown', e => {
+    const r = rowOf(l.parentElement.querySelector('.ir-q').dataset.q);
+    if (e.target.closest('[data-keepman]') && r) { e.preventDefault(); r.man = r.keepMan; r.keepMan = null; draw(); return; }
     const o = e.target.closest('.ac-it'); if (!o) return;
     e.preventDefault();
     choose(l.parentElement.querySelector('.ir-q').dataset.q, o.dataset.id);
@@ -480,15 +533,16 @@ function wire() {
 }
 function openAc(q) {
   const l = q.parentElement.querySelector('.ir-ac');
-  const hits = P.search(q.value).filter(it => it.cls !== 'fx');
+  const r = rowOf(q.dataset.q);
+  const hits = P.search(q.value, 6).filter(it => it.cls !== 'fx');
   const owned = P.owned();
-  l.innerHTML = hits.length ? hits.map((it, i) => `<div class="ac-it" role="option" data-id="${esc(it.id)}" aria-selected="${i === 0}">${badge(it, 'sm')}<span class="ac-n"><b>${esc(it.name)}</b><small>${esc(label(it))} · ${esc(P.regionOf(it))}</small></span><span class="ac-p">${fmtP(it.q.p, it)} <small>${esc(P.curOf(it))}</small>${owned.has(it.id) ? '<small class="ac-own">hast du</small>' : ''}</span></div>`).join('')
-    : (q.value.trim() ? '<div class="ac-none">Nichts gefunden.</div>' : '');
-  l.hidden = !q.value.trim();
+  const back = r && r.keepMan ? '<div class="ac-none"><button type="button" class="lnk" data-keepman>Als eigenen Titel behalten</button></div>' : '';
+  l.innerHTML = hits.length ? hits.map((it, i) => P.acRow(it, i, 0, owned)).join('') + back : (q.value.trim() ? '<div class="ac-none">Nichts gefunden.</div>' + back : back);
+  l.hidden = !q.value.trim() && !back;
 }
 function choose(k, id) {
   const r = rowOf(k); if (!r) return;
-  r.id = id; r.q = '';
+  r.id = id; r.q = ''; r.man = null; r.warn = ''; r.sure = r.qty > 0;
   draw();
   const qi = body.querySelector(`[data-qty="${k}"]`); if (qi && !(r.qty > 0)) qi.focus();
 }
@@ -496,30 +550,31 @@ function save() {
   const plat = curPlat();
   if (!plat) { S.err = 'Bitte einen Namen für die Plattform eingeben.'; draw(); return; }
   const on = S.rows.filter(r => r.on);
-  const bad = on.filter(r => !(r.qty > 0) || (!r.cash && !r.id));
+  const bad = on.filter(r => !ok(r));
   if (bad.length) {
-    S.err = bad.length === 1 ? 'Bei einer Zeile fehlt der Titel oder die Anzahl. Ergänze sie oder nimm das Häkchen weg.' : `Bei ${bad.length} Zeilen fehlt der Titel oder die Anzahl. Ergänze sie oder nimm das Häkchen weg.`;
+    S.err = bad.length === 1 ? 'Bei einer Zeile fehlt der Titel, die Anzahl oder der Kurs. Ergänze sie oder nimm das Häkchen weg.' : `Bei ${bad.length} Zeilen fehlt der Titel, die Anzahl oder der Kurs. Ergänze sie oder nimm das Häkchen weg.`;
     draw(); const el = body.querySelector('.ir.miss'); if (el) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
     return;
   }
-  const list = on.map(r => r.cash ? { cash: r.cash, qty: r.qty, plat } : Object.assign({ id: r.id, qty: r.qty, plat }, r.cost > 0 ? { cost: r.cost } : {}));
+  const today = M.keyZ(new Date());
+  const list = on.map(r => {
+    if (r.cash) return { cash: r.cash, qty: r.qty, plat };
+    const o = r.id ? { id: r.id, qty: r.qty, plat } : { man: r.man, price: r.price, pdate: today, qty: r.qty, plat };
+    if (r.cost > 0) o.cost = r.cost;
+    return o;
+  });
   const n = P.addMany(list, { replacePlat: S.replace ? plat : null });
   dlg.close();
   P.toast(`${n} ${n === 1 ? 'Position' : 'Positionen'} auf ${plat} übernommen.`);
 }
 
 function open() {
-  Object.assign(S, { stage: 'in', rows: [], skipped: [], src: '', err: '', replace: false, plat: S.plat && S.plat !== '__other' ? S.plat : null });
+  Object.assign(S, { stage: 'in', rows: [], skipped: [], table: null, map: null, file: '', err: '', replace: false, plat: S.plat && S.plat !== '__other' ? S.plat : null });
   draw();
   if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
 }
 function close() { dlg.close(); }
 dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
-dlg.addEventListener('close', () => { S.run++; S.stage = 'in'; P.render(); });
-document.addEventListener('paste', e => {
-  if (!dlg.open || S.stage !== 'in') return;
-  const f = [...((e.clipboardData && e.clipboardData.files) || [])].filter(x => /^image\//.test(x.type));
-  if (f.length) { e.preventDefault(); ocr(f); }
-});
-window.MBPI = { open, isOpen: () => dlg.open, parseText };
+dlg.addEventListener('close', () => { S.stage = 'in'; P.render(); });
+window.MBPI = { open, isOpen: () => dlg.open, parseAny, readTable, mapHeader };
 })();
