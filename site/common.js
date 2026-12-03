@@ -159,6 +159,50 @@ function stampOf(t) {
   return (keyZ(d) === keyZ(new Date()) ? 'heute' : wd(d)) + ' ' + fmtHM.format(d);
 }
 
+// ---------- Kurz erklärt und Was zuletzt passiert ist (info/b0 … b15.json aus scripts/build_info.py)
+const INFO = {}, INFO_LOADING = {};
+function infoChunk(id) { let h = 0; for (const ch of String(id)) h = (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0; return h % 16; }
+// Gibt die Infos sofort zurück, wenn schon geladen (sonst undefined), und lädt sonst im Hintergrund.
+function info(id, done) {
+  const k = infoChunk(id);
+  if (INFO[k]) return INFO[k][id] || null;
+  if (!INFO_LOADING[k]) INFO_LOADING[k] = getJSON(`info/b${k}.json`).then(d => { INFO[k] = (d && d.items) || {}; });
+  if (done) INFO_LOADING[k].then(done);
+  return undefined;
+}
+const NEWS_KEYS = [[/\b(earnings|results|quarter|q[1-4]|revenue|profit|eps|sales|zahlen|umsatz|gewinn)\b/i, 3], [/\b(guidance|outlook|forecast|raises|cuts|warns?|prognose)\b/i, 3],
+  [/\b(upgrade|downgrade|price target|rating|kursziel)\w*/i, 2.5], [/\b(acqui\w+|merger|takeover|buyout|deal|übernahme)\b/i, 2.5],
+  [/\b(lawsuit|probe|investigation|antitrust|recall|fda|approv\w+|klage)\b/i, 2], [/\b(ceo|cfo|resign\w*|steps down)\b/i, 2], [/\b(dividend|buyback|split|dividende)\b/i, 1.5]];
+const newsScore = n => NEWS_KEYS.reduce((s, [rx, w]) => s + (rx.test(n[1]) ? w : 0), 0) + Math.max(0, 4 - (Date.now() / 1000 - n[0]) / 86400 * 0.5);
+// Grösste Tagesbewegungen der letzten 30 Tage aus dem Tagesverlauf, nur deutlich über dem Üblichen
+function bigMoves(it) {
+  const d = it.daily; if (!d || !d.c || d.c.length < 30) return [];
+  const r = []; for (let k = 1; k < d.c.length; k++) if (d.c[k - 1] > 0) r.push([(d.d0 + d.t[k]) * 86400000, (d.c[k] / d.c[k - 1] - 1) * 100]);
+  const hist = r.slice(-120, -20).map(x => x[1]); if (hist.length < 20) return [];
+  const m = hist.reduce((a, b) => a + b, 0) / hist.length, sd = Math.sqrt(hist.reduce((a, b) => a + (b - m) ** 2, 0) / hist.length);
+  const lim = Math.max(it.cls === 'fx' ? 1 : 3, 2.5 * sd), cut = Date.now() - 30 * 86400000;
+  return r.filter(x => x[0] >= cut && Math.abs(x[1]) >= lim).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 2).sort((a, b) => b[0] - a[0]);
+}
+// extra: weitere Meldungen im gleichen Format [Zeit, Titel, Link, Quelle], z. B. die der Watchlist aus data.json
+function infoBox(it, inf, extra) {
+  if (inf === undefined) return '<div class="ibox"><p class="note">Beschreibung und Meldungen werden geladen …</p></div>';
+  inf = inf || {};
+  const seen = new Set(), all = [];
+  for (const n of (extra || []).concat(inf.n || [])) {
+    const key = String(n[1]).toLowerCase().replace(/\W+/g, '').slice(0, 60);
+    if (!seen.has(key) && Date.now() / 1000 - n[0] < 14 * 86400) { seen.add(key); all.push(n); }
+  }
+  const top = all.sort((a, b) => newsScore(b) - newsScore(a)).slice(0, 3);
+  const moves = bigMoves(it);
+  const txt = inf.d ? `<p class="itxt"${inf.de ? '' : ' lang="en"'}>${esc(inf.d)}</p>${inf.de ? '' : '<p class="note">Beschreibung auf Englisch, aus FinanceDatabase.</p>'}` : '';
+  const ev = top.map(n => { const u = safeUrl(n[2]); return `<li><span class="note">${fmtDay.format(new Date(n[0] * 1000))} · ${esc(n[3] || '')}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n[1])}</a>` : `<span>${esc(n[1])}</span>`}</li>`; }).join('');
+  const mv = moves.length ? `<p class="imoves">Grösste Bewegungen im letzten Monat: ${moves.map(([t, c]) => `<b class="${dir(c)}">${fmtPct(c, 1)}</b> am ${fmtDay.format(new Date(t))}`).join(', ')}</p>` : '';
+  if (!txt && !ev && !mv) return '';
+  return `<div class="ibox">${txt ? `<div class="iblk"><h3>Kurz erklärt</h3>${txt}</div>` : ''}
+    <div class="iblk"><h3>Was zuletzt passiert ist</h3>${ev ? `<ol class="inews">${ev}</ol>` : `<p class="note">${inf.nt ? 'Keine wichtigen Meldungen in den letzten 14 Tagen.' : 'Für diesen Titel gibt es keine Meldungen aus unserer Quelle.'}</p>`}${mv}
+    ${ev ? '<p class="note">Die wichtigsten Meldungen der letzten 14 Tage (Zahlen, Prognosen, Analysten, Übernahmen zuerst), meist auf Englisch.</p>' : ''}</div></div>`;
+}
+
 window.MB = { ZRH, fmtHM, fmtDay, fmtDayY, keyZ, wd, esc, safeUrl, num, fmtP, fmtPct, cur, dir, label, colorFor, PALETTE, SECTOR_COLOR,
-  initials, badge, heat, HEAT_TOP, HEAT_VOL, spark, series, chart, getJSON, stampOf };
+  initials, badge, heat, HEAT_TOP, HEAT_VOL, spark, series, chart, getJSON, stampOf, info, infoBox };
 })();
