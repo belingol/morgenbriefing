@@ -84,10 +84,14 @@ def parse(n):
 
 def news(yq):
     import yfinance as yf
+    # Suche statt Ticker.get_news: die Suche braucht kein Crumb und lief aus GitHub Actions zuverlässig
     try:
-        raw = yf.Ticker(yq).get_news(count=12) or []
+        raw = yf.Search(yq, max_results=1, news_count=12, lists_count=0, include_cb=False, recommended=0, timeout=15).news or []
     except Exception as e:  # Netz oder Rate-Limit
-        return None, str(e)[:80]
+        return None, str(e)[:120]
+    # Meldungen mit Kürzel-Angabe nur nehmen, wenn sie diesen Titel betreffen
+    if any(n.get("relatedTickers") for n in raw):
+        raw = [n for n in raw if not n.get("relatedTickers") or yq in n["relatedTickers"]]
     out, seen = [], set()
     for n in raw:
         p = parse(n)
@@ -143,6 +147,8 @@ def main():
                 done += 1
                 if err is not None:
                     errs += 1
+                    if errs <= 3:
+                        log(f"Yahoo-News {futs[f]}: {err}")
                     continue
                 fresh[futs[f]] = lst
                 got += bool(lst)
