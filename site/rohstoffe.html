@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rohstoffe · Morgenbriefing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#C8281C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="etfs.css">
+</head>
+<body class="pg-kurse pg-etf pg-roh" data-mode="roh">
+<header class="appbar">
+  <div class="appbar-in">
+    <a class="brand" href="./"><img class="logo" src="icon.svg" alt="" width="28" height="28">Morgenbriefing</a>
+    <nav class="appnav" id="appnav" aria-label="Seiten"></nav>
+    <script src="nav.js"></script>
+  </div>
+</header>
+
+<main class="kx">
+  <section class="kx-main">
+    <div class="kx-head">
+      <h1 class="ptitle">Rohstoffe</h1>
+      <div class="stamp" id="stamp">Kurse werden geladen …</div>
+    </div>
+    <div class="etf-sum" id="sum"></div>
+    <div class="focus" id="focus" aria-live="polite"></div>
+    <p class="foot">
+      Edelmetalle, Energie, Industriemetalle, Agrarrohstoffe und Vieh als vorderste Terminkontrakte (Futures), alle Preise in US-Dollar.
+      Bei jedem Rohstoff stehen die ETFs und ETCs, mit denen man ihn kaufen kann. Kurse von Yahoo Finance, bis zu 15 Minuten verzögert. Keine Anlageberatung.
+    </p>
+  </section>
+
+  <aside class="wl" aria-label="Rohstoff-Liste">
+    <div class="wl-tools">
+      <div class="wl-title"><h2>Rohstoffe</h2><span class="note" id="wlCount"></span></div>
+      <input class="search" id="q" type="search" placeholder="Suchen, z. B. Gold, Kaffee oder Kupfer" aria-label="Rohstoff suchen">
+      <div class="wl-filter">
+        <div class="seg-ctl" id="grp" role="group" aria-label="Gruppe">
+          <button data-g="" aria-pressed="true">Alle</button>
+        </div>
+        <label class="sortl">Sortieren
+          <select class="select" id="sort">
+            <option value="aum">Gruppe</option>
+            <option value="chg">Veränderung heute</option>
+            <option value="j1">1 Jahr</option>
+            <option value="name">Name</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="wl-cols etf" aria-hidden="true"><span></span><span>Rohstoff</span><span>Verlauf</span><span>Kurs</span><span>Heute</span><span>1 Jahr</span></div>
+    <div class="wl-body" id="list"><div class="loading">Lade Rohstoffe …</div></div>
+  </aside>
+</main>
+
+<dialog class="sheet" id="sheet" aria-label="Details">
+  <div class="sheet-in" id="sheetBody"></div>
+</dialog>
+<script src="common.js"></script>
+<script src="etfs.js"></script>
+</body>
+</html>
