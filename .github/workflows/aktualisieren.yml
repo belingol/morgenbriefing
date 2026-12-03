@@ -82,7 +82,7 @@ jobs:
       - name: Alle ETFs an der SIX (Schlusskurse für Suche und Portfolio)
         run: python scripts/build_etf_liste.py
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 10
       - name: Kurse der Datenbank
         run: python scripts/build_db.py --kurse
         continue-on-error: true

@@ -10,6 +10,7 @@ Kurse: Yahoo Finance über yfinance, nur Tageskurse der letzten Tage.
 """
 import json
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,6 +22,11 @@ VZ = ROOT / "config" / "etf_verzeichnis.json"
 CFG = ROOT / "config" / "etfs.json"
 OUT = ROOT / "site" / "etf-liste.json"
 NOW = datetime.now(timezone.utc)
+# Yahoo braucht für 60 Kürzel rund 15 s. Pro Lauf höchstens so lange holen, beim nächsten Lauf geht es dort weiter.
+BUDGET_S = 7 * 60
+CHUNK = 60
+# So oft hintereinander ohne Kurs, dann wird ein Kürzel nicht mehr abgefragt
+DEAD_AFTER = 3
 log, rnd = bk.log, bk.rnd
 
 KAT = {"Equities": "aktien", "Fixed Income": "anleihen", "Commodities": "rohstoffe", "Real Estate": "immobilien", "Cash": "geldmarkt",
@@ -51,14 +57,29 @@ def build_quotes():
     cfg = bk.load_json(CFG) or {"gruppen": []}
     skip = {c["id"] for g in cfg["gruppen"] for c in g["kandidaten"]}
     rows = [r for r in vz.get("items", []) if r[0] not in skip]
-    prev = {x["i"]: x for x in (bk.load_json(OUT) or {}).get("items", [])}
-    syms = [r[0] for r in rows]
-    # ohne zweiten Durchgang: ein Teil der Kürzel ist bei Yahoo leer, das Nachladen ohne Threads würde zu lange dauern
-    daily = bk.download(syms, retry=False, period="7d", interval="1d")
-    log(f"SIX-ETFs: Kurse für {len(daily)} von {len(syms)}")
-    if len(daily) < len(syms) * 0.2 and prev:
+    old = bk.load_json(OUT) or {}
+    prev = {x["i"]: x for x in old.get("items", [])}
+    miss = {k: v for k, v in (old.get("miss") or {}).items()}
+    syms = [r[0] for r in rows if miss.get(r[0], 0) < DEAD_AFTER]
+    # Reihum: dort anfangen, wo der letzte Lauf aufgehört hat
+    start = old.get("next", 0) if 0 <= old.get("next", 0) < len(syms) else 0
+    order = syms[start:] + syms[:start]
+    daily, done, t0 = {}, 0, time.time()
+    while done < len(order) and time.time() - t0 < BUDGET_S:
+        chunk = order[done:done + CHUNK]
+        # ohne zweiten Durchgang: ein Teil der Kürzel ist bei Yahoo leer, das Nachladen ohne Threads würde zu lange dauern
+        daily.update(bk.download(chunk, retry=False, period="7d", interval="1d"))
+        done += len(chunk)
+    asked = set(order[:done])
+    log(f"SIX-ETFs: {done} von {len(order)} abgefragt in {time.time() - t0:.0f} s, Kurse für {len(daily)}")
+    if done and len(daily) < done * 0.2 and prev:
         log("Yahoo liefert gerade kaum Kurse, die alte Liste bleibt.")
         return
+    for s in asked:
+        if s in daily:
+            miss.pop(s, None)
+        else:
+            miss[s] = miss.get(s, 0) + 1
     out = []
     for sym, name, cur, isin, kat in rows:
         x = {"i": sym, "n": name, "k": cur or "CHF"}
@@ -80,13 +101,15 @@ def build_quotes():
             for k in ("p", "pv", "c", "t"):
                 if prev[sym].get(k) is not None:
                     x[k] = prev[sym][k]
-            x["alt"] = 1
+            if sym in asked:
+                x["alt"] = 1
         if x.get("p") is None:
             continue
         out.append(x)
-    res = {"generated": NOW.isoformat(timespec="seconds"), "boerse": "SIX", "items": out}
+    nxt = (start + done) % len(syms) if syms else 0
+    res = {"generated": NOW.isoformat(timespec="seconds"), "boerse": "SIX", "next": nxt, "miss": miss, "items": out}
     OUT.write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    log(f"etf-liste.json: {len(out)} ETFs mit Kurs, {OUT.stat().st_size // 1024} KB")
+    log(f"etf-liste.json: {len(out)} ETFs mit Kurs, {sum(1 for v in miss.values() if v >= DEAD_AFTER)} ohne Kurse ausgelassen, {OUT.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":
