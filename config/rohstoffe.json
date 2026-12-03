@@ -1,0 +1,41 @@
+{
+ "_hinweis": "Rohstoff-Seite. Kurse sind die vordersten Terminkontrakte (Futures) von Yahoo Finance. 'div' teilt den Yahoo-Kurs, z. B. 100 für Kurse in US-Cent, damit alles in US-Dollar steht. Die Ids der Rohstoffe aus der Watchlist (GOLDF, SILVERF, PLATF, BRENT, WTI, NGASF, COPPERF) bleiben gleich.",
+ "gruppen": [
+  {"id": "edelmetalle", "name": "Edelmetalle", "kandidaten": [
+   {"id": "GOLDF", "yq": "GC=F", "short": "GOLD", "name": "Gold", "einheit": "USD je Feinunze", "boerse": "COMEX"},
+   {"id": "SILVERF", "yq": "SI=F", "short": "SILBER", "name": "Silber", "einheit": "USD je Feinunze", "boerse": "COMEX"},
+   {"id": "PLATF", "yq": "PL=F", "short": "PLATIN", "name": "Platin", "einheit": "USD je Feinunze", "boerse": "NYMEX"},
+   {"id": "PALLF", "yq": "PA=F", "short": "PALLAD", "name": "Palladium", "einheit": "USD je Feinunze", "boerse": "NYMEX"}
+  ]},
+  {"id": "energie", "name": "Energie", "kandidaten": [
+   {"id": "BRENT", "yq": "BZ=F", "short": "BRENT", "name": "Öl (Brent)", "einheit": "USD je Barrel", "boerse": "ICE"},
+   {"id": "WTI", "yq": "CL=F", "short": "WTI", "name": "Öl (WTI)", "einheit": "USD je Barrel", "boerse": "NYMEX"},
+   {"id": "NGASF", "yq": "NG=F", "short": "GAS", "name": "Erdgas (Henry Hub)", "einheit": "USD je MMBtu", "boerse": "NYMEX"},
+   {"id": "HEIZOEL", "yq": "HO=F", "short": "HEIZÖL", "name": "Heizöl", "einheit": "USD je Gallone", "boerse": "NYMEX"},
+   {"id": "BENZIN", "yq": "RB=F", "short": "BENZIN", "name": "Benzin (RBOB)", "einheit": "USD je Gallone", "boerse": "NYMEX"}
+  ]},
+  {"id": "industriemetalle", "name": "Industriemetalle", "kandidaten": [
+   {"id": "COPPERF", "yq": "HG=F", "short": "KUPFER", "name": "Kupfer", "einheit": "USD je Pfund", "boerse": "COMEX"},
+   {"id": "ALUF", "yq": "ALI=F", "short": "ALU", "name": "Aluminium", "einheit": "USD je Tonne", "boerse": "COMEX"}
+  ]},
+  {"id": "agrar", "name": "Agrar", "kandidaten": [
+   {"id": "WEIZEN", "yq": "ZW=F", "short": "WEIZEN", "name": "Weizen", "einheit": "USD je Scheffel", "div": 100, "boerse": "CBOT"},
+   {"id": "MAIS", "yq": "ZC=F", "short": "MAIS", "name": "Mais", "einheit": "USD je Scheffel", "div": 100, "boerse": "CBOT"},
+   {"id": "SOJA", "yq": "ZS=F", "short": "SOJA", "name": "Sojabohnen", "einheit": "USD je Scheffel", "div": 100, "boerse": "CBOT"},
+   {"id": "SOJAOEL", "yq": "ZL=F", "short": "SOJAÖL", "name": "Sojaöl", "einheit": "USD je Pfund", "div": 100, "boerse": "CBOT"},
+   {"id": "SOJASCHROT", "yq": "ZM=F", "short": "SCHROT", "name": "Sojaschrot", "einheit": "USD je Short-Tonne", "boerse": "CBOT"},
+   {"id": "HAFER", "yq": "ZO=F", "short": "HAFER", "name": "Hafer", "einheit": "USD je Scheffel", "div": 100, "boerse": "CBOT"},
+   {"id": "KAFFEE", "yq": "KC=F", "short": "KAFFEE", "name": "Kaffee (Arabica)", "einheit": "USD je Pfund", "div": 100, "boerse": "ICE"},
+   {"id": "KAKAO", "yq": "CC=F", "short": "KAKAO", "name": "Kakao", "einheit": "USD je Tonne", "boerse": "ICE"},
+   {"id": "ZUCKER", "yq": "SB=F", "short": "ZUCKER", "name": "Zucker", "einheit": "USD je Pfund", "div": 100, "boerse": "ICE"},
+   {"id": "BAUMWOLLE", "yq": "CT=F", "short": "BAUMW", "name": "Baumwolle", "einheit": "USD je Pfund", "div": 100, "boerse": "ICE"},
+   {"id": "OSAFT", "yq": "OJ=F", "short": "O-SAFT", "name": "Orangensaft", "einheit": "USD je Pfund", "div": 100, "boerse": "ICE"},
+   {"id": "HOLZ", "yq": "LBR=F", "yq_alt": ["LBS=F"], "short": "HOLZ", "name": "Bauholz", "einheit": "USD je 1000 Board-Fuss", "boerse": "CME"}
+  ]},
+  {"id": "vieh", "name": "Vieh", "kandidaten": [
+   {"id": "RIND", "yq": "LE=F", "short": "RIND", "name": "Lebendrind", "einheit": "USD je Pfund", "div": 100, "boerse": "CME"},
+   {"id": "MASTRIND", "yq": "GF=F", "short": "MAST", "name": "Mastrind", "einheit": "USD je Pfund", "div": 100, "boerse": "CME"},
+   {"id": "SCHWEIN", "yq": "HE=F", "short": "SCHWEIN", "name": "Mageres Schwein", "einheit": "USD je Pfund", "div": 100, "boerse": "CME"}
+  ]}
+ ]
+}
