@@ -33,7 +33,7 @@ const EXAMPLE = [
 ];
 
 // ---------- Zustand
-let BASIS = null, KURSE = null, KORR = null, NEWS = null;
+let BASIS = null, KURSE = null, KORR = null, NEWS = null, DB = null;
 let store = { v: 1, positions: [], platforms: [] };
 const ui = { dim: 'region', sort: 'value' };
 try {
@@ -67,6 +67,13 @@ function merge() {
   const q = (KURSE && KURSE.items) || {};
   ITEMS = ((BASIS && BASIS.items) || []).map(b => Object.assign({}, b, { q: q[b.id] || {} }));
   BYID = {}; for (const it of ITEMS) BYID[it.id] = it;
+  // Titel aus der wachsenden Datenbank (datenbank.json), damit auch Aktien ausserhalb der Watchlist eingetragen werden können
+  for (const r of ((DB && DB.items) || [])) {
+    if (!r || !r.i || BYID[r.i]) continue;
+    const it = { id: r.i, yq: r.i, name: r.n || r.i, cls: 'stock', region: r.m, sector: r.s || 'Sonstige', sub: r.u || 'Sonstige', cur: r.k, db: true, volRank: r.vr,
+      q: { p: r.p, prev: r.pv, c: r.c, t: r.t, spark: r.sp } };
+    ITEMS.push(it); BYID[it.id] = it;
+  }
 }
 const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -264,7 +271,7 @@ function warnings(A, R) {
 }
 
 // ---------- Vorschläge
-function candidates(owned) { return ITEMS.filter(it => !owned.has(it.id) && it.cls !== 'fx' && it.q && it.q.p != null); }
+function candidates(owned) { return ITEMS.filter(it => !it.db && !owned.has(it.id) && it.cls !== 'fx' && it.q && it.q.p != null); }
 function suggestRelated(A) {
   if (!A) return [];
   const owned = new Set(A.H.map(h => h.key));
@@ -348,8 +355,8 @@ function emptyHtml() {
     <div class="pe-art" aria-hidden="true">${donut([{ k: 'a', w: .42, c: '#2563EB' }, { k: 'b', w: .23, c: '#DC2626' }, { k: 'c', w: .2, c: '#16A34A' }, { k: 'd', w: .15, c: '#EA580C' }], 132)}</div>
     <h2>Dein Portfolio auf einen Blick</h2>
     <p>Trag ein, welche Aktien, Kryptos und wie viel Bargeld du auf welcher Plattform hast. Die Seite rechnet alles in Franken um, zeigt dir wie gut du gestreut bist und was dazu passen würde.</p>
-    <ol class="pe-steps"><li><b>Position hinzufügen</b> Titel suchen, Anzahl und Plattform eingeben.</li><li><b>Optional Einstandspreis</b> dann siehst du Gewinn und Verlust.</li><li><b>Diversifikation lesen</b> Punkte, Warnungen und Vorschläge rechts.</li></ol>
-    <div class="pe-btns"><button class="pbtn primary big" data-act="add" type="button">Erste Position hinzufügen</button><button class="pbtn big" data-act="example" type="button">Beispiel-Portfolio laden</button></div>
+    <ol class="pe-steps"><li><b>Positionen eintragen</b> einzeln, oder mehrere auf einmal per Screenshot aus deiner Broker-App oder eingefügtem Text.</li><li><b>Optional Einstandspreis</b> dann siehst du Gewinn und Verlust.</li><li><b>Diversifikation lesen</b> Punkte, Warnungen und Vorschläge rechts.</li></ol>
+    <div class="pe-btns"><button class="pbtn primary big" data-act="bulk" type="button">Screenshot oder Liste einlesen</button><button class="pbtn big" data-act="add" type="button">Einzeln hinzufügen</button><button class="pbtn big" data-act="example" type="button">Beispiel-Portfolio laden</button></div>
     <p class="pe-lock"><svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Deine Positionen bleiben nur auf diesem Gerät gespeichert. Mit Export und Import nimmst du sie auf ein anderes Gerät mit.</p>
   </div>`;
 }
@@ -424,7 +431,7 @@ function listHtml(R) {
       <label class="sortl">Sortieren <select class="select" id="sort">${SORTS.map(([k, l]) => `<option value="${k}"${k === ui.sort ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div>
     <div class="pr-cols" aria-hidden="true"><span></span><span>Titel</span><span>Plattform</span><span>Verlauf</span><span>Wert CHF</span><span>Anteil</span><span>Heute</span><span>Gewinn / Verlust</span><span></span></div>
     <div class="pr-body">${sortRows(R.rows).map(posRow).join('')}</div>
-    <button class="pbtn add-row" data-act="add" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Weitere Position</button>
+    <div class="add-rows"><button class="pbtn add-row" data-act="add" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Weitere Position</button><button class="pbtn add-row" data-act="bulk" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m21 15-5-5-8 9"/></svg>Mehrere auf einmal</button></div>
   </div>`;
 }
 function exampleBanner() {
@@ -648,7 +655,7 @@ function search(q) {
     else if (n.startsWith(f)) sc = 2;
     else if (n.split(/[\s\-&.]+/).some(w => w.startsWith(f))) sc = 3;
     else if (n.includes(f) || id.includes(f) || (s && s.includes(f))) sc = 4;
-    if (sc >= 0) scored.push([sc + (it.cls === 'fx' ? 3 : 0), it]);
+    if (sc >= 0) scored.push([sc + (it.cls === 'fx' ? 3 : 0) + (it.db ? 0.5 : 0), it]);
   }
   return scored.sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name, 'de')).slice(0, 8).map(x => x[1]);
 }
@@ -658,7 +665,7 @@ function wireForm() {
   let hits = [], act = -1;
   const owned = new Set(store.positions.map(p => p.id));
   const draw = () => {
-    if (!hits.length) { list.hidden = true; qI.setAttribute('aria-expanded', 'false'); list.innerHTML = qI.value.trim() ? '<div class="ac-none">Nichts gefunden. Es gibt nur Titel aus der Watchlist.</div>' : ''; list.hidden = !qI.value.trim(); return; }
+    if (!hits.length) { list.hidden = true; qI.setAttribute('aria-expanded', 'false'); list.innerHTML = qI.value.trim() ? '<div class="ac-none">Nichts gefunden. Es gibt nur Titel aus der Watchlist und der Datenbank.</div>' : ''; list.hidden = !qI.value.trim(); return; }
     list.innerHTML = hits.map((it, i) => `<div class="ac-it" role="option" id="ac${i}" data-id="${esc(it.id)}" aria-selected="${i === act}">${badge(it, 'sm')}<span class="ac-n"><b>${esc(it.name)}</b><small>${esc(label(it))} · ${esc(it.cls === 'stock' ? regionOf(it) + ' · ' + (it.sub || '') : it.sub || '')}</small></span><span class="ac-p">${fmtP(it.q.p, it)} <small>${esc(curOf(it))}</small>${owned.has(it.id) ? '<small class="ac-own">hast du</small>' : ''}</span></div>`).join('');
     list.hidden = false; qI.setAttribute('aria-expanded', 'true');
     if (act >= 0) qI.setAttribute('aria-activedescendant', 'ac' + act); else qI.removeAttribute('aria-activedescendant');
@@ -759,6 +766,7 @@ document.getElementById('app').addEventListener('click', e => {
     const act = a.dataset.act;
     if (act !== 'add' && act !== 'example') setMenu(false);
     if (act === 'add') openForm({ mode: 'sec' });
+    else if (act === 'bulk') { if (window.MBPI) window.MBPI.open(); }
     else if (act === 'example') loadExample();
     else if (act === 'clear-example') { store.positions = store.positions.filter(p => !p.ex); save(); render(); toast('Beispiel entfernt.'); }
     else if (act === 'export') { if (!store.positions.length) toast('Noch nichts zum Exportieren.'); else doExport(); }
@@ -782,17 +790,38 @@ document.getElementById('app').addEventListener('click', e => {
 });
 document.getElementById('app').addEventListener('change', e => { if (e.target.id === 'sort') { ui.sort = e.target.value; save(); render(); } });
 
+function loadDb() {
+  return M.getJSON('datenbank.json').then(d => { if (!d) return; DB = d; merge(); if (!dlg.open && !(window.MBPI && window.MBPI.isOpen())) render(); });
+}
 function load(first) {
   const jobs = [M.getJSON('kurse.json')];
   if (first) jobs.push(M.getJSON('kurse-basis.json'), M.getJSON('korrelation.json'), M.getJSON('data.json'));
+  loadDb();
   return Promise.all(jobs).then(([k, b, c, d]) => {
     if (k) KURSE = k;
     if (first) { BASIS = b || false; KORR = c; NEWS = d; }
     if (!KURSE) KURSE = false;
-    if (dlg.open) { merge(); return; }
+    if (dlg.open || (window.MBPI && window.MBPI.isOpen())) { merge(); return; }
     render();
   });
 }
+// Schnittstelle für den Import mehrerer Positionen (portfolio-import.js)
+window.MBPF = {
+  items: () => ITEMS, byId: id => BYID[id], search, curOf, regionOf, toCHF, normCur, parseNum, uid, fold,
+  platOptions, platforms: () => store.platforms.concat(PLATFORMS.filter(p => !store.platforms.includes(p))),
+  positions: () => store.positions,
+  owned: () => new Set(store.positions.map(p => p.id)),
+  addMany(list, opts = {}) {
+    const ok = list.filter(validPos).map(p => cleanPos(Object.assign({ uid: uid() }, p)));
+    if (!ok.length) return 0;
+    let keep = store.positions;
+    if (opts.replacePlat) keep = keep.filter(p => p.plat !== opts.replacePlat);
+    store.positions = keep.filter(p => !p.ex).concat(ok);
+    for (const p of ok) rememberPlat(p.plat);
+    save(); render(); return ok.length;
+  },
+  toast, render,
+};
 load(true);
 setInterval(renderStamp, 30000);
 setInterval(() => { if (!document.hidden) load(false); }, 5 * 60000);
