@@ -1,7 +1,7 @@
 {
   "name": "Morgenbriefing",
   "short_name": "Briefing",
-  "start_url": "./",
+  "start_url": "portfolio.html",
   "display": "standalone",
   "background_color": "#F2F5F8",
   "theme_color": "#C8281C",

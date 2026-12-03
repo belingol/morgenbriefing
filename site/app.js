@@ -297,11 +297,12 @@ document.getElementById('filters').addEventListener('click', e => {
   } else if (b.dataset.w) { state.watch = !state.watch; }
   newsShown = PAGE; save(); renderAll();
 });
-const VIEWS = ['heute', 'woche', 'watchlist'];
+const VIEWS = ['heute', 'woche', 'news', 'zeiten', 'watchlist'];
 function showView(v) {
   if (!VIEWS.includes(v)) v = 'heute';
   for (const b of document.querySelectorAll('.tab')) b.setAttribute('aria-selected', String(b.dataset.view === v));
   for (const x of VIEWS) document.getElementById('view-' + x).hidden = x !== v;
+  document.getElementById('filters').hidden = v === 'watchlist';
 }
 document.querySelector('.tabs').addEventListener('click', e => {
   const b = e.target.closest('.tab'); if (!b) return;
