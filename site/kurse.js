@@ -298,6 +298,8 @@ function scoreBox(it) {
     <dt>Schwankung 30 Tage</dt><dd>${it.vol30 != null ? String(it.vol30) + ' % p. a.' : '–'}</dd></dl>
     <p class="note">Aktualität mischt News, Tagesbewegung und anstehende Earnings. Volatilität 100 heißt: schwankt am stärksten in deiner Watchlist.</p></div>`;
 }
+// Meldungen der Watchlist aus dem Briefing, im Format der Infos pro Titel
+const wlNews = it => ((NEWS && NEWS.news) || []).filter(n => n.w && (n.w === it.news || n.w === it.name) && n.title).map(n => [n.t, n.title, n.url, n.src]);
 function newsBox(it) {
   const list = ((NEWS && NEWS.news) || []).filter(n => n.w && (n.w === it.news || n.w === it.name)).slice(0, 6);
   return `<div class="box wide"><h3>Schlagzeilen</h3>${list.length ? `<ul class="news">${list.map(n => {
@@ -411,6 +413,7 @@ function detailHtml(it, inSheet) {
     <div class="dprice-row"><span class="dprice">${fmtP(q.p, it)}</span><span class="ccy">${esc(cur(it))}</span><span class="chg ${dir(q.c)}">${fmtPct(q.c)}</span><span class="note">${q.t ? 'Stand ' + M.stampOf(q.t) : ''}</span></div>
     ${it.reason ? `<div class="note">Adaptiv auf der Watchlist: ${esc(it.reason)}</div>` : ''}
     ${it.db ? `<div class="note">Aus der Datenbank${it.city ? ' · Hauptsitz ' + esc(it.city) : ''}${it.loaded ? '' : ' · Details werden geladen …'}</div>` : ''}
+    ${M.infoBox(it, M.info(it.id, () => { if (state.sel === it.id) refreshOpen(); }), wlNews(it))}
     ${kpis(it)}
     <div class="chartcard">
       <div class="chart-top"><div class="seg-ctl ranges" role="group" aria-label="Zeitraum">${rangesFor(it).map(r => `<button data-r="${r}" aria-pressed="${r === rangeFor(it)}">${r}</button>`).join('')}</div><div class="tip"></div></div>

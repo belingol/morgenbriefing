@@ -214,6 +214,7 @@ function detailHtml(it, inSheet) {
       ${inSheet ? '<button class="close" data-close aria-label="Schliessen">✕</button>' : ''}
     </div>
     <div class="dprice-row"><span class="dprice">${fmtP(q.p, it)}</span><span class="ccy">${esc(cur(it))}</span><span class="chg ${dir(q.c)}">${fmtPct(q.c)}</span><span class="note">${q.t ? 'Stand ' + M.stampOf(q.t) : ''}</span></div>
+    ${infoHtml(it)}
     <div class="kpis">
       ${ROH ? `<div class="kpi"><span>Seit Januar</span><b class="${dir((it.perf || {}).ytd)}">${(it.perf || {}).ytd != null ? fmtPct(it.perf.ytd, 1) : '–'}</b></div>
       <div class="kpi"><span>Schwankung</span><b>${it.vol30 != null ? M.num(it.vol30, 0) + ' %' : '–'}</b><small>30 Tage, pro Jahr</small></div>` : `<div class="kpi"><span>Fondsvermögen</span><b>${fmtAum(it.aum)}</b><small>${ca(it.aumSrc)}USD</small></div>
@@ -228,6 +229,7 @@ function detailHtml(it, inSheet) {
     <div class="dgrid">${perfBox(it)}${factsBox(it)}${ROH ? etfBox(it) : holdBox(it) + sectBox(it)}</div>
     <p class="note">Keine Anlageberatung. ${ROH ? 'Kurse der Terminkontrakte' : 'Kurse, Fondsvermögen und Positionen'} von Yahoo Finance.</p>`;
 }
+const infoHtml = it => M.infoBox(it, M.info(it.id, () => { if (state.sel === it.id) refreshOpen(); }));
 // Grossansicht für ETFs aus der SIX-Liste: Kurs, Chart (1 Jahr), Wertentwicklung, Eckdaten
 const SIX_RANGES = ['1M', '3M', '6M', '1J'];
 const rangeFor = it => it.six ? (SIX_RANGES.includes(state.range) ? state.range : '1J') : state.range;
@@ -243,6 +245,7 @@ function sixDetail(it, inSheet) {
     </div>
     <div class="dprice-row"><span class="dprice">${fmtP(q.p, it)}</span><span class="ccy">${esc(cur(it))}</span><span class="chg ${dir(q.c)}">${fmtPct(q.c)}</span><span class="note">${q.t ? 'Schlusskurs ' + M.stampOf(q.t) : ''}${it.old ? ' · zuletzt kein neuer Kurs' : ''}</span></div>
     ${it.loaded ? '' : '<div class="note">Verlauf wird geladen …</div>'}
+    ${infoHtml(it)}
     <div class="kpis">
       <div class="kpi k-${p.j1 == null ? 'none' : p.j1 >= 0 ? 'buy' : 'sell'}"><span>1 Jahr</span><b>${p.j1 != null ? fmtPct(p.j1, 1) : '–'}</b></div>
       <div class="kpi"><span>Seit Januar</span><b class="${dir(p.ytd)}">${p.ytd != null ? fmtPct(p.ytd, 1) : '–'}</b></div>

@@ -13,6 +13,7 @@
  "adaptive_size": 30,
  "crypto_count": 6,
  "marketaux_requests_per_run": 8,
+ "marketaux_min_hours": 6,
  "items": [
   {
    "id": "NVDA",
