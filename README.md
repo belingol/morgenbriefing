@@ -16,7 +16,7 @@ für heute, morgen und die nächsten 7 Tage.
 ## Seiten
 
 - `index.html` Briefing: Börsenzeiten, Earnings, Handelstage, Schlagzeilen
-- `kurse.html` Kurse der Watchlist, gruppiert nach Bereich › Branche › Untergruppe, mit Mini-Graph,
+- `kurse.html` Kurse der Watchlist (Umschalter „Alle Titel“ zeigt alle Aktien der Datenbank), gruppiert nach Bereich › Branche › Untergruppe, mit Mini-Graph,
   Aktualität und Volatilität (je 0–100) und Detailansicht mit Chart, Analysten und Trend
 - `netz.html` Zusammenhänge: Korrelationen der Wochenkurse als Netz mit Pfeilen
 

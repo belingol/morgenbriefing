@@ -13,12 +13,15 @@ const wide = window.matchMedia('(min-width: 1000px)');
 let BASIS = null, KURSE = null, NEWS = null, KORR = null;
 let DB = null, DBI = [], DBMAP = {}; const CHUNK = {}, CHUNK_LOADING = {};
 let FUND = null, SCR = null, fundLoading = null;
-const state = { q: '', region: '', sort: 'top', sel: null, range: '1T', closed: [], dbOpen: [] };
+// view: 'wl' = Watchlist, 'alle' = alle Aktien (Watchlist und Datenbank) plus Wege zu allen ETFs und Rohstoffen
+const state = { q: '', view: 'wl', region: '', sort: 'top', sel: null, range: '1T', closed: [], dbOpen: [] };
 try {
   const s = JSON.parse(localStorage.getItem('mb-kurse') || 'null');
-  if (s) Object.assign(state, { region: s.region || '', sort: s.sort || 'top', sel: s.sel || null, range: RANGES.includes(s.range) ? s.range : '1T', closed: s.closed || [], dbOpen: s.dbOpen || [] });
+  if (s) Object.assign(state, { view: s.view === 'alle' || s.region === 'db' ? 'alle' : 'wl', region: s.region === 'db' ? '' : s.region || '', sort: s.sort || 'top', sel: s.sel || null, range: RANGES.includes(s.range) ? s.range : '1T', closed: s.closed || [], dbOpen: s.dbOpen || [] });
 } catch (e) { /* egal */ }
-function save() { try { localStorage.setItem('mb-kurse', JSON.stringify({ region: state.region, sort: state.sort, sel: state.sel, range: state.range, closed: state.closed, dbOpen: state.dbOpen })); } catch (e) { /* egal */ } }
+function save() { try { localStorage.setItem('mb-kurse', JSON.stringify({ view: state.view, region: state.region, sort: state.sort, sel: state.sel, range: state.range, closed: state.closed, dbOpen: state.dbOpen })); } catch (e) { /* egal */ } }
+// Titel aus dem Link (z. B. vom Screener). Wird einmal gelesen, weil select() den Hash später überschreibt.
+const INIT = decodeURIComponent(location.hash.slice(1));
 
 function items() {
   if (!BASIS) return [];
@@ -63,19 +66,25 @@ function sorter(a, b) {
   if (state.sort === 'name') return a.name.localeCompare(b.name, 'de');
   if (state.sort === 'vol') return (b.volRank ?? -1) - (a.volRank ?? -1);
   if (state.sort === 'chg') return Math.abs(b.q.c ?? 0) - Math.abs(a.q.c ?? 0);
-  if (a.db && b.db) return (b.dv ?? -1) - (a.dv ?? -1);  // Datenbank ohne Aktualität: meistgehandelte zuerst
+  if (a.db !== b.db) return a.db ? 1 : -1;  // Watchlist zuerst, die Datenbank hat keine Aktualität
+  if (a.db && b.db) return (b.dv ?? -1) - (a.dv ?? -1);  // Datenbank: meistgehandelte zuerst
   return (b.q.top ?? -1) - (a.q.top ?? -1);
 }
 const matches = (it, q) => it.name.toLowerCase().includes(q) || it.id.toLowerCase().includes(q) || label(it).toLowerCase().includes(q);
 function dbFiltered() {
   const q = state.q.trim().toLowerCase();
-  if (state.region === 'db') return q ? DBI.filter(it => matches(it, q)) : DBI;
+  if (state.view === 'alle') return [];
   if (!q || state.region === 'adaptive') return [];
   return DBI.filter(it => matches(it, q) && (!state.region || it.region === state.region));
 }
+// Alle Aktien: Watchlist-Aktien und Datenbank zusammen
+function allStocks() {
+  const q = state.q.trim().toLowerCase();
+  return items().filter(i => i.cls === 'stock').concat(DBI)
+    .filter(it => (!q || matches(it, q)) && (!state.region || state.region === 'adaptive' || it.region === state.region));
+}
 function filtered() {
   const q = state.q.trim().toLowerCase();
-  if (state.region === 'db') return [];
   return items().filter(it => {
     if (q && !matches(it, q)) return false;
     if (state.region === 'adaptive') return (it.tags || []).includes('adaptive');
@@ -99,35 +108,35 @@ function dbSections(all) {
   for (const it of all) ((groups[it.region] = groups[it.region] || {})[it.sector] = groups[it.region][it.sector] || []).push(it);
   return groups;
 }
-function renderDb(el) {
-  const all = dbFiltered();
-  const nNew = DBI.filter(isNew).length;
-  document.getElementById('wlCount').textContent = `${M.num(all.length, 0)} Titel`;
-  let html = `<div class="db-note">${DB ? `Wird auf Wunsch um weitere Titel ergänzt, bis Watchlist und Datenbank zusammen rund ${M.num(DB.max || 3000, 0)} Titel haben.${nNew ? ` <b>${nNew} neu</b> seit gestern.` : ''} Sortiert nach Handelsvolumen.` : 'Die Datenbank wird geladen …'}</div>`;
-  if (DB && !DBI.length) html += '<div class="empty">Die Datenbank ist noch leer. Der erste Lauf füllt sie mit 300 Titeln.</div>';
-  else if (DB && !all.length) html += '<div class="empty">Keine Titel gefunden.</div>';
+function renderAll(el) {
+  const all = allStocks(), q = state.q.trim();
+  const nNew = DBI.filter(isNew).length, other = otherMatches();
+  document.getElementById('wlCount').textContent = `${M.num(all.length, 0)} Aktien` + (other.length ? ` · ${other.length} ETFs und Rohstoffe` : '');
+  let html = `<div class="db-note">${DB ? `Alle Aktien aus Watchlist und Datenbank, Watchlist zuerst, dann nach Handelsvolumen.${nNew ? ` <b>${nNew} neu</b> seit gestern.` : ''} Klick auf einen Titel öffnet die Grossansicht.` : 'Die Datenbank wird geladen …'}</div>`;
+  if (!q) html += otherCards();
+  if (DB && !all.length && !other.length) html += '<div class="empty">Keine Titel gefunden.</div>';
   const groups = dbSections(all);
   for (const [m, ml] of MKT) {
     const g = groups[m]; if (!g) continue;
-    html += `<div class="wl-cls">${ml}<span>${Object.values(g).reduce((s, l) => s + l.length, 0)}</span></div>`;
+    html += `<div class="wl-cls">Aktien ${ml}<span>${Object.values(g).reduce((s, l) => s + l.length, 0)}</span></div>`;
     for (const sec of secOrder(Object.keys(g))) {
       const list = g[sec], key = `db|${m}|${sec}`;
-      const open = !!state.q.trim() || state.dbOpen.includes(key);
+      const open = (!!q && all.length <= 300) || state.dbOpen.includes(key);
       const avg = list.filter(i => i.q.c != null), avgC = avg.length ? avg.reduce((s, i) => s + i.q.c, 0) / avg.length : null;
       html += `<details class="wl-sec" data-key="${esc(key)}" data-db${open ? ' open' : ''} style="--b:${colorFor(list[0])}">
         <summary><span class="dot"></span>${esc(sec)}<span class="cnt">${list.length}</span><span class="avg ${dir(avgC)}" title="Durchschnitt heute">Ø ${fmtPct(avgC, 1)}</span></summary>${open ? subRows(list) : ''}</details>`;
     }
   }
-  el.innerHTML = html;
+  el.innerHTML = html + otherRows(other);
 }
 function renderList() {
   const el = document.getElementById('list');
   if (!BASIS) return;
-  document.getElementById('wlHead').textContent = state.region === 'db' ? 'Datenbank' : 'Watchlist';
-  if (state.region === 'db') { renderDb(el); return; }
-  const all = filtered(), extra = dbFiltered();
-  document.getElementById('wlCount').textContent = `${all.length} Titel` + (extra.length ? ` · ${extra.length} in der Datenbank` : '');
-  if (!all.length && !extra.length) { el.innerHTML = '<div class="empty">Keine Titel gefunden.</div>'; return; }
+  document.getElementById('wlHead').textContent = state.view === 'alle' ? 'Alle Titel' : 'Watchlist';
+  if (state.view === 'alle') { renderAll(el); return; }
+  const all = filtered(), extra = dbFiltered(), other = otherMatches();
+  document.getElementById('wlCount').textContent = `${all.length} Titel` + (extra.length ? ` · ${extra.length} weitere Aktien` : '') + (other.length ? ` · ${other.length} ETFs und Rohstoffe` : '');
+  if (!all.length && !extra.length && !other.length) { el.innerHTML = '<div class="empty">Keine Titel gefunden.</div>'; return; }
   let html = '';
   for (const [cls, clsLabel] of CLASSES) {
     const ofCls = all.filter(i => i.cls === cls);
@@ -160,10 +169,48 @@ function renderList() {
   }
   if (extra.length) {
     const top = extra.slice().sort(sorter).slice(0, 40);
-    html += `<div class="wl-cls">Aus der Datenbank<span>${extra.length}</span></div>` + top.map(rowHtml).join('');
-    if (extra.length > top.length) html += `<div class="db-note">Weitere ${extra.length - top.length} Treffer unter <button class="lnk" data-go-db>Datenbank</button>.</div>`;
+    html += `<div class="wl-cls">Weitere Aktien<span>${extra.length}</span></div>` + top.map(rowHtml).join('');
+    if (extra.length > top.length) html += `<div class="db-note">Weitere ${extra.length - top.length} Treffer unter <button class="lnk" data-go-db>Alle Titel</button>.</div>`;
   }
-  el.innerHTML = html;
+  el.innerHTML = html + otherRows(other);
+}
+
+// ---------- ETFs und Rohstoffe: haben eigene Seiten mit Grossansicht. Hier nur Suche und Wege dorthin.
+let OTHER = null, otherLoading = null;
+const ETF_COLOR = { rohstoffe: 'Rohstoffe', krypto: 'Krypto', anleihen: 'Gesundheit', geldmarkt: 'Forex', immobilien: 'Konsum' };
+const ROH_COLOR = { edelmetalle: 'Rohstoffe', energie: 'Energie & Material', industriemetalle: 'Industrie', agrar: 'Gesundheit', vieh: 'Konsum' };
+function loadOther() {
+  if (!otherLoading) otherLoading = Promise.all([M.getJSON('etf.json'), M.getJSON('etf-liste.json'), M.getJSON('rohstoffe.json')]).then(([e, l, r]) => {
+    const out = [];
+    for (const it of Object.values((r && r.items) || {})) out.push({ id: it.id, name: it.name, short: it.short, cls: 'stock', sector: ROH_COLOR[it.kat] || 'Rohstoffe', kind: 'Rohstoff', href: 'rohstoffe.html', cur: it.cur, q: it.q || {} });
+    for (const it of Object.values((e && e.items) || {})) out.push({ id: it.id, name: it.name, short: it.short, isin: it.isin, cls: 'stock', sector: ETF_COLOR[it.kat] || 'Technologie', kind: 'ETF', href: 'etfs.html', cur: it.cur, q: it.q || {} });
+    for (const x of (l && l.items) || []) out.push({ id: x.i, name: x.n, isin: x.isin, cls: 'stock', sector: ETF_COLOR[x.kat] || 'Technologie', kind: 'ETF', href: 'etfs.html', cur: x.k, q: { p: x.p, prev: x.pv, c: x.c, t: x.t, spark: x.sp } });
+    OTHER = { items: out, nEtf: Object.keys((e && e.items) || {}).length, nSix: ((l && l.items) || []).length, nRoh: Object.keys((r && r.items) || {}).length };
+    renderList();
+  });
+  return otherLoading;
+}
+function otherMatches() {
+  const q = state.q.trim().toLowerCase();
+  if (q.length < 2) return [];
+  if (!OTHER) { loadOther(); return []; }
+  return OTHER.items.filter(it => matches(it, q) || String(it.isin || '').toLowerCase() === q);
+}
+function otherRows(list) {
+  if (!list.length) return '';
+  const top = list.slice(0, 40);
+  return `<div class="wl-cls">ETFs und Rohstoffe<span>${list.length}</span></div>` + top.map(it => `<a class="wr" href="${it.href}#${encodeURIComponent(it.id)}">
+    ${badge(it)}<span class="wn"><b>${esc(label(it))}<span class="tag">${esc(it.kind)}</span></b><small>${esc(it.name)}</small></span>
+    ${spark(it.q.spark, it.q.prev)}<span class="wp">${fmtP(it.q.p, it)}</span><span class="wc ${dir(it.q.c)}">${fmtPct(it.q.c)}</span><span class="wks"></span></a>`).join('') +
+    (list.length > top.length ? `<div class="db-note">Weitere ${list.length - top.length} Treffer, Suche genauer eingrenzen.</div>` : '');
+}
+function otherCards() {
+  if (!OTHER) loadOther();
+  const o = OTHER || {};
+  return `<div class="all-go">
+    <a class="all-card" href="etfs.html" style="--b:var(--c-teal, #0f9d8a)"><b>ETFs</b><span>${o.nEtf ? M.num(o.nEtf, 0) + ' ausgewählte' + (o.nSix ? ' und ' + M.num(o.nSix, 0) + ' weitere an der SIX' : '') : 'Alle ETFs und ETCs'}</span><i>Öffnen →</i></a>
+    <a class="all-card" href="rohstoffe.html" style="--b:var(--c-amber, #d98a00)"><b>Rohstoffe</b><span>${o.nRoh ? M.num(o.nRoh, 0) + ' Rohstoffe' : 'Gold, Öl, Kupfer und mehr'}</span><i>Öffnen →</i></a>
+  </div>`;
 }
 document.getElementById('list').addEventListener('toggle', e => {
   const d = e.target; if (!d.matches || !d.matches('details.wl-sec')) return;
@@ -171,7 +218,7 @@ document.getElementById('list').addEventListener('toggle', e => {
   if (d.hasAttribute('data-db')) {
     if (d.open && !d.querySelector('.wr')) {
       const [, m, sec] = k.split('|');
-      d.insertAdjacentHTML('beforeend', subRows(dbFiltered().filter(i => i.region === m && i.sector === sec)));
+      d.insertAdjacentHTML('beforeend', subRows(allStocks().filter(i => i.region === m && i.sector === sec)));
     }
     if (state.q.trim()) return;
     state.dbOpen = state.dbOpen.filter(x => x !== k); if (d.open) state.dbOpen.push(k); save();
@@ -294,7 +341,7 @@ function loadFund() {
 }
 const fmtMio = v => v == null ? '–' : Math.abs(v) >= 1e6 ? M.num(v / 1e6, 2) + ' Bio.' : Math.abs(v) >= 1000 ? M.num(v / 1000, 1) + ' Mrd.' : M.num(v, 0) + ' Mio.';
 const KZ_ROWS = [['pe', 'KGV', 1, -1], ['fpe', 'KGV erwartet', 1, -1], ['pb', 'Kurs-Buchwert', 2, -1], ['dy', 'Dividende', 2, 1, ' %'],
-  ['rg', 'Umsatzwachstum', 1, 1, ' %'], ['eg', 'Gewinnwachstum', 1, 1, ' %'], ['pm', 'Nettomarge', 1, 1, ' %'], ['om', 'Operative Marge', 1, 1, ' %'],
+  ['rg', 'Umsatzwachstum*', 1, 1, ' %'], ['eg', 'Gewinnwachstum*', 1, 1, ' %'], ['pm', 'Nettomarge', 1, 1, ' %'], ['om', 'Operative Marge', 1, 1, ' %'],
   ['roe', 'Eigenkapitalrendite', 1, 1, ' %'], ['de', 'Schulden / Eigenkapital', 2, -1]];
 function finBars(rows) {
   // Umsatz und Gewinn pro Jahr als Säulen
@@ -333,7 +380,7 @@ function fundBox(it) {
   if (!any) return `<div class="box wide"><h3>Fundamentaldaten</h3><p>${it.db ? 'Für Titel der Datenbank kommen die Fundamentaldaten reihum dazu.' : 'Für diesen Titel liefert die Quelle gerade keine Fundamentaldaten.'}</p></div>`;
   return `<div class="box wide fund"><h3>Fundamentaldaten</h3><div class="fgrid">
     ${rows ? `<div><h4>Kennzahlen im Branchenvergleich</h4><table class="ftab"><thead><tr><th></th><th>${esc(label(it))}</th><th>Branche</th></tr></thead><tbody>${rows}</tbody></table>
-      <p class="note">Branche: Median aller Aktien aus „${esc(it.sector)}“ in Watchlist und Datenbank${md.n ? ` (${md.n} Titel)` : ''}. Grün heisst günstiger bzw. besser als der Schnitt.</p></div>` : ''}
+      <p class="note">Branche: Median aller Aktien aus „${esc(it.sector)}“ in Watchlist und Datenbank${md.n ? ` (${md.n} Titel)` : ''}. Grün heisst günstiger bzw. besser als der Schnitt.${kz.rg != null || kz.eg != null ? ' * Wachstum: letztes gemeldetes Quartal gegenüber dem gleichen Quartal im Vorjahr.' : ''}</p></div>` : ''}
     ${y.length ? `<div><h4>Umsatz und Gewinn pro Jahr</h4>${finBars(y)}<p class="note"><i class="lgd" style="background:var(--chart)"></i>Umsatz <i class="lgd" style="background:var(--up)"></i>Gewinn, in ${esc(fc)}</p>
       <table class="ftab"><thead><tr><th>Jahr</th><th>Umsatz</th><th>Gewinn</th><th>Gewinn/Aktie</th></tr></thead><tbody>${yRows}</tbody></table></div>` : ''}
     ${qRows || bs ? `<div>${qRows ? `<h4>Letzte Quartale (Umsatz · Gewinn)</h4><div class="fq">${qRows}</div>` : ''}
@@ -433,7 +480,7 @@ const hottest = () => items().filter(i => i.q.top != null).sort((a, b) => b.q.to
 
 // ---------- Bedienung
 document.getElementById('list').addEventListener('click', e => {
-  if (e.target.closest('[data-go-db]')) { state.region = 'db'; save(); syncRegion(); renderList(); return; }
+  if (e.target.closest('[data-go-db]')) { setView('alle'); return; }
   const b = e.target.closest('.wr'); if (b) select(b.dataset.id, true);
 });
 document.getElementById('hot').addEventListener('click', e => { const b = e.target.closest('button[data-id]'); if (b) select(b.dataset.id, true); });
@@ -441,18 +488,36 @@ document.getElementById('q').addEventListener('input', e => { state.q = e.target
 document.getElementById('sort').value = state.sort;
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; save(); renderList(); });
 const regionEl = document.getElementById('region');
-function syncRegion() { for (const b of regionEl.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.r === state.region)); }
+function syncRegion() {
+  for (const b of regionEl.querySelectorAll('button')) { b.setAttribute('aria-pressed', String(b.dataset.r === state.region)); if (b.dataset.r === 'adaptive') b.hidden = state.view === 'alle'; }
+  for (const b of viewEl.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.v === state.view));
+}
+const viewEl = document.getElementById('view');
+function setView(v) { state.view = v; if (v === 'alle' && state.region === 'adaptive') state.region = ''; save(); syncRegion(); renderList(); document.getElementById('list').scrollTop = 0; }
+viewEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setView(b.dataset.v); });
 syncRegion();
 regionEl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.region = b.dataset.r; save(); syncRegion(); renderList(); });
 
+function updAllN() { const n = items().filter(i => i.cls === 'stock').length + DBI.length; document.getElementById('allN').textContent = n ? M.num(n, 0) : ''; }
+function openFirst() {
+  // Titel aus dem Link zuerst, sonst der zuletzt gewählte bzw. aktuellste (nur auf dem Computer)
+  if (INIT && byId(INIT)) { select(INIT, true); return; }
+  if (wide.matches) { const it = byId(state.sel) || hottest(); if (it) select(it.id, false); }
+}
 function loadDb(first) {
   return M.getJSON('datenbank.json').then(d => {
-    if (!d) return;
-    DB = d; dbBuild(); renderList();
+    if (d) { DB = d; dbBuild(); updAllN(); renderList(); }
     if (first) {
-      const h = decodeURIComponent(location.hash.slice(1));
-      if (h && DBMAP[h] && !items().some(i => i.id === h)) select(h, true);
+      if (INIT && !byId(INIT) && !DBMAP[INIT]) { goOther(INIT); return; }
+      if (INIT && DBMAP[INIT] && !items().some(i => i.id === INIT)) openFirst();
     } else refreshOpen();
+  });
+}
+// Link auf einen ETF oder Rohstoff: dorthin weiterleiten, wo es die Grossansicht gibt
+function goOther(id) {
+  loadOther().then(() => {
+    const o = OTHER.items.find(x => x.id === id);
+    if (o) location.replace(`${o.href}#${encodeURIComponent(id)}`); else openFirst();
   });
 }
 function load(first) {
@@ -462,11 +527,10 @@ function load(first) {
     if (k) KURSE = k;
     if (first) { BASIS = b; NEWS = d; KORR = c; }
     if (!BASIS) { document.getElementById('list').innerHTML = '<div class="stale">Die Kursdaten fehlen gerade. Lade die Seite in ein paar Minuten neu.</div>'; return; }
-    renderHot(); renderList(); renderStamp();
+    renderHot(); renderList(); renderStamp(); updAllN();
     if (first) {
-      const h = decodeURIComponent(location.hash.slice(1));
-      if (h && byId(h)) { state.sel = h; if (wide.matches) select(h, false); else select(h, true); }
-      else if (wide.matches) { const it = byId(state.sel) || hottest(); if (it) select(it.id, false); }
+      // Titel aus der Watchlist sofort zeigen, sonst warten, bis die Datenbank geladen ist (sonst überschreibt der aktuellste Titel den Link)
+      if (!INIT || byId(INIT)) openFirst();
     } else refreshOpen();
     if (first || DB) loadDb(first);
   });

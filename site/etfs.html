@@ -34,14 +34,17 @@
     <div class="focus" id="focus" aria-live="polite"></div>
     <p class="foot">
       Rund 260 gängige ETFs und ETCs: die grössten der Welt, US-Branchen und Länder, Europa (UCITS), Schweiz und SIX, Themen, Anleihen und Rohstoffe.
-      Im Portfolio findest du zusätzlich alle ETFs, die an der SIX gehandelt werden, auch per ISIN. Kurse von Yahoo Finance, je nach Börse bis zu 15 Minuten verzögert.
+      Unter „Alle an der SIX“ findest du zusätzlich rund 2000 weitere ETFs und ETCs mit Chart, auch per ISIN. Kurse von Yahoo Finance, je nach Börse bis zu 15 Minuten verzögert.
       Fondsvermögen und Gebühren sind Schätzwerte (markiert mit ca.), wenn Yahoo keine liefert. Keine Anlageberatung.
     </p>
   </section>
 
   <aside class="wl" aria-label="ETF-Liste">
     <div class="wl-tools">
-      <div class="wl-title"><h2>ETF-Liste</h2><span class="note" id="wlCount"></span></div>
+      <div class="wl-title"><h2>ETFs</h2><span class="note" id="wlCount"></span></div>
+      <div class="seg-ctl wl-view" id="view" role="group" aria-label="Ansicht">
+        <button data-v="sel" aria-pressed="true">Auswahl <small></small></button><button data-v="six" aria-pressed="false">Alle an der SIX <small></small></button>
+      </div>
       <input class="search" id="q" type="search" placeholder="Suchen, z. B. S&amp;P 500, Gold, SMI oder ISIN" aria-label="ETF suchen">
       <div class="wl-filter">
         <div class="seg-ctl" id="grp" role="group" aria-label="Gruppe">

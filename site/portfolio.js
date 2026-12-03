@@ -538,8 +538,8 @@ function rate(h, A) {
     }
     if (kz.pe == null && kz.pm != null && kz.pm < 0) { s -= 0.6; cons.push(`Schreibt Verlust (Marge ${num(kz.pm, 0)} %)`); }
     if (kz.rg != null) {
-      if (kz.rg > 15) { s += 0.6; pros.push(`Umsatz wächst stark (+${num(kz.rg, 0)} % zum Vorjahr)`); }
-      else if (kz.rg < -3) { s -= 0.5; cons.push(`Umsatz schrumpft (${num(kz.rg, 0)} % zum Vorjahr)`); }
+      if (kz.rg > 15) { s += 0.6; pros.push(`Umsatz wächst stark (+${num(kz.rg, 0)} % im letzten Quartal ggü. Vorjahresquartal)`); }
+      else if (kz.rg < -3) { s -= 0.5; cons.push(`Umsatz schrumpft (${num(kz.rg, 0)} % im letzten Quartal ggü. Vorjahresquartal)`); }
     }
     if (kz.de != null && kz.de > 2.5 && it.sector !== 'Finanzen') { s -= 0.4; cons.push(`Hohe Schulden (Verschuldungsgrad ${num(kz.de, 1)})`); }
     if (kz.dy != null && kz.dy >= 3) { s += 0.2; pros.push(`Dividende ${num(kz.dy, 1)} % pro Jahr`); }
