@@ -124,7 +124,8 @@ a.pn:hover b{color:var(--chart)}
 .pedit{width:40px; height:40px; border-radius:10px; border:1px solid transparent; background:none; cursor:pointer; display:grid; place-items:center; color:var(--muted)}
 .pedit:hover{background:var(--surface); border-color:var(--line); color:var(--fg)}
 .pedit svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
-.add-row{align-self:flex-start; margin-top:4px}
+.add-rows{display:flex; flex-wrap:wrap; gap:10px; margin-top:4px}
+.add-row{align-self:flex-start}
 .sortl{font-size:13px; color:var(--muted); display:flex; align-items:center; gap:8px}
 
 /* Diversifikation */
@@ -273,3 +274,64 @@ input[type=date].search{min-height:42px}
 @media (prefers-reduced-motion: reduce){
   .g-arc,.pe-art .donut,dialog.pf-dlg[open],.pf-pop,.pf-confirm{animation:none}
 }
+
+/* ---------- Mehrere auf einmal (Screenshot / Text) */
+dialog.pf-dlg.pfi{width:min(760px, calc(100% - 32px))}
+.imp-drop{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; text-align:center; padding:26px 18px; border:2px dashed color-mix(in srgb, var(--chart) 45%, var(--line)); border-radius:16px; background:color-mix(in srgb, var(--chart) 7%, var(--surface)); cursor:pointer; color:var(--fg); transition:background .15s, border-color .15s}
+.imp-drop:hover,.imp-drop.over{background:color-mix(in srgb, var(--chart) 14%, var(--surface)); border-color:var(--chart)}
+.imp-drop svg{width:38px; height:38px; fill:none; stroke:var(--chart); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.imp-drop b{font-size:17px; font-weight:800; color:var(--chart)}
+.imp-drop small{font-size:13px; color:var(--muted); max-width:440px; line-height:1.45}
+.imp-or{display:flex; align-items:center; gap:12px; margin:0; color:var(--muted); font-size:12.5px; font-weight:600; text-transform:uppercase; letter-spacing:.04em}
+.imp-or::before,.imp-or::after{content:""; flex:1; height:1px; background:var(--line)}
+.imp-ta{width:100%; min-height:132px; resize:vertical; font-family:var(--f-mono); font-size:13.5px; line-height:1.5; padding:10px 12px}
+.imp-busy{display:flex; flex-direction:column; align-items:center; gap:14px; padding:34px 10px 20px; text-align:center}
+.imp-busy b{font-size:15px}
+.imp-spin{width:40px; height:40px; border-radius:50%; border:4px solid var(--line); border-top-color:var(--chart); animation:impSpin .9s linear infinite}
+@keyframes impSpin{to{transform:rotate(360deg)}}
+.imp-bar{width:min(360px, 100%); height:8px; border-radius:4px; background:var(--line); overflow:hidden}
+.imp-bar i{display:block; height:100%; background:var(--chart); border-radius:4px; transition:width .3s}
+.imp-sum{margin:0; font-size:14px; line-height:1.45}
+.imp-rep{display:flex; gap:10px; align-items:flex-start; font-size:13.5px; font-weight:600; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 12px; cursor:pointer}
+.imp-rep input{width:18px; height:18px; margin-top:1px; flex:none; accent-color:var(--chart)}
+.imp-rep small{font-weight:500; color:var(--muted)}
+.ir-list{display:flex; flex-direction:column; gap:8px}
+.ir{display:grid; grid-template-columns:28px minmax(0,1fr) 108px 120px 36px; gap:10px; align-items:center; padding:8px 10px; border:1px solid var(--line); border-radius:14px; background:var(--surface)}
+.ir.unsure{border-color:color-mix(in srgb, var(--pre) 55%, var(--line)); background:color-mix(in srgb, var(--pre-soft) 55%, var(--surface))}
+.ir.miss{border-color:var(--down); background:color-mix(in srgb, var(--down-soft) 60%, var(--surface))}
+.ir.off{opacity:.5}
+.ir-on{display:grid; place-items:center; width:28px; height:40px; cursor:pointer}
+.ir-on input{width:20px; height:20px; accent-color:var(--chart)}
+.ir-l{display:flex; align-items:center; gap:10px; min-width:0}
+.ir-l > .av{flex:none}
+.ir-n{display:flex; flex-direction:column; min-width:0; line-height:1.25; text-align:left; flex:1}
+.ir-n b{font-weight:700; font-size:14.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ir-n small{font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ir-t{font-family:var(--f-mono); font-size:12px; font-weight:600; color:var(--muted); margin-left:4px}
+button.ir-chg{border:0; background:none; padding:4px 6px; margin:-4px -6px; border-radius:9px; color:var(--fg); cursor:pointer; font:inherit; min-height:40px; justify-content:center}
+button.ir-chg:hover{background:var(--hover)}
+.ir-n.ac{position:relative; gap:3px}
+.ir-q{width:100%; min-height:40px}
+.ir-ac{position:absolute; left:0; right:0; top:44px; z-index:5; box-shadow:0 12px 30px rgb(0 0 0 / .18)}
+.ir-f{display:flex; flex-direction:column; gap:3px; font-size:11.5px; font-weight:600; color:var(--muted); min-width:0}
+.ir-f em{font-style:normal; font-weight:500}
+.ir-f input{width:100%; min-height:40px; font-family:var(--f-mono); font-size:14px; padding:6px 10px}
+.ir.miss .ir-f input[data-qty]:placeholder-shown{border-color:var(--down)}
+.ir-x{width:36px; height:40px; border:0; background:none; color:var(--muted); font-size:16px; border-radius:10px; cursor:pointer}
+.ir-x:hover{background:var(--hover); color:var(--down)}
+.imp-add{align-self:flex-start}
+.imp-skip{font-size:13px; color:var(--muted)}
+.imp-skip summary{cursor:pointer; font-weight:600; padding:6px 0; min-height:32px}
+.imp-skip ul{list-style:none; margin:6px 0 0; padding:0; display:flex; flex-direction:column; gap:6px}
+.imp-skip li{display:flex; align-items:center; gap:10px; justify-content:space-between; border-bottom:1px solid var(--line); padding:4px 0}
+.imp-skip li span{font-family:var(--f-mono); font-size:12.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0}
+.imp-skip pre{white-space:pre-wrap; font-size:12px; max-height:220px; overflow:auto; background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:10px}
+#iSave:disabled{opacity:.5; cursor:not-allowed}
+@media (max-width:760px){
+  dialog.pf-dlg.pfi{width:100%}
+  .ir{grid-template-columns:28px minmax(0,1fr) minmax(0,1fr) 36px; grid-template-areas:"o l l x" "o q c x"; gap:6px 10px; padding:8px}
+  .ir-on{grid-area:o; align-self:start} .ir-l{grid-area:l} .ir-x{grid-area:x; align-self:start}
+  .ir-qf{grid-area:q} .ir-cf{grid-area:c}
+  .imp-drop{padding:22px 14px}
+}
+@media (prefers-reduced-motion: reduce){ .imp-spin{animation-duration:3s} }
