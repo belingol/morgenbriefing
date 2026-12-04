@@ -161,8 +161,9 @@ function evRow(e) {
   const tcls = earn ? ' class="k"' : '';
   const open = earn && window.MBE && e._i != null;
   const attrs = open ? ` ev-earn" tabindex="0" role="button" data-ei="${e._i}" aria-label="${esc(e.title)}: Details zu den Quartalszahlen` : '';
+  const mine = earn && window.MBP && (window.MBP.held(e.tk) || window.MBP.held(e.id)) ? '<span class="mine" title="In deinem Portfolio">Portfolio</span>' : '';
   return `<li class="ev${attrs}"><time${tcls}>${esc(e.t || '–')}</time>
-    <div><div class="ev-title">${esc(e.title)}${e.tk ? `<span class="tk">${esc(e.tk)}</span>` : ''}${star(e.w, e.adaptive)}${open ? window.MBE.chip(e) : ''}</div>
+    <div><div class="ev-title">${esc(e.title)}${e.tk ? `<span class="tk">${esc(e.tk)}</span>` : ''}${star(e.w, e.adaptive)}${mine}${open ? window.MBE.chip(e) : ''}</div>
     <div class="ev-sub">${kind} · ${esc(e.sub)}</div></div>
     <span class="mtag">${MARKETS[e.m] ? MARKETS[e.m].short : ''}</span></li>`;
 }
@@ -337,6 +338,7 @@ function renderAll() {
   const now = new Date(); offCache = {};
   renderFilters();
   if (DATA) { renderTwo(now); renderWeek(now); renderWatchlist(); }
+  if (window.MBP) window.MBP.render(DATA);
   tick();
 }
 
@@ -348,6 +350,7 @@ fetch('data.json?t=' + Date.now(), { cache: 'no-store' })
   .then(d => { DATA = d; (DATA.events || []).forEach((e, i) => { e._i = i; }); renderAll(); })
   .catch(() => {
     document.getElementById('stamp').textContent = 'Daten konnten nicht geladen werden.';
+    if (window.MBP) window.MBP.render(null);
     document.getElementById('twoDays').innerHTML = '<div class="stale">Die Daten fehlen gerade. Lade die Seite in ein paar Minuten neu.</div>';
   });
 })();
