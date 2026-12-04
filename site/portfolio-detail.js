@@ -6,9 +6,9 @@ if (!M || !P) return;
 const { esc, num, fmtP, fmtPct, dir, label, spark } = M;
 const dlg = document.getElementById('det'), body = document.getElementById('detBody');
 const ST = { key: null, tab: 'rat' };
-const TABS = [['look', 'Durchleuchtung'], ['rat', 'Empfehlung'], ['kz', 'Kennzahlen'], ['add', 'Ergänzen'], ['news', 'Berichte & News'], ['rd', 'Reddit'], ['tb', 'Tagebuch']];
+const TABS = [['look', 'Durchleuchtung'], ['rat', 'Empfehlung'], ['kz', 'Kennzahlen'], ['add', 'Ergänzen'], ['news', 'Berichte & News'], ['rd', 'Reddit'], ['ins', 'Insider'], ['tb', 'Tagebuch']];
 // Durchleuchtung nur bei ETFs
-const tabsFor = h => TABS.filter(t => t[0] !== 'look' || (h && h.it && h.it.cls === 'etf' && window.MBPX));
+const tabsFor = h => TABS.filter(t => (t[0] !== 'look' || (h && h.it && h.it.cls === 'etf' && window.MBPX)) && (t[0] !== 'ins' || (h && window.MBPIN && window.MBPIN.has(h.it))));
 try { const t = sessionStorage.getItem('mb-pd-tab'); if (TABS.some(x => x[0] === t)) ST.tab = t; } catch (e) { /* egal */ }
 
 function holding() {
@@ -274,7 +274,7 @@ function draw() {
   if (!h || !h.it) { body.innerHTML = '<div class="pd-h"><h2 id="detTitle">Position</h2><button type="button" class="close" data-dx aria-label="Schliessen">✕</button></div><p class="note">Diese Position gibt es nicht mehr.</p>'; return; }
   const sc = body.querySelector('.pd-body'); const top = sc ? sc.scrollTop : 0;
   if (!tabsFor(h).some(t => t[0] === ST.tab)) ST.tab = 'rat';
-  const panel = ST.tab === 'look' ? window.MBPX.etfDetail(h) : ST.tab === 'rat' ? ratHtml(h) : ST.tab === 'kz' ? kzHtml(h) : ST.tab === 'add' ? addHtml(h) : ST.tab === 'news' ? newsHtml(h) : ST.tab === 'tb' && window.MBPT ? window.MBPT.tabHtml(h) : rdHtml(h);
+  const panel = ST.tab === 'look' ? window.MBPX.etfDetail(h) : ST.tab === 'rat' ? ratHtml(h) : ST.tab === 'kz' ? kzHtml(h) : ST.tab === 'add' ? addHtml(h) : ST.tab === 'news' ? newsHtml(h) : ST.tab === 'tb' && window.MBPT ? window.MBPT.tabHtml(h) : ST.tab === 'ins' && window.MBPIN ? window.MBPIN.detailHtml(h) : rdHtml(h);
   body.innerHTML = headHtml(h) + `<div class="pd-body" role="tabpanel">${panel}</div>
     <div class="pd-f"><a class="pbtn ghost" href="${h.it.cls === 'etf' ? 'etfs.html' : 'kurse.html'}#${encodeURIComponent(h.it.id)}"${h.it.man ? ' hidden' : ''}>In ${h.it.cls === 'etf' ? 'ETFs' : 'Kursen'} öffnen</a><span class="sp"></span><button type="button" class="pbtn" data-dedit="${esc(h.rows[0].p.uid)}">Bearbeiten</button></div>`;
   const nb = body.querySelector('.pd-body'); if (nb && sc) nb.scrollTop = top;
