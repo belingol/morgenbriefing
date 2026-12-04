@@ -6,7 +6,7 @@ if (!M || !P) return;
 const { esc, num, fmtP, fmtPct, dir, label, spark } = M;
 const dlg = document.getElementById('det'), body = document.getElementById('detBody');
 const ST = { key: null, tab: 'rat' };
-const TABS = [['rat', 'Empfehlung'], ['kz', 'Kennzahlen'], ['add', 'Ergänzen'], ['news', 'Berichte & News'], ['rd', 'Reddit']];
+const TABS = [['rat', 'Empfehlung'], ['kz', 'Kennzahlen'], ['add', 'Ergänzen'], ['news', 'Berichte & News'], ['rd', 'Reddit'], ['tb', 'Tagebuch']];
 try { const t = sessionStorage.getItem('mb-pd-tab'); if (TABS.some(x => x[0] === t)) ST.tab = t; } catch (e) { /* egal */ }
 
 function holding() {
@@ -66,6 +66,7 @@ function ratHtml(h) {
       ${move}
       <small>Sicherheit der Einschätzung: ${['gering, wenig Daten', 'eher gering', 'mittel', 'gut'][r.conf]}</small>
     </div>
+    ${window.MBPT ? window.MBPT.ratBox(h) : ''}
     <div class="pd-rc">
       <div class="rc risk"><span>Risiko</span><b>${esc(P.RISK_TXT[r.risk])}</b>${dots(r.risk, 'r')}<small>schwankt ca. ±${num(h.sd * 100, 0)} % pro Jahr</small></div>
       <div class="rc chance"><span>Chance</span><b>${esc(P.CHANCE_TXT[r.chance])}</b>${dots(r.chance, 'c')}<small>${r.up != null ? 'Kursziel ' + P.sPct(r.up, 0) : 'aus Trend und Momentum'}</small></div>
@@ -270,16 +271,27 @@ function draw() {
   const h = holding();
   if (!h || !h.it) { body.innerHTML = '<div class="pd-h"><h2 id="detTitle">Position</h2><button type="button" class="close" data-dx aria-label="Schliessen">✕</button></div><p class="note">Diese Position gibt es nicht mehr.</p>'; return; }
   const sc = body.querySelector('.pd-body'); const top = sc ? sc.scrollTop : 0;
-  const panel = ST.tab === 'rat' ? ratHtml(h) : ST.tab === 'kz' ? kzHtml(h) : ST.tab === 'add' ? addHtml(h) : ST.tab === 'news' ? newsHtml(h) : rdHtml(h);
+  const panel = ST.tab === 'rat' ? ratHtml(h) : ST.tab === 'kz' ? kzHtml(h) : ST.tab === 'add' ? addHtml(h) : ST.tab === 'news' ? newsHtml(h) : ST.tab === 'tb' && window.MBPT ? window.MBPT.tabHtml(h) : rdHtml(h);
   body.innerHTML = headHtml(h) + `<div class="pd-body" role="tabpanel">${panel}</div>
     <div class="pd-f"><a class="pbtn ghost" href="${h.it.cls === 'etf' ? 'etfs.html' : 'kurse.html'}#${encodeURIComponent(h.it.id)}"${h.it.man ? ' hidden' : ''}>In ${h.it.cls === 'etf' ? 'ETFs' : 'Kursen'} öffnen</a><span class="sp"></span><button type="button" class="pbtn" data-dedit="${esc(h.rows[0].p.uid)}">Bearbeiten</button></div>`;
   const nb = body.querySelector('.pd-body'); if (nb && sc) nb.scrollTop = top;
+  showTab();
   if (ST.tab === 'rd') rdFill(h);
 }
-function open(key) {
+// gewählten Reiter sichtbar machen (auf dem Handy scrollt die Reiterleiste)
+function showTab() {
+  const tl = body.querySelector('.pd-tabs'), st = tl && tl.querySelector('[aria-selected="true"]');
+  if (!st) return;
+  const a = tl.getBoundingClientRect(), b = st.getBoundingClientRect();
+  if (b.right > a.right || b.left < a.left) tl.scrollLeft += b.left - a.left - 20;
+}
+function open(key, tab) {
   ST.key = key;
+  if (tab && TABS.some(x => x[0] === tab)) ST.tab = tab;
+  if (window.MBPT) window.MBPT.setKey(key);
   draw();
   if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
+  showTab();
   const t = body.querySelector('[data-dt][aria-selected="true"]'); if (t) setTimeout(() => { try { t.focus({ preventScroll: true }); } catch (e) { /* egal */ } }, 50);
 }
 function setTab(t) { ST.tab = t; try { sessionStorage.setItem('mb-pd-tab', t); } catch (e) { /* egal */ } draw(); const b = body.querySelector('.pd-body'); if (b) b.scrollTop = 0; }

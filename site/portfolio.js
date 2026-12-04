@@ -891,7 +891,7 @@ function posRow(r, A) {
   const sub = r.cash ? `${qtyFmt(r.p.qty)} ${esc(r.p.cash)}` : `${qtyFmt(r.p.qty)} × ${r.price != null ? fmtP(r.price, it) : '–'} ${esc(normCur(r.cur).cur)}`;
   const tag = it && !r.cash ? `<span class="ctag c-${esc(classOf(it).toLowerCase())}">${esc(it.cls === 'etf' ? 'ETF' : it.man ? 'eigener' : classOf(it) === 'Aktien' ? 'Aktie' : classOf(it))}</span>` : '';
   const main = r.cash ? `<span class="pn"><b>Bargeld ${esc(r.p.cash)}</b><small>${sub}</small></span>`
-    : `<span class="pn"><b>${esc(r.lbl)}${tag}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small></span>`;
+    : `<span class="pn"><b>${esc(r.lbl)}${tag}${window.MBPT ? window.MBPT.rowTag(r.key) : ''}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small></span>`;
   const c = pctChg(r);
   return `<div class="pr${r.p.ex ? ' ex' : ''}" data-uid="${esc(r.p.uid)}"${r.cash ? '' : ` data-open="${esc(r.key)}"`} tabindex="0">
     ${av}
@@ -1050,7 +1050,7 @@ function render() {
   const stale = BASIS ? '' : '<div class="stale">Die Kursdaten fehlen gerade, Werte sind unvollständig.</div>';
   let h = exampleBanner() + stale;
   if (!A) h += listHtml(R, A);
-  else if (ui.tab === 'ov') h += kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + hypeHtml(A);
+  else if (ui.tab === 'ov') h += kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + (window.MBPT ? window.MBPT.ovHtml(A) : '') + hypeHtml(A);
   else if (ui.tab === 'perf') h += window.MBPV ? window.MBPV.html(R) : '';
   else if (ui.tab === 'pos') h += listHtml(R, A);
   else if (ui.tab === 'risk') h += `<div class="pf-ovg">${divHtml(A, R)}<div class="pf-col">${riskMap(A)}${riskTable(A)}</div></div>`;
@@ -1060,6 +1060,7 @@ function render() {
   if (ui.tab === 'perf' && window.MBPV) window.MBPV.mount(view);
   renderStamp();
   if (window.MBPD && window.MBPD.isOpen()) window.MBPD.refresh();
+  document.dispatchEvent(new CustomEvent('mbpf:render'));
 }
 function renderStamp() {
   const el = document.getElementById('stamp');
@@ -1120,6 +1121,7 @@ function confirmBar(text, buttons) {
 // ---------- Export / Import (Sicherung als JSON)
 function doExport() {
   const data = { app: 'morgenbriefing-portfolio', v: 2, exported: new Date().toISOString(), positions: store.positions, platforms: store.platforms };
+  if (window.MBTB) data.tagebuch = window.MBTB.dump();
   const blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob); a.download = `portfolio-${M.keyZ(new Date())}.json`;
@@ -1140,7 +1142,8 @@ function doImport(file) {
       store.positions = replace ? ok : store.positions.concat(ok);
       for (const p of (d.platforms || [])) rememberPlat(p);
       for (const p of ok) rememberPlat(p.plat);
-      save(); render(); toast(`${ok.length} Positionen geladen.`);
+      const nt = d.tagebuch && window.MBTB ? window.MBTB.load(d.tagebuch) : 0;
+      save(); render(); toast(`${ok.length} Positionen geladen${nt ? `, ${nt} Tagebuch-Einträge` : ''}.`);
     };
     if (!store.positions.length) apply(true);
     else confirmBar(`Die Datei enthält ${ok.length} Positionen. Du hast hier schon ${store.positions.length}.`, [
