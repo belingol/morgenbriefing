@@ -20,6 +20,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import warnings
+
+warnings.filterwarnings('ignore')  # Pandas-Hinweise aus yfinance
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'site', 'insider.json')
@@ -313,6 +316,11 @@ def main():
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
     buys = sum(1 for e in T.values() if e.get('b'))
+    xs = [x for e in T.values() for x in e.get('x') or []]
+    log(f'Meldungen gespeichert: {len(xs)}, davon mit Funktion: {sum(1 for x in xs if x[2])}')
+    for k, e in list(T.items())[:3]:
+        if e.get('x'):
+            log(f'  Beispiel {k}: {e["x"][0]}')
     log(f'Finnhub {n_fh}, Yahoo {n_y}, ohne Antwort {n_fail}, mit Meldungen {n_hit}. '
         f'Gesamt {len(T)} Titel, davon {buys} mit Insider-Käufen. {os.path.getsize(OUT) // 1024} KB')
     if not T:
