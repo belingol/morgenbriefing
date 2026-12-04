@@ -23,6 +23,7 @@ SITE = ROOT / "site"
 BASIS = SITE / "kurse-basis.json"
 KURSE = SITE / "kurse.json"
 KORR = SITE / "korrelation.json"
+TERMINE = SITE / "termine.json"
 # Zeiträume für die Korrelation: (Schlüssel, Jahre, Mindestzahl gemeinsamer Wochen)
 KORR_PERIODS = [("1j", 1, 40), ("3j", 3, 104), ("10j", 10, 156), ("max", 30, 156)]
 DATA = SITE / "data.json"
@@ -206,8 +207,35 @@ def kennzahlen(info):
           "de": num(info.get("debtToEquity"), 0.01, 2, 0, 100), "beta": num(info.get("beta"), 1, 2, -5, 10),
           "eps": num(info.get("trailingEps"), 1, 2), "feps": num(info.get("forwardEps"), 1, 2),
           "mc": num(info.get("marketCap"), 1e-9, 2, 0), "fcur": info.get("financialCurrency")}
+    kz.update(termine(info))
     kz = {k: v for k, v in kz.items() if v is not None}
     return kz if len(kz) > 2 else None
+
+
+def _tag(ts, tz=None):
+    """Unix-Zeit von Yahoo als Datum (JJJJ-MM-TT), in der Zeitzone der Börse falls bekannt."""
+    if not isinstance(ts, (int, float)) or isinstance(ts, bool) or ts <= 0:
+        return None
+    try:
+        if tz:
+            from zoneinfo import ZoneInfo
+            return datetime.fromtimestamp(ts, ZoneInfo(tz)).strftime("%Y-%m-%d")
+    except Exception:
+        pass
+    return datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%d")
+
+
+def termine(info):
+    """Nächste Quartalszahlen und Dividende aus Yahoo, auch für Titel ausserhalb der USA (Finnhub kennt nur US-Termine).
+    ed = Zahlen (Datum an der Börse), edx = Datum nur geschätzt, exd = Ex-Datum, dvd = Zahltag,
+    ldv = letzte Dividende pro Aktie, dvr = Dividende pro Jahr (beides in der Kurswährung)."""
+    tz = info.get("exchangeTimezoneName")
+    ed = info.get("earningsTimestampStart") or info.get("earningsTimestamp")
+    out = {"ed": _tag(ed, tz), "edx": True if info.get("isEarningsDateEstimate") else None,
+           # Ex- und Zahltage kommen als Mitternacht UTC, deshalb ohne Börsenzeitzone
+           "exd": _tag(info.get("exDividendDate")), "dvd": _tag(info.get("dividendDate")),
+           "ldv": num(info.get("lastDividendValue"), 1, 4, 0), "dvr": num(info.get("dividendRate"), 1, 4, 0)}
+    return out
 
 
 def analyst_info(items, prev):
@@ -436,9 +464,25 @@ def build_basis():
         if keep["dvol"] is not None:
             keep["dvol"] = round(keep["dvol"], 5)
         out_items.append(keep)
+    write_termine(out_items)
     out = {"generated": NOW.isoformat(timespec="seconds"), "items": out_items}
     BASIS.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log(f"Basis: {len(out_items)} Titel, {sum(1 for i in out_items if i.get('daily'))} mit Tagesverlauf")
+
+
+def write_termine(items):
+    """Kleine Datei fürs Briefing: Name, Währung, übliche Tagesschwankung und Termine je Titel der Watchlist.
+    So muss die Startseite für den Portfolio-Block nicht die grosse kurse-basis.json laden."""
+    out = {}
+    for it in items:
+        r = {"n": it.get("name"), "s": it.get("short"), "c": it.get("cls"), "k": it.get("cur"), "sec": it.get("sector"),
+             "m": it.get("region"), "dv": round(it["dvol"], 4) if it.get("dvol") else None}
+        for k in ("ed", "edx", "exd", "dvd", "ldv", "dvr"):
+            r[k] = (it.get("kz") or {}).get(k)
+        out[it["id"]] = {k: v for k, v in r.items() if v is not None}
+    TERMINE.write_text(json.dumps({"generated": NOW.isoformat(timespec="seconds"), "items": out}, ensure_ascii=False, separators=(",", ":")),
+                       encoding="utf-8")
+    log(f"Termine: {sum(1 for r in out.values() if r.get('ed'))} mit Zahlen-Datum, {sum(1 for r in out.values() if r.get('exd'))} mit Ex-Datum")
 
 
 # ---------------------------------------------------------------- Kurse
