@@ -1,114 +1,146 @@
 {
- "updated": "2026-12-04T16:22:13+00:00",
+ "updated": "2026-12-04T17:10:26+00:00",
  "scores": {
-  "SPCX": 11.941,
-  "ROK": 5.711,
-  "GOOG": 3.992,
-  "SKHY": 3.984,
-  "ANT": 3.742,
-  "BEN": 3.66,
-  "SBKFF": 3.651,
-  "AMG": 3.122,
-  "MRNA": 3.015,
-  "QXL": 2.992,
-  "COIN": 2.05,
-  "DG": 2.007,
-  "DASH": 2.0,
-  "SAP": 2.0,
+  "SPCX": 11.971,
+  "ROK": 5.856,
+  "ANT": 4.871,
+  "GOOG": 3.996,
+  "SKHY": 3.992,
+  "NTRA": 3.75,
+  "SBKFF": 3.227,
+  "PATH": 3.08,
+  "DOCU": 2.542,
+  "MRNA": 2.508,
+  "QXL": 2.496,
+  "CSIQ": 2.461,
+  "VTEX": 2.315,
+  "BDRBF": 2.119,
+  "COIN": 2.025,
+  "DG": 2.003,
+  "ARWR": 2.0,
+  "SQNS": 2.0,
   "DAL": 2.0,
+  "DASH": 2.0,
   "WTF": 2.0,
   "TW": 2.0,
+  "SAP": 2.0,
+  "BCG": 2.0,
   "AON": 2.0,
-  "SQNS": 1.999,
-  "AEP": 1.999,
-  "S": 1.997,
-  "AFG": 1.997,
-  "QNT": 1.997,
-  "TTAN": 1.993,
-  "BFLY": 1.993,
-  "NVCR": 1.993,
-  "AGX": 1.993,
-  "XTND": 1.993,
-  "MMM": 1.993,
-  "RNG": 1.993,
-  "NTSK": 1.993,
-  "NVO": 1.993,
-  "RMNI": 1.993,
-  "TNGX": 1.993,
-  "XYZ": 1.993,
-  "TD": 1.993,
-  "NIQ": 1.993,
-  "EVRL": 1.993,
-  "SWKS": 1.993,
-  "NWPX": 1.993,
-  "FANG": 1.989,
-  "EROC": 1.977,
-  "OONEF": 1.969,
-  "HIMS": 1.969,
-  "CRSR": 1.969,
-  "MP": 1.969,
-  "PATH": 1.969,
-  "GOSS": 1.969,
-  "LPPSY": 1.969,
-  "BV": 1.75,
-  "SRFM": 1.75,
-  "CVLT": 1.75,
-  "PLSE": 1.75,
-  "RBRK": 1.5,
-  "VEEV": 1.5,
-  "SHEL": 1.5,
-  "BGDE": 1.5,
-  "ASTI": 1.5,
-  "TTD": 1.5,
-  "CBRS": 1.5,
-  "IPGP": 1.5,
-  "NTRA": 1.5,
-  "RGTI": 1.5,
-  "TRWD": 1.5,
-  "GLXY": 1.5,
-  "INFQ": 1.242,
-  "ASUR": 1.0,
-  "STGW": 1.0,
-  "IAM": 1.0,
-  "BAM": 1.0,
-  "CRSP": 1.0,
-  "WULF": 1.0,
-  "SMMT": 0.993,
-  "PMI": 0.993,
-  "HPK": 0.5,
-  "FRMI": 0.492
+  "AEP": 2.0,
+  "AFG": 1.998,
+  "S": 1.998,
+  "QNT": 1.998,
+  "MMM": 1.997,
+  "XYZ": 1.997,
+  "NVO": 1.997,
+  "TD": 1.997,
+  "RMNI": 1.997,
+  "TNGX": 1.997,
+  "RNG": 1.997,
+  "NTSK": 1.997,
+  "SWKS": 1.997,
+  "BFLY": 1.997,
+  "NIQ": 1.997,
+  "NWPX": 1.997,
+  "AGX": 1.997,
+  "XTND": 1.997,
+  "NVCR": 1.997,
+  "EVRL": 1.997,
+  "TTAN": 1.997,
+  "FANG": 1.994,
+  "EROC": 1.989,
+  "CRSR": 1.985,
+  "LPPSY": 1.985,
+  "HIMS": 1.985,
+  "MP": 1.985,
+  "OONEF": 1.985,
+  "CVLT": 1.875,
+  "BV": 1.875,
+  "PLSE": 1.875,
+  "SRFM": 1.875,
+  "BEN": 1.83,
+  "TRWD": 1.75,
+  "GLXY": 1.75,
+  "BGDE": 1.75,
+  "CBRS": 1.75,
+  "TTD": 1.75,
+  "RGTI": 1.75,
+  "ASTI": 1.75,
+  "IPGP": 1.75,
+  "SHEL": 1.75,
+  "VEEV": 1.75,
+  "RBRK": 1.75,
+  "FRHC": 1.564,
+  "AMG": 1.561,
+  "QSR": 1.527,
+  "STGW": 1.5,
+  "IAM": 1.5,
+  "ASUR": 1.5,
+  "BAM": 1.5,
+  "WULF": 1.5,
+  "HTZ": 1.296,
+  "HTZZ": 1.296,
+  "HTZGQ": 1.296,
+  "VSCO": 1.279,
+  "SQ": 1.202,
+  "BDRPF": 1.037,
+  "BOMBF": 1.037,
+  "BDRAF": 1.037,
+  "BDRXF": 1.037,
+  "AGEN": 1.0,
+  "HKD": 1.0,
+  "SSUMY": 1.0,
+  "AIOS": 1.0,
+  "RNA": 1.0,
+  "NAT": 1.0,
+  "NTIOF": 1.0,
+  "MJDLF": 1.0,
+  "SGSOY": 1.0,
+  "DOX": 1.0,
+  "GRC": 1.0,
+  "ECX": 1.0,
+  "CWD": 1.0,
+  "HRTG": 1.0,
+  "VIAV": 1.0,
+  "VSXY": 1.0,
+  "KFRC": 1.0,
+  "GOSS": 0.985,
+  "INFQ": 0.621,
+  "CRSP": 0.5,
+  "PMI": 0.496,
+  "SMMT": 0.496
  },
  "adaptive": [
   "SPCX",
   "ROK",
+  "ANT",
   "GOOG",
   "SKHY",
-  "ANT",
-  "BEN",
+  "NTRA",
   "SBKFF",
-  "AMG",
+  "PATH",
+  "DOCU",
   "MRNA",
   "QXL",
+  "CSIQ",
+  "VTEX",
+  "BDRBF",
   "COIN",
   "DG",
-  "DASH",
-  "SAP",
+  "ARWR",
+  "SQNS",
   "DAL",
+  "DASH",
   "WTF",
   "TW",
+  "SAP",
+  "BCG",
   "AON",
-  "SQNS",
   "AEP",
-  "S",
   "AFG",
+  "S",
   "QNT",
-  "TTAN",
-  "BFLY",
-  "NVCR",
-  "AGX",
-  "XTND",
-  "MMM",
-  "RNG"
+  "MMM"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -321,9 +353,43 @@
   "TNGX": "Tango Therapeutics, Inc.",
   "NVCR": "NovoCure Limited",
   "MMM": "3M Company",
-  "RNG": "RingCentral, Inc."
+  "RNG": "RingCentral, Inc.",
+  "NTRA": "Natera, Inc.",
+  "VTEX": "VTEX",
+  "BDRBF": "Bombardier Inc",
+  "ARWR": "Arrowhead Pharmaceuticals, Inc.",
+  "BCG": "Binah Capital Group Inc"
  },
  "earn": {
+  "PATH": {
+   "t": 1796404226,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.3,
+     "e": 0.2597,
+     "s": 15.52
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.15,
+     "e": 0.1628,
+     "s": -7.86
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.15,
+     "e": 0.1517,
+     "s": -1.12
+    },
+    {
+     "p": "2026-12-31",
+     "a": 0.21,
+     "e": 0.1954,
+     "s": 7.47
+    }
+   ]
+  },
   "AGX": {
    "t": 1796401333,
    "h": [
@@ -1677,8 +1743,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-04T10:26:19+00:00",
+  "t": "2026-12-04T17:10:26+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T12:55:53.000000Z",
+     "title": "Roche (RHHBY) Activates Incident Response After Possible Cyberattack Exposes Data",
+     "description": "Roche (RHHBY) activated its incident response protocols after reports of a possible cyberattack that may have exposed large volumes of com",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239937/roche-rhhby-activates-incident-response-after-possible-cyberattack-exposes-data",
+     "entities": [
+      {
+       "symbol": "ROG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -1711,24 +1795,6 @@
        "type": "equity",
        "country": "ch",
        "sentiment_score": -0.6697
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-03T14:01:18.000000Z",
-     "title": "NVS Downgraded by JP Morgan to Neutral",
-     "description": "JP Morgan analyst Richard Vosser downgraded Novartis AG (NVS) to Neutral from Overweight. The firm did not disclose a price target with the",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9237667/nvs-downgraded-by-jp-morgan-to-neutral",
-     "entities": [
-      {
-       "symbol": "NOVN.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.322933
       }
      ]
     }
@@ -1790,17 +1856,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-04T08:41:27.000000Z",
-     "title": "IREDA secures $100 million ECB facility from SBI",
-     "description": "IREDA secures a $100 million ECB facility from SBI to bolster renewable energy financing and strengthen a key bilateral partnership.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/ireda-secures-100-million-ecb-facility-from-sbi/article71776369.ece",
+     "published_at": "2026-12-04T14:02:01.000000Z",
+     "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
+     "description": "RBI finds no systemic risk from gold loans but flags stress for aggressively lending NBFCs; updates on cyber risks and governance.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.8374
+       "sentiment_score": -0.5106
       }
      ]
     }
@@ -1808,29 +1874,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-04T08:19:43.000000Z",
-     "title": "Banks lift markets after RBI’s surprise 50 bps rate hike",
-     "description": "The RBI raised the repo rate to 6% from 5.50%, its first increase of this size since September 2022",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/banks-lift-markets-after-rbis-surprise-50-bps-rate-hike/article71776317.ece",
+     "published_at": "2026-12-04T13:59:14.000000Z",
+     "title": "RBI repo rate hike: Will your home loan EMI increase? Check lowest expected rates of top 10 lenders",
+     "description": "The RBI's 50-basis-point rate increase could raise monthly instalments for floating-rate borrowers as lenders pass on higher borrowing costs.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-will-your-home-loan-emi-increase-check-lowest-expected-rates-of-top-10-lenders-11796389434086.html",
      "entities": [
       {
-       "symbol": "BAJFINANCE.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "TCS.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "HINDUNILVR.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
+       "sentiment_score": -0.3818
       }
      ]
     }
@@ -1838,17 +1892,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-04T07:07:34.000000Z",
-     "title": "HSBC Reorganises India Finance Roles Affecting Hundreds Of Staff",
-     "description": "The lender is centralising finance functions in Chennai, Gurugram and Bengaluru while winding down roles in Hyderabad and Pune.",
-     "source": "retailnews.asia",
-     "url": "https://retailnews.asia/hsbc-reorganises-india-finance-roles-affecting-hundreds-of-staff",
+     "published_at": "2026-12-04T12:52:18.000000Z",
+     "title": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
+     "description": "The move would align India with established international practices and provide banks with an additional longer-tenor funding source, amid persistent deposit mobilization challenges",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/banking/rbi-proposes-allowing-banks-to-issue-general-purpose-bonds-to-raise-capital-11796385295659.html",
      "entities": [
       {
-       "symbol": "0005.HK",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.1591
+       "country": "in",
+       "sentiment_score": 0.6705
       }
      ]
     }
@@ -1856,95 +1910,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T09:47:00.000000Z",
-     "title": "TimesSquare Global Small Cap Q3 2026 Commentary",
-     "description": "During this quarter, the TimesSquare Global Small Cap strategy underperformed the MSCI World Small Cap Index.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4974762-timessquare-global-small-cap-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "AMG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T09:29:27.000000Z",
-     "title": "El-Erian on Buffett: score seven out of ten, and the CEO goes",
-     "description": "Warren Buffett’s leadership philosophy challenges JSE boards and raises questions about investor confidence in South Africa.",
-     "source": "biznews.com",
-     "url": "https://www.biznews.com/leadership/el-erian-on-buffett",
-     "entities": [
-      {
-       "symbol": "JSE.JO",
-       "type": "equity",
-       "country": "za",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T09:00:23.000000Z",
-     "title": "Warren Buffett, the Billionaire with Perfect Decency",
-     "description": "You could learn a lot from watching Warren Buffett. You could learn how he did his work — he’d be happy to tell anyone. You could learn what he read and how he went about educating himself",
-     "source": "realclearmarkets.com",
-     "url": "https://www.realclearmarkets.com/2026/12/04/warren_buffett_the_billionaire_with_perfect_decency_1224743.html",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T08:41:27.000000Z",
-     "title": "IREDA secures $100 million ECB facility from SBI",
-     "description": "IREDA secures a $100 million ECB facility from SBI to bolster renewable energy financing and strengthen a key bilateral partnership.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/ireda-secures-100-million-ecb-facility-from-sbi/article71776369.ece",
+     "published_at": "2026-12-04T16:15:10.000000Z",
+     "title": "Car loan EMI may rise after RBI rate hike: Check the lowest loan interest rates offered by major banks in December 2026",
+     "description": "The RBI's 50 bps repo rate hike could push up car loan costs. UCO Bank and Bank of Maharashtra currently offer the lowest starting rates at 7.70%. Here's how major banks compare and what borrowers should check before taking a loan.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/car-loan-emi-may-rise-after-rbi-rate-hike-check-the-lowest-loan-interest-rates-offered-by-major-banks-in-december-2026-11796398898955.html",
      "entities": [
       {
        "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8374
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8374
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8374
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -1952,17 +1928,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:34:42.000000Z",
-     "title": "Reliance Foundation, Gates Foundation join hands to build communication network for social change",
-     "description": "Reliance Foundation, Gates Foundation, and Girl Effect unite to empower grassroots voices through collaborative, inclusive, AI-informed social-change storytelling in India.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/reliance-foundation-gates-foundation-join-hands-to-build-communication-network-for-social-change/article71776353.ece",
+     "published_at": "2026-12-04T16:12:53.000000Z",
+     "title": "SEC Sues Freedom Holding and CEO Turlov Over Fraud Claims",
+     "description": "The SEC accused Freedom Holding and CEO Timur Turlov of running an extensive fraud scheme over fake IPO access claims since 2019",
+     "source": "wealthmanagement.com",
+     "url": "https://www.wealthmanagement.com/regulation-compliance/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
      "entities": [
       {
-       "symbol": "RELIANCEPP.BO",
+       "symbol": "FRHC",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.36755
+       "country": "us",
+       "sentiment_score": -0.5641
       }
      ]
     }
@@ -1970,23 +1946,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:30:35.000000Z",
-     "title": "INTC: Intel Certifies Three HBM Suppliers for 9x Reticle AI Packaging",
-     "description": "Intel (INTC) said its Intel Foundry unit has completed qualification of high-bandwidth memory (HBM) from Samsung Electronics, SK Hynix, an",
+     "published_at": "2026-12-04T16:05:34.000000Z",
+     "title": "Q2 2027 Major Drilling Group International Inc Earnings Call Transcript",
+     "description": "Q2 2027 Major Drilling Group International Inc Earnings Call Transcript — full text of the earnings call on GuruFocus.",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239649/intc-intel-certifies-three-hbm-suppliers-for-9x-reticle-ai-packaging",
+     "url": "https://www.gurufocus.com/news/9240396/q2-2027-major-drilling-group-international-inc-earnings-call-transcript",
      "entities": [
       {
-       "symbol": "INTCD.BA",
+       "symbol": "MJDLF",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.086473
+       "country": "us",
+       "sentiment_score": 0
       },
       {
-       "symbol": "INTCCL.SN",
+       "symbol": "MDI.TO",
        "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.086473
+       "country": "ca",
+       "sentiment_score": 0
       }
      ]
     }
@@ -1994,179 +1970,107 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:19:43.000000Z",
-     "title": "Banks lift markets after RBI’s surprise 50 bps rate hike",
-     "description": "The RBI raised the repo rate to 6% from 5.50%, its first increase of this size since September 2022",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/banks-lift-markets-after-rbis-surprise-50-bps-rate-hike/article71776317.ece",
-     "entities": [
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "BAJFINANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "KOTAKBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "BANKINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0258
-      },
-      {
-       "symbol": "TCS.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "ULTRACEMCO.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7579
-      },
-      {
-       "symbol": "HCLTECH.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "HINDUNILVR.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
-      },
-      {
-       "symbol": "TRENT.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "HCLTECH-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "BAJFINANCE.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "KOTAKBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "BAJAJFINSV.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "TCS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "HCLTECH.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "HINDUNILVR.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
-      },
-      {
-       "symbol": "ULTRACEMCO.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7579
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0258
-      },
-      {
-       "symbol": "TRENT.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.128
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T08:11:08.000000Z",
-     "title": "Tesla (TSLA) Chair Says SpaceX Merger Talks Are Progressing",
-     "description": "Tesla Inc (NASDAQ: TSLA) Chair Robyn Denholm told shareholders at the company's annual meeting in Austin, Texas, that Tesla and SpaceX's b",
+     "published_at": "2026-12-04T16:05:33.000000Z",
+     "title": "Q4 2026 National Bank of Canada Earnings Call Transcript",
+     "description": "Q4 2026 National Bank of Canada Earnings Call Transcript — full text of the earnings call on GuruFocus.",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239648/tesla-tsla-chair-says-spacex-merger-talks-are-progressing",
+     "url": "https://www.gurufocus.com/news/9240395/q4-2026-national-bank-of-canada-earnings-call-transcript",
+     "entities": [
+      {
+       "symbol": "NTIOF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:05:27.000000Z",
+     "title": "Bombardier Workers Reject Second Offer, Strike Risk Grows for BDRBF",
+     "description": "Bombardier Inc. (BDRBF) faced a labor standoff in Montreal after members rejected a second tentative contract. For investors, the dispute",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240394/bombardier-workers-reject-second-offer-strike-risk-grows-for-bdrbf",
+     "entities": [
+      {
+       "symbol": "BDRBF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.118673
+      },
+      {
+       "symbol": "BDRAF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BDRXF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BBD-A.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BBD-B.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BBD-PD.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BOMBF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BDRPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.03745
+      },
+      {
+       "symbol": "BBDB.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.03745
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:05:03.000000Z",
+     "title": "Arm Holdings (ARM) Stock Falls 11% in Semiconductor Selloff",
+     "description": "Arm Holdings (NASDAQ: ARM) shares fell nearly 11% to $160.61 as a broad slide in semiconductor stocks dragged down chip designers. Measure",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240393/arm-holdings-arm-stock-falls-11-in-semiconductor-selloff",
      "entities": [
       {
        "symbol": "AAPL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.83
+       "sentiment_score": 0.5984
       },
       {
-       "symbol": "TSLA",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.338067
-      },
-      {
-       "symbol": "TSLA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.338067
-      },
-      {
-       "symbol": "TSLAD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.338067
-      },
-      {
-       "symbol": "TSLAC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.338067
+       "sentiment_score": 0.5984
       }
      ]
     }
@@ -2174,17 +2078,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:10:36.000000Z",
-     "title": "Meta (META) Faces EU Probe Over Scam Ads Under Digital Services Act",
-     "description": "The European Commission advanced a multi-year investigation into Meta Platforms (NASDAQ: META), preliminarily finding that the company's h",
+     "published_at": "2026-12-04T16:04:35.000000Z",
+     "title": "VSXY Price Target Cut to $70 by BMO Capital",
+     "description": "BMO Capital analyst Kelly Crago maintained a Market Perform rating on Victoria's Secret & Co. (VSXY) and cut the price target to $70.00 fro",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239647/meta-meta-faces-eu-probe-over-scam-ads-under-digital-services-act",
+     "url": "https://www.gurufocus.com/news/9240391/vsxy-price-target-cut-to-70-by-bmo-capital",
      "entities": [
       {
-       "symbol": "META",
+       "symbol": "VSCO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.5574
+       "sentiment_score": 0.2792
       }
      ]
     }
@@ -2192,95 +2096,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:10:00.000000Z",
-     "title": "ClearBridge Value Fund Q3 2026 Commentary",
-     "description": "ClearBridge Value Fund Q3 2026 commentary highlights energy gains and IT headwinds. Read the full portfolio update and performance review.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4974754-clearbridge-value-fund-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "FRK.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "BEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T08:07:39.000000Z",
-     "title": "Raytheon Technologies Corporation (RTX) Dividend Stock Analysis",
-     "description": "",
-     "source": "dividend-growth-stocks.com",
-     "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/1903525950171358779",
-     "entities": [
-      {
-       "symbol": "RTX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RTX.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0R2N.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RYTT34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RTX.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T08:05:12.000000Z",
-     "title": "Gossamer Bio Inc Piper Sandler Healthcare Conference Transcript",
-     "description": "Gossamer Bio Inc Piper Sandler Healthcare Conference Transcript — full text of the earnings call on GuruFocus.",
+     "published_at": "2026-12-04T16:03:48.000000Z",
+     "title": "DOCU Maintained Neutral by JP Morgan -- Price Target Raised to $84",
+     "description": "JP Morgan analyst Samik Chatterjee maintained a Neutral rating on Docusign Inc. (DOCU) and raised the price target to $84.00 from $75.00, a",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239646/gossamer-bio-inc-piper-sandler-healthcare-conference-transcript",
+     "url": "https://www.gurufocus.com/news/9240387/docu-maintained-neutral-by-jp-morgan-price-target-raised-to-84",
      "entities": [
       {
-       "symbol": "GOSS",
+       "symbol": "DOCU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.54215
       }
      ]
     }
@@ -2288,22 +2114,166 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:00:49.000000Z",
-     "title": "UiPath, Inc. 2027 Q3 - Results - Earnings Call Presentation",
-     "description": "2026-12-04. The following slide deck was published by UiPath, Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4974752-uipath-inc-2027-q3-results-earnings-call-presentation",
+     "published_at": "2026-12-04T16:02:41.000000Z",
+     "title": "AI Is Making UiPath's Deals Bigger But Slower",
+     "description": "UiPath Inc. (PATH) fell 11.04% in premarket after it reported fiscal third-quarter revenue up 12% to $461 million, ahead of analysts' consensus of $443…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239934/ai-is-making-uipaths-deals-bigger-but-slower",
      "entities": [
       {
        "symbol": "PATH",
        "type": "equity",
        "country": "us",
+       "sentiment_score": -0.09505
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:02:35.000000Z",
+     "title": "Bill Ackman's Top Q3 2026 Move: Intercontinental Exchange Inc at a 3.28% Portfolio Impact",
+     "description": "Pershing Square's latest 13F reveals a new financial-sector bet, a Netflix boost, and a notable Microsoft cutBill Ackman (Trades, Portfolio) recently…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240382/bill-ackmans-top-q3-2026-move-intercontinental-exchange-inc-at-a-328-portfolio-impact",
+     "entities": [
+      {
+       "symbol": "AMZN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "META",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "NFLX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4741
+      },
+      {
+       "symbol": "ALC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5574
+      },
+      {
+       "symbol": "QSR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "ICE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.44475
+      },
+      {
+       "symbol": "SQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "UBER",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "HTZ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "HTZGQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "QSR.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "HTZZ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "AMZ.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "NFC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4741
+      },
+      {
+       "symbol": "UT8.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "IC2.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.44475
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:02:09.000000Z",
+     "title": "ARWR Maintained Buy by Chardan Capital at $115 Target",
+     "description": "Chardan Capital analyst Keay Nakae maintained a Buy rating on Arrowhead Pharmaceuticals (NASDAQ: ARWR) and kept the price target at $115.00",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240378/arwr-maintained-buy-by-chardan-capital-at-115-target",
+     "entities": [
+      {
+       "symbol": "ARWR",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": 0
       },
       {
-       "symbol": "P2AT34.SA",
+       "symbol": "AMGN",
        "type": "equity",
-       "country": "br",
+       "country": "us",
+       "sentiment_score": -0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:01:55.000000Z",
+     "title": "Moura to Step Down as President of Narragansett Bay Insurance at Year’s End",
+     "description": "Heritage Insurance Holdings, Inc., parent of Narragansett Bay Insurance Co. (NBIC), announced that Timothy Moura, president of NBIC, will depart the",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/04/894669.htm",
+     "entities": [
+      {
+       "symbol": "HRTG",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": 0
       }
      ]
@@ -2312,17 +2282,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T08:00:00.000000Z",
-     "title": "Palantir’s Louis Mosley reveals his AI fear—“What if we no longer live in a world where the West can be sovereign over its own fate?”",
-     "description": "Palantir’s second biggest global market is the U.K. Its head, Louis Mosley, tells Fortune why the bull case on AI adoption has to succeed—and his growing concern that a “major backlash” is approaching.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/04/palantir-louis-mosley-ai-fear/",
+     "published_at": "2026-12-04T16:01:51.000000Z",
+     "title": "Natera, Inc. (NTRA) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+     "description": "Natera, Inc. (NTRA) Piper Sandler 38th Annual Healthcare Conference December 3, 2026 9:00 AM ESTCompany ParticipantsMike Brophy - Chief Financial...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4974871-natera-inc-ntra-presents-at-piper-sandler-38th-annual-healthcare-conference-transcript",
      "entities": [
       {
-       "symbol": "RIOD.BA",
+       "symbol": "NTRA",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.714
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2330,17 +2300,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T07:56:51.000000Z",
-     "title": "How Reliance, Gates, And Girl Effect Are Empowering Grassroots Storytelling",
-     "description": "Reliance Foundation, Gates Foundation, and Girl Effect convened 'Amplifying Impact: The Communication Conference for Equitable Listening' in Mumbai. This initiative aims to strengthen communication for social change by amplifying community voices and integrating grassroots perspectives into developm",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/amplifying-impact-communication-for-social-change-in-india/20261204.htm",
+     "published_at": "2026-12-04T16:01:34.000000Z",
+     "title": "Vtex (VTEX) Chief Revenue Officer Alvarez Naranjo Sells 100,000 Shares",
+     "description": "In a Form 4 filing with the Securities and Exchange Commission, Alvarez Naranjo, Chief Revenue Officer of Vtex (VTEX), disclosed the sale of 100,000…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240372/vtex-vtex-chief-revenue-officer-alvarez-naranjo-sells-100000-shares",
      "entities": [
       {
-       "symbol": "RELIANCEPP.BO",
+       "symbol": "VTEX",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.36755
+       "country": "us",
+       "sentiment_score": 0.315338
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T16:01:23.000000Z",
+     "title": "CSIQ Downgraded by Oppenheimer to Perform",
+     "description": "Oppenheimer analyst Colin Rusch downgraded Canadian Solar (NASDAQ: CSIQ) to Perform from Outperform, without disclosing a price target. The",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240370/csiq-downgraded-by-oppenheimer-to-perform",
+     "entities": [
+      {
+       "symbol": "CSIQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4609
       }
      ]
     }
