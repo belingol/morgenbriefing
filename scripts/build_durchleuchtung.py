@@ -154,7 +154,10 @@ def fetch_ishares(t, pages):
         if link:
             urls.insert(0, link if link.startswith("http") else "https://www.ishares.com" + (link if link.startswith("/") else "/" + link))
             continue
-        log(f"{t}: Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r})")
+        log(f"{t}: Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r}) von {u[:160]}")
+        hits = sorted(set(re.findall(r"[^\"'\s<>]{0,140}\.ajax[^\"'\s<>]{0,160}", text)))[:6]
+        hits += sorted(set(re.findall(r"[^\"'\s<>]{0,60}(?:holdings|fileType)[^\"'\s<>]{0,100}", text)))[:6]
+        log(f"{t}: Links auf der Seite: {hits}")
     return None, None
 
 
@@ -212,6 +215,15 @@ def fetch_invesco(t):
             d = m.group(0) if m else NOW.date().isoformat()
             return rows, d
         log(f"{t} (Invesco): Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r})")
+        if text.lstrip().startswith("{"):
+            try:
+                o = json.loads(text)
+                log(f"{t} (Invesco) Schlüssel: " + ", ".join(f"{k}:{type(v).__name__}{'[' + str(len(v)) + ']' if isinstance(v, (list, dict)) else ''}" for k, v in o.items())[:600])
+                for k, v in o.items():
+                    if isinstance(v, list) and v and isinstance(v[0], dict):
+                        log(f"{t} (Invesco) {k}[0]: {json.dumps(v[0])[:500]}")
+            except ValueError:
+                pass
     return None, None
 
 
