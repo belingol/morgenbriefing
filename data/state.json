@@ -1,89 +1,127 @@
 {
- "updated": "2026-12-03T18:24:00+00:00",
+ "updated": "2026-12-04T04:16:08+00:00",
  "scores": {
-  "FANG": 4.967,
-  "KR": 4.704,
-  "ADV": 3.995,
-  "FDX": 3.994,
-  "DG": 3.721,
-  "SPCX": 3.01,
-  "GTLB": 2.034,
-  "DSGX": 2.002,
-  "GLW": 2.0,
+  "SPCX": 6.505,
+  "DOCU": 5.809,
+  "NFJ": 5.707,
+  "COIN": 4.112,
+  "MRNA": 3.998,
+  "FDX": 2.997,
+  "GOOG": 2.985,
+  "INFQ": 2.985,
+  "QXL": 2.985,
+  "DG": 2.861,
+  "FANG": 2.483,
+  "LYFT": 2.428,
+  "GDYN": 2.405,
+  "CRCT": 2.399,
+  "KR": 2.352,
   "DAL": 2.0,
-  "AIB": 2.0,
-  "LEXX": 2.0,
-  "OKTA": 1.999,
-  "IQV": 1.999,
-  "BESS": 1.999,
-  "PH": 1.998,
-  "DOGZ": 1.998,
-  "ACHR": 1.998,
-  "SI": 1.998,
-  "MTA": 1.998,
-  "NTIP": 1.998,
-  "BGC": 1.998,
-  "SER": 1.998,
-  "LW": 1.998,
-  "VAC": 1.997,
-  "FLNG": 1.997,
-  "MTCH": 1.997,
-  "JAZZ": 1.997,
-  "MRNA": 1.997,
-  "CRSP": 1.997,
-  "HPK": 1.997,
-  "WTW": 1.997,
-  "LCID": 1.997,
-  "WTF": 1.993,
-  "EROC": 1.969,
-  "COIN": 1.969,
-  "GOOG": 1.969,
-  "TW": 1.969,
-  "NCTY": 1.969,
-  "SAP": 1.969,
-  "DASH": 1.969,
-  "AON": 1.969,
-  "AIXI": 1.969,
-  "INFQ": 1.969,
-  "QXL": 1.969,
-  "AEP": 1.75,
-  "SQNS": 1.75,
-  "AFG": 1.0,
-  "QNT": 1.0,
-  "HTGC": 0.498,
-  "SNX": 0.316
+  "SKHY": 2.0,
+  "HPK": 1.998,
+  "CRSP": 1.998,
+  "FLNG": 1.998,
+  "ADV": 1.998,
+  "WTF": 1.997,
+  "DASH": 1.985,
+  "AON": 1.985,
+  "TW": 1.985,
+  "SAP": 1.985,
+  "ASA": 1.886,
+  "SQNS": 1.875,
+  "AEP": 1.875,
+  "QNT": 1.5,
+  "AFG": 1.5,
+  "SBKFF": 1.45,
+  "GDYNW": 1.405,
+  "S": 1.208,
+  "GTLB": 1.017,
+  "DSGX": 1.001,
+  "LEXX": 1.0,
+  "MMM": 1.0,
+  "TD": 1.0,
+  "XYZ": 1.0,
+  "NVCR": 1.0,
+  "NWPX": 1.0,
+  "CMG": 1.0,
+  "TTAN": 1.0,
+  "AGX": 1.0,
+  "ROK": 1.0,
+  "EVRL": 1.0,
+  "BFLY": 1.0,
+  "HKD": 1.0,
+  "NVO": 1.0,
+  "SWKS": 1.0,
+  "RNG": 1.0,
+  "AIB": 1.0,
+  "BESS": 1.0,
+  "XTND": 1.0,
+  "BCG": 1.0,
+  "FRMI": 1.0,
+  "RMNI": 1.0,
+  "IQV": 1.0,
+  "DOX": 1.0,
+  "SSUMY": 1.0,
+  "ANT": 1.0,
+  "SMMT": 1.0,
+  "NIQ": 1.0,
+  "GLW": 1.0,
+  "PMI": 1.0,
+  "VIAV": 1.0,
+  "TNGX": 1.0,
+  "RIVN": 1.0,
+  "OKTA": 1.0,
+  "NTSK": 1.0,
+  "VVX": 1.0,
+  "BGC": 0.999,
+  "LW": 0.999,
+  "JAZZ": 0.999,
+  "NTIP": 0.999,
+  "SI": 0.999,
+  "MTA": 0.999,
+  "LCID": 0.999,
+  "PH": 0.999,
+  "MTCH": 0.999,
+  "VAC": 0.999,
+  "WTW": 0.999,
+  "ACHR": 0.999,
+  "DOGZ": 0.999,
+  "SER": 0.999,
+  "AIXI": 0.985,
+  "EROC": 0.985,
+  "NCTY": 0.985
  },
  "adaptive": [
-  "FANG",
-  "KR",
-  "ADV",
-  "FDX",
-  "DG",
   "SPCX",
-  "GTLB",
-  "DSGX",
-  "GLW",
-  "DAL",
-  "AIB",
-  "LEXX",
-  "OKTA",
-  "IQV",
-  "BESS",
-  "PH",
-  "DOGZ",
-  "ACHR",
-  "SI",
-  "MTA",
-  "NTIP",
-  "BGC",
-  "SER",
-  "LW",
-  "VAC",
-  "FLNG",
-  "MTCH",
-  "JAZZ",
+  "DOCU",
+  "NFJ",
+  "COIN",
   "MRNA",
-  "CRSP"
+  "FDX",
+  "GOOG",
+  "INFQ",
+  "QXL",
+  "DG",
+  "FANG",
+  "LYFT",
+  "GDYN",
+  "CRCT",
+  "KR",
+  "DAL",
+  "SKHY",
+  "HPK",
+  "CRSP",
+  "FLNG",
+  "ADV",
+  "WTF",
+  "DASH",
+  "AON",
+  "TW",
+  "SAP",
+  "ASA",
+  "SQNS",
+  "AEP",
+  "QNT"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -258,9 +296,145 @@
   "HPK": "Highpeak Energy Inc",
   "CRSP": "CRISPR Therapeutics AG",
   "FLNG": "FLEX LNG Ltd.",
-  "MRNA": "Moderna, Inc."
+  "MRNA": "Moderna, Inc.",
+  "COIN": "Coinbase Global, Inc.",
+  "QXL": "Quantum X Labs Inc",
+  "LYFT": "Lyft, Inc.",
+  "GDYN": "Grid Dynamics Holdings, Inc.",
+  "WTF": "Waton Financial Ltd",
+  "DASH": "Doordash, Inc.",
+  "AON": "Aon PLC",
+  "TW": "Tradeweb Markets Inc",
+  "SAP": "SAP SE",
+  "ASA": "ASA Gold and Precious Metals Ltd",
+  "SQNS": "Sequans Communications SA",
+  "AEP": "American Electric Power Company Inc",
+  "QNT": "Quantinuum Inc",
+  "COST": "Costco Wholesale Corp",
+  "CIEN": "Ciena Corporation",
+  "BIRK": "Birkenstock Holding PLC",
+  "SCHL": "Scholastic Corporation",
+  "NX": "Quanex Building Products Corp",
+  "SFIX": "Stitch Fix, Inc.",
+  "MTN": "Vail Resorts, Inc."
  },
  "earn": {
+  "ULTA": {
+   "t": 1796357768,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 8.01,
+     "e": 8.1809,
+     "s": -2.09
+    },
+    {
+     "p": "2026-06-30",
+     "a": 7.74,
+     "e": 6.9976,
+     "s": 10.61
+    },
+    {
+     "p": "2026-09-30",
+     "a": 6.55,
+     "e": 6.3094,
+     "s": 3.81
+    },
+    {
+     "p": "2026-12-31",
+     "a": 5.9,
+     "e": 5.7928,
+     "s": 1.85
+    }
+   ]
+  },
+  "DOCU": {
+   "t": 1796357768,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 1.01,
+     "e": 0.9655,
+     "s": 4.61
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.09,
+     "e": 1.0112,
+     "s": 7.79
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.16,
+     "e": 1.1075,
+     "s": 4.74
+    },
+    {
+     "p": "2026-12-31",
+     "a": 1.25,
+     "e": 1.2009,
+     "s": 4.09
+    }
+   ]
+  },
+  "COST": {
+   "t": 1796357768,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 4.5,
+     "e": 4.3571,
+     "s": 3.28
+    },
+    {
+     "p": "2026-03-31",
+     "a": 4.58,
+     "e": 4.6516,
+     "s": -1.54
+    },
+    {
+     "p": "2026-06-30",
+     "a": 4.93,
+     "e": 5.0254,
+     "s": -1.9
+    },
+    {
+     "p": "2026-09-30",
+     "a": 6.6,
+     "e": 6.6561,
+     "s": -0.84
+    }
+   ]
+  },
+  "CIEN": {
+   "t": 1796357768,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.91,
+     "e": 0.7869,
+     "s": 15.64
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.35,
+     "e": 1.1934,
+     "s": 13.12
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.64,
+     "e": 1.4891,
+     "s": 10.13
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.11,
+     "e": 1.7641,
+     "s": 19.61
+    }
+   ]
+  },
   "BF.B": {
    "t": 1796305359,
    "h": [
@@ -1189,35 +1363,6 @@
     }
    ]
   },
-  "ULTA": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 5.14,
-     "e": 4.7306,
-     "s": 8.65
-    },
-    {
-     "p": "2026-03-31",
-     "a": 8.01,
-     "e": 8.1809,
-     "s": -2.09
-    },
-    {
-     "p": "2026-06-30",
-     "a": 7.74,
-     "e": 6.9976,
-     "s": 10.61
-    },
-    {
-     "p": "2026-09-30",
-     "a": 6.55,
-     "e": 6.3094,
-     "s": 3.81
-    }
-   ]
-  },
   "TOL": {
    "t": 1796225850,
    "h": [
@@ -1440,6 +1585,524 @@
   }
  },
  "mx": {
-  "block": "2026-12-03"
+  "t": "2026-12-04T04:16:08+00:00",
+  "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T00:16:58.000000Z",
+     "title": "A stock market that never sleeps: Wall Street gears up for 23-hour US trading",
+     "description": "US exchanges begin 23-hour trading on Sunday, opening opportunities for Asian investors while Wall Street firms warn of liquidity, volatility and staffing risks.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/no-bedtime-for-wall-street-us-stocks-gear-up-for-23-hour-trading/article71775639.ece",
+     "entities": [
+      {
+       "symbol": "UBSG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.6705
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T17:39:41.000000Z",
+     "title": "Blue Owl Sees Rising Confidence in Private Credit for 2027",
+     "description": "Blue Owl says investor confidence in private credit is returning as rates and spreads create a tailwind for 2027 growth",
+     "source": "wealthmanagement.com",
+     "url": "https://www.wealthmanagement.com/alternative-investments/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
+     "entities": [
+      {
+       "symbol": "PGHN.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": -0.6697
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T14:01:18.000000Z",
+     "title": "NVS Downgraded by JP Morgan to Neutral",
+     "description": "JP Morgan analyst Richard Vosser downgraded Novartis AG (NVS) to Neutral from Overweight. The firm did not disclose a price target with the",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9237667/nvs-downgraded-by-jp-morgan-to-neutral",
+     "entities": [
+      {
+       "symbol": "NOVN.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.322933
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T23:05:50.000000Z",
+     "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
+     "description": "We just published our list of the 10 Undervalued Stocks With Massive Upside Potential Right Now, and SK hynix Inc. (NASDAQ:SKHY) ranked 9th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/sk-hynix-skhy-is-this-ai-memory-giant-still-trading-at-a-bargain-1873717/",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.22615
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T22:02:36.000000Z",
+     "title": "A Look at SK hynix Inc (SKHY) After 6.9% Gain -- GF Value $172.15 vs Price $140.42",
+     "description": "SK hynix Inc (SKHY) shares rose 6.9% to $140.42, extending a 27.9% gain over the past week. The stock still trails its 52-week high of $19",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9238686/a-look-at-sk-hynix-inc-skhy-after-69-gain-gf-value-17215-vs-price-14042",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.6045
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T21:51:10.000000Z",
+     "title": "Chinese ADRs Mostly Fall as Golden Dragon Index Drops 1.18% (BABA, PDD)",
+     "description": "Most China-based stocks listed in the U.S. closed lower, pushing the Nasdaq Golden Dragon China Index down 1.18%. Alibaba Group (BABA) fel",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9238565/chinese-adrs-mostly-fall-as-golden-dragon-index-drops-118-baba-pdd",
+     "entities": [
+      {
+       "symbol": "PDD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T01:51:11.000000Z",
+     "title": "Stocks to focus today: Tech Mahindra, IEX, Dr Reddy’s, IREDA, Refex Ind, NBCC, TVS Motor and others",
+     "description": "Tech Mahindra-Google Cloud tie-up expands Gemini rollout; several corporates and infra players—IREDA, IEX, NBCC, TVS Motor, Refex, INOX, KSH International—announce deals, expansions and regulatory moves across energy, manufacturing, and tech sectors",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-to-focus-today-tech-mahindra-iex-dr-reddys-ireda-refex-ind-nbcc-tvs-motor-and-others/article71775661.ece",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.9029
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T22:54:07.000000Z",
+     "title": "State Bank of India: Can ₹1,100 Support Hold the Trend?",
+     "description": "",
+     "source": "indian-share-tips.com",
+     "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/1017232469559993002",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-03T14:24:20.000000Z",
+     "title": "Bankers seek wider thresholds, set timelines for wilful defaulters",
+     "description": "Bankers recommend increasing the threshold for wilful defaulters to align with the Insolvency and Bankruptcy Code. The Reserve Bank of India is expected to unveil draft guidelines simplifying the classification process. These guidelines will enable banks to make quicker decisions on defaulters and f",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bankers-seek-wider-thresholds-set-timelines-for-wilful-defaulters/articleshow/136422848.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.9062
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T03:45:42.000000Z",
+     "title": "Stocks fall as Bitcoin rout spurs flight from risk: Markets wrap",
+     "description": "S&P 500 futures fell 1.1%, while Nasdaq 100 contracts were down 1.2%; Bitcoin sank 13% as concerns grew over the impact of artificial intelligence on the future security of cryptoassets",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk-markets-wrap/article71775753.ece",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0258
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T03:10:42.000000Z",
+     "title": "Indian bonds seen little changed as market divided over quantum of RBI rate hike",
+     "description": "The ⁠benchmark 6.94% 2036 bond yield is expected to move between 7.28% and 7.31% till the policy decision at 10:00 a.m. IST, ‌according to a private bank trader",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/indian-bonds-seen-little-changed-as-market-divided-over-quantum-of-rbi-rate-hike/article71775718.ece",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4497
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T03:00:04.000000Z",
+     "title": "Tesla Inc Annual Shareholders Meeting Transcript",
+     "description": "Tesla Inc Annual Shareholders Meeting Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239201/tesla-inc-annual-shareholders-meeting-transcript",
+     "entities": [
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.518
+      },
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.518
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:58:02.000000Z",
+     "title": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
+     "description": "If completed, the tie-up between SpaceX and Tesla would be the largest corporate merger in history.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html",
+     "entities": [
+      {
+       "symbol": "TSLAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.405111
+      },
+      {
+       "symbol": "TSLAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.405111
+      },
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.405111
+      },
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.405111
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:56:28.000000Z",
+     "title": "Docusign (DOCU) Beats Q3 Estimates and Raises Full-Year Revenue Outlook",
+     "description": "Docusign Inc. (DOCU) reported fiscal third-quarter results that beat Wall Street expectations, and its shares moved sharply higher after h",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239197/docusign-docu-beats-q3-estimates-and-raises-fullyear-revenue-outlook",
+     "entities": [
+      {
+       "symbol": "DOCU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2633
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:33:20.000000Z",
+     "title": "Coinbase Global (COIN) Is Giving Investors Reasons to Worry",
+     "description": "Coinbase Global Inc. (NASDAQ:COIN) is one of the 10 Stocks Having a Terrible Time on Wall Street. Coinbase Global Inc.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/coinbase-global-coin-is-giving-investors-reasons-to-worry-1874028/",
+     "entities": [
+      {
+       "symbol": "COIN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:31:37.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Mexico Fund Inc (MXF) Stake -- Shares Trade 34% Below GF Value",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) disclosed a modest addition to its position in The Mexico Fund Inc (MXF), acquiring 3,768 additional…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239190/saba-capital-management-lp-adds-to-mexico-fund-inc-mxf-stake-shares-trade-34-below-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:31:15.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to NEW GERMANY FUND INC (GF) Stake With 5,532-Share Purchase",
+     "description": "A Modest Incremental Add to a Substantial Position Saba Capital Management, L.P. (Trades, Portfolio) executed a purchase of 5,532 shares in NEW GERMANY…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239189/saba-capital-management-lp-adds-to-new-germany-fund-inc-gf-stake-with-5532share-purchase",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:30:53.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Destiny Tech100 Inc (DXYZ) Position",
+     "description": "A Closer Look at the Recent DXYZ Purchase Saba Capital Management, L.P. (Trades, Portfolio) has recently expanded its stake in Destiny Tech100 Inc (DXYZ)…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239188/saba-capital-management-lp-adds-to-destiny-tech100-inc-dxyz-position",
+     "entities": [
+      {
+       "symbol": "ASA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:22:30.000000Z",
+     "title": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4",
+     "description": "Docusign raises FY2027 ARR growth guidance to 9.0%-9.25% and expects IAM to reach 19%-20% of total ARR by Q4 exit, up from 17.4% in Q3.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4679393-docusign-forecasts-fy2027-arr-growth-of-9_0-percentminus-9_25-percent-while-targeting-iam-at",
+     "entities": [
+      {
+       "symbol": "D1OC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.5457
+      },
+      {
+       "symbol": "DOCU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5457
+      },
+      {
+       "symbol": "DOCU.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5457
+      },
+      {
+       "symbol": "DOCUD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5457
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:21:49.000000Z",
+     "title": "Docusign, Inc. (DOCU) Q3 2027 Earnings Call Transcript",
+     "description": "Docusign, Inc. (DOCU) Q3 2027 Earnings Call December 3, 2026 5:00 PM ESTCompany ParticipantsGary FugesAllan Thygesen - President, CEO & DirectorBlake...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4974649-docusign-inc-docu-q3-2027-earnings-call-transcript",
+     "entities": [
+      {
+       "symbol": "D1OC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DOCU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DOCU.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DOCUD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:03:34.000000Z",
+     "title": "Cricut (CRCT) CEO and 10% Owner Arora Ashish Sells 210,000 Shares",
+     "description": "Arora Ashish, Chief Executive Officer and 10% Owner of Cricut Inc (CRCT), sold 210,000 shares of the company on 2026-12-03, according to a SEC Filing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239176/cricut-crct-ceo-and-10-owner-arora-ashish-sells-210000-shares",
+     "entities": [
+      {
+       "symbol": "CRCT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.39851
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:03:14.000000Z",
+     "title": "Grid Dynamics (GDYN) COO Yury Gryzlov Sells 15,806 Shares",
+     "description": "Yury Gryzlov, Chief Operating Officer of Grid Dynamics Holdings Inc (GDYN), sold 15,806 shares of the company on 2026-12-03, according to a SEC Filing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239175/grid-dynamics-gdyn-coo-yury-gryzlov-sells-15806-shares",
+     "entities": [
+      {
+       "symbol": "GDYN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4048
+      },
+      {
+       "symbol": "GDYNW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4048
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:02:56.000000Z",
+     "title": "Lyft Inc (LYFT) Insider Lindsay Llewellyn Sells 6,801 Shares",
+     "description": "In a Form 4 filing with the U.S. Securities and Exchange Commission, Lindsay Llewellyn, an insider at Lyft Inc (LYFT), disclosed the sale of 6,801 shares…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9239174/lyft-inc-lyft-insider-lindsay-llewellyn-sells-6801-shares",
+     "entities": [
+      {
+       "symbol": "LY0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.42812
+      },
+      {
+       "symbol": "LYFT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.42812
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-04T02:02:37.000000Z",
+     "title": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M",
+     "description": "SentinelOne raises FY 2027 revenue outlook to about $1.209 billion and operating income outlook to $132 million as Q3 revenue grows 22% to $315 million.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4679392-sentinelone-forecasts-fy-2027-revenue-of-1_209b-while-raising-operating-income-outlook-to",
+     "entities": [
+      {
+       "symbol": "S",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2083
+      }
+     ]
+    }
+   ]
+  ]
  }
 }
