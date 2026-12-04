@@ -61,8 +61,15 @@ const REG_LAND = { us: 'USA', ch: 'Schweiz' };
 const COL = ['#7C3AED', '#EA580C', '#0D9488', '#D97706', '#DB2777', '#16A34A', '#0284C7', '#C026D3', '#B45309', '#475569'];
 
 // ---------- Rechnung
+const scaleOf = k => k.src === 'schaetzung' ? 1 : (k.sum && k.sum > 50 ? 100 / k.sum : 1); // Cash und Derivate herausrechnen
+let memoA = null, memoX = null;
 function compute(A) {
   if (!A || !D) return null;
+  if (A === memoA && memoX) return memoX;
+  memoA = A; memoX = compute0(A);
+  return memoX;
+}
+function compute0(A) {
   const H = A.H.filter(h => !h.cash && h.value > 0);
   const total = A.H.reduce((s, h) => s + (h.value || 0), 0);
   if (!(total > 0)) return null;
@@ -90,7 +97,7 @@ function compute(A) {
     if (!b || b.skip) { skipped.push({ h, why: b ? b.skip : 'unbekannt' }); continue; }
     const k = b.k, col = COL[ci++ % COL.length];
     const sum = k.h.reduce((s, r) => s + r[2], 0);
-    const scale = k.src === 'schaetzung' ? 1 : (k.sum && k.sum > 50 ? 100 / k.sum : 1); // Cash und Derivate herausrechnen
+    const scale = scaleOf(k);
     const top = [];
     for (const r of k.h) {
       const [n, t, w, sec, loc] = r;
@@ -99,6 +106,7 @@ function compute(A) {
       const tb = tickBase(t);
       if (!firms[key] && byTick[tb] && fold(firms[byTick[tb]].name).slice(0, 3) === fold(n).slice(0, 3)) key = byTick[tb];
       const f = firm(key, pretty(n));
+      if (!f.t && tb) f.t = tb;
       const ex = f.via.find(x => x.h === h);
       if (ex) ex.v += v; else f.via.push({ h, v, col });
       f.v += v;
@@ -235,9 +243,85 @@ function warn(A) {
   if (!X) return null;
   const f = X.hidden.find(x => x.w >= 0.05) || X.hidden.find(x => x.direct > 0);
   if (!f) return null;
-  return f.w >= 0.05 ? `Versteckter Klumpen: ${f.name} macht über ETFs und Einzelaktien zusammen ${num(f.w * 100, 1)} % deines Portfolios aus (Reiter «Durchleuchtung»).`
-    : `${f.name} hältst du direkt und zusätzlich über ${f.via.length === 1 ? 'einen ETF' : f.via.length + ' ETFs'}, zusammen ${num(f.w * 100, 1)} % (Reiter «Durchleuchtung»).`;
+  return f.w >= 0.05 ? `Versteckter Klumpen: ${f.name} macht über ETFs und Einzelaktien zusammen ${num(f.w * 100, 1)} % deines Portfolios aus (Positionen › Durchleuchtung).`
+    : `${f.name} hältst du direkt und zusätzlich über ${f.via.length === 1 ? 'einen ETF' : f.via.length + ' ETFs'}, zusammen ${num(f.w * 100, 1)} % (Positionen › Durchleuchtung).`;
 }
 
-window.MBPX = { html, compute, warn, nameKey, basketFor, load };
+// ---------- Für die Positionsliste: was zusätzlich über ETFs gehalten wird
+let stockMap = null, stockN = -1;
+function stockFor(f) {
+  const items = P().items();
+  if (!stockMap || stockN !== items.length) {
+    stockMap = { n: {}, t: {} }; stockN = items.length;
+    for (const it of items) {
+      if (it.cls !== 'stock' || it.list || it.man) continue;
+      const k = nameKey(it.name); if (!stockMap.n[k]) stockMap.n[k] = it;
+      const t = tickBase(it.id); if (!stockMap.t[t]) stockMap.t[t] = it;
+    }
+  }
+  const a = stockMap.n[f.key]; if (a) return a;
+  const b = f.t && stockMap.t[f.t];
+  return b && fold(b.name).slice(0, 3) === fold(f.name).slice(0, 3) ? b : null;
+}
+function indirect(A) {
+  if (!D) { if (D === null) load(); return null; }
+  const X = compute(A);
+  if (!X) return null;
+  const byKey = {}, etf = {};
+  for (const e of X.etfs) etf[e.h.key] = { n: e.n };
+  for (const f of X.list) {
+    if (!f.open || !f.via.length) continue;
+    byKey[f.open] = { v: f.via.reduce((s, x) => s + x.v, 0), via: f.via.map(x => ({ name: short(x.h), v: x.v })) };
+  }
+  const only = X.list.filter(f => !(f.direct > 0) && f.w >= 0.004).slice(0, 12)
+    .map(f => ({ name: f.name, v: f.v, w: f.w, it: stockFor(f), via: f.via.map(x => ({ name: short(x.h), v: x.v })) }));
+  return { byKey, etf, only, total: X.total };
+}
+// Firmen-Gewicht (über ETFs) für einen Titel, z. B. für die Neukauf-Prüfung
+function exposure(A, it) {
+  if (!D || !it) return null;
+  const X = compute(A); if (!X) return null;
+  const k = nameKey(it.name), t = tickBase(it.id);
+  const f = X.list.find(x => x.key === k) || X.list.find(x => x.t && x.t === t && fold(x.name).slice(0, 3) === fold(it.name).slice(0, 3));
+  return f ? { w: f.w, v: f.v, via: f.via.map(x => short(x.h)), direct: f.direct } : null;
+}
+
+// ---------- Detailansicht eines ETFs: was steckt drin, was hast du auch direkt
+function etfDetail(h) {
+  if (D === null) { load(); return '<p class="note">Bestandsliste wird geladen …</p>'; }
+  if (D === false) return '<p class="note">Die Bestandslisten der ETFs fehlen gerade. Sie werden beim nächsten Datenlauf erstellt.</p>';
+  const A = P().analysis(); const X = compute(A);
+  if (!X) return '';
+  const sk = X.skipped.find(s => s.h.key === h.key);
+  if (sk) return `<p class="note">Dieser ETF lässt sich nicht durchleuchten: ${esc(sk.why)}.</p>`;
+  const e = X.etfs.find(x => x.h.key === h.key);
+  if (!e) return '<p class="note">Keine Bestandsliste für diesen ETF.</p>';
+  const k = e.k, sc = scaleOf(k);
+  const rows = k.h.slice(0, 20).map(r => {
+    const [n, t, w] = r;
+    const v = h.value * w * sc / 100;
+    let key = nameKey(n);
+    let f = X.list.find(x => x.key === key);
+    if (!f) { const tb = tickBase(t); f = X.list.find(x => x.t === tb); }
+    const it = f ? (f.open ? P().byId(f.open) : stockFor(f)) : stockFor({ key, t: tickBase(t), name: pretty(n) });
+    const rate = it ? P().toCHF(P().curOf(it)).rate : null;
+    const q = it && it.q && it.q.p > 0 && rate ? v / (it.q.p * rate) : null;
+    const own = f && f.direct > 0 ? (A.H.find(x => x.key === f.open) || null) : null;
+    const other = f ? f.via.filter(x => x.h !== h).map(x => short(x.h)) : [];
+    return { name: f ? f.name : pretty(n), w: w * sc, v, q, own, other, total: f ? f.w : null, open: f && f.open };
+  });
+  const ownV = rows.filter(r => r.own).reduce((s, r) => s + r.v, 0);
+  const fmtQ = q => P().qtyFmt(+q.toPrecision(q >= 10 ? 3 : 2));
+  const src = k.src === 'schaetzung' ? 'grösste Titel geschätzt' : `${k.n ? num(k.n, 0) + ' Titel, ' : ''}Liste von ${k.src === 'invesco' ? 'Invesco' : 'iShares'} (${esc(k.ref)})`;
+  return `<div class="pdx">
+    <p class="pdx-s">Deine <b>${esc(chf(h.value))}&nbsp;CHF</b> in diesem ETF stecken in ${k.n ? '<b>~' + num(k.n, 0) + ' Firmen</b>' : 'vielen Firmen'} (${esc(k.name)}${k.nah ? ', ähnlicher Index' : ''}). Die zehn grössten machen ${pct(k.h.slice(0, 10).reduce((s, r) => s + r[2] * sc, 0) / 100, 0)} aus.${ownV > 0 ? ` Davon liegen <b>${esc(chf(ownV))}&nbsp;CHF</b> in Firmen, die du zusätzlich direkt hältst.` : ''}</p>
+    <div class="pdx-l">${rows.map(r => `<${r.open ? 'button type="button" data-pdopen="' + esc(r.open) + '"' : 'div'} class="pdx-r${r.own ? ' own' : ''}">
+      <span class="pdx-n"><b>${esc(r.name)}</b><small>${r.own ? `<span class="pdx-own">du hast direkt ${P().qtyFmt(r.own.qty)} Stk.</span>` : ''}${r.other.length ? `<span class="pdx-oth">auch in ${r.other.map(esc).join(', ')}</span>` : ''}${r.total != null && (r.own || r.other.length) ? `<span>zusammen ${pct(r.total)} deines Portfolios</span>` : ''}</small></span>
+      <span class="pdx-w"><i style="width:${Math.min(100, r.w / Math.max(rows[0].w, 0.01) * 100).toFixed(1)}%"></i><b>${pct(r.w / 100)}</b></span>
+      <span class="pdx-v"><b>${esc(chf(r.v))}</b><small>${r.q != null ? '≈ ' + fmtQ(r.q) + ' Stk.' : 'CHF'}</small></span></${r.open ? 'button' : 'div'}>`).join('')}</div>
+    <p class="note">${src}${k.d ? ', Stand ' + esc(k.d) : ''}. Blau = hast du auch direkt. «≈ Stk.» rechnet deinen ETF-Anteil in Aktien um. Alle Firmen und Doppelungen im Reiter Positionen › Durchleuchtung.</p>
+  </div>`;
+}
+
+window.MBPX = { html, compute, warn, nameKey, basketFor, load, indirect, exposure, etfDetail };
 })();

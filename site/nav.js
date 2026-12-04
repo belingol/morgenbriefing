@@ -2,6 +2,8 @@
 // In den Seiten steht nur ein leerer Platzhalter <nav class="appnav" id="appnav">, gleich danach wird diese Datei geladen.
 (function () {
 'use strict';
+// merken, dass die Website in diesem Tab schon offen ist (index.html leitet nur beim ersten Öffnen aufs Portfolio)
+try { sessionStorage.setItem('mb-sitzung', '1'); } catch (e) { /* egal */ }
 
 // Farben: violet, blue, teal, amber, pink, green, orange, cyan (Tokens --c-… in style.css)
 const NAV = [

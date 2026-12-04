@@ -2,6 +2,10 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<script>
+// Beim Öffnen der Website zuerst das Portfolio zeigen; wer innerhalb der Seite aufs Briefing wechselt, bleibt hier
+try { if (!sessionStorage.getItem('mb-sitzung') && !location.hash && !/[?&]briefing\b/.test(location.search)) { sessionStorage.setItem('mb-sitzung', '1'); location.replace('portfolio.html'); } } catch (e) { /* ohne Speicher einfach das Briefing */ }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Morgenbriefing</title>
 <meta name="robots" content="noindex, nofollow">
@@ -21,7 +25,7 @@
 <body>
 <header class="appbar">
   <div class="appbar-in">
-    <a class="brand" href="./"><img class="logo" src="icon.svg" alt="" width="28" height="28">Morgenbriefing</a>
+    <a class="brand" href="portfolio.html"><img class="logo" src="icon.svg" alt="" width="28" height="28">Morgenbriefing</a>
     <nav class="appnav" id="appnav" aria-label="Seiten"></nav>
     <script src="nav.js"></script>
   </div>

@@ -35,7 +35,16 @@ const EXAMPLE = [
   { cash: 'CHF', qty: 2500, plat: 'Yuh' },
   { cash: 'USD', qty: 800, plat: 'Interactive Brokers' },
 ];
-const TABS = [['ov', 'Übersicht', 'blue'], ['perf', 'Verlauf', 'green'], ['pos', 'Positionen', 'violet'], ['risk', 'Risiko', 'pink'], ['look', 'Durchleuchtung', 'orange'], ['add', 'Ergänzen', 'teal'], ['ev', 'Termine & News', 'amber']];
+// Reiter als Gruppen mit Dropdown: [id, Name, Farbe, Kurzbeschrieb]
+const GROUPS = [
+  { id: 'g-ov', label: 'Übersicht', color: 'blue', items: [['ov', 'Übersicht', 'blue', 'Aufteilung, Kennzahlen, Handlungsbedarf'], ['day', 'Tageszusammenfassung', 'green', 'Was heute passiert ist, mit Heatmap'],
+    ['week', 'Wochenübersicht', 'teal', 'Jeden Freitag: Gewinner, Verlierer, News der Woche'], ['perf', 'Verlauf', 'violet', 'Rendite gegen SMI und MSCI World']] },
+  { id: 'g-pos', label: 'Positionen', color: 'violet', items: [['pos', 'Alle Positionen', 'violet', 'Mit Anteilen, die in deinen ETFs stecken'], ['risk', 'Risiko', 'pink', 'Diversifikation, Risiko und Chance'],
+    ['add', 'Ergänzen', 'teal', 'Bausteine, die fehlen oder ausgleichen'], ['look', 'Durchleuchtung', 'orange', 'Was wirklich in deinen ETFs steckt']] },
+  { id: 'g-news', label: 'News', color: 'amber', items: [['ev', 'News & Termine', 'amber', 'Schlagzeilen und Quartalszahlen deiner Titel'], ['buy', 'Neukäufe', 'green', 'Starke Kaufempfehlungen der Analysten']] }
+];
+const TABS = GROUPS.flatMap(g => g.items);
+const groupOf = t => GROUPS.find(g => g.items.some(x => x[0] === t)) || GROUPS[0];
 
 // ---------- Zustand
 let BASIS = null, KURSE = null, KORR = null, NEWS = null, DB = null, ETF = null, ETFL = null, CMD = null, FUND = null, SCR = null;
@@ -778,6 +787,11 @@ const ICON = {
   file: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>',
   alert: '<path d="M12 4 2.5 20h19Z"/><path d="M12 10v4.5M12 17.2v.3"/>',
   shield: '<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6Z"/>',
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+  cal: '<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/>',
 };
 const ico = (k, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
 function emptyHtml() {
@@ -893,30 +907,54 @@ function posRow(r, A) {
   const sub = r.cash ? `${qtyFmt(r.p.qty)} ${esc(r.p.cash)}` : `${qtyFmt(r.p.qty)} × ${r.price != null ? fmtP(r.price, it) : '–'} ${esc(normCur(r.cur).cur)}`;
   const tag = it && !r.cash ? `<span class="ctag c-${esc(classOf(it).toLowerCase())}">${esc(it.cls === 'etf' ? 'ETF' : it.man ? 'eigener' : classOf(it) === 'Aktien' ? 'Aktie' : classOf(it))}</span>` : '';
   const main = r.cash ? `<span class="pn"><b>Bargeld ${esc(r.p.cash)}</b><small>${sub}</small></span>`
-    : `<span class="pn"><b>${esc(r.lbl)}${tag}${window.MBPT ? window.MBPT.rowTag(r.key) : ''}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small></span>`;
+    : `<span class="pn"><b>${esc(r.lbl)}${tag}${window.MBPT ? window.MBPT.rowTag(r.key) : ''}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small>${viaLine(r)}</span>`;
   const c = pctChg(r);
+  const x = !r.cash && IX && IX.byKey[r.key];
   return `<div class="pr${r.p.ex ? ' ex' : ''}" data-uid="${esc(r.p.uid)}"${r.cash ? '' : ` data-open="${esc(r.key)}"`} tabindex="0">
     ${av}
     ${main}
     <span class="pplat"><span class="chip-pl">${esc(r.p.plat)}</span></span>
     ${r.cash ? '<span class="psp"></span>' : spark(it && it.q.spark, it && it.q.prev)}
     <span class="pv"><b>${chf(r.value)}</b><small>${r.cash ? '' : sub}</small></span>
-    <span class="pw"><b>${pct0(r.w)}</b><span class="wbar"><i style="width:${Math.min(100, r.w * 100 * 2).toFixed(1)}%"></i></span></span>
+    <span class="pw"><b>${pct0(r.w)}</b><span class="wbar"><i style="width:${Math.min(100, r.w * 100 * 2).toFixed(1)}%"></i>${x && x.v > 0 && IX.total > 0 ? `<i class="via" style="width:${Math.min(100, x.v / IX.total * 100 * 2).toFixed(1)}%"></i>` : ''}</span>${x && x.v > 0 && IX.total > 0 ? `<small class="via-t">+${pct0(x.v / IX.total)} via ETF</small>` : ''}</span>
     <span class="pc ${dir(c)}">${r.cash ? '<span class="muted">–</span>' : fmtPct(c)}</span>
     <span class="ppl ${dir(r.pl)}">${r.pl != null ? `<b>${sChf(r.pl)}</b><small>${sPct(r.plPct, 1)}</small>` : '<span class="muted">–</span>'}</span>
     <span class="prat">${h && h.rat ? ratChip(h.rat) : ''}</span>
     <button class="pedit" type="button" data-edit="${esc(r.p.uid)}" aria-label="${esc(r.name)} bearbeiten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg></button>
   </div>`;
 }
+// Anteile, die zusätzlich über ETFs gehalten werden (aus der Durchleuchtung)
+let IX = null;
+function viaLine(r) {
+  if (r.cash || !IX) return '';
+  if (r.it && r.it.cls === 'etf') { const e = IX.etf[r.key]; return e ? `<small class="via-l etf">${ico('layers')}antippen: ${e.n ? num(e.n, 0) + ' Firmen' : 'Bestand'} durchleuchtet</small>` : ''; }
+  const x = IX.byKey[r.key];
+  if (!x || !(x.v > 0)) return '';
+  const q = r.price > 0 && r.fx.rate ? x.v / (r.price * r.fx.rate) : null;
+  return `<small class="via-l">${ico('layers')}<span class="via-q">+${q != null ? qtyFmt(+q.toPrecision(q >= 10 ? 3 : 2)) + ' Stk.' : esc(chf(x.v, 0)) + ' CHF'}</span> über ${x.via.map(v => esc(v.name)).join(', ')}${q != null ? ` · zusammen ${qtyFmt(+(r.p.qty + q).toPrecision(4))} Stk.` : ''}</small>`;
+}
+function onlyViaHtml() {
+  if (!IX || !IX.only.length) return '';
+  return `<div class="pcard plist via-only"><div class="pc-h"><h2>Nur über deine ETFs <span class="cnt">${IX.only.length}</span></h2><button type="button" class="lnk" data-tab="look">Ganze Durchleuchtung</button></div>
+    <p class="note">Diese Firmen hältst du nicht direkt, aber über deine ETFs, umgerechnet in Stück. Orange = indirekt über ETFs.</p>
+    <div class="vo-l">${IX.only.map(f => {
+      const it = f.it, rate = it ? toCHF(curOf(it)).rate : null, q = it && it.q && it.q.p > 0 && rate ? f.v / (it.q.p * rate) : null;
+      return `<div class="vo"${it ? ` data-look="${esc(it.id)}"` : ''}>${it ? badge(it, 'sm') : '<span class="av sm" style="--b:#EA580C" aria-hidden="true">' + esc(initials(f.name)) + '</span>'}
+        <span class="pn"><b>${esc(it ? label(it) : f.name)}</b><small>${esc(f.name)} · über ${f.via.map(v => esc(v.name)).join(', ')}</small></span>
+        <span class="vo-q">${q != null ? '≈ ' + qtyFmt(+q.toPrecision(q >= 10 ? 3 : 2)) + ' Stk.' : ''}</span>
+        <span class="pv"><b>${chf(f.v, 0)}</b><small>CHF</small></span><span class="pw"><b>${pct0(f.w)}</b></span></div>`;
+    }).join('')}</div></div>`;
+}
 function listHtml(R, A) {
+  IX = window.MBPX && A ? window.MBPX.indirect(A) : null;
   return `<div class="pcard plist">
     <div class="pc-h"><h2>Positionen <span class="cnt">${R.rows.length}</span></h2>
       <label class="sortl">Sortieren <select class="select" id="sort">${SORTS.map(([k, l]) => `<option value="${k}"${k === ui.sort ? ' selected' : ''}>${l}</option>`).join('')}</select></label></div>
-    <p class="note">Tipp: Tippe auf eine Position für Empfehlung, Kennzahlen, Ergänzungen, Quartalszahlen und Reddit.</p>
+    <p class="note">Tipp: Tippe auf eine Position für Empfehlung, Kennzahlen, Ergänzungen, Quartalszahlen und Reddit. Bei ETFs siehst du dort die Durchleuchtung. <span class="via-k">Orange</span> = zusätzlich über deine ETFs gehalten.</p>
     <div class="pr-cols" aria-hidden="true"><span></span><span>Titel</span><span>Plattform</span><span>Verlauf</span><span>Wert CHF</span><span>Anteil</span><span>Heute</span><span>Gewinn / Verlust</span><span>Empfehlung</span><span></span></div>
     <div class="pr-body">${sortRows(R.rows, A).map(r => posRow(r, A)).join('')}</div>
     <div class="add-rows"><button class="pbtn add-row" data-act="add" type="button">${ico('plus')}Weitere Position</button><button class="pbtn add-row" data-act="bulk" type="button">${ico('file')}CSV importieren</button></div>
-  </div>`;
+  </div>` + onlyViaHtml();
 }
 function exampleBanner() {
   const n = store.positions.filter(p => p.ex).length;
@@ -1030,9 +1068,38 @@ function eventsHtml(R) {
       ${nw.length ? `<ul class="news">${nw.map(n => { const u = M.safeUrl(n.url); return `<li><span class="note">${esc(n.w)} · ${M.fmtHM.format(new Date(n.t * 1000))} · ${esc(n.src)}</span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>` : `<span>${esc(n.title)}</span>`}</li>`; }).join('')}</ul>` : '<p class="note">Gerade keine Schlagzeilen zu deinen Titeln.</p>'}</div>
   </div>`;
 }
+let openGroup = null;
+const isFriday = () => { const d = new Intl.DateTimeFormat('en-US', { timeZone: M.ZRH, weekday: 'short' }).format(new Date()); return d === 'Fri' || d === 'Sat' || d === 'Sun'; };
 function tabsHtml(A) {
   const nAct = A ? A.H.filter(h => h.rat && h.rat.act !== 'hold').length : 0;
-  return `<div class="ptabs" role="tablist" aria-label="Bereiche">${TABS.map(([k, l, c]) => `<button type="button" role="tab" class="pt t-${c}" data-tab="${k}" aria-selected="${k === ui.tab}">${l}${k === 'pos' && nAct ? `<span class="pt-n">${nAct}</span>` : ''}</button>`).join('')}</div>`;
+  const cur = groupOf(ui.tab);
+  const badgeOf = k => k === 'pos' && nAct ? `<span class="pt-n">${nAct}</span>` : k === 'week' && isFriday() ? '<span class="pt-n new">neu</span>' : '';
+  const bar = GROUPS.map(g => {
+    const on = g === cur, sub = on ? (g.items.find(x => x[0] === ui.tab) || g.items[0]) : null;
+    const n = g.items.reduce((s, x) => s + (badgeOf(x[0]) ? 1 : 0), 0);
+    return `<button type="button" role="tab" class="pt t-${g.color} pt-g" data-pgroup="${g.id}" aria-selected="${on}" aria-haspopup="menu" aria-expanded="${openGroup === g.id}">` +
+      `<span class="pt-tx"><span>${g.label}</span>${sub && sub[0] !== g.items[0][0] ? `<small>${esc(sub[1])}</small>` : ''}</span>${!on && n ? '<i class="pt-dot" aria-hidden="true"></i>' : ''}` +
+      `<svg class="pt-car" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>`;
+  }).join('');
+  const g = GROUPS.find(x => x.id === openGroup);
+  const pop = g ? `<div class="pt-pop" role="menu" aria-label="${esc(g.label)}" data-for="${g.id}">${g.items.map(([k, l, c, d]) =>
+    `<button type="button" role="menuitem" class="pt-it" style="--t:var(--pc-${c})" data-tab="${k}" aria-current="${k === ui.tab}"><i aria-hidden="true"></i><span><b>${esc(l)}${badgeOf(k)}</b><small>${esc(d)}</small></span></button>`).join('')}</div>` : '';
+  return `<div class="ptabs" role="tablist" aria-label="Bereiche">${bar}</div>${pop}`;
+}
+function placePop() {
+  const tb = document.getElementById('tabs'); const pop = tb.querySelector('.pt-pop'); if (!pop) return;
+  const b = tb.querySelector(`[data-pgroup="${pop.dataset.for}"]`); if (!b) return;
+  const wr = tb.getBoundingClientRect(), br = b.getBoundingClientRect();
+  const w = Math.min(320, wr.width);
+  pop.style.left = Math.max(0, Math.min(br.left - wr.left, wr.width - w)) + 'px';
+  pop.style.width = w + 'px';
+}
+function setGroupMenu(id) {
+  openGroup = id;
+  const tb = document.getElementById('tabs');
+  tb.innerHTML = tabsHtml(currentA);
+  placePop();
+  if (id) { const f = tb.querySelector('.pt-pop [aria-current="true"]') || tb.querySelector('.pt-pop .pt-it'); if (f) f.focus({ preventScroll: true }); }
 }
 let lastR = null;
 function render() {
@@ -1048,11 +1115,14 @@ function render() {
   }
   const A = analyse(R); currentA = A;
   needChunks(R);
-  tabs.innerHTML = tabsHtml(A);
+  tabs.innerHTML = tabsHtml(A); placePop();
   const stale = BASIS ? '' : '<div class="stale">Die Kursdaten fehlen gerade, Werte sind unvollständig.</div>';
   let h = exampleBanner() + stale;
   if (!A) h += listHtml(R, A);
-  else if (ui.tab === 'ov') h += kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + (window.MBPT ? window.MBPT.ovHtml(A) : '') + hypeHtml(A);
+  else if (ui.tab === 'ov') h += (isFriday() && window.MBPS ? window.MBPS.weekTeaser(R, A) : '') + kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + (window.MBPT ? window.MBPT.ovHtml(A) : '') + hypeHtml(A);
+  else if (ui.tab === 'day') h += window.MBPS ? window.MBPS.dayHtml(R, A) : '';
+  else if (ui.tab === 'week') h += window.MBPS ? window.MBPS.weekHtml(R, A) : '';
+  else if (ui.tab === 'buy') h += window.MBPN ? window.MBPN.html(A) : '';
   else if (ui.tab === 'perf') h += window.MBPV ? window.MBPV.html(R) : '';
   else if (ui.tab === 'pos') h += listHtml(R, A);
   else if (ui.tab === 'risk') h += `<div class="pf-ovg">${divHtml(A, R)}<div class="pf-col">${riskMap(A)}${riskTable(A)}</div></div>`;
@@ -1380,7 +1450,8 @@ dlg.addEventListener('close', () => render());
 // ---------- Bedienung
 function setTab(t) {
   if (!TABS.some(x => x[0] === t)) return;
-  ui.tab = t; save(); render();
+  openGroup = null;
+  ui.tab = t; save(); render(); window.scrollTo({ top: 0 });
   const tb = document.getElementById('tabs'); if (tb && tb.getBoundingClientRect().top < 0) tb.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 document.getElementById('addBtn').addEventListener('click', () => openForm({ mode: 'sec' }));
@@ -1398,7 +1469,7 @@ function loadExample() {
   ui.tab = 'ov';
   save(); render(); window.scrollTo(0, 0); toast('Beispiel-Portfolio geladen. Oben kannst du es wieder entfernen.');
 }
-function openDetail(key) { if (window.MBPD) window.MBPD.open(key); }
+function openDetail(key) { if (!window.MBPD) return; const it = BYID[key]; window.MBPD.open(key, it && it.cls === 'etf' ? 'look' : undefined); }
 $app.addEventListener('click', e => {
   const a = e.target.closest('[data-act]');
   if (a) {
@@ -1418,11 +1489,14 @@ $app.addEventListener('click', e => {
     }
     return;
   }
+  const gb = e.target.closest('[data-pgroup]'); if (gb) { setGroupMenu(openGroup === gb.dataset.pgroup ? null : gb.dataset.pgroup); return; }
   const tb = e.target.closest('[data-tab]'); if (tb) { setTab(tb.dataset.tab); return; }
   const ed = e.target.closest('[data-edit]'); if (ed) { openForm({ uid: ed.dataset.edit }); return; }
   const pf = e.target.closest('[data-prefill]'); if (pf) { openForm({ mode: 'sec', id: pf.dataset.prefill }); return; }
   const d = e.target.closest('button[data-d]'); if (d) { ui.dim = d.dataset.d; save(); render(); return; }
   if (e.target.closest('a')) return;
+  const lk = e.target.closest('[data-look]');
+  if (lk) { const it = BYID[lk.dataset.look]; if (it) location.href = (it.cls === 'etf' ? 'etfs.html' : 'kurse.html') + '#' + encodeURIComponent(it.id); return; }
   const op = e.target.closest('[data-open]');
   if (op) { openDetail(op.dataset.open); return; }
   const row = e.target.closest('.pr');
@@ -1434,10 +1508,20 @@ $app.addEventListener('keydown', e => {
   if (op && e.target === op) { e.preventDefault(); openDetail(op.dataset.open); }
 });
 document.getElementById('tabs').addEventListener('keydown', e => {
+  if (e.key === 'Escape' && openGroup) { const g = openGroup; setGroupMenu(null); const b = document.querySelector(`#tabs [data-pgroup="${g}"]`); if (b) b.focus(); return; }
+  if (openGroup && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+    e.preventDefault();
+    const its = [...document.querySelectorAll('#tabs .pt-it')], i = its.indexOf(document.activeElement);
+    const n = its[(i + (e.key === 'ArrowDown' ? 1 : its.length - 1) + its.length) % its.length]; if (n) n.focus();
+    return;
+  }
+  if (e.key === 'ArrowDown' && e.target.closest('[data-pgroup]')) { e.preventDefault(); setGroupMenu(e.target.closest('[data-pgroup]').dataset.pgroup); return; }
   if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-  const i = TABS.findIndex(t => t[0] === ui.tab), n = TABS[(i + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length][0];
-  setTab(n); const b = document.querySelector(`#tabs [data-tab="${n}"]`); if (b) b.focus();
+  const i = GROUPS.indexOf(groupOf(ui.tab)), g = GROUPS[(i + (e.key === 'ArrowRight' ? 1 : GROUPS.length - 1)) % GROUPS.length];
+  setTab(g.items[0][0]); const b = document.querySelector(`#tabs [data-pgroup="${g.id}"]`); if (b) b.focus();
 });
+document.addEventListener('click', e => { if (openGroup && e.target.isConnected && !e.target.closest('#tabs')) setGroupMenu(null); });
+window.addEventListener('resize', placePop);
 $app.addEventListener('change', e => { if (e.target.id === 'sort') { ui.sort = e.target.value; save(); render(); } });
 
 const busy = () => dlg.open || (window.MBPI && window.MBPI.isOpen());
@@ -1479,6 +1563,9 @@ window.MBPF = {
   analysis: () => currentA, lastRows: () => lastR, perfOf, upside, suggestFor, rho, sdOf, riskLevel, RISK_TXT, CHANCE_TXT, ACT, ratChip, sectorMed,
   fund: () => FUND, news: () => NEWS, chf, sChf, pct0, sPct, qtyFmt, fmtDate, openForm, ico, KIND,
   toast, render,
+  // für Tages-/Wochenübersicht (portfolio-zusammenfassung.js) und Neukäufe (portfolio-neukauf.js)
+  candidates, covWith, rate, newsCount, heatOf, label, isFriday, events: () => (NEWS && NEWS.events) || [], allNews: () => (NEWS && NEWS.news) || [],
+  vol: () => currentA && currentA.vol, initials,
 };
 load(true);
 setInterval(renderStamp, 30000);
