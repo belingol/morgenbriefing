@@ -35,7 +35,7 @@ const EXAMPLE = [
   { cash: 'CHF', qty: 2500, plat: 'Yuh' },
   { cash: 'USD', qty: 800, plat: 'Interactive Brokers' },
 ];
-const TABS = [['ov', 'Übersicht', 'blue'], ['pos', 'Positionen', 'violet'], ['risk', 'Risiko', 'pink'], ['add', 'Ergänzen', 'teal'], ['ev', 'Termine & News', 'amber']];
+const TABS = [['ov', 'Übersicht', 'blue'], ['perf', 'Verlauf', 'green'], ['pos', 'Positionen', 'violet'], ['risk', 'Risiko', 'pink'], ['add', 'Ergänzen', 'teal'], ['ev', 'Termine & News', 'amber']];
 
 // ---------- Zustand
 let BASIS = null, KURSE = null, KORR = null, NEWS = null, DB = null, ETF = null, ETFL = null, CMD = null, FUND = null, SCR = null;
@@ -806,12 +806,13 @@ function kpiHtml(R, A) {
     `<div class="pk total"><span>Gesamtwert</span><b>${chf(R.total, 0)}<small>CHF</small></b><small>${fxNote(R)}</small></div>`,
     `<div class="pk ${dir(chg)}"><span>Heute</span><b>${sChf(chg, 0)}<small>CHF</small></b><small class="${dir(chgPct)}">${fmtPct(chgPct)}</small></div>`,
     `<div class="pk ${withCost.length ? dir(pl) : ''}"><span>Gewinn / Verlust</span><b>${withCost.length ? sChf(pl, 0) + '<small>CHF</small>' : '–'}</b><small>${withCost.length ? `${sPct(plPct, 1)} seit Kauf` : 'Einstandspreis eintragen'}</small></div>`,
+    window.MBPV ? window.MBPV.tile(R) : '',
     `<button class="pk tone-${scCol} pk-btn" type="button" data-tab="risk"><span>Diversifikation</span><b>${sc}<small>von 100</small></b><small>${A.effN >= 1 ? 'effektiv ' + num(A.effN, 1) + ' Titel' : ''}</small></button>`,
     `<button class="pk risk-${rw === 'Tief' || rw === 'Mässig' ? 'lo' : rw === 'Mittel' ? 'mid' : 'hi'} pk-btn" type="button" data-tab="risk"><span>Risiko</span><b>${rw}</b><small>schwankt ca. ±${num(A.vol * 100, 0)} % pro Jahr</small></button>`,
     `<div class="pk chance"><span>Chance</span><b>${A.upside != null ? sPct(A.upside, 0) : A.m1 != null ? sPct(A.m1, 1) : '–'}</b><small>${A.upside != null ? `Kursziele der Analysten (${pct0(A.upCover, 0)} abgedeckt)` : A.m1 != null ? 'letzter Monat' : 'zu wenig Daten'}</small></div>`,
     `<div class="pk"><span>Positionen</span><b>${nSec}${A.H.length - nSec ? `<small>+ ${A.H.length - nSec} Bargeld</small>` : ''}</b><small>auf ${plats} Plattform${plats === 1 ? '' : 'en'}</small></div>`,
   ];
-  return `<div class="pf-kpis">${tiles.join('')}</div>`;
+  return `<div class="pf-kpis">${tiles.filter(Boolean).join('')}</div>`;
 }
 function fxNote(R) {
   const est = [...new Set(R.rows.filter(r => r.fx.est && r.fx.cur !== 'CHF').map(r => r.fx.cur))];
@@ -1050,11 +1051,13 @@ function render() {
   let h = exampleBanner() + stale;
   if (!A) h += listHtml(R, A);
   else if (ui.tab === 'ov') h += kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + hypeHtml(A);
+  else if (ui.tab === 'perf') h += window.MBPV ? window.MBPV.html(R) : '';
   else if (ui.tab === 'pos') h += listHtml(R, A);
   else if (ui.tab === 'risk') h += `<div class="pf-ovg">${divHtml(A, R)}<div class="pf-col">${riskMap(A)}${riskTable(A)}</div></div>`;
   else if (ui.tab === 'add') h += sugHtml(A);
   else if (ui.tab === 'ev') h += eventsHtml(R);
   view.innerHTML = `<div class="pview" data-v="${ui.tab}">${h}</div>`;
+  if (ui.tab === 'perf' && window.MBPV) window.MBPV.mount(view);
   renderStamp();
   if (window.MBPD && window.MBPD.isOpen()) window.MBPD.refresh();
 }
