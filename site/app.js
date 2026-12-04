@@ -188,8 +188,13 @@ function renderTwo(now) {
   }).join('') || '<div class="empty">Keine Daten für heute. Die nächste Aktualisierung holt sie nach.</div>';
   renderNews(now);
 }
+let pfOnly = false;
+const mineOf = n => (window.MBP && window.MBP.mine ? window.MBP.mine(n) : null);
 function renderNews(now) {
-  const all = (DATA.news || []).filter(n => pass(n.m, n.w));
+  const pfBtn = document.getElementById('pfNews');
+  const hasPf = !!(window.MBP && window.MBP.any && window.MBP.any());
+  if (pfBtn) { pfBtn.hidden = !hasPf; pfBtn.setAttribute('aria-pressed', String(pfOnly && hasPf)); }
+  const all = (DATA.news || []).filter(n => (pfOnly && hasPf) ? !!mineOf(n) : pass(n.m, n.w));
   const list = all.slice(0, newsShown);
   const tk = todayKey(now);
   document.getElementById('news').innerHTML = list.length ? list.map(n => {
@@ -197,16 +202,20 @@ function renderNews(now) {
     const url = safeUrl(n.url);
     const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>` : esc(n.title);
     const wl = n.w ? `<span class="wname${n.adaptive ? ' adaptive' : ''}">${esc(n.w)}</span>` : '';
+    const mine = mineOf(n) ? '<span class="mine" title="Betrifft einen Titel in deinem Portfolio">Portfolio</span>' : '';
     return `<li class="ev"><time>${fmtHM.format(new Date(t))}${day}</time>
-      <div><div class="ev-title">${n.prio ? '<span class="prio">Wichtig</span>' : ''}${title}${star(n.w, n.adaptive)}${wl}</div>
+      <div><div class="ev-title">${n.prio ? '<span class="prio">Wichtig</span>' : ''}${title}${star(n.w, n.adaptive)}${wl}${mine}</div>
       <div class="ev-sub">${esc(n.src)}${n.sub ? ' · ' + esc(n.sub.length > 160 ? n.sub.slice(0, 157) + '…' : n.sub) : ''}</div></div>
       <span class="mtag">${MARKETS[n.m] ? MARKETS[n.m].short : ''}</span></li>`;
-  }).join('') : `<li class="empty">${state.watch ? 'Keine Schlagzeilen zu deiner Watchlist.' : 'Keine Schlagzeilen für die gewählten Märkte.'}</li>`;
+  }).join('') : `<li class="empty">${pfOnly ? 'Keine Schlagzeilen zu deinen Portfolio-Titeln.' : state.watch ? 'Keine Schlagzeilen zu deiner Watchlist.' : 'Keine Schlagzeilen für die gewählten Märkte.'}</li>`;
   const more = document.getElementById('moreNews');
   more.hidden = all.length <= newsShown;
   more.textContent = `Mehr Schlagzeilen anzeigen (${all.length - list.length} weitere)`;
 }
 document.getElementById('moreNews').addEventListener('click', () => { newsShown += PAGE; renderNews(new Date()); });
+document.getElementById('pfNews').addEventListener('click', () => { pfOnly = !pfOnly; newsShown = PAGE; renderNews(new Date()); });
+// Sobald das Portfolio geladen ist (Namen für die Zuordnung), Schlagzeilen neu zeichnen
+window.MBNews = () => { if (DATA) renderNews(new Date()); };
 // Earnings antippen: Details mit Stand, Erwartung und Wahrscheinlichkeit
 function openEarn(el) { const ev = DATA && DATA.events && DATA.events[+el.dataset.ei]; if (ev && window.MBE) window.MBE.open(ev); }
 document.addEventListener('click', e => { const li = e.target.closest('.ev-earn'); if (li && !e.target.closest('a')) openEarn(li); });
