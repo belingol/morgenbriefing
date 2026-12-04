@@ -36,7 +36,7 @@ function nameKey(n) {
   return ALIAS[k] || ALIAS[t[0]] || k;
 }
 const tickBase = s => String(s || '').toUpperCase().replace(/\.[A-Z]{1,3}$/, '').replace(/[^A-Z0-9]/g, '');
-const pretty = n => /[a-z]/.test(n) ? n : String(n).split(/\s+/).map(w => w.length <= 3 && !/^(COM|INC|THE|AND|DE|OF)$/.test(w) ? w : w.charAt(0) + w.slice(1).toLowerCase()).join(' ')
+const pretty = n => /[a-z]/.test(n) ? n : String(n).split(/\s+/).filter(w => !/^(PS|PAR|N|REG|NPV|ORD|SHS|ADR|NON|VTG|PREF|PRF)$/.test(w)).map(w => w.length <= 3 && !/^(COM|INC|THE|AND|DE|OF)$/.test(w) ? w : w.charAt(0) + w.slice(1).toLowerCase()).join(' ')
   .replace(/\b(Inc|Corp|Corporation|Com|Ltd|PLC|AG|SA|NV|SE|Class [A-C]|CL [A-C]|Holdings?)\b\.?/g, '').replace(/\s{2,}/g, ' ').trim();
 
 // ---------- Welcher Korb passt zu einem ETF
