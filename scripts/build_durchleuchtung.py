@@ -25,12 +25,8 @@ MAX_AGE = timedelta(days=6)
 KEEP = 80  # so viele Titel pro Korb kommen auf die Seite, der Rest zählt als «übrige»
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
       "Accept": "text/csv,application/json,text/html,*/*"}
-ISHARES_AJAX = "1467271812596.ajax?fileType=csv&fileName={t}_holdings&dataType=fund"
 SCREENER = ("https://www.ishares.com/us/product-screener/product-screener-v3.1.jsn?dcrPath=/templatedata/config/product-screener-v3/"
             "data/en/us-ishares/ishares-product-screener-backend-config&siteEntryPassthrough=true")
-# Rückfall, falls die Produktliste von iShares nicht lädt (Produktnummer auf ishares.com/us)
-ISHARES_ID = {"IVV": 239726, "URTH": 239696, "ACWI": 239600, "IEMG": 244050, "EWL": 239684, "EWG": 239650, "EWJ": 239665,
-              "IEUR": 264617, "ITOT": 239724, "IWM": 239710, "IWF": 239706, "SOXX": 239705, "IYW": 239522}
 
 
 def log(msg):
@@ -93,7 +89,7 @@ def ishares_pages():
 def parse_rows(text):
     """Bestandsliste als CSV: Kopfzeile suchen, nur Aktien behalten."""
     lines = text.splitlines()
-    start = next((i for i, l in enumerate(lines[:40]) if re.match(r'^﻿?"?(Ticker|Holding Ticker|Fund Ticker)"?,', l)), None)
+    start = next((i for i, l in enumerate(lines[:60]) if re.match(r'^\ufeff?"?(Ticker|Holding Ticker|Fund Ticker|Name|Issuer Ticker)"?,', l) and re.search(r"weight", l, re.I)), None)
     if start is None:
         return []
     rd = csv.DictReader(io.StringIO("\n".join(lines[start:])))
@@ -124,18 +120,18 @@ def as_of(text):
 
 def csv_link(html, t):
     """Auf der Produktseite steht der echte Download-Link der Bestandsliste (…/1234567890.ajax?fileType=csv…)."""
-    links = re.findall(r'href="([^"]+?\.ajax\?fileType=csv[^"]*)"', html)
+    links = re.findall(r'href="([^"]+?latest-holdings\.csv[^"]*)"', html) or re.findall(r'href="([^"]+?\.ajax\?fileType=csv[^"]*)"', html)
     links = [l.replace("&amp;", "&") for l in links]
     links.sort(key=lambda l: (t.lower() + "_holdings" not in l.lower(), "dataType=fund" not in l))
     return links[0] if links else None
 
 
 def fetch_ishares(t, pages):
+    # Der alte .ajax-Download verlangt inzwischen eine Anmeldung; «latest-holdings.csv» ist offen
     urls = []
     if pages.get(t):
-        urls.append("https://www.ishares.com" + pages[t].rstrip("/") + "/" + ISHARES_AJAX.format(t=t))
-    if ISHARES_ID.get(t):
-        urls.append(f"https://www.ishares.com/us/products/{ISHARES_ID[t]}/fund/" + ISHARES_AJAX.format(t=t))
+        urls.append("https://www.ishares.com" + pages[t].rstrip("/") + "/latest-holdings.csv")
+        urls.append("https://www.ishares.com" + pages[t].rstrip("/"))
     tried = set()
     while urls:
         u = urls.pop(0)
@@ -171,7 +167,7 @@ def rows_from_json(o):
             out = []
             for e in x:
                 low = {k.lower(): v for k, v in e.items()}
-                w = next((low[k] for k in low if "weight" in k and isinstance(low[k], (int, float, str))), None)
+                w = next((low[k] for k in low if ("weight" in k or "percentageof" in k) and isinstance(low[k], (int, float, str))), None)
                 n = next((low[k] for k in ("issuername", "securityname", "name", "holdingname", "description") if isinstance(low.get(k), str)), None)
                 tk = next((low[k] for k in ("ticker", "holdingticker", "symbol") if isinstance(low.get(k), str)), "")
                 w = fnum(w)
