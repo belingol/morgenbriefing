@@ -40,7 +40,8 @@ const GROUPS = [
   { id: 'g-ov', label: 'Übersicht', color: 'blue', items: [['ov', 'Übersicht', 'blue', 'Aufteilung, Kennzahlen, Handlungsbedarf'], ['day', 'Tageszusammenfassung', 'green', 'Was heute passiert ist, mit Heatmap'],
     ['week', 'Wochenübersicht', 'teal', 'Jeden Freitag: Gewinner, Verlierer, News der Woche'], ['perf', 'Verlauf', 'violet', 'Rendite gegen SMI und MSCI World']] },
   { id: 'g-pos', label: 'Positionen', color: 'violet', items: [['pos', 'Alle Positionen', 'violet', 'Mit Anteilen, die in deinen ETFs stecken'], ['risk', 'Risiko', 'pink', 'Diversifikation, Risiko und Chance'],
-    ['add', 'Ergänzen', 'teal', 'Bausteine, die fehlen oder ausgleichen'], ['look', 'Durchleuchtung', 'orange', 'Was wirklich in deinen ETFs steckt']] },
+    ['add', 'Ergänzen', 'teal', 'Bausteine, die fehlen oder ausgleichen'], ['look', 'Durchleuchtung', 'orange', 'Was wirklich in deinen ETFs steckt'],
+    ['ins', 'Insider', 'green', 'Kaufen oder verkaufen die Chefs selbst?']] },
   { id: 'g-news', label: 'News', color: 'amber', items: [['ev', 'News & Termine', 'amber', 'Schlagzeilen und Quartalszahlen deiner Titel'], ['buy', 'Neukäufe', 'green', 'Starke Kaufempfehlungen der Analysten']] }
 ];
 const TABS = GROUPS.flatMap(g => g.items);
@@ -907,7 +908,7 @@ function posRow(r, A) {
   const sub = r.cash ? `${qtyFmt(r.p.qty)} ${esc(r.p.cash)}` : `${qtyFmt(r.p.qty)} × ${r.price != null ? fmtP(r.price, it) : '–'} ${esc(normCur(r.cur).cur)}`;
   const tag = it && !r.cash ? `<span class="ctag c-${esc(classOf(it).toLowerCase())}">${esc(it.cls === 'etf' ? 'ETF' : it.man ? 'eigener' : classOf(it) === 'Aktien' ? 'Aktie' : classOf(it))}</span>` : '';
   const main = r.cash ? `<span class="pn"><b>Bargeld ${esc(r.p.cash)}</b><small>${sub}</small></span>`
-    : `<span class="pn"><b>${esc(r.lbl)}${tag}${window.MBPT ? window.MBPT.rowTag(r.key) : ''}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small>${viaLine(r)}</span>`;
+    : `<span class="pn"><b>${esc(r.lbl)}${tag}${window.MBPT ? window.MBPT.rowTag(r.key) : ''}${window.MBPIN ? window.MBPIN.rowTag(r.key, it) : ''}</b><small>${esc(r.name)}${it ? '' : ' · Kursdaten laden …'}${r.p.date ? ' · seit ' + fmtDate(r.p.date) : ''}</small>${viaLine(r)}</span>`;
   const c = pctChg(r);
   const x = !r.cash && IX && IX.byKey[r.key];
   return `<div class="pr${r.p.ex ? ' ex' : ''}" data-uid="${esc(r.p.uid)}"${r.cash ? '' : ` data-open="${esc(r.key)}"`} tabindex="0">
@@ -1119,7 +1120,7 @@ function render() {
   const stale = BASIS ? '' : '<div class="stale">Die Kursdaten fehlen gerade, Werte sind unvollständig.</div>';
   let h = exampleBanner() + stale;
   if (!A) h += listHtml(R, A);
-  else if (ui.tab === 'ov') h += (isFriday() && window.MBPS ? window.MBPS.weekTeaser(R, A) : '') + kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + (window.MBPT ? window.MBPT.ovHtml(A) : '') + hypeHtml(A);
+  else if (ui.tab === 'ov') h += (isFriday() && window.MBPS ? window.MBPS.weekTeaser(R, A) : '') + kpiHtml(R, A) + `<div class="pf-ovg">${breakdownHtml(R)}${todoHtml(A)}</div>` + (window.MBPT ? window.MBPT.ovHtml(A) : '') + (window.MBPIN ? window.MBPIN.ovHtml(A) : '') + hypeHtml(A);
   else if (ui.tab === 'day') h += window.MBPS ? window.MBPS.dayHtml(R, A) : '';
   else if (ui.tab === 'week') h += window.MBPS ? window.MBPS.weekHtml(R, A) : '';
   else if (ui.tab === 'buy') h += window.MBPN ? window.MBPN.html(A) : '';
@@ -1127,6 +1128,7 @@ function render() {
   else if (ui.tab === 'pos') h += listHtml(R, A);
   else if (ui.tab === 'risk') h += `<div class="pf-ovg">${divHtml(A, R)}<div class="pf-col">${riskMap(A)}${riskTable(A)}</div></div>`;
   else if (ui.tab === 'look') h += window.MBPX ? window.MBPX.html(R) : '';
+  else if (ui.tab === 'ins') h += window.MBPIN ? window.MBPIN.html(A) : '';
   else if (ui.tab === 'add') h += sugHtml(A);
   else if (ui.tab === 'ev') h += eventsHtml(R);
   view.innerHTML = `<div class="pview" data-v="${ui.tab}">${h}</div>`;
