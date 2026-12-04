@@ -1,0 +1,31 @@
+{
+ "_hinweis": "ETF-Durchleuchtung im Portfolio. Jeder Korb steht für einen Index. 'muster' (Regex, klein, ohne Akzente) wird auf Index und Name des ETFs angewendet, der erste passende Korb gewinnt. 'ref' ist ein US-ETF von iShares mit demselben oder einem sehr ähnlichen Index; seine vollständige Bestandsliste kommt gratis als CSV von ishares.com (einmal pro Woche). 'ref_invesco' holt die Liste stattdessen bei Invesco. 'nah' heisst: der Referenz-ETF bildet einen ähnlichen, nicht denselben Index ab. 'start' sind die grössten Titel als gerundete Schätzung (Stand Ende 2025), falls der Abruf scheitert. 'ohne' sind Muster für ETFs, die bewusst nicht durchleuchtet werden.",
+ "ohne": ["equal weight", "gleichgewicht", "anleihe", "bond", "treasury", "aggregate", "gold", "silber", "silver", "platin", "palladium", "rohstoff", "commodit", "bitcoin", "ether", "krypto", "crypto", "geldmarkt", "money market", "aktiv verwaltet", "ex[- ]?us"],
+ "koerbe": [
+  {"id": "ndx", "name": "Nasdaq-100", "muster": "nasdaq[ -]?100|nasdaq100|\\bndx\\b", "ref_invesco": "QQQ",
+   "start": [["NVIDIA", "NVDA", 9.5], ["Apple", "AAPL", 8.9], ["Microsoft", "MSFT", 8.3], ["Broadcom", "AVGO", 5.4], ["Amazon", "AMZN", 5.3], ["Alphabet", "GOOGL", 6.4], ["Meta Platforms", "META", 3.6], ["Tesla", "TSLA", 3.3], ["Netflix", "NFLX", 2.2], ["Costco", "COST", 2.1], ["Palantir", "PLTR", 2.1], ["AMD", "AMD", 1.8], ["Cisco", "CSCO", 1.5]]},
+  {"id": "semi", "name": "Halbleiter", "muster": "semicond|halbleiter|\\bsox\\b|\\bsmh\\b", "ref": "SOXX", "nah": true},
+  {"id": "tech", "name": "US-Technologie", "muster": "technology select|information tech|\\bus imi it\\b|msci us imi it|technolog|\\btech\\b", "ref": "IYW", "nah": true},
+  {"id": "ez50", "name": "Euro Stoxx 50", "muster": "euro ?stoxx ?50|eurostoxx|stoxx 50",
+   "start": [["ASML", "ASML", 8.5], ["SAP", "SAP", 6.0], ["Siemens", "SIE", 4.5], ["LVMH", "MC", 3.6], ["Allianz", "ALV", 3.4], ["Schneider Electric", "SU", 3.2], ["Banco Santander", "SAN", 3.0], ["TotalEnergies", "TTE", 2.8], ["Iberdrola", "IBE", 2.8], ["Sanofi", "SAN", 2.6], ["Deutsche Telekom", "DTE", 2.6], ["Airbus", "AIR", 2.6], ["Safran", "SAF", 2.3], ["L'Oréal", "OR", 2.2]]},
+  {"id": "dax", "name": "DAX", "muster": "\\bdax\\b|germany|deutschland", "ref": "EWG", "nah": true,
+   "start": [["SAP", "SAP", 13.0], ["Siemens", "SIE", 10.0], ["Allianz", "ALV", 8.0], ["Deutsche Telekom", "DTE", 6.5], ["Airbus", "AIR", 5.5], ["Siemens Energy", "ENR", 4.5], ["Rheinmetall", "RHM", 4.0], ["Münchener Rück", "MUV2", 3.8], ["Deutsche Bank", "DBK", 3.5], ["Infineon", "IFX", 3.0], ["Mercedes-Benz", "MBG", 2.8], ["BASF", "BAS", 2.5]]},
+  {"id": "ch", "name": "Schweizer Aktien (SMI, SPI, SLI)", "muster": "\\bsmi\\b|\\bspi\\b|\\bsli\\b|switzerland|schweiz|swiss", "ref": "EWL", "nah": true,
+   "start": [["Novartis", "NOVN", 16.0], ["Roche", "ROG", 15.0], ["Nestlé", "NESN", 14.5], ["ABB", "ABBN", 7.0], ["UBS", "UBSG", 6.8], ["Richemont", "CFR", 6.5], ["Zurich Insurance", "ZURN", 6.0], ["Holcim", "HOLN", 3.5], ["Swiss Re", "SREN", 3.0], ["Lonza", "LONN", 3.0], ["Alcon", "ALC", 2.6], ["Givaudan", "GIVN", 2.2], ["Sika", "SIKA", 2.2], ["Partners Group", "PGHN", 2.0]]},
+  {"id": "em", "name": "Schwellenländer", "muster": "emerging|schwellen|\\bem\\b", "ref": "IEMG",
+   "start": [["Taiwan Semiconductor", "2330", 10.5], ["Tencent", "0700", 4.8], ["Samsung Electronics", "005930", 3.3], ["Alibaba", "9988", 3.0], ["SK Hynix", "000660", 1.5], ["HDFC Bank", "HDFCBANK", 1.4], ["Xiaomi", "1810", 1.2], ["Reliance Industries", "RELIANCE", 1.1], ["PDD Holdings", "PDD", 0.8], ["Meituan", "3690", 0.6]]},
+  {"id": "acwi", "name": "Welt inkl. Schwellenländer", "muster": "acwi|all[- ]?world|all country|global all cap|ftse global|msci all", "ref": "ACWI", "nah": true,
+   "start": [["NVIDIA", "NVDA", 4.7], ["Apple", "AAPL", 4.3], ["Microsoft", "MSFT", 3.9], ["Amazon", "AMZN", 2.5], ["Alphabet", "GOOGL", 3.0], ["Broadcom", "AVGO", 1.7], ["Meta Platforms", "META", 1.8], ["Tesla", "TSLA", 1.3], ["Taiwan Semiconductor", "2330", 1.2], ["JPMorgan Chase", "JPM", 0.9], ["Eli Lilly", "LLY", 0.8], ["Berkshire Hathaway", "BRK.B", 0.7]]},
+  {"id": "world", "name": "MSCI World", "muster": "msci world|\\bworld\\b|welt|developed", "ref": "URTH",
+   "start": [["NVIDIA", "NVDA", 5.3], ["Apple", "AAPL", 4.8], ["Microsoft", "MSFT", 4.4], ["Amazon", "AMZN", 2.8], ["Alphabet", "GOOGL", 3.3], ["Meta Platforms", "META", 2.0], ["Broadcom", "AVGO", 1.9], ["Tesla", "TSLA", 1.5], ["JPMorgan Chase", "JPM", 1.0], ["Eli Lilly", "LLY", 0.9], ["Berkshire Hathaway", "BRK.B", 0.8], ["Visa", "V", 0.7]]},
+  {"id": "europe", "name": "Europa", "muster": "stoxx europe 600|msci europe|europe|europa|ftse developed europe", "ref": "IEUR", "nah": true,
+   "start": [["ASML", "ASML", 2.6], ["SAP", "SAP", 2.2], ["Novartis", "NOVN", 1.7], ["Roche", "ROG", 1.7], ["AstraZeneca", "AZN", 1.7], ["Nestlé", "NESN", 1.6], ["HSBC", "HSBA", 1.6], ["Shell", "SHEL", 1.6], ["Siemens", "SIE", 1.4], ["Novo Nordisk", "NOVO-B", 1.3], ["LVMH", "MC", 1.1], ["Unilever", "ULVR", 1.1]]},
+  {"id": "japan", "name": "Japan", "muster": "japan|nikkei|topix", "ref": "EWJ", "nah": true},
+  {"id": "small", "name": "US-Nebenwerte", "muster": "russell 2000|small ?cap|smallcap|nebenwerte", "ref": "IWM", "nah": true},
+  {"id": "growth", "name": "US-Wachstumswerte", "muster": "growth|wachstum", "ref": "IWF", "nah": true},
+  {"id": "ustotal", "name": "US-Gesamtmarkt", "muster": "total market|total stock|crsp us|msci usa|s&p total|us imi|\\busa\\b", "ref": "ITOT", "nah": true,
+   "start": [["NVIDIA", "NVDA", 6.6], ["Apple", "AAPL", 6.0], ["Microsoft", "MSFT", 5.5], ["Amazon", "AMZN", 3.5], ["Alphabet", "GOOGL", 4.0], ["Meta Platforms", "META", 2.5], ["Broadcom", "AVGO", 2.4], ["Tesla", "TSLA", 1.9], ["Berkshire Hathaway", "BRK.B", 1.4], ["JPMorgan Chase", "JPM", 1.3]]},
+  {"id": "sp500", "name": "S&P 500", "muster": "s&p ?500|sp ?500|\\bspx\\b|core s&p", "ref": "IVV",
+   "start": [["NVIDIA", "NVDA", 7.5], ["Apple", "AAPL", 6.8], ["Microsoft", "MSFT", 6.2], ["Amazon", "AMZN", 3.9], ["Alphabet", "GOOGL", 4.5], ["Meta Platforms", "META", 2.8], ["Broadcom", "AVGO", 2.7], ["Tesla", "TSLA", 2.1], ["Berkshire Hathaway", "BRK.B", 1.6], ["JPMorgan Chase", "JPM", 1.4], ["Eli Lilly", "LLY", 1.3], ["Visa", "V", 1.0], ["Oracle", "ORCL", 0.9], ["Netflix", "NFLX", 0.8]]}
+ ]
+}

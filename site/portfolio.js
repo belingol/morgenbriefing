@@ -35,7 +35,7 @@ const EXAMPLE = [
   { cash: 'CHF', qty: 2500, plat: 'Yuh' },
   { cash: 'USD', qty: 800, plat: 'Interactive Brokers' },
 ];
-const TABS = [['ov', 'Übersicht', 'blue'], ['perf', 'Verlauf', 'green'], ['pos', 'Positionen', 'violet'], ['risk', 'Risiko', 'pink'], ['add', 'Ergänzen', 'teal'], ['ev', 'Termine & News', 'amber']];
+const TABS = [['ov', 'Übersicht', 'blue'], ['perf', 'Verlauf', 'green'], ['pos', 'Positionen', 'violet'], ['risk', 'Risiko', 'pink'], ['look', 'Durchleuchtung', 'orange'], ['add', 'Ergänzen', 'teal'], ['ev', 'Termine & News', 'amber']];
 
 // ---------- Zustand
 let BASIS = null, KURSE = null, KORR = null, NEWS = null, DB = null, ETF = null, ETFL = null, CMD = null, FUND = null, SCR = null;
@@ -462,7 +462,9 @@ function warnings(A, R) {
     if (PER && PER.idx[H[i].rid] != null && PER.idx[H[j].rid] != null && r >= 0.8) pairs.push([r, H[i], H[j]]);
   }
   pairs.sort((a, b) => b[0] - a[0]).slice(0, 3).forEach(([r, a, b]) => out.push(['warn', `${a.name} und ${b.name} bewegen sich fast gleich (Korrelation ${num(r, 2)}). Zusammen streuen sie kaum.`]));
-  for (const o of overlaps(A).slice(0, 2)) out.push(['info', o]);
+  const xw = window.MBPX ? window.MBPX.warn(A) : null;
+  if (xw) out.push(['warn', xw]);
+  else if (!window.MBPX) for (const o of overlaps(A).slice(0, 2)) out.push(['info', o]);
   const cashW = A.H.filter(h => h.cash).reduce((s, h) => s + h.w, 0);
   if (cashW > 0.5) out.push(['info', `${pct0(cashW, 0)} liegen als Bargeld. Das schwankt kaum, bringt aber auch kaum Ertrag.`]);
   if (A.effN < 3 && A.H.length >= 1 && A.etfW < 0.3) out.push(['warn', `Effektiv nur ${num(A.effN, 1)} Titel: wenige Positionen bestimmen fast alles.`]);
@@ -1054,6 +1056,7 @@ function render() {
   else if (ui.tab === 'perf') h += window.MBPV ? window.MBPV.html(R) : '';
   else if (ui.tab === 'pos') h += listHtml(R, A);
   else if (ui.tab === 'risk') h += `<div class="pf-ovg">${divHtml(A, R)}<div class="pf-col">${riskMap(A)}${riskTable(A)}</div></div>`;
+  else if (ui.tab === 'look') h += window.MBPX ? window.MBPX.html(R) : '';
   else if (ui.tab === 'add') h += sugHtml(A);
   else if (ui.tab === 'ev') h += eventsHtml(R);
   view.innerHTML = `<div class="pview" data-v="${ui.tab}">${h}</div>`;
