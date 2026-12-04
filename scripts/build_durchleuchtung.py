@@ -99,7 +99,8 @@ def parse_rows(text):
         cls = r.get("Asset Class") or r.get("Class of Shares") or "Equity"
         if cls and not re.search(r"equity|common|stock|aktie", cls, re.I):
             continue
-        w = fnum(r.get("Weight (%)") or r.get("Weight") or r.get("Weight %"))
+        wk = next((k for k in ("Weight (%)", "Market Weight", "Weight", "Weight %") if r.get(k)), None) or next((k for k in r if "weight" in k.lower() and r[k]), None)
+        w = fnum(r.get(wk)) if wk else None
         name = r.get("Name") or r.get("Security Name") or ""
         tick = r.get("Ticker") or r.get("Holding Ticker") or ""
         if not w or w <= 0 or not name or name.lower() in ("cash", "usd cash"):
