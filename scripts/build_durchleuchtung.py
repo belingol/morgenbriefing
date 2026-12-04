@@ -89,7 +89,7 @@ def ishares_pages():
 def parse_rows(text):
     """Bestandsliste als CSV: Kopfzeile suchen, nur Aktien behalten."""
     lines = text.splitlines()
-    start = next((i for i, l in enumerate(lines[:60]) if re.match(r'^\ufeff?"?(Ticker|Holding Ticker|Fund Ticker|Name|Issuer Ticker)"?,', l) and re.search(r"weight", l, re.I)), None)
+    start = next((i for i, l in enumerate(lines[:80]) if re.search(r"weight", l, re.I) and re.search(r"name|ticker", l, re.I) and l.count(",") >= 3), None)
     if start is None:
         return []
     rd = csv.DictReader(io.StringIO("\n".join(lines[start:])))
@@ -151,6 +151,8 @@ def fetch_ishares(t, pages):
             urls.insert(0, link if link.startswith("http") else "https://www.ishares.com" + (link if link.startswith("/") else "/" + link))
             continue
         log(f"{t}: Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r}) von {u[:160]}")
+        if "<html" not in text[:3000].lower():
+            log(f"{t}: Kopf der Datei: {text.splitlines()[:14]!r}"[:1500])
         hits = sorted(set(re.findall(r"[^\"'\s<>]{0,140}\.ajax[^\"'\s<>]{0,160}", text)))[:6]
         hits += sorted(set(re.findall(r"[^\"'\s<>]{0,60}(?:holdings|fileType)[^\"'\s<>]{0,100}", text)))[:6]
         log(f"{t}: Links auf der Seite: {hits}")
