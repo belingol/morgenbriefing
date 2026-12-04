@@ -122,13 +122,26 @@ def as_of(text):
     return NOW.date().isoformat()
 
 
+def csv_link(html, t):
+    """Auf der Produktseite steht der echte Download-Link der Bestandsliste (…/1234567890.ajax?fileType=csv…)."""
+    links = re.findall(r'href="([^"]+?\.ajax\?fileType=csv[^"]*)"', html)
+    links = [l.replace("&amp;", "&") for l in links]
+    links.sort(key=lambda l: (t.lower() + "_holdings" not in l.lower(), "dataType=fund" not in l))
+    return links[0] if links else None
+
+
 def fetch_ishares(t, pages):
     urls = []
     if pages.get(t):
         urls.append("https://www.ishares.com" + pages[t].rstrip("/") + "/" + ISHARES_AJAX.format(t=t))
     if ISHARES_ID.get(t):
         urls.append(f"https://www.ishares.com/us/products/{ISHARES_ID[t]}/fund/" + ISHARES_AJAX.format(t=t))
-    for u in urls:
+    tried = set()
+    while urls:
+        u = urls.pop(0)
+        if u in tried or len(tried) >= 4:
+            continue
+        tried.add(u)
         try:
             text = get(u)
         except Exception as e:
@@ -137,24 +150,69 @@ def fetch_ishares(t, pages):
         rows = parse_rows(text)
         if rows:
             return rows, as_of(text)
+        link = csv_link(text, t) if "<html" in text[:3000].lower() else None
+        if link:
+            urls.insert(0, link if link.startswith("http") else "https://www.ishares.com" + (link if link.startswith("/") else "/" + link))
+            continue
         log(f"{t}: Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r})")
     return None, None
 
 
+def rows_from_json(o):
+    """Bestände aus einer JSON-Antwort: Liste von Einträgen mit Gewicht und Name suchen."""
+    best = []
+
+    def walk(x):
+        nonlocal best
+        if isinstance(x, list) and x and all(isinstance(e, dict) for e in x[:5]):
+            out = []
+            for e in x:
+                low = {k.lower(): v for k, v in e.items()}
+                w = next((low[k] for k in low if "weight" in k and isinstance(low[k], (int, float, str))), None)
+                n = next((low[k] for k in ("issuername", "securityname", "name", "holdingname", "description") if isinstance(low.get(k), str)), None)
+                tk = next((low[k] for k in ("ticker", "holdingticker", "symbol") if isinstance(low.get(k), str)), "")
+                w = fnum(w)
+                if n and w and w > 0:
+                    out.append([n.strip()[:60], tk.strip()[:14], round(w, 3), str(low.get("sector") or low.get("gicssector") or "")[:30], ""])
+            if len(out) > len(best):
+                best = out
+        if isinstance(x, dict):
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+
+    walk(o)
+    if best and sum(r[2] for r in best) < 2:  # Gewichte als Bruch statt Prozent
+        for r in best:
+            r[2] = round(r[2] * 100, 3)
+    return best
+
+
 def fetch_invesco(t):
-    u = f"https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker={t}"
-    try:
-        text = get(u)
-    except Exception as e:
-        log(f"{t} (Invesco): {str(e)[:100]}")
-        return None, None
-    rows = parse_rows(text)
-    if not rows:
+    urls = [f"https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/{t}/holdings/fund?idType=ticker&interval=monthly&productType=ETF",
+            f"https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker={t}"]
+    for u in urls:
+        try:
+            text = get(u)
+        except Exception as e:
+            log(f"{t} (Invesco): {str(e)[:100]}")
+            continue
+        rows = []
+        if text.lstrip().startswith(("{", "[")):
+            try:
+                rows = rows_from_json(json.loads(text))
+            except ValueError:
+                rows = []
+        else:
+            rows = parse_rows(text)
+        if rows:
+            m = re.search(r"(20\d\d)-(\d\d)-(\d\d)", text[:6000]) or None
+            d = m.group(0) if m else NOW.date().isoformat()
+            return rows, d
         log(f"{t} (Invesco): Antwort ohne Bestandsliste ({len(text)} Zeichen, Anfang {text[:60]!r})")
-        return None, None
-    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", text[:4000])
-    d = f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else NOW.date().isoformat()
-    return rows, d
+    return None, None
 
 
 def merge_classes(rows):
