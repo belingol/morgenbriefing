@@ -116,6 +116,41 @@ function matchLine(line) {
   }
   return best;
 }
+// Kryptowährungen: Kürzel wie ADA oder ATOM sind an der Börse auch Aktien (z. B. Atomera). Erkannt am Namen in der Datei.
+const COINS = { BTC: 'bitcoin', ETH: 'ethereum', XRP: 'xrp ripple', BNB: 'bnb binance', SOL: 'solana', DOGE: 'dogecoin', ADA: 'cardano', ATOM: 'cosmos', DOT: 'polkadot', LTC: 'litecoin',
+  LINK: 'chainlink', AVAX: 'avalanche', MATIC: 'polygon matic', POL: 'polygon', TRX: 'tron', XLM: 'stellar', BCH: 'bitcoin cash', ETC: 'ethereum classic', SHIB: 'shiba', UNI: 'uniswap',
+  ALGO: 'algorand', NEAR: 'near', FIL: 'filecoin', AAVE: 'aave', XTZ: 'tezos', EOS: 'eos', MANA: 'decentraland', SAND: 'sandbox', HBAR: 'hedera', ICP: 'internet computer', APT: 'aptos',
+  ARB: 'arbitrum', OP: 'optimism', SUI: 'sui', TON: 'toncoin ton', PEPE: 'pepe', HYPE: 'hyperliquid', XMR: 'monero', ZEC: 'zcash', DASH: 'dash', NEO: 'neo', MIOTA: 'iota', IOTA: 'iota',
+  VET: 'vechain', ENJ: 'enjin', GRT: 'graph', CRV: 'curve', COMP: 'compound', MKR: 'maker', SNX: 'synthetix', BAT: 'basic attention', CHZ: 'chiliz', KSM: 'kusama', EGLD: 'multiversx elrond',
+  FTM: 'fantom', RNDR: 'render', RENDER: 'render', INJ: 'injective', SEI: 'sei', TIA: 'celestia', WLD: 'worldcoin', BONK: 'bonk', JUP: 'jupiter', USDT: 'tether', USDC: 'usd coin', TRUMP: 'trump',
+  ONDO: 'ondo', QNT: 'quant', STX: 'stacks', IMX: 'immutable', LDO: 'lido', FLOW: 'flow', AXS: 'axie', XDC: 'xdc', KAS: 'kaspa', CRO: 'cronos', OKB: 'okb', LEO: 'leo', WIF: 'dogwifhat' };
+function coinOf(sym, name, type) {
+  const base = String(sym || '').toUpperCase().replace(/[\s/\-]*(USDT|USDC|USD|EUR|CHF)$/, '').replace(/^X:/, '');
+  const coin = COINS[base];
+  const t = fold(type + ' ' + name);
+  const nameHit = coin && coin.split(' ').some(w => w.length >= 3 && new RegExp('\\b' + w + '\\b').test(t));
+  if (nameHit || (coin && /krypto|crypto|coin/.test(t))) return { base, coin };
+  if (/krypto|crypto/.test(fold(type)) && base) return { base, coin: null };
+  return null;
+}
+function coinItem(c) {
+  const it = P.byId(c.base) || P.byId(c.base + '-USD');
+  if (it && it.cls === 'crypto') return it;
+  if (!c.coin) return null;
+  const w = c.coin.split(' ')[0];
+  return P.items().find(x => x.cls === 'crypto' && fold(x.name).split(/\s+/)[0] === w) || null;
+}
+// Passt der Name in der Datei ungefähr zum gefundenen Titel? (gemeinsames Wort mit mindestens 3 Buchstaben)
+function nameFits(name, it) {
+  const a = core(name).split(' ').filter(w => w.length >= 3), b = new Set(core(it.name).split(' ').filter(w => w.length >= 3));
+  if (!a.length || !b.size) return true;
+  return a.some(w => b.has(w) || [...b].some(x => x.length >= 4 && w.length >= 4 && (x.startsWith(w) || w.startsWith(x))));
+}
+function hkId(sym) {
+  const m = String(sym || '').toUpperCase().match(/^0*(\d{1,5})[.\s:]?(HK|HKG)?$/);
+  if (!m || !/HK/.test(String(sym).toUpperCase())) return null;
+  return P.byId(m[1].padStart(4, '0') + '.HK') || P.byId(m[1].padStart(5, '0') + '.HK') || null;
+}
 const CASH_RE = /\b(?:bargeld|cash|guthaben|kontostand|konto|saldo|liquiditat|liquiditaet|liquidity|verfugbar|verfuegbar|available|buying power|kaufkraft|geldmarktkonto|devisen)\b/;
 
 // ---------- CSV lesen
@@ -147,11 +182,11 @@ const ROLES = [
   ['isin', 'ISIN', /^isin$|\bisin\b/],
   ['sym', 'Symbol', /^(symbol|ticker|kurzel|kuerzel|code|ticker symbol|symbole|simbolo|wkn|valor|valorennummer|valoren nr|valorennr|security id|symbol\/isin)$|\bsymbol\b|\bticker\b/],
   ['name', 'Name', /^(name|titel|bezeichnung|instrument|wertpapier|description|produkt|product|security|asset|beschreibung|libelle|titolo|designation|denomination|position|anlage|financial instrument|instrument name|wertschrift|valeur|titre)$|bezeichnung|wertpapier|description|beschreibung|instrument|produkt|security name|asset name|^name|titel$/],
-  ['qty', 'Anzahl', /^(anzahl|menge|stuck|stueck|stk|bestand|quantity|qty|shares|units|nominal|quantite|quantita|anteile|bestand stuck|amount|position)$|anzahl|menge|quantit|stuck|stueck|nominal|bestand|shares|\bunits\b|\bqty\b/],
+  ['qty', 'Anzahl', /^(anzahl|menge|stuck|stueck|stk|bestand|quantity|qty|shares|units|nominal|quantite|quantita|anteile|bestand stuck|amount|position|einheiten|stucke|stueckzahl|stuckzahl)$|anzahl|menge|quantit|stuck|stueck|nominal|bestand|shares|\bunits\b|\bqty\b|einheiten|\banteile\b/],
   ['costT', 'Einstandswert', /einstandswert|kaufwert|cost basis|investiert|anschaffungswert|total cost|kostenbasis|einstand total|einstandskosten|valeur d.acquisition|book cost/],
-  ['cost', 'Einstandspreis', /einstand|kaufkurs|kaufpreis|avg|average|durchschn|cost price|ø|prix de revient|prix moyen|prezzo medio|purchase price|open price|gak|mittlerer/],
+  ['cost', 'Einstandspreis', /einstand|kaufkurs|kaufpreis|avg|average|durchschn|\bdurchs\b|eroffnungskurs|eroeffnungskurs|einstiegskurs|open rate|cost price|ø|prix de revient|prix moyen|prezzo medio|purchase price|open price|gak|mittlerer/],
   ['price', 'Kurs', /^(kurs|preis|price|cours|prezzo|last|close|schlusskurs|letzter kurs|aktueller kurs|marktkurs|market price|current price|last price|close price|mark price|quote|kurs aktuell)$|\bkurs\b|schlusskurs|price$|^price|cours/],
-  ['value', 'Marktwert', /marktwert|kurswert|market value|position value|lokaler wert|current value|bewertung|totalwert|gesamtwert|^wert$|^value$|wert in|valeur de marche|valore|valeur|montant|wert$/],
+  ['value', 'Marktwert', /marktwert|kurswert|market value|position value|lokaler wert|current value|bewertung|totalwert|gesamtwert|^wert$|^value$|wert in|valeur de marche|valore|valeur|montant|wert$|nettowert|net value|positionswert|^wert \(/],
   ['cur', 'Währung', /^(wahrung|waehrung|currency|whg|ccy|devise|valuta|curr|cur)$|wahrung|waehrung|currency|devise/],
   ['type', 'Art', /^(art|typ|type|anlageklasse|asset class|asset category|asset type|kategorie|category|instrumenttyp|product type|security type|gattung|anlageart|wertschriftenart)$|anlageklasse|asset class|asset categ|asset type|security type|instrument type/],
 ];
@@ -201,7 +236,7 @@ function readTable(text) {
     const sc = headerScore(r.slice(off), sec);
     if (!best || sc > best.sc) best = { i, sc, off, sec };
   }
-  if (!best || best.sc < 1) return null;
+  if (!best || best.sc < -3) return null; // auch Tabellen ohne erkannte Anzahl (die Spalte lässt sich dann wählen)
   const head = R[best.i].slice(best.off);
   const data = [];
   for (let j = best.i + 1; j < R.length; j++) {
@@ -220,14 +255,14 @@ function readTable(text) {
   }
   return { d, head, data, sec: best.sec };
 }
-function kindFrom(type, name, isin) {
+function kindFrom(type, name, isin, sym) {
   const t = fold(type + ' ' + name);
   if (/\betf\b|\betc\b|\betn\b|fonds|fund|ucits|ishares|vanguard|xtrackers|spdr|amundi|lyxor|wisdomtree|invesco|swisscanto|zkb gold|ubs etf|\bsicav\b/.test(t)) return 'etf';
   if (/anleihe|obligation|bond|note|treasury|kassenobli/.test(t)) return 'bond';
   if (/krypto|crypto|bitcoin|ethereum|coin/.test(t)) return 'crypto';
   if (/rohstoff|commodit|gold|silber|silver|platin|palladium|future/.test(t)) return 'cmd';
   if (/aktie|stock|share|equity|action|azione|titel|common/.test(t)) return 'stock';
-  return isin ? 'stock' : 'other';
+  return isin || /^[A-Z][A-Z0-9]{0,5}(?:[.\-][A-Z]{1,3})?$/.test(String(sym || '')) ? 'stock' : 'other';
 }
 function curGuess(isin, cell) {
   const m = String(cell || '').match(CUR_RE);
@@ -240,7 +275,8 @@ function fromTable(T, map) {
   const rows = [], skipped = [];
   const g = (r, k) => map[k] != null ? String(r[map[k]] == null ? '' : r[map[k]]).trim() : '';
   for (const r of T.data) {
-    const name = g(r, 'name'), symRaw = g(r, 'sym'), type = g(r, 'type');
+    // abgeschnittene Namen («Vanguard Morningstar…») ohne die Auslassungspunkte
+    const name = g(r, 'name').replace(/\s*(?:…|\.{3})\s*$/, '').trim(), symRaw = g(r, 'sym'), type = g(r, 'type');
     const isin = ((g(r, 'isin') || symRaw || name).toUpperCase().match(ISIN_RE) || [])[1] || null;
     const sym = symRaw && !ISIN_RE.test(symRaw.toUpperCase()) ? symRaw : '';
     const qtyV = toNum(g(r, 'qty'));
@@ -262,18 +298,28 @@ function fromTable(T, map) {
     }
     const qty = qtyV != null ? Math.abs(qtyV) : null;
     if (cost == null && costT != null && qty > 0) cost = Math.abs(costT) / qty;
-    let it = (isin && P.byIsin(isin)) || bySymbol(sym, isin) || byName(name);
-    if (it && it.man) it = null;
     const filePrice = price != null && price > 0 ? price : value != null && qty > 0 ? Math.abs(value) / qty : null;
-    let warn = '';
-    if (it && filePrice && it.q && it.q.p > 0) {
+    const priceOff = it => {
+      if (!filePrice || !it || !it.q || !(it.q.p > 0)) return false;
       const ratio = filePrice / it.q.p;
       const sub = P.normCur(P.curOf(it)).div;
-      if (!(ratio > 0.6 && ratio < 1.6) && !(sub > 1 && ratio * sub > 0.6 && ratio * sub < 1.6) && !(ratio > 0.6 / 1.35 && ratio < 1.6 * 1.35)) warn = `Kurs in der Datei ${fmtP(filePrice)} ${cur || ''}, hier ${fmtP(it.q.p, it)} ${P.normCur(P.curOf(it)).cur}. Stimmt der Titel?`;
+      return !(ratio > 0.6 && ratio < 1.6) && !(sub > 1 && ratio * sub > 0.6 && ratio * sub < 1.6) && !(ratio > 0.6 / 1.35 && ratio < 1.6 * 1.35);
+    };
+    const coin = !isin ? coinOf(sym, name, type) : null;
+    let it, kind = null;
+    if (coin) { it = coinItem(coin); kind = 'crypto'; }
+    else {
+      it = (isin && P.byIsin(isin)) || bySymbol(sym, isin) || hkId(sym);
+      // Kürzel gefunden, aber Name und Kurs passen beide nicht: anderer Titel mit gleichem Kürzel, also lieber über den Namen suchen
+      if (it && !isin && name && !nameFits(name, it) && priceOff(it)) it = null;
+      if (!it) { const n = byName(name); if (n && !(sym && priceOff(n))) it = n; }
     }
+    if (it && it.man) it = null;
+    let warn = '';
+    if (priceOff(it)) warn = `Kurs in der Datei ${fmtP(filePrice)} ${cur || ''}, hier ${fmtP(it.q.p, it)} ${P.normCur(P.curOf(it)).cur}. Stimmt der Titel?`;
     const base = { qty, cost: cost > 0 ? cost : null, src, all };
     if (it) rows.push(Object.assign(base, { id: it.id, sure: qty > 0 && !warn, warn }));
-    else rows.push(Object.assign(base, { id: null, man: { n: name || sym || isin, k: kindFrom(type, name, isin), cur: cur || 'CHF', isin: isin || undefined, sym: sym || undefined }, price: filePrice, sure: false }));
+    else rows.push(Object.assign(base, { id: null, man: { n: name || sym || isin, k: kind || kindFrom(type, name, isin, sym), cur: cur || (kind === 'crypto' ? 'USD' : 'CHF'), isin: isin || undefined, sym: sym || undefined }, price: filePrice, sure: false }));
   }
   return { rows, skipped };
 }
@@ -311,7 +357,10 @@ function parseAny(text) {
   const T = readTable(text);
   if (T && T.data.length) {
     const map = mapHeader(T.head);
-    if (map.qty != null && (map.name != null || map.sym != null || map.isin != null)) return { T, map, R: fromTable(T, map) };
+    const who = map.name != null || map.sym != null || map.isin != null;
+    if (map.qty != null && who) return { T, map, R: fromTable(T, map) };
+    // Tabelle mit Titeln, aber ohne erkannte Anzahl: trotzdem als Tabelle zeigen, die Spalte lässt sich dann wählen
+    if (who && T.data.length >= 2) return { T, map, R: fromTable(T, map), miss: ['qty'] };
   }
   return { T: null, map: null, R: fromLines(text) };
 }
@@ -323,7 +372,9 @@ function show(res) {
   S.table = res.T; S.map = res.map;
   S.rows = res.R.rows.map(r => Object.assign({ k: 'r' + (seq++), on: !!(r.cash || r.id || (r.man && r.price > 0)) && r.qty > 0 }, r));
   S.skipped = res.R.skipped.slice(0, 60);
-  S.stage = 'list'; S.err = '';
+  S.stage = 'list';
+  S.err = res.miss ? `Die Spalte mit der Anzahl habe ich nicht erkannt. Spalten in deiner Datei: ${res.T.head.filter(Boolean).join(', ')}. Wähle sie unter «Erkannte Spalten» aus.` : '';
+  S.openMap = !!res.miss;
   draw();
 }
 const qtyStr = v => v == null ? '' : String(+(+v).toFixed(8));
@@ -362,7 +413,7 @@ function mapHtml() {
   const H = S.table.head;
   const opt = role => `<select class="select sm" data-map="${role}" aria-label="Spalte für ${esc(ROLE_NAME[role])}"><option value="">–</option>${H.map((h, i) => `<option value="${i}"${S.map[role] === i ? ' selected' : ''}>${esc(h || 'Spalte ' + (i + 1))}</option>`).join('')}</select>`;
   const found = ROLES.filter(([k]) => S.map[k] != null).map(([k, l]) => `${l} ← «${esc(H[S.map[k]])}»`).join(', ');
-  return `<details class="imp-map"><summary>Erkannte Spalten: ${found || 'keine'}</summary>
+  return `<details class="imp-map"${S.openMap ? ' open' : ''}><summary>Erkannte Spalten: ${found || 'keine'}</summary>
     <p class="note">Falls etwas falsch zugeordnet ist, hier die richtige Spalte wählen. Die Liste wird sofort neu gelesen.</p>
     <div class="imp-mg">${['name', 'sym', 'isin', 'qty', 'cost', 'costT', 'price', 'value', 'cur', 'type'].map(k => `<label class="fld"><span>${esc(ROLE_NAME[k])}</span>${opt(k)}</label>`).join('')}</div></details>`;
 }
@@ -392,6 +443,7 @@ function draw() {
     const hint = [nLive ? `${nLive} mit Live-Kursen.` : '', nMan ? `${nMan} als eigener Titel mit dem Kurs aus der Datei, weil ich sie nicht in den Kursdaten finde.` : '',
       unsure ? `Bei ${unsure} bitte kurz prüfen (gelb).` : '', missN ? `${missN === 1 ? 'Einer Zeile fehlt' : missN + ' Zeilen fehlt'} der Titel, die Anzahl oder der Kurs (rot).` : ''].filter(Boolean).join(' ');
     h += `<p class="imp-sum">${S.rows.length ? `<b>${S.rows.length} ${S.rows.length === 1 ? 'Position' : 'Positionen'} gefunden${S.file ? ' in ' + esc(S.file) : ''}.</b> ${hint}` : 'Noch keine Zeilen. Füge unten eine hinzu.'}</p>
+      ${S.openMap && S.err ? `<p class="fm-err" role="alert">${esc(S.err)}</p>` : ''}
       ${mapHtml()}
       <div class="fm-row imp-plat">
         <label class="fld"><span>Plattform für alle</span>${platSel()}</label>
@@ -401,7 +453,7 @@ function draw() {
       <div class="ir-list">${S.rows.map(rowHtml).join('')}</div>
       <button type="button" class="pbtn sm imp-add" id="iAdd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Zeile hinzufügen</button>
       ${S.skipped.length ? `<details class="imp-skip"><summary>${S.skipped.length} Zeilen übersprungen</summary><ul>${S.skipped.map((l, i) => `<li><span>${esc(l)}</span><button type="button" class="pbtn sm" data-sk="${i}">Als Position</button></li>`).join('')}</ul></details>` : ''}
-      <p class="fm-err" role="alert">${esc(S.err)}</p>
+      <p class="fm-err" role="alert">${S.openMap ? '' : esc(S.err)}</p>
       <div class="fm-btns"><button type="button" class="pbtn" id="iBack">Zurück</button><span class="sp"></span><button type="button" class="pbtn primary" id="iSave"${on.length ? '' : ' disabled'}>${on.length} übernehmen</button></div>`;
   }
   body.innerHTML = h;
@@ -468,6 +520,7 @@ function wire() {
     const R = fromTable(S.table, S.map);
     S.rows = R.rows.map(r => Object.assign({ k: 'r' + (seq++), on: !!(r.cash || r.id || (r.man && r.price > 0)) && r.qty > 0 }, r));
     S.skipped = R.skipped.slice(0, 60);
+    if (S.map.qty != null) { S.err = ''; S.openMap = false; }
     draw(); const d = body.querySelector('.imp-map'); if (d) d.open = true;
   }));
   document.getElementById('iBack').addEventListener('click', () => { S.stage = 'in'; S.err = ''; draw(); });
@@ -569,7 +622,7 @@ function save() {
 }
 
 function open() {
-  Object.assign(S, { stage: 'in', rows: [], skipped: [], table: null, map: null, file: '', err: '', replace: false, plat: S.plat && S.plat !== '__other' ? S.plat : null });
+  Object.assign(S, { stage: 'in', rows: [], skipped: [], table: null, map: null, file: '', err: '', openMap: false, replace: false, plat: S.plat && S.plat !== '__other' ? S.plat : null });
   draw();
   if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
 }
