@@ -713,7 +713,7 @@ a.wr{text-decoration:none; color:inherit; box-sizing:border-box}
 .mp-ex{background:var(--pre-soft); color:var(--pre); border-radius:999px; padding:1px 8px; font-weight:600; margin-right:6px}
 .mp-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
 .mp-col{background:var(--surface-2); border-radius:12px; padding:12px 14px; border-top:3px solid var(--cc); min-width:0}
-.mp-col.c-move{--cc:var(--c-blue)} .mp-col.c-earn{--cc:var(--accent)} .mp-col.c-div{--cc:var(--c-green)}
+.mp-col.c-move{--cc:var(--c-blue)} .mp-col.c-earn{--cc:var(--accent)} .mp-col.c-div{--cc:var(--c-green)} .mp-col.c-news{--cc:var(--c-pink); grid-column:1 / -1}
 .mp-col h3{font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--cc); margin:0 0 8px}
 .mp-sum{margin:0 0 6px; font-size:13px; color:var(--muted)} .mp-sum .up{color:var(--up); font-weight:600} .mp-sum .down{color:var(--down); font-weight:600}
 .mp-l{list-style:none; margin:0; padding:0; display:flex; flex-direction:column}
@@ -739,3 +739,7 @@ a.wr{text-decoration:none; color:inherit; box-sizing:border-box}
 @media (max-width:900px){ .mp-grid{grid-template-columns:1fr} }
 .mp-amt{color:var(--up); font-weight:600}
 @media (max-width:600px){ .c-move .mp-l li:nth-child(n+5){display:none} }
+.mp-news li{grid-template-columns:auto auto minmax(0,1fr)}
+.mp-news .mp-d{min-width:86px}
+.mp-t{min-width:0; font-weight:600; font-size:14px; line-height:1.35} .mp-t a{color:inherit; text-decoration:none} .mp-t a:hover{text-decoration:underline}
+.fchip.pf-only{margin-right:10px; vertical-align:middle}

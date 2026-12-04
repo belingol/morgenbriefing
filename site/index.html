@@ -63,7 +63,7 @@ try { if (!sessionStorage.getItem('mb-sitzung') && !location.hash && !/[?&]brief
 
   <section id="view-news" role="tabpanel" aria-labelledby="tab-news" hidden>
     <div class="card news">
-      <div class="card-head"><h2>Schlagzeilen der letzten 30 Stunden</h2><span class="legend">★ feste Watchlist · <span style="color:var(--pre)">★</span> adaptive Watchlist</span></div>
+      <div class="card-head"><h2>Schlagzeilen der letzten 30 Stunden</h2><span class="legend"><button type="button" class="fchip pf-only" id="pfNews" aria-pressed="false" hidden>Nur mein Portfolio</button>★ feste Watchlist · <span style="color:var(--pre)">★</span> adaptive Watchlist</span></div>
       <ul class="evs" id="news"></ul>
       <button class="more" id="moreNews" hidden>Mehr Schlagzeilen anzeigen</button>
     </div>
@@ -106,7 +106,7 @@ try { if (!sessionStorage.getItem('mb-sitzung') && !location.hash && !/[?&]brief
   </section>
 
   <footer class="foot">
-    Quellen: Earnings und Schlagzeilen von Finnhub und Marketaux, Handelstage aus offiziellen Börsenkalendern, Krypto-Rangliste von CoinGecko.
+    Quellen: Earnings und Schlagzeilen von Finnhub und Marketaux, weitere Schlagzeilen aus Gratis-RSS-Feeds (Yahoo Finance, CNBC, MarketWatch, finews.ch, NZZ u. a.), Handelstage aus offiziellen Börsenkalendern, Krypto-Rangliste von CoinGecko.
     Schlagzeilen im Original. Aktualisierung automatisch jeden Morgen gegen 05:15 und mittags gegen 12:30. Keine Anlageberatung.
   </footer>
 </div>

@@ -1,9 +1,11 @@
 """Holt jeden Morgen Earnings, Handelstage und Schlagzeilen und schreibt site/data.json.
 
-Quellen: Finnhub (Earnings, News), Marketaux (News zu Schweiz/Asien, adaptive Watchlist),
+Quellen: Finnhub (Earnings, News), Marketaux (News zu Schweiz/Asien, adaptive Watchlist), Gratis-RSS-Feeds
+(config/rss.json: Yahoo Finance, CNBC, finews.ch, NZZ usw. und Yahoo-Schlagzeilen pro Titel),
 exchange_calendars (Handelstage und Feiertage, offline), CoinGecko (Top-3-Krypto, ohne Key).
 Keys kommen aus den Umgebungsvariablen FINNHUB_KEY und MARKETAUX_KEY.
 """
+import html
 import json
 import math
 import os
@@ -13,12 +15,16 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "watchlist.json"
+RSS_CONFIG = ROOT / "config" / "rss.json"
 STATE = ROOT / "data" / "state.json"
 OUT = ROOT / "site" / "data.json"
 
@@ -98,6 +104,79 @@ def fh(path, **params):
         return None
     params["token"] = FH_KEY
     return get_json("https://finnhub.io/api/v1/" + path, params, finnhub=True)
+
+
+# ---------------------------------------------------------------- RSS
+_TAG = re.compile(r"<[^>]+>")
+
+
+def _clean(t):
+    return re.sub(r"\s+", " ", html.unescape(_TAG.sub(" ", html.unescape(t or "")))).strip()
+
+
+def _local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def _ts(v):
+    v = (v or "").strip()
+    if not v:
+        return None
+    try:
+        d = parsedate_to_datetime(v)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d.timestamp()
+
+
+def rss_items(url, tries=2):
+    """Liest einen RSS- oder Atom-Feed. Gibt eine Liste (t, titel, text, quelle, link) zurück, None bei Fehler."""
+    data = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; morgenbriefing/1.0; +https://github.com)",
+                                                       "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = r.read(3_000_000)
+            break
+        except Exception as e:
+            if i == tries - 1:
+                return None, f"{type(e).__name__}: {str(e)[:80]}"
+            time.sleep(2)
+    try:
+        root = ET.fromstring(data)
+    except ET.ParseError as e:
+        return None, f"kein gültiges RSS ({str(e)[:60]})"
+    out = []
+    for el in root.iter():
+        if _local(el.tag) not in ("item", "entry"):
+            continue
+        f = {}
+        for c in el:
+            k = _local(c.tag)
+            if k == "link" and c.get("href"):
+                f.setdefault("link", c.get("href"))
+            elif k not in f:
+                f[k] = c.text or ""
+        title = _clean(f.get("title"))
+        t = _ts(f.get("pubDate") or f.get("published") or f.get("updated") or f.get("date"))
+        if not title or t is None:
+            continue
+        src = _clean(f.get("source"))
+        out.append((t, title, _clean(f.get("description") or f.get("summary") or f.get("encoded"))[:400], src, (f.get("link") or "").strip()))
+    return out, None
+
+
+def fetch_feeds(jobs, workers=8):
+    """jobs: Liste von (schlüssel, url). Holt parallel, Ergebnis {schlüssel: (items, fehler)}."""
+    with ThreadPoolExecutor(workers) as ex:
+        res = list(ex.map(lambda j: rss_items(j[1]), jobs))
+    return {k: r for (k, _), r in zip(jobs, res)}
 
 
 mx_used = [0]
@@ -267,8 +346,10 @@ def classify(text, category, watch):
         return watch["market"]
     if category == "crypto":
         return "crypto"
-    if category == "forex":
+    if category in ("forex", "fx"):
         return "fx"
+    if category in ("ch", "asia", "cmd"):
+        return category
     for m in ("crypto", "cmd", "ch", "asia", "fx"):
         if KW[m].search(text):
             return m
@@ -522,6 +603,52 @@ def main():
                      "top" if n.get("category") == "top news" else cat)
         log(f"Finnhub news/{cat}: {len(res)}")
 
+    # 1b) Gratis-RSS-Feeds (config/rss.json) und Yahoo-Schlagzeilen pro Titel aus der Schweiz und Asien
+    #     (Finnhub kennt dort nur ADRs oder gar nichts)
+    rss_cfg = json.loads(RSS_CONFIG.read_text(encoding="utf-8")) if RSS_CONFIG.exists() else {}
+    feeds = rss_cfg.get("feeds", [])
+    tick_url, tick_max = rss_cfg.get("ticker_feed"), int(rss_cfg.get("ticker_max", 4))
+    tick_items = [i for i in fixed if i.get("yq") and (not i.get("fh") or i["market"] in ("ch", "asia"))] if tick_url else []
+    jobs = [(("f", n), f["url"]) for n, f in enumerate(feeds)]
+    jobs += [(("t", i["id"]), tick_url.format(sym=urllib.parse.quote(i["yq"]))) for i in tick_items]
+    got = fetch_feeds(jobs) if jobs else {}
+    rss_total, bad = 0, []
+    for n, f in enumerate(feeds):
+        items, err = got.get(("f", n), (None, "nicht geholt"))
+        if items is None:
+            bad.append(f"{f['name']} ({err})")
+            continue
+        kept = 0
+        for t, title, summ, src, url in sorted(items, key=lambda x: -x[0])[:int(f.get("max", 30))]:
+            if src and title.endswith(" - " + src):  # Google News hängt die Quelle an den Titel
+                title = title[:-len(src) - 3]
+            before = len(raw_news)
+            add_news(t, title, summ, src or f["name"], url, f.get("m") or "rss")
+            kept += len(raw_news) - before
+        rss_total += kept
+        log(f"RSS {f['name']}: {len(items)} im Feed, {kept} aus den letzten {NEWS_HOURS} h")
+    if bad:
+        log("RSS ohne Antwort: " + "; ".join(bad))
+    tick_kept = 0
+    for it in tick_items:
+        items, _ = got.get(("t", it["id"]), (None, None))
+        if not items:
+            continue
+        own = alias_regex(it.get("aliases") or [it["name"]], True)
+        kept = 0
+        for t, title, summ, src, url in sorted(items, key=lambda x: -x[0]):
+            if kept >= tick_max:
+                break
+            if own and not own.search(title) and not own.search((title + " " + summ)[:220]):
+                continue
+            before = len(raw_news)
+            add_news(t, title, summ, src or "Yahoo Finance", url, "company", it)
+            kept += len(raw_news) - before
+        tick_kept += kept
+    if tick_items:
+        log(f"Yahoo pro Titel: {sum(1 for i in tick_items if got.get(('t', i['id']), (None,))[0] is not None)} von {len(tick_items)} Feeds geholt, {tick_kept} Artikel")
+    log(f"RSS insgesamt: {rss_total + tick_kept} Artikel")
+
     # 2) Earnings der nächsten 7 Tage (Finnhub, nur USA im Gratis-Plan)
     # ab gestern, damit die Zahlen von gestern Abend (nach Börsenschluss) am Morgen mit Ergebnis erscheinen
     yday = (DAYS[0] - timedelta(days=1)).isoformat()
@@ -618,6 +745,7 @@ def main():
     # Alle gelieferten Artikel werden zusätzlich nach erwähnten Kürzeln durchsucht (Entdeckung).
     frm, to = (NOW - timedelta(days=1)).date().isoformat(), NOW.date().isoformat()
     scan = {}
+    per_title = int(cfg.get("company_news_per_title", 5))
 
     def company_news(it):
         res = fh("company-news", symbol=it["fh"], **{"from": frm, "to": to})
@@ -629,14 +757,14 @@ def main():
             head = n.get("headline") or ""
             if n.get("datetime", 0) >= since.timestamp():
                 scan.setdefault(re.sub(r"\W+", "", head.lower())[:70], head + " " + (n.get("summary") or ""))
-            if kept >= 3 or (own and not own.search(head) and not own.search((head + " " + (n.get("summary") or ""))[:220])):
+            if kept >= per_title or (own and not own.search(head) and not own.search((head + " " + (n.get("summary") or ""))[:220])):
                 continue
             add_news(n.get("datetime", 0), head, n.get("summary"), n.get("source"), n.get("url"), "company", it)
             kept += 1
 
-    # Finnhub erlaubt 60 Abrufe pro Minute: bei vielen Titeln pro Lauf nur einen Teil, reihum (zwei Läufe pro Tag)
+    # Finnhub erlaubt 60 Abrufe pro Minute (gut 3 Minuten für alle Titel); ist die Liste grösser als das Maximum, reihum
     news_items = [i for i in fixed if i.get("fh")]
-    cap = int(os.environ.get("NEWS_MAX") or cfg.get("company_news_per_run", 150))
+    cap = int(os.environ.get("NEWS_MAX") or cfg.get("company_news_per_run", 260))
     if len(news_items) > cap:
         slot = NOW.toordinal() * 2 + (NOW.hour >= 9)
         off = (slot * cap) % len(news_items)
@@ -720,11 +848,11 @@ def main():
         m = classify(text, n["cat"], w)
         prio = bool(PRIO.search(n["title"])) and (w is not None or n["cat"] == "top")
         news.append({"t": n["t"], "m": m, "title": n["title"], "sub": n["summary"][:220], "src": n["src"], "url": n["url"],
-                     "w": w["name"] if w else None, "adaptive": bool(w and "adaptive" in w.get("groups", [])), "prio": prio})
+                     "w": w["name"] if w else None, "wid": w["id"] if w else None, "adaptive": bool(w and "adaptive" in w.get("groups", [])), "prio": prio})
     # Watchlist-Treffer bevorzugen, dann neueste
     watch_news = [n for n in news if n["w"]]
     other_news = [n for n in news if not n["w"]]
-    news = sorted(watch_news[:220] + other_news[:120], key=lambda n: -n["t"])
+    news = sorted(watch_news[:450] + other_news[:300], key=lambda n: -n["t"])
     log(f"Schlagzeilen: {len(news)} (davon {len(watch_news)} zur Watchlist)")
 
     # 6) Earnings-Termine aufbereiten

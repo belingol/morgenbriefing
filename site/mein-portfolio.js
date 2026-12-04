@@ -6,7 +6,7 @@
 const M = window.MB;
 const { esc, num, fmtPct, dir, label, badge } = M;
 const WD = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
-const EARN_DAYS = 7, DIV_DAYS = 14, MOVE_MAX = 6;
+const EARN_DAYS = 7, DIV_DAYS = 14, MOVE_MAX = 6, NEWS_MAX = 8;
 
 // ---------- Portfolio aus dem Browser lesen, gleiche Titel über mehrere Plattformen zusammenzählen
 function readPortfolio() {
@@ -112,6 +112,30 @@ function dividends(items) {
   return out.sort((a, b) => a.d.localeCompare(b.d));
 }
 
+// Schlagzeilen zu den eigenen Titeln: Watchlist-Treffer über die Kennung (wid), andere Titel über den Namen in der Schlagzeile
+function rxEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+let NAME_RX = null;
+function nameRx(items) {
+  const out = [];
+  for (const h of PF.held) {
+    const it = items[h.id], n = it && it.name && it.name.replace(/\s+(Inc|Corp|AG|SA|Ltd|plc|N\.?V\.?|Holdings?|Group)\.?$/i, '').trim();
+    if (n && n.length >= 4 && !/^[A-Z0-9.\-]+$/.test(n)) out.push([h.id, new RegExp(`(^|[^\\p{L}])${rxEsc(n)}($|[^\\p{L}])`, 'u')]);
+  }
+  return out;
+}
+// Zu welcher eigenen Position gehört eine Schlagzeile? (null = keiner)
+function mineOf(n) {
+  if (!n) return null;
+  if (n.wid && HELD.has(n.wid)) return n.wid;
+  for (const [hid, rx] of (NAME_RX || [])) if (rx.test(n.title || '')) return hid;
+  return null;
+}
+function pfNews(DATA) {
+  const out = [];
+  for (const n of ((DATA && DATA.news) || [])) { const id = mineOf(n); if (id) out.push({ id, n }); }
+  return out;
+}
+
 // ---------- Darstellung
 const nm = it => `<span class="mp-n"><b>${esc(it.name)}</b><span class="tk">${esc(label(it))}</span></span>`;
 function moveHtml(m) {
@@ -126,6 +150,14 @@ function earnHtml(list, items) {
     const sub = x.late ? 'gestern gemeldet' : x.est ? 'Datum geschätzt' : (x.sub || 'Quartalszahlen');
     return `<li${open ? ` class="ev-earn" tabindex="0" role="button" data-ei="${x.ev._i}"` : ''}><span class="mp-d${x.d === todayKey() ? ' today' : ''}">${esc(dayLbl(x.d))}</span>${badge(it, 'xs')}${nm(it)}<small>${esc(sub)}</small>${open ? window.MBE.chip(x.ev) : ''}</li>`;
   }).join('')}</ul>`;
+}
+function newsHtml(list, items) {
+  if (!list.length) return '<p class="empty">Keine Schlagzeilen zu deinen Titeln in den letzten 30 Stunden.</p>';
+  return `<ul class="mp-l mp-news">${list.slice(0, NEWS_MAX).map(({ id, n }) => {
+    const it = items[id] || { id, name: n.w || id }, url = M.safeUrl(n.url);
+    const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>` : esc(n.title);
+    return `<li><span class="mp-d">${esc(M.stampOf(n.t))}</span>${badge(it, 'xs')}<span class="mp-t">${title}</span><small>${esc(it.name)} · ${esc(n.src || '')}</small></li>`;
+  }).join('')}</ul>${list.length > NEWS_MAX ? `<p class="note">${list.length - NEWS_MAX} weitere im Reiter Schlagzeilen unter „Nur mein Portfolio“.</p>` : ''}`;
 }
 function divHtml(list, items) {
   if (!list.length) return `<p class="empty">Keine Ex-Dividenden in den nächsten ${DIV_DAYS} Tagen.</p>`;
@@ -149,18 +181,19 @@ function render(D) {
   }
   if (!ITEMS) {
     if (!el.innerHTML) el.innerHTML = '<div class="card mp"><div class="loading">Lade dein Portfolio …</div></div>';
-    if (!LOADING) LOADING = load().then(it => { ITEMS = it; render(); }).catch(() => { el.innerHTML = ''; });
+    if (!LOADING) LOADING = load().then(it => { ITEMS = it; NAME_RX = nameRx(it); render(); if (window.MBNews) window.MBNews(); }).catch(() => { el.innerHTML = ''; });
     return;
   }
-  const m = moves(ITEMS), e = earnings(ITEMS, DATA), d = dividends(ITEMS);
-  const flags = [m.big ? `${m.big} stark bewegt` : '', e.length ? `${e.length}× Zahlen` : '', d.length ? `${d.length}× Dividende` : ''].filter(Boolean);
+  const m = moves(ITEMS), e = earnings(ITEMS, DATA), d = dividends(ITEMS), nw = pfNews(DATA);
+  const flags = [m.big ? `${m.big} stark bewegt` : '', e.length ? `${e.length}× Zahlen` : '', d.length ? `${d.length}× Dividende` : '', nw.length ? `${nw.length} Schlagzeilen` : ''].filter(Boolean);
   el.innerHTML = `<section class="card mp" aria-labelledby="mph">
     <div class="card-head"><h2 id="mph">Dein Portfolio</h2><span class="legend">${PF.exampleOnly ? '<span class="mp-ex">Beispiel-Portfolio</span>' : ''}${PF.held.length} Titel${flags.length ? ' · ' + flags.join(' · ') : ' · nichts Besonderes'} · <a href="portfolio.html">Zum Portfolio</a></span></div>
     <div class="mp-grid">
       <div class="mp-col c-move"><h3>Seit dem letzten Schluss</h3>${moveHtml(m)}</div>
       <div class="mp-col c-earn"><h3>Quartalszahlen · ${EARN_DAYS} Tage</h3>${earnHtml(e, ITEMS)}</div>
       <div class="mp-col c-div"><h3>Dividenden · ${DIV_DAYS} Tage</h3>${divHtml(d, ITEMS)}</div>
+      <div class="mp-col c-news"><h3>Schlagzeilen zu deinen Titeln</h3>${newsHtml(nw, ITEMS)}</div>
     </div></section>`;
 }
-window.MBP = { render, held: id => HELD.has(id) };
+window.MBP = { render, held: id => HELD.has(id), any: () => HELD.size > 0, mine: mineOf };
 })();

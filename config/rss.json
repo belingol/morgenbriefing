@@ -1,0 +1,102 @@
+{
+ "_hinweis": "Gratis-RSS-Feeds für die Schlagzeilen (ohne Key, ohne Limit). 'm' setzt den Markt fest (ch, asia, crypto, fx), sonst wird er aus dem Text erraten. 'max' = höchstens so viele Artikel pro Feed. Feeds, die nicht antworten, werden im Lauf-Protokoll gemeldet und übersprungen. 'ticker_feed' holt pro Watchlist-Titel aus der Schweiz und Asien die Yahoo-Schlagzeilen. Geprüft im PR-Lauf 4.12.2026: Yahoo-rssindex (404), FXStreet (403), Nikkei Asia (leer), NZZ Finanzen und MarketWatch Pulse (keine aktuellen Artikel) entfernt.",
+ "ticker_feed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s={sym}&region=US&lang=en-US",
+ "ticker_max": 4,
+ "feeds": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC,%5EIXIC,%5EDJI,%5ESSMI&region=US&lang=en-US",
+   "max": 40
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+   "max": 30
+  },
+  {
+   "name": "CNBC Finance",
+   "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+   "max": 30
+  },
+  {
+   "name": "CNBC Economy",
+   "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+   "max": 20
+  },
+  {
+   "name": "CNBC Earnings",
+   "url": "https://www.cnbc.com/id/15839135/device/rss/rss.html",
+   "max": 20
+  },
+  {
+   "name": "CNBC Asia",
+   "url": "https://www.cnbc.com/id/19832390/device/rss/rss.html",
+   "max": 20,
+   "m": "asia"
+  },
+  {
+   "name": "MarketWatch",
+   "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+   "max": 30
+  },
+  {
+   "name": "Investing.com",
+   "url": "https://www.investing.com/rss/news_25.rss",
+   "max": 30
+  },
+  {
+   "name": "finews.ch",
+   "url": "https://www.finews.ch/news?format=feed&type=rss",
+   "max": 25,
+   "m": "ch"
+  },
+  {
+   "name": "finews.com",
+   "url": "https://www.finews.com/news/english-news?format=feed&type=rss",
+   "max": 20,
+   "m": "ch"
+  },
+  {
+   "name": "cash.ch",
+   "url": "https://www.cash.ch/rss/news",
+   "max": 30,
+   "m": "ch"
+  },
+  {
+   "name": "cash.ch Neueste",
+   "url": "https://www.cash.ch/feeds/latest/news",
+   "max": 30,
+   "m": "ch"
+  },
+  {
+   "name": "NZZ Wirtschaft",
+   "url": "https://www.nzz.ch/wirtschaft.rss",
+   "max": 20,
+   "m": "ch"
+  },
+  {
+   "name": "SRF Wirtschaft",
+   "url": "https://www.srf.ch/news/bnf/rss/1926",
+   "max": 20,
+   "m": "ch"
+  },
+  {
+   "name": "Google News Schweiz",
+   "url": "https://news.google.com/rss/search?q=B%C3%B6rse+Z%C3%BCrich+OR+SMI+OR+SNB&hl=de-CH&gl=CH&ceid=CH:de",
+   "max": 25,
+   "m": "ch"
+  },
+  {
+   "name": "SCMP Business",
+   "url": "https://www.scmp.com/rss/92/feed",
+   "max": 20,
+   "m": "asia"
+  },
+  {
+   "name": "CoinDesk",
+   "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+   "max": 20,
+   "m": "crypto"
+  }
+ ]
+}
