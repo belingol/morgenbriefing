@@ -1,160 +1,180 @@
 {
- "updated": "2026-12-04T19:50:44+00:00",
+ "updated": "2026-12-05T04:16:22+00:00",
  "scores": {
-  "SPCX": 11.993,
-  "ROK": 5.964,
-  "ANT": 5.718,
-  "DOCU": 4.449,
-  "NTRA": 4.438,
-  "CSIQ": 4.306,
-  "VTEX": 4.052,
-  "SKHY": 3.998,
-  "PATH": 3.913,
-  "BDRBF": 3.708,
-  "ARWR": 3.5,
-  "GOOG": 2.999,
-  "SBKFF": 2.909,
-  "FRHC": 2.737,
-  "QSR": 2.672,
-  "HTZGQ": 2.268,
-  "HTZZ": 2.268,
-  "HTZ": 2.268,
-  "VSCO": 2.239,
-  "MRNA": 2.127,
-  "SQ": 2.104,
-  "COIN": 2.006,
-  "DAL": 2.0,
-  "AFG": 2.0,
-  "S": 2.0,
-  "AEP": 2.0,
+  "SPCX": 10.997,
+  "NFJ": 9.511,
+  "ROK": 5.982,
+  "ANT": 5.859,
+  "GOOG": 3.904,
+  "COIN": 3.003,
+  "BCG": 2.75,
+  "AVGOP": 2.524,
+  "MSTR": 2.5,
+  "ALGT": 2.5,
+  "URGN": 2.5,
+  "WM": 2.47,
+  "AKAM": 2.332,
+  "TCPC": 2.261,
+  "DOCU": 2.224,
+  "NTRA": 2.219,
+  "CSIQ": 2.153,
+  "POR": 2.101,
+  "VTEX": 2.026,
+  "TS": 2.0,
+  "AGX": 2.0,
+  "GMAB": 2.0,
   "QNT": 2.0,
-  "SQNS": 2.0,
-  "TD": 1.999,
-  "RMNI": 1.999,
-  "AGX": 1.999,
-  "TTAN": 1.999,
-  "XYZ": 1.999,
-  "MMM": 1.999,
-  "NWPX": 1.999,
-  "TNGX": 1.999,
-  "OONEF": 1.997,
-  "MP": 1.997,
-  "CRSR": 1.997,
-  "LPPSY": 1.997,
-  "HIMS": 1.997,
-  "CVLT": 1.969,
-  "PLSE": 1.969,
-  "BV": 1.969,
-  "SRFM": 1.969,
-  "IPGP": 1.938,
-  "VEEV": 1.938,
-  "BGDE": 1.938,
-  "TTD": 1.938,
-  "TRWD": 1.938,
-  "CBRS": 1.938,
-  "RBRK": 1.938,
-  "ASTI": 1.938,
-  "STGW": 1.875,
-  "IAM": 1.875,
-  "ASUR": 1.875,
-  "BAM": 1.875,
-  "WULF": 1.875,
-  "BOMBF": 1.815,
-  "BDRAF": 1.815,
-  "BDRPF": 1.815,
-  "BDRXF": 1.815,
-  "AGEN": 1.75,
-  "DOX": 1.75,
-  "ECX": 1.75,
-  "VSXY": 1.75,
-  "CWD": 1.75,
-  "NTIOF": 1.75,
-  "AIOS": 1.75,
-  "MJDLF": 1.75,
-  "RNA": 1.75,
-  "HRTG": 1.75,
-  "NAT": 1.75,
-  "BCG": 1.5,
-  "QXL": 1.124,
-  "DG": 1.001,
-  "STE": 1.0,
-  "AON": 1.0,
-  "RDW": 1.0,
-  "SAP": 1.0,
-  "URGN": 1.0,
-  "ORA": 1.0,
-  "ACHR": 1.0,
-  "FIS": 1.0,
-  "EMR": 1.0,
-  "CHYM": 1.0,
-  "TW": 1.0,
-  "GEMI": 1.0,
-  "HPQ": 1.0,
-  "SITM": 1.0,
-  "WU": 1.0,
-  "DASH": 1.0,
-  "QLYS": 1.0,
-  "HUBS": 1.0,
-  "JOBY": 1.0,
-  "FIG": 1.0,
-  "MSTR": 1.0,
-  "FTNT": 1.0,
-  "PNC": 1.0,
-  "ZG": 1.0,
-  "ALGT": 1.0,
-  "EVRL": 0.999,
-  "NTSK": 0.999,
-  "RNG": 0.999,
-  "NVCR": 0.999,
-  "BFLY": 0.999,
-  "FANG": 0.999,
-  "XTND": 0.999,
-  "EROC": 0.997,
-  "SHEL": 0.938,
-  "SGSOY": 0.75,
-  "HKD": 0.75,
-  "KFRC": 0.75,
-  "SSUMY": 0.75,
-  "WTF": 0.5,
-  "NVO": 0.499,
-  "NIQ": 0.499,
-  "SWKS": 0.499,
-  "BEN": 0.458,
-  "RGTI": 0.438,
-  "GLXY": 0.438,
-  "AMG": 0.39
+  "BTI": 2.0,
+  "MUR": 2.0,
+  "NWPX": 2.0,
+  "DAL": 2.0,
+  "S": 2.0,
+  "TTAN": 2.0,
+  "LNG": 2.0,
+  "SKHY": 1.999,
+  "HIMS": 1.998,
+  "CRSR": 1.998,
+  "MP": 1.998,
+  "OONEF": 1.998,
+  "CVLT": 1.985,
+  "PLSE": 1.985,
+  "BV": 1.985,
+  "SRFM": 1.985,
+  "VEEV": 1.969,
+  "RBRK": 1.969,
+  "CBRS": 1.969,
+  "TRWD": 1.969,
+  "IPGP": 1.969,
+  "TTD": 1.969,
+  "PATH": 1.956,
+  "IAM": 1.938,
+  "WULF": 1.938,
+  "BAM": 1.938,
+  "STGW": 1.938,
+  "ASUR": 1.938,
+  "RNA": 1.875,
+  "NAT": 1.875,
+  "AGEN": 1.875,
+  "AIOS": 1.875,
+  "CWD": 1.875,
+  "ECX": 1.875,
+  "BDRBF": 1.854,
+  "MXF": 1.807,
+  "ARWR": 1.75,
+  "STE": 1.5,
+  "HUBS": 1.5,
+  "QLYS": 1.5,
+  "PNC": 1.5,
+  "FIS": 1.5,
+  "SITM": 1.5,
+  "CHYM": 1.5,
+  "ORA": 1.5,
+  "FTNT": 1.5,
+  "EMR": 1.5,
+  "GEMI": 1.5,
+  "ZG": 1.5,
+  "ACHR": 1.5,
+  "WU": 1.5,
+  "JOBY": 1.5,
+  "RDW": 1.5,
+  "FIG": 1.5,
+  "HPQ": 1.5,
+  "SBKFF": 1.454,
+  "GF": 1.421,
+  "FRHC": 1.369,
+  "QSR": 1.336,
+  "USFD": 1.202,
+  "PSMT": 1.202,
+  "HTZZ": 1.134,
+  "HTZ": 1.134,
+  "HTZGQ": 1.134,
+  "VSCO": 1.119,
+  "MRNA": 1.063,
+  "SQ": 1.052,
+  "BTAFF": 1.0,
+  "SPOT": 1.0,
+  "CRI": 1.0,
+  "TNGX": 1.0,
+  "CRCL": 1.0,
+  "CVNA": 1.0,
+  "ROIV": 1.0,
+  "TNRSF": 1.0,
+  "TD": 1.0,
+  "SQNS": 1.0,
+  "HUM": 1.0,
+  "AFG": 1.0,
+  "XYZ": 1.0,
+  "OKTA": 1.0,
+  "MYRG": 1.0,
+  "MMM": 1.0,
+  "CLBT": 1.0,
+  "ATO": 1.0,
+  "TEX": 1.0,
+  "AEP": 1.0,
+  "RMNI": 1.0,
+  "LPPSY": 0.999,
+  "BGDE": 0.969,
+  "ASTI": 0.969,
+  "BOMBF": 0.907,
+  "BDRAF": 0.907,
+  "BDRPF": 0.907,
+  "BDRXF": 0.907,
+  "DOX": 0.875,
+  "MJDLF": 0.875,
+  "VSXY": 0.875,
+  "NTIOF": 0.875,
+  "HRTG": 0.875,
+  "QXL": 0.562,
+  "TW": 0.5,
+  "SAP": 0.5,
+  "AON": 0.5,
+  "DG": 0.5,
+  "DASH": 0.5,
+  "XTND": 0.499,
+  "NVCR": 0.499,
+  "BFLY": 0.499,
+  "NTSK": 0.499,
+  "RNG": 0.499,
+  "EVRL": 0.499,
+  "FANG": 0.499,
+  "EROC": 0.498,
+  "SHEL": 0.469,
+  "HKD": 0.375,
+  "KFRC": 0.375,
+  "SSUMY": 0.375,
+  "SGSOY": 0.375
  },
  "adaptive": [
   "SPCX",
+  "NFJ",
   "ROK",
   "ANT",
+  "GOOG",
+  "COIN",
+  "BCG",
+  "AVGOP",
+  "MSTR",
+  "ALGT",
+  "URGN",
+  "WM",
+  "AKAM",
+  "TCPC",
   "DOCU",
   "NTRA",
   "CSIQ",
+  "POR",
   "VTEX",
-  "SKHY",
-  "PATH",
-  "BDRBF",
-  "ARWR",
-  "GOOG",
-  "SBKFF",
-  "FRHC",
-  "QSR",
-  "HTZGQ",
-  "HTZZ",
-  "HTZ",
-  "VSCO",
-  "MRNA",
-  "SQ",
-  "COIN",
-  "DAL",
-  "AFG",
-  "S",
-  "AEP",
+  "TS",
+  "AGX",
+  "GMAB",
   "QNT",
-  "SQNS",
-  "TD",
-  "RMNI"
+  "BTI",
+  "MUR",
+  "NWPX",
+  "DAL",
+  "S",
+  "TTAN",
+  "LNG"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -380,7 +400,40 @@
   "HTZ": "Hertz Global Holdings Inc",
   "VSCO": "VSCO",
   "SQ": "SQ",
-  "RMNI": "Rimini Street Inc"
+  "RMNI": "Rimini Street Inc",
+  "AVGOP": "AVGOP",
+  "MSTR": "Strategy Inc",
+  "URGN": "UroGen Pharma Ltd.",
+  "WM": "Waste Management Inc",
+  "AKAM": "Akamai Technologies Inc",
+  "TCPC": "BlackRock TCP Capital Corp",
+  "POR": "Portland General Electric Co",
+  "TS": "Tenaris SA",
+  "GMAB": "Genmab A/S",
+  "BTI": "British American Tobacco plc",
+  "MUR": "Murphy Oil Corporation",
+  "LNG": "Cheniere Energy, Inc.",
+  "JACK": "Jack in the Box Inc",
+  "BRZE": "Braze, Inc.",
+  "PLAB": "Photronics, Inc.",
+  "DAKT": "Daktronics Inc",
+  "JILL": "JJill Inc",
+  "LOVE": "Lovesac Co",
+  "ESOA": "Energy Services Of America Corp",
+  "JOUT": "Johnson Outdoors Inc",
+  "BBW": "Build-A-Bear Workshop, Inc.",
+  "CGNT": "COGNYTE SOFTWARE LTD.",
+  "YEXT": "Yext, Inc.",
+  "DLTH": "Duluth Holdings Inc",
+  "YQ": "17 Education and Technology Group Inc",
+  "PL": "Planet Labs PBC",
+  "SKIL": "Skillsoft Corp.",
+  "VNCE": "Vince Holding Corp",
+  "KNOP": "KNOT Offshore Partners LP",
+  "HOFT": "Hooker Furnishings Corp",
+  "CMTL": "Comtech Telecommunications Corp",
+  "PPIH": "Perma-Pipe International Holdings Inc",
+  "VRA": "Vera Bradley Inc"
  },
  "earn": {
   "PATH": {
@@ -1765,394 +1818,28 @@
   }
  },
  "mx": {
-  "t": "2026-12-04T17:10:26+00:00",
+  "t": "2026-12-05T04:16:22+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-04T12:55:53.000000Z",
-     "title": "Roche (RHHBY) Activates Incident Response After Possible Cyberattack Exposes Data",
-     "description": "Roche (RHHBY) activated its incident response protocols after reports of a possible cyberattack that may have exposed large volumes of com",
+     "published_at": "2026-12-04T18:58:11.000000Z",
+     "title": "Roche (RHHBY) Gazyva Wins FDA Nod for Moderate-to-Severe Lupus",
+     "description": "Roche Holding AG (RHHBY) announced FDA approval of Gazyva/Gazyvaro for adults with moderate-to-severe systemic lupus erythematosus who are",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239937/roche-rhhby-activates-incident-response-after-possible-cyberattack-exposes-data",
+     "url": "https://www.gurufocus.com/news/9240583/roche-rhhby-gazyva-wins-fda-nod-for-moderatetosevere-lupus",
      "entities": [
       {
        "symbol": "ROG.SW",
        "type": "equity",
        "country": "ch",
-       "sentiment_score": 0
+       "sentiment_score": 0.765
       }
      ]
     }
    ],
    [
     "watch",
-    {
-     "published_at": "2026-12-04T00:16:58.000000Z",
-     "title": "A stock market that never sleeps: Wall Street gears up for 23-hour US trading",
-     "description": "US exchanges begin 23-hour trading on Sunday, opening opportunities for Asian investors while Wall Street firms warn of liquidity, volatility and staffing risks.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/no-bedtime-for-wall-street-us-stocks-gear-up-for-23-hour-trading/article71775639.ece",
-     "entities": [
-      {
-       "symbol": "UBSG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.6705
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-03T17:39:41.000000Z",
-     "title": "Blue Owl Sees Rising Confidence in Private Credit for 2027",
-     "description": "Blue Owl says investor confidence in private credit is returning as rates and spreads create a tailwind for 2027 growth",
-     "source": "wealthmanagement.com",
-     "url": "https://www.wealthmanagement.com/alternative-investments/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
-     "entities": [
-      {
-       "symbol": "PGHN.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.6697
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-03T23:05:50.000000Z",
-     "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
-     "description": "We just published our list of the 10 Undervalued Stocks With Massive Upside Potential Right Now, and SK hynix Inc. (NASDAQ:SKHY) ranked 9th on this list.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/sk-hynix-skhy-is-this-ai-memory-giant-still-trading-at-a-bargain-1873717/",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.22615
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-03T22:02:36.000000Z",
-     "title": "A Look at SK hynix Inc (SKHY) After 6.9% Gain -- GF Value $172.15 vs Price $140.42",
-     "description": "SK hynix Inc (SKHY) shares rose 6.9% to $140.42, extending a 27.9% gain over the past week. The stock still trails its 52-week high of $19",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9238686/a-look-at-sk-hynix-inc-skhy-after-69-gain-gf-value-17215-vs-price-14042",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.6045
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-03T21:51:10.000000Z",
-     "title": "Chinese ADRs Mostly Fall as Golden Dragon Index Drops 1.18% (BABA, PDD)",
-     "description": "Most China-based stocks listed in the U.S. closed lower, pushing the Nasdaq Golden Dragon China Index down 1.18%. Alibaba Group (BABA) fel",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9238565/chinese-adrs-mostly-fall-as-golden-dragon-index-drops-118-baba-pdd",
-     "entities": [
-      {
-       "symbol": "PDD",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-04T14:02:01.000000Z",
-     "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
-     "description": "RBI finds no systemic risk from gold loans but flags stress for aggressively lending NBFCs; updates on cyber risks and governance.",
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-04T13:59:14.000000Z",
-     "title": "RBI repo rate hike: Will your home loan EMI increase? Check lowest expected rates of top 10 lenders",
-     "description": "The RBI's 50-basis-point rate increase could raise monthly instalments for floating-rate borrowers as lenders pass on higher borrowing costs.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/rbi-repo-rate-hike-will-your-home-loan-emi-increase-check-lowest-expected-rates-of-top-10-lenders-11796389434086.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-04T12:52:18.000000Z",
-     "title": "RBI proposes allowing banks to issue general purpose bonds to raise capital",
-     "description": "The move would align India with established international practices and provide banks with an additional longer-tenor funding source, amid persistent deposit mobilization challenges",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/rbi-proposes-allowing-banks-to-issue-general-purpose-bonds-to-raise-capital-11796385295659.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6705
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:15:10.000000Z",
-     "title": "Car loan EMI may rise after RBI rate hike: Check the lowest loan interest rates offered by major banks in December 2026",
-     "description": "The RBI's 50 bps repo rate hike could push up car loan costs. UCO Bank and Bank of Maharashtra currently offer the lowest starting rates at 7.70%. Here's how major banks compare and what borrowers should check before taking a loan.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/car-loan-emi-may-rise-after-rbi-rate-hike-check-the-lowest-loan-interest-rates-offered-by-major-banks-in-december-2026-11796398898955.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:12:53.000000Z",
-     "title": "SEC Sues Freedom Holding and CEO Turlov Over Fraud Claims",
-     "description": "The SEC accused Freedom Holding and CEO Timur Turlov of running an extensive fraud scheme over fake IPO access claims since 2019",
-     "source": "wealthmanagement.com",
-     "url": "https://www.wealthmanagement.com/regulation-compliance/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
-     "entities": [
-      {
-       "symbol": "FRHC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5641
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:05:34.000000Z",
-     "title": "Q2 2027 Major Drilling Group International Inc Earnings Call Transcript",
-     "description": "Q2 2027 Major Drilling Group International Inc Earnings Call Transcript — full text of the earnings call on GuruFocus.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240396/q2-2027-major-drilling-group-international-inc-earnings-call-transcript",
-     "entities": [
-      {
-       "symbol": "MJDLF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MDI.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:05:33.000000Z",
-     "title": "Q4 2026 National Bank of Canada Earnings Call Transcript",
-     "description": "Q4 2026 National Bank of Canada Earnings Call Transcript — full text of the earnings call on GuruFocus.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240395/q4-2026-national-bank-of-canada-earnings-call-transcript",
-     "entities": [
-      {
-       "symbol": "NTIOF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:05:27.000000Z",
-     "title": "Bombardier Workers Reject Second Offer, Strike Risk Grows for BDRBF",
-     "description": "Bombardier Inc. (BDRBF) faced a labor standoff in Montreal after members rejected a second tentative contract. For investors, the dispute",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240394/bombardier-workers-reject-second-offer-strike-risk-grows-for-bdrbf",
-     "entities": [
-      {
-       "symbol": "BDRBF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.118673
-      },
-      {
-       "symbol": "BDRAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BDRXF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BBD-A.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BBD-B.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BBD-PD.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BOMBF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BDRPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.03745
-      },
-      {
-       "symbol": "BBDB.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.03745
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:05:03.000000Z",
-     "title": "Arm Holdings (ARM) Stock Falls 11% in Semiconductor Selloff",
-     "description": "Arm Holdings (NASDAQ: ARM) shares fell nearly 11% to $160.61 as a broad slide in semiconductor stocks dragged down chip designers. Measure",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240393/arm-holdings-arm-stock-falls-11-in-semiconductor-selloff",
-     "entities": [
-      {
-       "symbol": "AAPL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5984
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5984
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:04:35.000000Z",
-     "title": "VSXY Price Target Cut to $70 by BMO Capital",
-     "description": "BMO Capital analyst Kelly Crago maintained a Market Perform rating on Victoria's Secret & Co. (VSXY) and cut the price target to $70.00 fro",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240391/vsxy-price-target-cut-to-70-by-bmo-capital",
-     "entities": [
-      {
-       "symbol": "VSCO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2792
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:03:48.000000Z",
-     "title": "DOCU Maintained Neutral by JP Morgan -- Price Target Raised to $84",
-     "description": "JP Morgan analyst Samik Chatterjee maintained a Neutral rating on Docusign Inc. (DOCU) and raised the price target to $84.00 from $75.00, a",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240387/docu-maintained-neutral-by-jp-morgan-price-target-raised-to-84",
-     "entities": [
-      {
-       "symbol": "DOCU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.54215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-04T16:02:41.000000Z",
-     "title": "AI Is Making UiPath's Deals Bigger But Slower",
-     "description": "UiPath Inc. (PATH) fell 11.04% in premarket after it reported fiscal third-quarter revenue up 12% to $461 million, ahead of analysts' consensus of $443…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9239934/ai-is-making-uipaths-deals-bigger-but-slower",
-     "entities": [
-      {
-       "symbol": "PATH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.09505
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
     {
      "published_at": "2026-12-04T16:02:35.000000Z",
      "title": "Bill Ackman's Top Q3 2026 Move: Intercontinental Exchange Inc at a 3.28% Portfolio Impact",
@@ -2161,10 +1848,298 @@
      "url": "https://www.gurufocus.com/news/9240382/bill-ackmans-top-q3-2026-move-intercontinental-exchange-inc-at-a-328-portfolio-impact",
      "entities": [
       {
-       "symbol": "AMZN",
+       "symbol": "ALC.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.5574
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T16:00:13.000000Z",
+     "title": "Swiss Re AG Financial Targets Conference Call Transcript",
+     "description": "Swiss Re AG Financial Targets Conference Call Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9240359/swiss-re-ag-financial-targets-conference-call-transcript",
+     "entities": [
+      {
+       "symbol": "SREN.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.573967
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T13:41:00.000000Z",
+     "title": "Chip stocks are falling again today: 2 reasons why shares are down",
+     "description": "Jensen Huang's 'train wreck' testimony and a new report about OpenAI's revenue are dragging down markets, leaving AI stocks battered yet again.",
+     "source": "fastcompany.com",
+     "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "entities": [
+      {
+       "symbol": "2330.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T13:00:04.000000Z",
+     "title": "Alibaba Group Holding Limited (BABA) is Attracting Investor Attention: Here is What You Should Know",
+     "description": "Alibaba (BABA) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3039968/alibaba-group-holding-limited-baba-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3039968",
+     "entities": [
+      {
+       "symbol": "9988.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.4767
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T13:00:04.000000Z",
+     "title": "JD.com, Inc. (JD) Is a Trending Stock: Facts to Know Before Betting on It",
+     "description": "JD.com (JD) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3039964/jdcom-inc-jd-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3039964",
+     "entities": [
+      {
+       "symbol": "9618.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-05T02:07:31.000000Z",
+     "title": "Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar",
+     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-branches-closed-five-days-7-13-december-check-rbi-calendar-11796435454104.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-05T00:00:00.000000Z",
+     "title": "RBI brings out 50 bps guns to shoot down inflation",
+     "description": "The decision to frontload monetary tightening comes as headline inflation breached the central bank's 6% upper tolerance level and price pressures became more broad-based. Inflation measured by the Consumer Price Index rose to 6.1% in October, its first reading above 6% in two years. RBI last raised",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-brings-out-50-bps-guns-to-shoot-down-inflation/articleshow/136468988.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8176
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8176
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-04T19:44:23.000000Z",
+     "title": "Home loans to cost more, borrowers face tough EMI call",
+     "description": "The central bank raised the repo rate to 6% - the first outsized increase in more than four years - to mark its second consecutive rate action that took the cumulative increase to 75 basis points since October.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/home-loans-to-cost-more-borrowers-face-tough-emi-call/articleshow/136465015.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:33:29.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Mexico Fund Inc (MXF) Stake -- Shares Trade 34% Below GF Value",
+     "description": "A Small but Deliberate Addition to an Existing Position Saba Capital Management, L.P. (Trades, Portfolio) reported an incremental purchase of Mexico Fund…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241130/saba-capital-management-lp-adds-to-mexico-fund-inc-mxf-stake-shares-trade-34-below-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "MXF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8074
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:32:46.000000Z",
+     "title": "Saba Capital Management, L.P. Trims PIMCO Dynamic Income Strategy Fund (PDX) Stake -- Shares Look 373% Overvalued on GF Value",
+     "description": "A Small Trim in a Large Closed-End Fund Position Saba Capital Management, L.P. (Trades, Portfolio) reported a modest reduction in its position in PIMCO…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241128/saba-capital-management-lp-trims-pimco-dynamic-income-strategy-fund-pdx-stake-shares-look-373-overvalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:32:26.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to NEW GERMANY FUND INC (GF) Position",
+     "description": "A Small but Telling Addition to a Closed-End Fund Stake Saba Capital Management, L.P. (Trades, Portfolio) reported an incremental purchase of shares in…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241127/saba-capital-management-lp-adds-to-new-germany-fund-inc-gf-position",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "GF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:32:02.000000Z",
+     "title": "Pertento Partners LLP Adds Cellebrite DI Ltd (CLBT) Shares -- Stock Looks 29% Undervalued on GF Value",
+     "description": "A London Value Manager Builds Conviction in Digital Intelligence Pertento Partners LLP (Trades, Portfolio) disclosed an addition to its position in…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241126/pertento-partners-llp-adds-cellebrite-di-ltd-clbt-shares-stock-looks-29-undervalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "PSMT",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "USFD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:31:39.000000Z",
+     "title": "Saba Capital Management, L.P. Adds 172,240 Shares of Destiny Tech100 Inc (DXYZ)",
+     "description": "A Measured Increase in a Concentrated Position Saba Capital Management, L.P. (Trades, Portfolio) disclosed an addition to its stake in Destiny Tech100 Inc…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241125/saba-capital-management-lp-adds-172240-shares-of-destiny-tech100-inc-dxyz",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:31:20.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to BlackRock TCP Capital Corp (TCPC) Stake With 976,085-Share Purchase",
+     "description": "A Modest Add to an Established Position Saba Capital Management, L.P. (Trades, Portfolio) reported an addition to its position in BlackRock TCP Capital…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241124/saba-capital-management-lp-adds-to-blackrock-tcp-capital-corp-tcpc-stake-with-976085share-purchase",
+     "entities": [
+      {
+       "symbol": "TCPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2615
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:30:58.000000Z",
+     "title": "Capital World Investors Trims Quantinuum Inc (QNT) Stake by 76.27%",
+     "description": "A Significant Reduction in a Newly Public Position Capital World Investors (Trades, Portfolio) disclosed a substantial reduction in its position in…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241123/capital-world-investors-trims-quantinuum-inc-qnt-stake-by-7627",
+     "entities": [
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.32135
       },
       {
        "symbol": "META",
@@ -2173,88 +2148,22 @@
        "sentiment_score": 0.2023
       },
       {
-       "symbol": "NFLX",
+       "symbol": "AVGO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4741
+       "sentiment_score": 0.32135
       },
       {
-       "symbol": "ALC",
+       "symbol": "AVGOP",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5574
+       "sentiment_score": 0.32135
       },
       {
-       "symbol": "QSR",
+       "symbol": "PM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "ICE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.44475
-      },
-      {
-       "symbol": "SQ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "UBER",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "HTZ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "HTZGQ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "QSR.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "HTZZ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "AMZ.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "NFC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4741
-      },
-      {
-       "symbol": "UT8.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "IC2.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.44475
+       "sentiment_score": 0.32135
       }
      ]
     }
@@ -2262,23 +2171,53 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T16:02:09.000000Z",
-     "title": "ARWR Maintained Buy by Chardan Capital at $115 Target",
-     "description": "Chardan Capital analyst Keay Nakae maintained a Buy rating on Arrowhead Pharmaceuticals (NASDAQ: ARWR) and kept the price target at $115.00",
+     "published_at": "2026-12-05T02:30:37.000000Z",
+     "title": "Capital World Investors Adds 3.23 Million Akamai Technologies (AKAM) Shares in November 2026",
+     "description": "A $303 Million Open-Market Purchase Capital World Investors (Trades, Portfolio) expanded its stake in Akamai Technologies Inc (AKAM) on Nov. 30, 2026…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240378/arwr-maintained-buy-by-chardan-capital-at-115-target",
+     "url": "https://www.gurufocus.com/news/9241122/capital-world-investors-adds-323-million-akamai-technologies-akam-shares-in-november-2026",
      "entities": [
       {
-       "symbol": "ARWR",
+       "symbol": "GOOG",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.2023
       },
       {
-       "symbol": "AMGN",
+       "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.128
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "AKAM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3321
+      },
+      {
+       "symbol": "META",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "PM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
       }
      ]
     }
@@ -2286,14 +2225,14 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T16:01:55.000000Z",
-     "title": "Moura to Step Down as President of Narragansett Bay Insurance at Year’s End",
-     "description": "Heritage Insurance Holdings, Inc., parent of Narragansett Bay Insurance Co. (NBIC), announced that Timothy Moura, president of NBIC, will depart the",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/east/2026/12/04/894669.htm",
+     "published_at": "2026-12-05T02:25:41.000000Z",
+     "title": "Here’s Why You Should Buy This High Dividend Stock Picked by Billionaire Ray Dalio",
+     "description": "We just published the list of the 10 High Dividend Stocks Picked By Billionaire Ray Dalio and Murphy Oil Corporation (NYSE:MUR) ranked 7th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/heres-why-you-should-buy-this-high-dividend-stock-picked-by-billionaire-ray-dalio-1874284/",
      "entities": [
       {
-       "symbol": "HRTG",
+       "symbol": "MUR",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2304,14 +2243,26 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T16:01:51.000000Z",
-     "title": "Natera, Inc. (NTRA) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
-     "description": "Natera, Inc. (NTRA) Piper Sandler 38th Annual Healthcare Conference December 3, 2026 9:00 AM ESTCompany ParticipantsMike Brophy - Chief Financial...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4974871-natera-inc-ntra-presents-at-piper-sandler-38th-annual-healthcare-conference-transcript",
+     "published_at": "2026-12-05T02:20:51.000000Z",
+     "title": "Here’s Why British American Tobacco (BTI) Ranks on Billionaire Ray Dalio’s High Dividend Stock List",
+     "description": "We just published the list of the 10 High Dividend Stocks Picked By Billionaire Ray Dalio and British American Tobacco p.l.c. (NYSE:BTI) ranked 6th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/heres-why-british-american-tobacco-bti-ranks-on-billionaire-ray-dalios-high-dividend-stock-list-1874285/",
      "entities": [
       {
-       "symbol": "NTRA",
+       "symbol": "BTI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BTI.JO",
+       "type": "equity",
+       "country": "za",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BTAFF",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2322,17 +2273,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T16:01:34.000000Z",
-     "title": "Vtex (VTEX) Chief Revenue Officer Alvarez Naranjo Sells 100,000 Shares",
-     "description": "In a Form 4 filing with the Securities and Exchange Commission, Alvarez Naranjo, Chief Revenue Officer of Vtex (VTEX), disclosed the sale of 100,000…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240372/vtex-vtex-chief-revenue-officer-alvarez-naranjo-sells-100000-shares",
+     "published_at": "2026-12-05T02:19:40.000000Z",
+     "title": "Portland General Electric (POR): A Top 10 High Dividend Stock Picked by Billionaire Ray Dalio",
+     "description": "We just published the list of the 10 High Dividend Stocks Picked By Billionaire Ray Dalio and Portland General Electric Company (NYSE:POR) ranked 9th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/portland-general-electric-por-a-top-10-high-dividend-stock-picked-by-billionaire-ray-dalio-1874282/",
      "entities": [
       {
-       "symbol": "VTEX",
+       "symbol": "GE",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.315338
+       "sentiment_score": 0.10115
+      },
+      {
+       "symbol": "POR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.10115
       }
      ]
     }
@@ -2340,17 +2297,83 @@
    [
     "discover",
     {
-     "published_at": "2026-12-04T16:01:23.000000Z",
-     "title": "CSIQ Downgraded by Oppenheimer to Perform",
-     "description": "Oppenheimer analyst Colin Rusch downgraded Canadian Solar (NASDAQ: CSIQ) to Perform from Outperform, without disclosing a price target. The",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9240370/csiq-downgraded-by-oppenheimer-to-perform",
+     "published_at": "2026-12-05T02:18:31.000000Z",
+     "title": "This High Dividend Stock is Picked by Billionaire Ray Dalio: Should You Buy?",
+     "description": "We just published the list of the 10 High Dividend Stocks Picked By Billionaire Ray Dalio and Comcast Corporation (NASDAQ:CMCSA) ranked 8th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/this-high-dividend-stock-is-picked-by-billionaire-ray-dalio-should-you-buy-1874283/",
      "entities": [
       {
-       "symbol": "CSIQ",
+       "symbol": "CMCSA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4609
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:17:30.000000Z",
+     "title": "Why Tenaris (TS) Ranks on the High Dividend Stocks List Picked By Billionaire Ray Dalio",
+     "description": "We just published the list of the 10 High Dividend Stocks Picked By Billionaire Ray Dalio and Tenaris S.A. (NYSE:TS) ranked 10th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/why-tenaris-ts-ranks-on-the-high-dividend-stocks-list-picked-by-billionaire-ray-dalio-1874281/",
+     "entities": [
+      {
+       "symbol": "TS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TNRSF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:17:20.000000Z",
+     "title": "Can Waste Management’s (WM) Landfill Network Give It an Unassailable Competitive Advantage?",
+     "description": "We just published our list of the 10 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027, and Waste Management, Inc. (NYSE:WM) ranked 10th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/can-waste-managements-wm-landfill-network-give-it-an-unassailable-competitive-advantage-1874160/",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.3612
+      },
+      {
+       "symbol": "WM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4703
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T02:08:57.000000Z",
+     "title": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business?",
+     "description": "We just published our list of the 10 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027, and The Coca-Cola Company (NYSE:KO) ranked 8th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/can-affordable-packaging-and-new-products-drive-growth-beyond-coca-colas-ko-core-soft-drinks-business-1874156/",
+     "entities": [
+      {
+       "symbol": "KO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4703
       }
      ]
     }
