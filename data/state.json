@@ -1,138 +1,119 @@
 {
- "updated": "2026-12-05T13:22:44+00:00",
+ "updated": "2026-12-05T19:27:23+00:00",
  "scores": {
-  "SPCX": 10.249,
-  "ROK": 5.995,
-  "ANT": 5.965,
-  "COIN": 3.751,
-  "BCG": 3.688,
-  "ALGT": 3.625,
-  "URGN": 3.625,
-  "MSTR": 3.625,
-  "GMAB": 3.5,
-  "TTD": 3.492,
-  "KRT": 2.622,
-  "NFJ": 2.377,
-  "B": 2.188,
-  "CAAS": 2.13,
-  "LNG": 2.0,
-  "CVLT": 1.997,
-  "PLSE": 1.997,
-  "SRFM": 1.997,
-  "BV": 1.997,
-  "TRWD": 1.993,
-  "IPGP": 1.993,
-  "RBRK": 1.993,
-  "CBRS": 1.993,
-  "BAM": 1.985,
-  "WULF": 1.985,
-  "ASUR": 1.985,
-  "STGW": 1.985,
-  "IAM": 1.985,
-  "CWD": 1.969,
-  "RNA": 1.969,
-  "AGEN": 1.969,
-  "NAT": 1.969,
-  "CHYM": 1.875,
-  "JOBY": 1.875,
-  "HUBS": 1.875,
-  "ACHR": 1.875,
-  "ORA": 1.875,
-  "FIS": 1.875,
-  "PNC": 1.875,
-  "ZG": 1.875,
-  "FIG": 1.875,
-  "SITM": 1.875,
-  "HPQ": 1.875,
-  "FTNT": 1.875,
-  "EMR": 1.875,
-  "QLYS": 1.875,
-  "WU": 1.875,
-  "RDW": 1.875,
-  "GEMI": 1.875,
-  "STE": 1.875,
-  "HUM": 1.75,
-  "SPOT": 1.75,
-  "OKTA": 1.75,
-  "MYRG": 1.75,
-  "CRI": 1.75,
-  "CRCL": 1.75,
-  "ATO": 1.75,
-  "TEX": 1.75,
-  "CVNA": 1.75,
-  "NEM": 1.5,
-  "MOD": 1.5,
-  "GSHD": 1.5,
-  "KNOP": 1.5,
-  "HIMS": 1.0,
-  "VEEV": 0.993,
-  "GOOG": 0.976,
-  "AVGOP": 0.631,
-  "WM": 0.618,
-  "AKAM": 0.583,
-  "TCPC": 0.566,
-  "DOCU": 0.556,
-  "NTRA": 0.554,
-  "CSIQ": 0.538,
-  "POR": 0.525,
-  "VTEX": 0.506,
-  "SKHY": 0.5,
-  "NWPX": 0.5,
-  "AGX": 0.5,
-  "TS": 0.5,
-  "DAL": 0.5,
-  "QNT": 0.5,
-  "TTAN": 0.5,
-  "MUR": 0.5,
-  "BTI": 0.5,
-  "S": 0.5,
-  "CRSR": 0.499,
-  "MP": 0.499,
-  "OONEF": 0.499,
-  "PATH": 0.489,
-  "ECX": 0.469,
-  "AIOS": 0.469,
-  "BDRBF": 0.464,
-  "MXF": 0.452,
-  "ARWR": 0.438,
-  "SBKFF": 0.363,
-  "GF": 0.355,
-  "FRHC": 0.342,
-  "QSR": 0.334,
-  "PSMT": 0.3,
-  "USFD": 0.3
+  "SPCX": 10.125,
+  "ANT": 4.982,
+  "ROK": 3.998,
+  "COIN": 3.875,
+  "MSTR": 3.812,
+  "ALGT": 3.812,
+  "URGN": 3.812,
+  "GMAB": 3.75,
+  "TTD": 3.746,
+  "TRWD": 1.997,
+  "RBRK": 1.997,
+  "CBRS": 1.997,
+  "ASUR": 1.993,
+  "IAM": 1.993,
+  "BAM": 1.993,
+  "STGW": 1.993,
+  "WULF": 1.993,
+  "AGEN": 1.985,
+  "RNA": 1.985,
+  "NAT": 1.985,
+  "JOBY": 1.938,
+  "WU": 1.938,
+  "HPQ": 1.938,
+  "STE": 1.938,
+  "FTNT": 1.938,
+  "ACHR": 1.938,
+  "QLYS": 1.938,
+  "PNC": 1.938,
+  "ORA": 1.938,
+  "EMR": 1.938,
+  "RDW": 1.938,
+  "ZG": 1.938,
+  "FIS": 1.938,
+  "FIG": 1.938,
+  "GEMI": 1.938,
+  "HUBS": 1.938,
+  "SITM": 1.938,
+  "CHYM": 1.938,
+  "ATO": 1.875,
+  "HUM": 1.875,
+  "CVNA": 1.875,
+  "CRCL": 1.875,
+  "TEX": 1.875,
+  "SPOT": 1.875,
+  "OKTA": 1.875,
+  "MYRG": 1.875,
+  "CRI": 1.875,
+  "BCG": 1.844,
+  "MOD": 1.75,
+  "JPMMV": 1.527,
+  "JPMML": 1.527,
+  "NAD": 1.421,
+  "KRT": 1.311,
+  "FRHC": 1.215,
+  "IONS": 1.201,
+  "NFJ": 1.188,
+  "SBKFF": 1.181,
+  "B": 1.094,
+  "CAAS": 1.065,
+  "FCX": 1.014,
+  "DINO": 1.0,
+  "BE": 1.0,
+  "TTWO": 1.0,
+  "GIS": 1.0,
+  "MRNA": 1.0,
+  "SNDK": 1.0,
+  "LNG": 1.0,
+  "PLSE": 0.999,
+  "SRFM": 0.999,
+  "CVLT": 0.999,
+  "BV": 0.999,
+  "IPGP": 0.997,
+  "CWD": 0.985,
+  "GSHD": 0.75,
+  "KNOP": 0.75,
+  "NEM": 0.75,
+  "HIMS": 0.5,
+  "VEEV": 0.496,
+  "GOOG": 0.488,
+  "AVGOP": 0.316,
+  "WM": 0.309
  },
  "adaptive": [
   "SPCX",
-  "ROK",
   "ANT",
+  "ROK",
   "COIN",
-  "BCG",
+  "MSTR",
   "ALGT",
   "URGN",
-  "MSTR",
   "GMAB",
   "TTD",
-  "KRT",
-  "NFJ",
-  "B",
-  "CAAS",
-  "LNG",
-  "CVLT",
-  "PLSE",
-  "SRFM",
-  "BV",
   "TRWD",
-  "IPGP",
   "RBRK",
   "CBRS",
-  "BAM",
-  "WULF",
   "ASUR",
-  "STGW",
   "IAM",
-  "CWD",
-  "RNA"
+  "BAM",
+  "STGW",
+  "WULF",
+  "AGEN",
+  "RNA",
+  "NAT",
+  "JOBY",
+  "WU",
+  "HPQ",
+  "STE",
+  "FTNT",
+  "ACHR",
+  "QLYS",
+  "PNC",
+  "ORA",
+  "EMR"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -408,7 +389,17 @@
   "KRT": "Karat Packaging Inc",
   "B": "Barrick Mining Corp",
   "CAAS": "China Automotive Systems Inc",
-  "CWD": "CaliberCos Inc"
+  "CWD": "CaliberCos Inc",
+  "AGEN": "Agenus Inc",
+  "JOBY": "Joby Aviation, Inc.",
+  "WU": "The Western Union Company",
+  "HPQ": "HP Inc",
+  "STE": "STERIS plc",
+  "FTNT": "Fortinet, Inc.",
+  "QLYS": "Qualys, Inc.",
+  "PNC": "The PNC Financial Services Group, Inc.",
+  "ORA": "Ormat Technologies Inc",
+  "EMR": "Emerson Electric Co"
  },
  "earn": {
   "PATH": {
@@ -1793,7 +1784,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-05T11:16:18+00:00",
+  "t": "2026-12-05T19:27:23+00:00",
   "a": [
    [
     "watch",
@@ -1870,34 +1861,16 @@
    [
     "watch",
     {
-     "published_at": "2026-12-04T13:00:04.000000Z",
-     "title": "Alibaba Group Holding Limited (BABA) is Attracting Investor Attention: Here is What You Should Know",
-     "description": "Alibaba (BABA) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3039968/alibaba-group-holding-limited-baba-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3039968",
+     "published_at": "2026-12-05T16:09:23.000000Z",
+     "title": "Bank of India Flexi Cap Fund Review: Returns, SIP and Portfolio",
+     "description": "Bank of India Flexi Cap Fund excels in long-term SIP and rolling returns. Explore its portfolio, investment strategy, expense ratio, risks and suitability.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/bank-of-india-flexi-cap-fund-review-returns-sip-performance-portfolio/article71770381.ece",
      "entities": [
       {
-       "symbol": "9988.HK",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-04T13:00:04.000000Z",
-     "title": "JD.com, Inc. (JD) Is a Trending Stock: Facts to Know Before Betting on It",
-     "description": "JD.com (JD) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3039964/jdcom-inc-jd-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3039964",
-     "entities": [
-      {
-       "symbol": "9618.HK",
-       "type": "equity",
-       "country": "hk",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -1946,295 +1919,25 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-04T19:44:23.000000Z",
-     "title": "Home loans to cost more, borrowers face tough EMI call",
-     "description": "The central bank raised the repo rate to 6% - the first outsized increase in more than four years - to mark its second consecutive rate action that took the cumulative increase to 75 basis points since October.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/home-loans-to-cost-more-borrowers-face-tough-emi-call/articleshow/136465015.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4588
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-05T09:22:14.000000Z",
-     "title": "China Automotive Systems: Valuations Will Not Keep Going Down As Long As Growth Continues",
-     "description": "China Automotive Systems is rated Buy, as it has sold off recently to put the stock down, but there are signs it may be able to rally higher in the future.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975086-china-automotive-systems-valuations-will-not-keep-going-down-as-long-as-growth-continues",
-     "entities": [
-      {
-       "symbol": "CAAS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4203
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T09:20:00.000000Z",
-     "title": "VZMORE iX9 Max mini PC review",
-     "description": "VZMORE's iX9 Max is a full-metal mini PC that's performance tuned for everyday office tasks, plus graphics power for creative work and lightweight local AI.",
-     "source": "flipboard.com",
-     "url": "https://www.techradar.com/pro/vzmore-ix9-max-mini-pc-review",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T09:19:47.000000Z",
-     "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-     "description": "How much gold and silver should you hold in your investment portfolio? Experts explain suitable precious metal allocations, the importance of diversification and why investors should review existing assets, financial goals and risk appetite before making fresh investments.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html",
-     "entities": [
-      {
-       "symbol": "TVF2G.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8934
-      },
-      {
-       "symbol": "TVF1G.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8934
-      },
-      {
-       "symbol": "TVF2DZ.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8934
-      },
-      {
-       "symbol": "TVF2D.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8934
-      },
-      {
-       "symbol": "TVF1GZ.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8934
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T09:08:31.000000Z",
-     "title": "Who is investor Mohnish Pabrai? Here’s why he called his $650,100 Warren Buffett lunch the ‘bargain of the century’",
-     "description": "Mohnish Pabrai said that by 2007, at least $70 million of his net worth came directly from applying investing lessons shared openly by Warren Buffett and Charlie Munger.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/people/who-is-investor-mohnish-pabrai-here-s-why-he-called-his-650-100-warren-buffett-lunch-the-bargain-of-the-century-11796459094401.html",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4385
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4385
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4385
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T09:05:03.000000Z",
-     "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
-     "description": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodity prices. The forecast follows the RBIs recent 50-basis-poin",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms",
-     "entities": [
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.161475
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T09:00:35.000000Z",
-     "title": "KNOT Offshore Partners LP Common Units 2026 Q3 - Results - Earnings Call Presentation",
-     "description": "2026-12-05. The following slide deck was published by KNOT Offshore Partners LP Common Units in conjunction with their 2026 Q3 earnings call.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975090-knot-offshore-partners-lp-common-units-2026-q3-results-earnings-call-presentation",
-     "entities": [
-      {
-       "symbol": "KNOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T08:47:34.000000Z",
-     "title": "Oracle: The OpenAI Bet Is Getting Harder To Defend",
-     "description": "Oracle Corporation is rated Sell, as build-out costs and OpenAI's competitive exposure leave too much to prove at current prices.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975080-oracle-the-openai-bet-is-getting-harder-to-defend",
-     "entities": [
-      {
-       "symbol": "ORCL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2885
-      },
-      {
-       "symbol": "ORCL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.577
-      },
-      {
-       "symbol": "ORC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.577
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T08:23:27.000000Z",
-     "title": "Oil firm with Indian roots is quietly building a Nigerian empire",
-     "description": "Nigerian oil producer Sterling Oil, founded by Indian brothers Nitin and Chetan Sandesara, has expanded its presence in Nigeria by acquiring stakes in an oil joint venture previously controlled by Shell and in Seplat Energy.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire/articleshow/136474883.cms",
-     "entities": [
-      {
-       "symbol": "E.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.6249
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T08:10:11.000000Z",
-     "title": "10 Books That Most Influenced Warren Buffett’s Investing",
-     "description": "Warren Buffett's reading habits help explain how he went from hunting for statistical bargains in",
-     "source": "newtraderu.com",
-     "url": "https://www.newtraderu.com/2026/12/05/10-books-that-most-influenced-warren-buffetts-investing/",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.25768
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.25768
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.25768
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T07:51:21.000000Z",
-     "title": "Escalation in the Strait of Hormuz: Iran Claims U.S. Friendly Fire as Saudi Arabia Slashes Oil Prices",
-     "description": "Tensions in the Middle East reached a fever pitch on Saturday as Saudi Arabia made a drastic move to protect its market share while military incidents",
+     "published_at": "2026-12-05T18:08:16.000000Z",
+     "title": "Pakistan Security Forces Neutralize Attackers in Reko Diq Mine Hostage Rescue",
+     "description": "Pakistani security forces have successfully concluded a major hostage rescue operation at the Reko Diq mining project in Balochistan, neutralizing all seven",
      "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/escalation-in-the-strait-of-hormuz-iran-claims-u-s-friendly-fire-as-saudi-arabia-slashes-oil-prices/75777/",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/pakistan-security-forces-neutralize-attackers-in-reko-diq-mine-hostage-rescue/75792/",
      "entities": [
       {
-       "symbol": "2222.SR",
+       "symbol": "GOLD.BA",
        "type": "equity",
-       "country": "sa",
-       "sentiment_score": -0.5719
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T07:31:49.000000Z",
-     "title": "MongoDB, Inc. (MDB) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-     "description": "MongoDB, Inc. (MDB) 30th Annual UBS Global Technology and AI Conference December 2, 2026 12:15 PM ESTCompany ParticipantsDev Ittycheria - Interim President...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975074-mongodb-inc-mdb-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript",
-     "entities": [
+       "country": "ar",
+       "sentiment_score": 0.311
+      },
       {
-       "symbol": "MDB",
+       "symbol": "GOLD",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MDB.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0KKZ.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "M1DB34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
+       "sentiment_score": 0.311
       }
      ]
     }
@@ -2242,35 +1945,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T07:21:50.000000Z",
-     "title": "Lumentum Holdings Inc. (LITE) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-     "description": "Lumentum Holdings Inc. (LITE) 30th Annual UBS Global Technology and AI Conference December 2, 2026 2:15 PM ESTCompany ParticipantsMichael E.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975076-lumentum-holdings-inc-lite-presents-at-30th-annual-ubs-global-technology-and-ai-conference",
+     "published_at": "2026-12-05T17:30:17.000000Z",
+     "title": "Grasberg Mine: Owner, Output, Reserves and Restart Date",
+     "description": "The Grasberg mine in Papua, from Freeport's filings: who owns it, its copper and gold output, reserves to 2041 and when the restart nears full capacity.",
+     "source": "equedia.com",
+     "url": "https://equedia.com/grasberg-mine",
      "entities": [
       {
-       "symbol": "LITE",
+       "symbol": "FCX",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "LU2.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "LITE.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0JVV.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
+       "sentiment_score": 0.013863
       }
      ]
     }
@@ -2278,71 +1963,467 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T07:17:58.000000Z",
-     "title": "Nvidia to delay SEC report in wake of Jensen Huang scandal",
-     "description": "Nvidia delays its SEC 10-Q as board investigates Jensen Huang scandal and reevaluates internal controls and disclosures.",
+     "published_at": "2026-12-05T16:54:24.000000Z",
+     "title": "Holdco discounts: Indian market’s unsolved puzzle",
+     "description": "Explores why Indian holdcos trade deep discounts, their structure, drivers, and potential value unlocking amid Tata Sons’ listing news.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal/article71780021.ece",
+     "url": "https://www.thehindubusinessline.com/portfolio/big-story/holdco-discounts-indian-markets-unsolved-puzzle/article71778217.ece",
      "entities": [
       {
-       "symbol": "NVDAD.BA",
+       "symbol": "AXISBANK-BL.NS",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.095483
+       "country": "in",
+       "sentiment_score": 0.7717
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:35:00.000000Z",
+     "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking",
+     "description": "JPMorgan preferred shares offer an attractive long-term income opportunity, and the preferreds compare favorably to the banking giant's common shares.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking",
+     "entities": [
+      {
+       "symbol": "JPMMV",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
       },
       {
-       "symbol": "NVDAC.BA",
+       "symbol": "JPMML",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "JPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "JPMC.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": -0.095483
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "JPMCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.5267
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:28:35.000000Z",
+     "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+     "description": "Bitcoin crash highlights crypto’s security risks and AI-fueled tech volatility impacting Wall Street’s fragile digital-economy outlook.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "MSFT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "PANW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "NET",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
       },
       {
        "symbol": "NVDA.MI",
        "type": "equity",
        "country": "it",
-       "sentiment_score": -0.095483
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T07:11:13.000000Z",
-     "title": "Karat Packaging: Strong Sales Growth, But Profitability Remains Under Pressure",
-     "description": "Karat Packaging's 8.2% Q3 revenue growth and restaurant accounts contrast with a 6.6% adjusted EBITDA margin and cash flow lifted by tariff refunds.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975067-karat-packaging-strong-sales-growth-but-profitability-remains-under-pressure",
-     "entities": [
-      {
-       "symbol": "KRT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.74835
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T07:10:34.000000Z",
-     "title": "(B) Barrick Mining Pakistan Mine Attack Sparks Hostage Crisis",
-     "description": "Armed militants attacked a copper-gold project operated by Barrick Mining (NYSE: B) in Balochistan, southwestern Pakistan, and took severa",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241407/b-barrick-mining-pakistan-mine-attack-sparks-hostage-crisis",
-     "entities": [
-      {
-       "symbol": "B",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.4588
+       "sentiment_score": 0.6705
       },
       {
-       "symbol": "NEM",
+       "symbol": "NVDAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "NVDAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "PANW.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "0KF5.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.296
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:24:21.000000Z",
+     "title": "Bandu’s Blockbusters for December 6, 2026",
+     "description": "Guess which stock Bandu predicts will best return by next Friday in this weekly Blockbusters challenge.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/bandus-blockbusters-for-december-6-2026/article71781432.ece",
+     "entities": [
+      {
+       "symbol": "RBLBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.9231
+      },
+      {
+       "symbol": "AEGISLOG.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.9231
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:20:19.000000Z",
+     "title": "Municipal bonds: Attractive yields, limited access",
+     "description": "Municipal bonds offer yield premiums but carry credit, liquidity risks, with limited retail access; growth and safeguards to watch.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/municipal-bonds-attractive-yields-limited-access/article71773954.ece",
+     "entities": [
+      {
+       "symbol": "ICRA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.55845
+      },
+      {
+       "symbol": "ICRA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.55845
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:09:23.000000Z",
+     "title": "Bank of India Flexi Cap Fund Review: Returns, SIP and Portfolio",
+     "description": "Bank of India Flexi Cap Fund excels in long-term SIP and rolling returns. Explore its portfolio, investment strategy, expense ratio, risks and suitability.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/bank-of-india-flexi-cap-fund-review-returns-sip-performance-portfolio/article71770381.ece",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "HCLTECH-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2202
+      },
+      {
+       "symbol": "BHARTIARTL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2202
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "KOTAKBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "BALRAMCHIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.2023
+      },
+      {
+       "symbol": "HCLTECH.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "LT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.316071
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "HAL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:05:52.000000Z",
+     "title": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
+     "description": "Healthcare stocks fell 0.85% in November, outperforming the S&P 500’s 3% decline; IDEXX rose 23.14% and Regeneron gained 18.42%.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4678561-healthcare-sector-holds-up-better-than-sp-500-in-november-idexx-regeneron-lead-gains",
+     "entities": [
+      {
+       "symbol": "0KZC.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:03:00.000000Z",
+     "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
+     "description": "This week, insider trades were seen across firms, including Alphabet (GOOGL), ConocoPhillips (COP) and Take-Two Interactive Software (TTWO). The following transactions took place between November 30 and December 4.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names",
+     "entities": [
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.148
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T16:00:55.000000Z",
+     "title": "India has been a great story for the last few years: Coca-Cola Global CFO",
+     "description": "Coca-Cola highlights India’s growth, competitive market, and HCCH IPO progress, emphasizing ₹10-pack strategy and franchise expansion.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/companies/india-has-been-a-great-story-for-the-last-few-years-coca-cola-global-cfo/article71781276.ece",
+     "entities": [
+      {
+       "symbol": "COCA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "KO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "KO.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "CCC3.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "KO.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T15:39:08.000000Z",
+     "title": "The ETF Educator",
+     "description": "ETF Inflows & Outflows",
+     "source": "theetfeducator.com",
+     "url": "https://theetfeducator.com/2026/12/05/etf-buzz-337/",
+     "entities": [
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3291
+      },
+      {
+       "symbol": "ORCL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T15:22:06.000000Z",
+     "title": "Ionis Pharmaceuticals: The Price Already Bakes In Tryngolza's Rebuild",
+     "description": "Ionis Pharmaceuticals is rated a Hold, as the $29.60 fair value is about 1.9% below the $30.16 share price.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975139-ionis-pharmaceuticals-the-price-already-bakes-in-tryngolzas-rebuild",
+     "entities": [
+      {
+       "symbol": "IONS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.20095
+      },
+      {
+       "symbol": "IONS.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.20095
+      },
+      {
+       "symbol": "0JDI.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.20095
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T15:06:52.000000Z",
+     "title": "Freedom Holding Corp. Rejects SEC Allegations and Will Defend Its Position in Court",
+     "description": "New York, United States, December 5th, 2026, FinanceWire Freedom Holding Corp.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/press-releases/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court-1874642/",
+     "entities": [
+      {
+       "symbol": "FRHC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0435
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-05T15:05:27.000000Z",
+     "title": "Nuveen Quality Municipal Income Fund: High-Yield Opportunity At A Steep Historical Discount",
+     "description": "Nuveen Quality Municipal Income is a Buy, as it yields 7.93% and trades over 8% below NAV, with 41.83% leverage and nearly 17-year leverage-adjusted duration.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975137-nuveen-quality-municipal-income-fund-high-yield-opportunity-at-steep-historical",
+     "entities": [
+      {
+       "symbol": "NAD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
       }
      ]
     }
