@@ -1,73 +1,48 @@
 {
- "updated": "2026-12-06T13:31:48+00:00",
+ "updated": "2026-12-06T19:28:32+00:00",
  "scores": {
-  "UNFI": 2.978,
-  "CASY": 2.722,
-  "SPCX": 2.265,
-  "COH": 1.977,
-  "AVGOP": 1.95,
-  "BE": 1.875,
-  "GIS": 1.875,
-  "MRNA": 1.875,
-  "SNDK": 1.875,
-  "CSX": 1.75,
-  "HTZ": 1.75,
-  "NAVN": 1.5,
-  "TTD": 1.218,
-  "SO": 0.697,
-  "MDWD": 0.678,
-  "XEL": 0.658,
-  "ANT": 0.623,
-  "AEP": 0.594,
-  "NRG": 0.558,
-  "ROK": 0.5,
-  "CBRS": 0.499,
-  "SBKFF": 0.498,
-  "COIN": 0.484,
-  "URGN": 0.476,
-  "ALGT": 0.476,
-  "MSTR": 0.476,
-  "MOD": 0.469,
-  "GMAB": 0.469,
-  "IBKR": 0.449,
-  "EJPRF": 0.386,
-  "EJPRY": 0.386,
-  "CPNG": 0.365,
-  "AEPPZ": 0.344,
-  "GDRX": 0.335,
-  "FRC": 0.314
+  "AVGOP": 3.472,
+  "GLW": 3.382,
+  "UNFI": 3.191,
+  "CASY": 2.916,
+  "SPCX": 2.133,
+  "ONB": 2.0,
+  "SNDK": 1.938,
+  "MRNA": 1.938,
+  "CSX": 1.875,
+  "HTZ": 1.875,
+  "NAVN": 1.75,
+  "RKLB": 1.0,
+  "COH": 0.989,
+  "GIS": 0.938,
+  "BE": 0.938,
+  "TTD": 0.609,
+  "SO": 0.348,
+  "MDWD": 0.339,
+  "XEL": 0.329,
+  "ANT": 0.311
  },
  "adaptive": [
+  "AVGOP",
+  "GLW",
   "UNFI",
   "CASY",
   "SPCX",
-  "COH",
-  "AVGOP",
-  "BE",
-  "GIS",
-  "MRNA",
+  "ONB",
   "SNDK",
+  "MRNA",
   "CSX",
   "HTZ",
   "NAVN",
+  "RKLB",
+  "COH",
+  "GIS",
+  "BE",
   "TTD",
   "SO",
   "MDWD",
   "XEL",
-  "ANT",
-  "AEP",
-  "NRG",
-  "ROK",
-  "CBRS",
-  "SBKFF",
-  "COIN",
-  "URGN",
-  "ALGT",
-  "MSTR",
-  "MOD",
-  "GMAB",
-  "IBKR",
-  "EJPRF"
+  "ANT"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -368,7 +343,9 @@
   "MAMA": "Mama's Creations Inc",
   "GLOO": "Gloo Holdings, Inc.",
   "CSX": "CSX Corporation",
-  "COH": "COH"
+  "COH": "COH",
+  "ONB": "Old National Bancorp",
+  "RKLB": "Rocket Lab Corp"
  },
  "earn": {
   "NAVN": {
@@ -1782,8 +1759,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-06T11:16:23+00:00",
+  "t": "2026-12-06T19:28:32+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-06T15:51:21.000000Z",
+     "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Taiwan Semiconductor ranked 8th. Most investors spread their bets.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-limited-tsm-profit-is-soaring-while-the-stock-falls-1874817/",
+     "entities": [
+      {
+       "symbol": "2330.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -1823,119 +1818,11 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T09:43:42.000000Z",
-     "title": "Why Warren Buffett and Charlie Munger Warned Investors About Bitcoin",
-     "description": "Warren Buffett and Charlie Munger warned investors about Bitcoin because it asked them to accept a different explanation for how an asset creates value. At",
-     "source": "newtraderu.com",
-     "url": "https://www.newtraderu.com/2026/12/06/why-warren-buffett-and-charlie-munger-warned-investors-about-bitcoin/",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.032975
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.032975
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.032975
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T09:41:39.000000Z",
-     "title": "The Economist: Lessons for boards from Nvidia and Berkshire Hathaway",
-     "description": "Nvidia’s boardroom scandal highlights the need for stronger corporate governance, independent directors and greater accountability.",
-     "source": "biznews.com",
-     "url": "https://www.biznews.com/global-investing/economist-lessons-boards-nvidia-berkshire",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.10115
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.10115
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.10115
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T09:40:34.000000Z",
-     "title": "New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount",
-     "description": "New NFO alert! HDFC Mutual Fund launched H-SIF Equity Ex-Top 100 Long-Short Fund, an open-ended investment strategy investing in equity and equity-related instruments including limited short exposure in equity through derivative instruments of stocks other than large cap stocks.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/nfo-hdfc-mutual-fund-launch-h-sif-equity-ex-top-100-long-short-fund-offer-period-4-18-dec-minimum-invest-amount-10-lakh-11796533800218.html",
-     "entities": [
-      {
-       "symbol": "HHOF1140DG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "HHOF1140RG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "HBANKETF.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T09:34:44.000000Z",
-     "title": "financial loss: SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds",
-     "description": "SpiceJet has reported a standalone loss of Rs 704.61 crore for the March quarter of FY26. The airline's revenue from operations also declined sharply compared to the previous year, resulting in a full-year loss. SpiceJet has suspended scheduled flights until December 10 due to ongoing operational ch",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.132229
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T09:15:31.000000Z",
-     "title": "Invest Telagnana Global Summit 2026: Govt to unveil 13 policies, 51 industrial parks",
-     "description": "Telangana to unveil 13 policies, 51 industrial parks at Invest Telangana Summit, attracting global delegates across tech, defense, and industry.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/invest-telagnana-global-summit-2026-govt-to-unveil-13-policies-51-industrial-parks/article71783398.ece",
+     "published_at": "2026-12-06T18:35:58.000000Z",
+     "title": "Vivo Launches X Fold 6 In Malaysia For RM8,699",
+     "description": "The flagship foldable comes with promotional bundles and rebates valued at RM3,760.",
+     "source": "retailnews.asia",
+     "url": "https://retailnews.asia/vivo-launches-x-fold-6-in-malaysia-for-rm8699",
      "entities": [
       {
        "symbol": "SONY",
@@ -1949,167 +1836,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T08:00:00.000000Z",
-     "title": "Tapestry's CEO turned Coach into a $7B hit. Kate Spade is her next test",
-     "description": "Crevoiserat is betting that '90s nostalgia and a slimmed-down lineup can win Gen Z over to a brand whose sales have fallen 26% since 2022.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/06/tapestry-ceo-coach-kate-spade-turnaround/",
-     "entities": [
-      {
-       "symbol": "COH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3182
-      },
-      {
-       "symbol": "COY.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.34453
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T07:38:14.000000Z",
-     "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade",
-     "description": "Adani Ports has acquired Karanja Terminal for  ₹682.01 crore through the insolvency resolution process. The company plans to invest over  ₹2,000 crore in the facility over the next decade, doubling its annual cargo-handling capacity to 10 million metric tonnes.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
-     "entities": [
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6124
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T07:06:44.000000Z",
-     "title": "Danone: Strong Fundamentals, Why I'm Raising My PT For 2027",
-     "description": "Danone meets all three quality criteria, including a well-covered dividend, but neither valuation criterion, earning 3/5 stars.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975168-danone-strong-fundamentals-why-im-raising-my-pt-for-2027",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T06:53:21.000000Z",
-     "title": "UBS Flags Tech Valuation Risks, Eyes NVDA and MU",
-     "description": "UBS said the sharp selloff in technology stocks has opened buying opportunities in some names, while warning that sector volatility and un",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241461/ubs-flags-tech-valuation-risks-eyes-nvda-and-mu",
-     "entities": [
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.136567
-      },
-      {
-       "symbol": "NVDAD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.136567
-      },
-      {
-       "symbol": "NVDAC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.136567
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T06:52:45.000000Z",
-     "title": "CoreWeave (CRWV): $4.3B Delayed Draw Term Loan Fuels AI Compute Expansion",
-     "description": "CoreWeave Inc. (NASDAQ: CRWV) secured a $4.3 billion delayed draw term loan to meet demand from contracted customers and fund further expa",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241460/coreweave-crwv-43b-delayed-draw-term-loan-fuels-ai-compute-expansion",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6597
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T06:51:43.000000Z",
-     "title": "MU Stock $727.08: Fed and Broadcom Both on Wednesday",
-     "description": "Micron closed at $727.08, up 12.4% on the week. The Fed and Broadcom's results both land Wednesday 9 Dec, before MU reports 17 Dec. Bull $761, bear $690.",
+     "published_at": "2026-12-06T17:01:09.000000Z",
+     "title": "Palantir Stock Falls 2.1% to $178: $20.4M Insider Sales",
+     "description": "Palantir closed at $177.92, down 2.12%, as AI stocks sank and Nvidia lost 7.8%. Inside the $20.4M of insider sales and a Seeking Alpha downgrade.",
      "source": "financefeeds.com",
-     "url": "https://financefeeds.com/micron-mu-stock-727-sunday-fed-and-broadcom-results-wednesday-bull-761-bear-690/",
+     "url": "https://financefeeds.com/palantir-stock-falls-2-1-to-178-amid-ai-sell-off-and-downgrade/",
      "entities": [
-      {
-       "symbol": "MU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
       {
        "symbol": "AVGO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.04401
+       "sentiment_score": -0.277
       },
       {
        "symbol": "AVGOP",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.04401
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T06:51:38.000000Z",
-     "title": "ASML, GSK: Morgan Stanley Sees European Stocks Rebounding",
-     "description": "Morgan Stanley said its Market Stress Indicator has flashed buy signals for three straight sessions, a pattern it says has historically pr",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241458/asml-gsk-morgan-stanley-sees-european-stocks-rebounding",
-     "entities": [
-      {
-       "symbol": "ASMF.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8402
+       "sentiment_score": -0.277
       },
       {
-       "symbol": "ASML",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8402
-      },
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.201225
+       "sentiment_score": -0.277
       }
      ]
     }
@@ -2117,23 +1866,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T06:29:14.000000Z",
-     "title": "Amended Section 12A on insolvency withdrawal not to cover earlier settlements: NCLAT",
-     "description": "NCLAT rules amended Section 12A applies prospectively, not to pre-May 26, 2026 settlements; governs only new withdrawals under CIRP.",
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/Industry/amended-section-12a-on-insolvency-withdrawal-not-to-cover-earlier-settlements-nclat/article71783215.ece",
+     "published_at": "2026-12-06T17:00:36.000000Z",
+     "title": "Old National Bancorp (ONB) New Position in TimesSquare Q3 2026",
+     "description": "Newly initiated position in an Indiana-based regional bank with Midwest operations.Above-average return on tangible common equity supports the investment…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241503/old-national-bancorp-onb-new-position-in-timessquare-q3-2026",
      "entities": [
       {
-       "symbol": "PSB.NS",
+       "symbol": "ONB",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5682
-      },
-      {
-       "symbol": "PSB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5682
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2141,26 +1884,122 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T06:20:07.000000Z",
-     "title": "Warren Buffett Is Protecting Berkshire Hathaway From Beyond The Grave",
-     "description": "Berkshire Hathaway retains its Buffett Premium after Warren Buffett's death, reflecting confidence in its cash-generating businesses and enduring culture.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975164-warren-buffett-is-protecting-berkshire-hathaway-from-beyond-the-grave",
+     "published_at": "2026-12-06T16:38:19.000000Z",
+     "title": "Nvidia Under DOJ Scrutiny as US Markets Launch 23/5 Trading",
+     "description": "US Attorney General Todd Blanche confirmed on Sunday that the Department of Justice is conducting investigations into Nvidia (NVDA). Speaking on ABC’s",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/nvidia-under-doj-scrutiny-as-us-markets-launch-23-5-trading/75812/",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.03214
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T16:17:50.000000Z",
+     "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
+     "description": "Warren Buffett’s India ties included Berkshire Hathaway’s investment in Paytm, which ended in a reported loss, and his 2011 visit to meet business & political leaders. His strongest connection was Ajit Jain, Indian-born executive Buffett credited with helping build Berkshire’s insurance business.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html",
      "entities": [
       {
        "symbol": "BRKB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": -0.3818
+       "sentiment_score": 0.5763
       },
       {
        "symbol": "BRKBD.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": -0.3818
+       "sentiment_score": 0.5763
       },
       {
        "symbol": "BRKBB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5763
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T16:07:37.000000Z",
+     "title": "Nvidia delays 10-Q, admits material control weaknesses",
+     "description": "Nvidia's late-filing notice admits material weaknesses in financial-reporting controls and a failure of tone at the top, its first late 10-Q since 2006.",
+     "source": "valuewalk.com",
+     "url": "https://www.valuewalk.com/nvidia-10-q-late-filing-material-weaknesses-tone-at-the-top/",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.258
+      },
+      {
+       "symbol": "SMCI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0516
+      },
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": -0.258
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:56:48.000000Z",
+     "title": "Corning’s Next AI Opportunity Goes Beyond the Fiber Jim Cramer Likes",
+     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and Corning Incorporated (NYSE:GLW) ranked 8th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/cornings-next-ai-opportunity-goes-beyond-the-fiber-jim-cramer-likes-1874827/",
+     "entities": [
+      {
+       "symbol": "GLW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "GLW.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "GLW.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "0R2X.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "G1LW34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "GLW.BA",
        "type": "equity",
        "country": "ar",
        "sentiment_score": -0.3818
@@ -2171,23 +2010,347 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T06:17:28.000000Z",
-     "title": "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from ₹800 crore to ₹631 crore — What we know",
-     "description": "IPO update: Brainbees Solutions, in a filing with the exchanges today, said that subsidiary Swara Baby Products has reduced the size of its initial public offering from earlier  ₹800 crore to  ₹631.69 crore.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html",
+     "published_at": "2026-12-06T15:56:36.000000Z",
+     "title": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
+     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and NVIDIA Corporation (NASDAQ:NVDA) ranked 9th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/nvidias-vera-rubin-rollout-puts-margins-in-focus-for-jim-cramers-stock-pick-1874823/",
      "entities": [
       {
-       "symbol": "JMFINANCIL.NS",
+       "symbol": "NVDA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4939
+       "country": "us",
+       "sentiment_score": -0.3818
       },
       {
-       "symbol": "JMFINANCIL.BO",
+       "symbol": "NVD.DE",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4939
+       "country": "de",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "NVDA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "NVDC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": -0.3818
+      },
+      {
+       "symbol": "NVDA.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:56:16.000000Z",
+     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer’s Applied Materials Pick",
+     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and Applied Materials, Inc. (NASDAQ:AMAT) ranked 6th on this list.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/an-extra-week-complicates-the-growth-picture-for-jim-cramers-applied-materials-pick-1874834/",
+     "entities": [
+      {
+       "symbol": "AMAT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AP2.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AMAT.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "4336.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "A1MT34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:52:13.000000Z",
+     "title": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Broadcom Inc. ranked 6th. Most investors spread their bets.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/broadcom-inc-avgo-custom-ai-chips-are-booming-but-the-stock-isnt-1874829/",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "1YD.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "AVGO.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "0YXG.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "AVGO34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "AVGO.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "AVGOD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2198
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:51:49.000000Z",
+     "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and NVIDIA Corporation ranked 7th. Most investors spread their bets.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/nvidia-nvda-record-revenue-leadership-turmoil-and-a-falling-entry-price-1874824/",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.01855
+      },
+      {
+       "symbol": "NVD.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.01855
+      },
+      {
+       "symbol": "NVDA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.01855
+      },
+      {
+       "symbol": "NVDC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": -0.01855
+      },
+      {
+       "symbol": "NVDA.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.01855
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:51:21.000000Z",
+     "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Taiwan Semiconductor ranked 8th. Most investors spread their bets.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-limited-tsm-profit-is-soaring-while-the-stock-falls-1874817/",
+     "entities": [
+      {
+       "symbol": "TSM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "TSMN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "2330.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "TSM.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:50:56.000000Z",
+     "title": "Visa (V): A Payments Compounder Adapting to Stablecoins",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Visa Inc. ranked 10th. Most investors spread their bets.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/visa-v-a-payments-compounder-adapting-to-stablecoins-1874779/",
+     "entities": [
+      {
+       "symbol": "V",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "3V64.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "V.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "V.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "VISA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "V.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "VD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "VC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2198
+      },
+      {
+       "symbol": "V.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "VCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.2198
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:50:27.000000Z",
+     "title": "Mastercard (MA): Services Growth Is Widening Its Margin Edge",
+     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Mastercard Incorporated ranked 9th.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/mastercard-ma-services-growth-is-widening-its-margin-edge-1874785/",
+     "entities": [
+      {
+       "symbol": "MA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "M4I.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "MA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4396
+      },
+      {
+       "symbol": "MA.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.4396
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T15:01:22.000000Z",
+     "title": "How Credit Card Referral Bonuses Work (2026.12 Update: New Chase Sapphire Rule)",
+     "description": "[2026.12 Update] Starting January 7, 2027, you won’t earn a referral bonus when someone who already has a Chase Sapphire card uses your link to open another personal Sapphire card. This matters if you and your spouse refer each other. Say your spouse holds the Sapphire Preferred and uses your link t",
+     "source": "uscreditcardguide.com",
+     "url": "https://www.uscreditcardguide.com/credit-card-refer-friend-benefits-explained/",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.5423
       }
      ]
     }
