@@ -1,133 +1,119 @@
 {
- "updated": "2026-12-06T04:16:04+00:00",
+ "updated": "2026-12-06T11:16:23+00:00",
  "scores": {
-  "SPCX": 7.062,
-  "TTD": 2.873,
-  "SO": 2.788,
-  "MDWD": 2.712,
-  "XEL": 2.633,
-  "ANT": 2.491,
-  "AEP": 2.374,
-  "NRG": 2.234,
-  "ROK": 1.999,
-  "CBRS": 1.998,
-  "SBKFF": 1.992,
-  "COIN": 1.938,
-  "URGN": 1.906,
-  "ALGT": 1.906,
-  "MSTR": 1.906,
-  "GMAB": 1.875,
-  "MOD": 1.875,
-  "IBKR": 1.796,
-  "UNFI": 1.702,
-  "CASY": 1.555,
-  "EJPRY": 1.542,
-  "EJPRF": 1.542,
-  "AVGOP": 1.535,
-  "SNDK": 1.5,
-  "MRNA": 1.5,
-  "BE": 1.5,
-  "GIS": 1.5,
-  "CPNG": 1.459,
-  "AEPPZ": 1.374,
-  "GDRX": 1.341,
-  "FRC": 1.255,
-  "APO": 1.0,
-  "HTZ": 1.0,
-  "MBGYY": 1.0,
-  "CSX": 1.0,
-  "RBRK": 0.999,
-  "TRWD": 0.999,
-  "IAM": 0.997,
-  "BAM": 0.997,
-  "WULF": 0.997,
-  "STGW": 0.997,
-  "ASUR": 0.997,
-  "RNA": 0.993,
-  "AGEN": 0.993,
-  "NAT": 0.993,
-  "ACHR": 0.969,
-  "ZG": 0.969,
-  "CHYM": 0.969,
-  "QLYS": 0.969,
-  "HPQ": 0.969,
-  "FIG": 0.969,
-  "PNC": 0.969,
-  "GEMI": 0.969,
-  "ORA": 0.969,
-  "FIS": 0.969,
-  "JOBY": 0.969,
-  "RDW": 0.969,
-  "SITM": 0.969,
-  "HUBS": 0.969,
-  "WU": 0.969,
-  "STE": 0.969,
-  "EMR": 0.969,
-  "FTNT": 0.969,
-  "ATO": 0.938,
-  "MYRG": 0.938,
-  "TEX": 0.938,
-  "OKTA": 0.938,
-  "SPOT": 0.938,
-  "HUM": 0.938,
-  "CRI": 0.938,
-  "CRCL": 0.938,
-  "CVNA": 0.938,
-  "BCG": 0.922,
-  "JPMML": 0.763,
-  "JPMMV": 0.763,
-  "NAD": 0.711,
-  "KRT": 0.655,
-  "FRHC": 0.608,
-  "IONS": 0.601,
-  "NFJ": 0.594,
-  "B": 0.547,
-  "CAAS": 0.532,
-  "FCX": 0.507,
-  "TTWO": 0.5,
-  "DINO": 0.5,
-  "LNG": 0.5,
-  "BV": 0.499,
-  "SRFM": 0.499,
-  "CVLT": 0.499,
-  "PLSE": 0.499,
-  "IPGP": 0.498,
-  "CWD": 0.492,
-  "GSHD": 0.375,
-  "KNOP": 0.375,
-  "NEM": 0.375
+  "SPCX": 4.531,
+  "UNFI": 2.553,
+  "TTD": 2.437,
+  "CASY": 2.333,
+  "AVGOP": 1.812,
+  "SNDK": 1.75,
+  "BE": 1.75,
+  "GIS": 1.75,
+  "MRNA": 1.75,
+  "CSX": 1.5,
+  "HTZ": 1.5,
+  "SO": 1.394,
+  "MDWD": 1.356,
+  "COH": 1.318,
+  "XEL": 1.317,
+  "ANT": 1.246,
+  "AEP": 1.187,
+  "NRG": 1.117,
+  "NAVN": 1.0,
+  "ROK": 1.0,
+  "CBRS": 0.999,
+  "SBKFF": 0.996,
+  "COIN": 0.969,
+  "ALGT": 0.953,
+  "URGN": 0.953,
+  "MSTR": 0.953,
+  "GMAB": 0.938,
+  "MOD": 0.938,
+  "IBKR": 0.898,
+  "EJPRY": 0.771,
+  "EJPRF": 0.771,
+  "CPNG": 0.73,
+  "AEPPZ": 0.687,
+  "GDRX": 0.67,
+  "FRC": 0.627,
+  "APO": 0.5,
+  "MBGYY": 0.5,
+  "RBRK": 0.499,
+  "TRWD": 0.499,
+  "WULF": 0.498,
+  "BAM": 0.498,
+  "IAM": 0.498,
+  "ASUR": 0.498,
+  "STGW": 0.498,
+  "AGEN": 0.496,
+  "RNA": 0.496,
+  "NAT": 0.496,
+  "CHYM": 0.484,
+  "HUBS": 0.484,
+  "HPQ": 0.484,
+  "ORA": 0.484,
+  "ZG": 0.484,
+  "STE": 0.484,
+  "PNC": 0.484,
+  "RDW": 0.484,
+  "GEMI": 0.484,
+  "FTNT": 0.484,
+  "FIG": 0.484,
+  "FIS": 0.484,
+  "JOBY": 0.484,
+  "QLYS": 0.484,
+  "EMR": 0.484,
+  "WU": 0.484,
+  "ACHR": 0.484,
+  "SITM": 0.484,
+  "CRCL": 0.469,
+  "HUM": 0.469,
+  "CRI": 0.469,
+  "CVNA": 0.469,
+  "SPOT": 0.469,
+  "MYRG": 0.469,
+  "ATO": 0.469,
+  "OKTA": 0.469,
+  "TEX": 0.469,
+  "BCG": 0.461,
+  "JPMMV": 0.382,
+  "JPMML": 0.382,
+  "NAD": 0.355,
+  "KRT": 0.328,
+  "FRHC": 0.304,
+  "IONS": 0.3
  },
  "adaptive": [
   "SPCX",
+  "UNFI",
   "TTD",
+  "CASY",
+  "AVGOP",
+  "SNDK",
+  "BE",
+  "GIS",
+  "MRNA",
+  "CSX",
+  "HTZ",
   "SO",
   "MDWD",
+  "COH",
   "XEL",
   "ANT",
   "AEP",
   "NRG",
+  "NAVN",
   "ROK",
   "CBRS",
   "SBKFF",
   "COIN",
-  "URGN",
   "ALGT",
+  "URGN",
   "MSTR",
   "GMAB",
   "MOD",
   "IBKR",
-  "UNFI",
-  "CASY",
-  "EJPRY",
-  "EJPRF",
-  "AVGOP",
-  "SNDK",
-  "MRNA",
-  "BE",
-  "GIS",
-  "CPNG",
-  "AEPPZ",
-  "GDRX"
+  "EJPRY"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -426,9 +412,40 @@
   "AEPPZ": "AEPPZ",
   "GDRX": "GoodRx Holdings, Inc.",
   "MAMA": "Mama's Creations Inc",
-  "GLOO": "Gloo Holdings, Inc."
+  "GLOO": "Gloo Holdings, Inc.",
+  "CSX": "CSX Corporation",
+  "COH": "COH"
  },
  "earn": {
+  "NAVN": {
+   "t": 1796555783,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.14,
+     "e": -0.2519,
+     "s": 155.58
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.02,
+     "e": -0.1222,
+     "s": 116.37
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.08,
+     "e": -0.0092,
+     "s": 969.57
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.05,
+     "e": 0.0415,
+     "s": 20.48
+    }
+   ]
+  },
   "PATH": {
    "t": 1796404226,
    "h": [
@@ -1811,7 +1828,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-06T04:16:04+00:00",
+  "t": "2026-12-06T11:16:23+00:00",
   "a": [
    [
     "watch",
@@ -1850,133 +1867,31 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-05T02:07:31.000000Z",
-     "title": "Bank holidays next week: SBI, HDFC branches will be closed these five days from 7-13 December. Check RBI calendar",
-     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-branches-closed-five-days-7-13-december-check-rbi-calendar-11796435454104.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-06T02:57:30.000000Z",
-     "title": "The Fed Committed Many “Policy Errors” over the Past 20 Years, but Hiking Rates Was Never One of Them",
-     "description": "So really, Torsten Slok, how long are Americans supposed to endure this inflation?\n\nThere is a long list of the Fed’s policy errors that it committed over the...",
-     "source": "wolfstreet.com",
-     "url": "https://wolfstreet.com/2026/12/05/the-fed-committed-many-policy-errors-over-the-past-20-years-but-hiking-rates-was-never-one-of-them/",
+     "published_at": "2026-12-06T09:43:42.000000Z",
+     "title": "Why Warren Buffett and Charlie Munger Warned Investors About Bitcoin",
+     "description": "Warren Buffett and Charlie Munger warned investors about Bitcoin because it asked them to accept a different explanation for how an asset creates value. At",
+     "source": "newtraderu.com",
+     "url": "https://www.newtraderu.com/2026/12/06/why-warren-buffett-and-charlie-munger-warned-investors-about-bitcoin/",
      "entities": [
       {
-       "symbol": "FRC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2553
-      },
-      {
-       "symbol": "FRC.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2553
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T02:51:08.000000Z",
-     "title": "Global Risk Monitor: Week in Review – December 4",
-     "description": "Bitcoin Crashes: Is Santa Bringing a Margin Call? Global Macro Monitor | The Week Ahead | December 6, 2026 Wall Street may be dreaming of a Santa Claus rally, but Bitcoin is delivering a rather different Christmas message this weekend. Bitcoin plunged below $42,000 on Saturday, touching approximatel",
-     "source": "global-macro-monitor.com",
-     "url": "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.128
-      },
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.6705
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T01:51:24.000000Z",
-     "title": "Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?",
-     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-icici-axis-pnb-branches-across-india-closed-for-the-weekend-on-sunday-6-december-11796521254793.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "HDB.BA",
+       "symbol": "BRKB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.4117
+       "sentiment_score": 0.032975
       },
       {
-       "symbol": "SBIN.BO",
+       "symbol": "BRKBD.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
+       "country": "ar",
+       "sentiment_score": 0.032975
       },
       {
-       "symbol": "PNB.BO",
+       "symbol": "BRKBB.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
+       "country": "ar",
+       "sentiment_score": 0.032975
       }
      ]
     }
@@ -1984,17 +1899,95 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T01:38:18.000000Z",
-     "title": "Iraq-Saudi Diplomacy and Japan’s Market Shifts: Watami Privatizes and Gaming Giants Face GTA VI",
-     "description": "The Iraqi Foreign Ministry has detailed new efforts to expand state authority following high-level discussions with Saudi Arabian officials. Prime Minister",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/iraq-saudi-diplomacy-and-japans-market-shifts-watami-privatizes-and-gaming-giants-face-gta-vi/75796/",
+     "published_at": "2026-12-06T09:41:39.000000Z",
+     "title": "The Economist: Lessons for boards from Nvidia and Berkshire Hathaway",
+     "description": "Nvidia’s boardroom scandal highlights the need for stronger corporate governance, independent directors and greater accountability.",
+     "source": "biznews.com",
+     "url": "https://www.biznews.com/global-investing/economist-lessons-boards-nvidia-berkshire",
+     "entities": [
+      {
+       "symbol": "BRKB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.10115
+      },
+      {
+       "symbol": "BRKBD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.10115
+      },
+      {
+       "symbol": "BRKBB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.10115
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T09:40:34.000000Z",
+     "title": "New NFO: HDFC Mutual Fund launches H-SIF Equity Ex-Top 100 Long-Short Fund; know offer period, minimum investment amount",
+     "description": "New NFO alert! HDFC Mutual Fund launched H-SIF Equity Ex-Top 100 Long-Short Fund, an open-ended investment strategy investing in equity and equity-related instruments including limited short exposure in equity through derivative instruments of stocks other than large cap stocks.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/nfo-hdfc-mutual-fund-launch-h-sif-equity-ex-top-100-long-short-fund-offer-period-4-18-dec-minimum-invest-amount-10-lakh-11796533800218.html",
+     "entities": [
+      {
+       "symbol": "HHOF1140DG.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HHOF1140RG.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HBANKETF.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T09:34:44.000000Z",
+     "title": "financial loss: SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds",
+     "description": "SpiceJet has reported a standalone loss of Rs 704.61 crore for the March quarter of FY26. The airline's revenue from operations also declined sharply compared to the previous year, resulting in a full-year loss. SpiceJet has suspended scheduled flights until December 10 due to ongoing operational ch",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms",
+     "entities": [
+      {
+       "symbol": "SPICEJET.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.132229
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T09:15:31.000000Z",
+     "title": "Invest Telagnana Global Summit 2026: Govt to unveil 13 policies, 51 industrial parks",
+     "description": "Telangana to unveil 13 policies, 51 industrial parks at Invest Telangana Summit, attracting global delegates across tech, defense, and industry.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/invest-telagnana-global-summit-2026-govt-to-unveil-13-policies-51-industrial-parks/article71783398.ece",
      "entities": [
       {
        "symbol": "SONY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5994
+       "sentiment_score": 0
       }
      ]
     }
@@ -2002,95 +1995,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T00:47:27.000000Z",
-     "title": "Xcel’s Earnings Target Points Higher. Can It Outrun Rising Interest Costs?",
-     "description": "Xcel Energy Inc. (NASDAQ:XEL) is seventh in our 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/xcels-earnings-target-points-higher-can-it-outrun-rising-interest-costs-1874734/",
+     "published_at": "2026-12-06T08:00:00.000000Z",
+     "title": "Tapestry's CEO turned Coach into a $7B hit. Kate Spade is her next test",
+     "description": "Crevoiserat is betting that '90s nostalgia and a slimmed-down lineup can win Gen Z over to a brand whose sales have fallen 26% since 2022.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/2026/12/06/tapestry-ceo-coach-kate-spade-turnaround/",
      "entities": [
       {
-       "symbol": "XEL",
+       "symbol": "COH",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6326
+       "sentiment_score": -0.3182
       },
       {
-       "symbol": "XEL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.6326
-      },
-      {
-       "symbol": "0M1R.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.6326
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T00:46:45.000000Z",
-     "title": "AEP Has a $100 Billion Building Plan. When Will New Power Demand Pay Off?",
-     "description": "In the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027, American Electric Power Company, Inc. (NASDAQ:AEP) takes ninth place.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/aep-has-a-100-billion-building-plan-when-will-new-power-demand-pay-off-1874729/",
-     "entities": [
-      {
-       "symbol": "AEP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3744
-      },
-      {
-       "symbol": "AEPPZ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3744
-      },
-      {
-       "symbol": "AEP.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.3744
-      },
-      {
-       "symbol": "0HEC.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.3744
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T00:46:19.000000Z",
-     "title": "Southern’s Earnings Rose. Can Its Nuclear Upgrades Add More Growth?",
-     "description": "Our new list of the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027 places The Southern Company (NYSE:SO) tenth among utilities favored by hedge funds.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/southerns-earnings-rose-can-its-nuclear-upgrades-add-more-growth-1874727/",
-     "entities": [
-      {
-       "symbol": "SO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7884
-      },
-      {
-       "symbol": "SOT.DE",
+       "symbol": "COY.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.7884
-      },
-      {
-       "symbol": "0L8A.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.7884
+       "sentiment_score": 0.34453
       }
      ]
     }
@@ -2098,29 +2019,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T00:45:53.000000Z",
-     "title": "NRG Fell 35% Despite Stronger Earnings. What Does Its 2027 Outlook Say?",
-     "description": "We ranked NRG Energy, Inc. (NYSE:NRG) eighth in the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027. Data centers are adding demand, but financing and delivery schedules matter.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/nrg-fell-35-despite-stronger-earnings-what-does-its-2027-outlook-say-1874731/",
+     "published_at": "2026-12-06T07:38:14.000000Z",
+     "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade",
+     "description": "Adani Ports has acquired Karanja Terminal for  ₹682.01 crore through the insolvency resolution process. The company plans to invest over  ₹2,000 crore in the facility over the next decade, doubling its annual cargo-handling capacity to 10 million metric tonnes.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
      "entities": [
       {
-       "symbol": "NRG",
+       "symbol": "CANBK.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2339
-      },
-      {
-       "symbol": "NRA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.2339
-      },
-      {
-       "symbol": "0K4C.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2339
+       "country": "in",
+       "sentiment_score": 0.6124
       }
      ]
     }
@@ -2128,53 +2037,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T00:38:18.000000Z",
-     "title": "Global Market Pulse: Geopolitical Tensions Rise Amid Corporate Settlements and Tech Security Shifts",
-     "description": "Apollo Global Management (APO) has reached a $58 million settlement to resolve allegations that its founders—Leon Black, Josh Harris, and Marc Rowan—received",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-market-pulse-geopolitical-tensions-rise-amid-corporate-settlements-and-tech-security-shifts/75794/",
-     "entities": [
-      {
-       "symbol": "EJPRF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5423
-      },
-      {
-       "symbol": "CPNG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4588
-      },
-      {
-       "symbol": "EJPRY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5423
-      },
-      {
-       "symbol": "9020.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T23:09:46.000000Z",
-     "title": "MediWound Ltd. (MDWD) EscharEx Phase III VALUE Study and Commercial Opportunity - Slideshow",
-     "description": "2026-12-05. The following slide deck was published by MediWound Ltd.",
+     "published_at": "2026-12-06T07:06:44.000000Z",
+     "title": "Danone: Strong Fundamentals, Why I'm Raising My PT For 2027",
+     "description": "Danone meets all three quality criteria, including a well-covered dividend, but neither valuation criterion, earning 3/5 stars.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975145-mediwound-ltd-mdwd-escharex-phase-iii-value-study-and-commercial-opportunity-slideshow",
+     "url": "https://seekingalpha.com/article/4975168-danone-strong-fundamentals-why-im-raising-my-pt-for-2027",
      "entities": [
       {
-       "symbol": "MDWD",
+       "symbol": "CAPD.L",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7125
+       "country": "gb",
+       "sentiment_score": -0.4767
       }
      ]
     }
@@ -2182,59 +2055,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T21:50:31.000000Z",
-     "title": "(TSLA, INTC) Tesla Explores Intel Foundry for AI Chip Production",
-     "description": "Tesla Inc (NASDAQ: TSLA) was reported to have held talks with Intel Corp (INTC) about having Intel's foundry manufacture its AI chips, a p",
+     "published_at": "2026-12-06T06:53:21.000000Z",
+     "title": "UBS Flags Tech Valuation Risks, Eyes NVDA and MU",
+     "description": "UBS said the sharp selloff in technology stocks has opened buying opportunities in some names, while warning that sector volatility and un",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241443/tsla-intc-tesla-explores-intel-foundry-for-ai-chip-production",
+     "url": "https://www.gurufocus.com/news/9241461/ubs-flags-tech-valuation-risks-eyes-nvda-and-mu",
      "entities": [
       {
-       "symbol": "TSLA",
+       "symbol": "NVDA.MI",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.336386
+       "country": "it",
+       "sentiment_score": 0.136567
       },
       {
-       "symbol": "TSLA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.336386
-      },
-      {
-       "symbol": "TSLAD.BA",
+       "symbol": "NVDAD.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.336386
+       "sentiment_score": 0.136567
       },
       {
-       "symbol": "TSLAC.BA",
+       "symbol": "NVDAC.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.336386
-      },
-      {
-       "symbol": "INTCD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.197075
-      },
-      {
-       "symbol": "INTCCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.197075
-      },
-      {
-       "symbol": "TL0.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.336386
-      },
-      {
-       "symbol": "TSLA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.336386
+       "sentiment_score": 0.136567
       }
      ]
     }
@@ -2242,35 +2085,47 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T20:27:22.000000Z",
-     "title": "Weekend Market Report: Four Days of Gains, One Bad Headline, and We’re Back to Square One",
-     "description": "The Week in One Sentence For four days, the bulls had the ball. SPY climbed above 739 by midweek, chips ran hard, and the AI trade looked like it was healing from November's beating. Then the Wall Street Journal published a story about OpenAI's revenue Thursday night, and by…",
-     "source": "upsidetrader.com",
-     "url": "https://www.upsidetrader.com/2026/12/05/weekend-market-report-four-days-of-gains-one-bad-headline-and-were-back-to-square-one/",
+     "published_at": "2026-12-06T06:52:45.000000Z",
+     "title": "CoreWeave (CRWV): $4.3B Delayed Draw Term Loan Fuels AI Compute Expansion",
+     "description": "CoreWeave Inc. (NASDAQ: CRWV) secured a $4.3 billion delayed draw term loan to meet demand from contracted customers and fund further expa",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241460/coreweave-crwv-43b-delayed-draw-term-loan-fuels-ai-compute-expansion",
      "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6597
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T06:51:43.000000Z",
+     "title": "MU Stock $727.08: Fed and Broadcom Both on Wednesday",
+     "description": "Micron closed at $727.08, up 12.4% on the week. The Fed and Broadcom's results both land Wednesday 9 Dec, before MU reports 17 Dec. Bull $761, bear $690.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/micron-mu-stock-727-sunday-fed-and-broadcom-results-wednesday-bull-761-bear-690/",
+     "entities": [
+      {
+       "symbol": "MU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
       {
        "symbol": "AVGO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3772
-      },
-      {
-       "symbol": "IBKR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7964
+       "sentiment_score": -0.04401
       },
       {
        "symbol": "AVGOP",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3772
-      },
-      {
-       "symbol": "CIEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.7269
+       "sentiment_score": -0.04401
       }
      ]
     }
@@ -2278,35 +2133,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T19:55:57.000000Z",
-     "title": "Mercedes-Benz (MBGYY) Secures €7B German Investment Pact With Labor Deal",
-     "description": "Mercedes-Benz Group AG (MBGYY) announced a five-year collective bargaining agreement with labor representatives that commits more than €",
+     "published_at": "2026-12-06T06:51:38.000000Z",
+     "title": "ASML, GSK: Morgan Stanley Sees European Stocks Rebounding",
+     "description": "Morgan Stanley said its Market Stress Indicator has flashed buy signals for three straight sessions, a pattern it says has historically pr",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241441/mercedesbenz-mbgyy-secures-7b-german-investment-pact-with-labor-deal",
+     "url": "https://www.gurufocus.com/news/9241458/asml-gsk-morgan-stanley-sees-european-stocks-rebounding",
      "entities": [
       {
-       "symbol": "MBG.DE",
+       "symbol": "ASMF.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.39535
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-05T18:45:00.000000Z",
-     "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages GoodRx Holdings, Inc. Investors to Inquire About Securities Class Action Investigation - GDRX",
-     "description": "New York, New York--(Newsfile Corp. - December 5, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, continues to investigate potenti...",
-     "source": "markets.businessinsider.com",
-     "url": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-goodrx-holdings-inc.-investors-to-inquire-about-securities-class-action-investigation-gdrx-1036827029",
-     "entities": [
+       "sentiment_score": 0.8402
+      },
       {
-       "symbol": "GDRX",
+       "symbol": "ASML",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3412
+       "sentiment_score": 0.8402
+      },
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.201225
       }
      ]
     }
@@ -2314,41 +2163,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-05T18:08:16.000000Z",
-     "title": "Pakistan Security Forces Neutralize Attackers in Reko Diq Mine Hostage Rescue",
-     "description": "Pakistani security forces have successfully concluded a major hostage rescue operation at the Reko Diq mining project in Balochistan, neutralizing all seven",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/pakistan-security-forces-neutralize-attackers-in-reko-diq-mine-hostage-rescue/75792/",
+     "published_at": "2026-12-06T06:29:14.000000Z",
+     "title": "Amended Section 12A on insolvency withdrawal not to cover earlier settlements: NCLAT",
+     "description": "NCLAT rules amended Section 12A applies prospectively, not to pre-May 26, 2026 settlements; governs only new withdrawals under CIRP.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/Industry/amended-section-12a-on-insolvency-withdrawal-not-to-cover-earlier-settlements-nclat/article71783215.ece",
      "entities": [
       {
-       "symbol": "GOLD.BA",
+       "symbol": "PSB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5682
+      },
+      {
+       "symbol": "PSB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5682
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T06:20:07.000000Z",
+     "title": "Warren Buffett Is Protecting Berkshire Hathaway From Beyond The Grave",
+     "description": "Berkshire Hathaway retains its Buffett Premium after Warren Buffett's death, reflecting confidence in its cash-generating businesses and enduring culture.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975164-warren-buffett-is-protecting-berkshire-hathaway-from-beyond-the-grave",
+     "entities": [
+      {
+       "symbol": "BRKB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.311
+       "sentiment_score": -0.3818
       },
       {
-       "symbol": "GOLD",
+       "symbol": "BRKBD.BA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.311
+       "country": "ar",
+       "sentiment_score": -0.3818
       },
       {
-       "symbol": "ABX.TO",
+       "symbol": "BRKBB.BA",
        "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.311
+       "country": "ar",
+       "sentiment_score": -0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-06T06:17:28.000000Z",
+     "title": "FirstCry parent Brainbees Solutions says Swara Baby Products IPO cut from ₹800 crore to ₹631 crore — What we know",
+     "description": "IPO update: Brainbees Solutions, in a filing with the exchanges today, said that subsidiary Swara Baby Products has reduced the size of its initial public offering from earlier  ₹800 crore to  ₹631.69 crore.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html",
+     "entities": [
+      {
+       "symbol": "JMFINANCIL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4939
       },
       {
-       "symbol": "ABR.DE",
+       "symbol": "JMFINANCIL.BO",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.311
-      },
-      {
-       "symbol": "GOLDN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.311
+       "country": "in",
+       "sentiment_score": 0.4939
       }
      ]
     }
