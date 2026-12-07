@@ -1,48 +1,54 @@
 {
- "updated": "2026-12-06T19:28:32+00:00",
+ "updated": "2026-12-07T04:16:07+00:00",
  "scores": {
-  "AVGOP": 3.472,
-  "GLW": 3.382,
-  "UNFI": 3.191,
-  "CASY": 2.916,
-  "SPCX": 2.133,
-  "ONB": 2.0,
-  "SNDK": 1.938,
-  "MRNA": 1.938,
-  "CSX": 1.875,
-  "HTZ": 1.875,
-  "NAVN": 1.75,
-  "RKLB": 1.0,
-  "COH": 0.989,
-  "GIS": 0.938,
-  "BE": 0.938,
-  "TTD": 0.609,
-  "SO": 0.348,
-  "MDWD": 0.339,
-  "XEL": 0.329,
-  "ANT": 0.311
+  "GOOG": 3.535,
+  "UNFI": 3.297,
+  "CASY": 3.013,
+  "GLW": 2.691,
+  "SPCX": 2.067,
+  "CSX": 1.938,
+  "HTZ": 1.938,
+  "NAVN": 1.875,
+  "AVGOP": 1.736,
+  "HCSG": 1.556,
+  "SINA": 1.459,
+  "UEC": 1.386,
+  "APO": 1.202,
+  "ALNY": 1.0,
+  "ONB": 1.0,
+  "QUBT": 1.0,
+  "MRNA": 0.969,
+  "SNDK": 0.969,
+  "RKLB": 0.5,
+  "COH": 0.494,
+  "BE": 0.469,
+  "GIS": 0.469,
+  "TTD": 0.304
  },
  "adaptive": [
-  "AVGOP",
-  "GLW",
+  "GOOG",
   "UNFI",
   "CASY",
+  "GLW",
   "SPCX",
-  "ONB",
-  "SNDK",
-  "MRNA",
   "CSX",
   "HTZ",
   "NAVN",
+  "AVGOP",
+  "HCSG",
+  "SINA",
+  "UEC",
+  "APO",
+  "ALNY",
+  "ONB",
+  "QUBT",
+  "MRNA",
+  "SNDK",
   "RKLB",
   "COH",
-  "GIS",
   "BE",
-  "TTD",
-  "SO",
-  "MDWD",
-  "XEL",
-  "ANT"
+  "GIS",
+  "TTD"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -345,9 +351,43 @@
   "CSX": "CSX Corporation",
   "COH": "COH",
   "ONB": "Old National Bancorp",
-  "RKLB": "Rocket Lab Corp"
+  "RKLB": "Rocket Lab Corp",
+  "HCSG": "Healthcare Services Group, Inc.",
+  "SINA": "SINA",
+  "UEC": "Uranium Energy Corp.",
+  "ALNY": "Alnylam Pharmaceuticals, Inc.",
+  "QUBT": "Quantum Computing Inc."
  },
  "earn": {
+  "UEC": {
+   "t": 1796616967,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": -0.02,
+     "e": -0.0455,
+     "s": 56.04
+    },
+    {
+     "p": "2026-03-31",
+     "a": -0.03,
+     "e": -0.0404,
+     "s": 25.74
+    },
+    {
+     "p": "2026-06-30",
+     "a": -0.11,
+     "e": -0.0505,
+     "s": -117.82
+    },
+    {
+     "p": "2026-09-30",
+     "a": -0.1,
+     "e": -0.0471,
+     "s": -112.31
+    }
+   ]
+  },
   "NAVN": {
    "t": 1796555783,
    "h": [
@@ -1759,8 +1799,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-06T19:28:32+00:00",
+  "t": "2026-12-07T04:16:07+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-07T00:30:00.000000Z",
+     "title": "The Memory Blockade Springs A Leak: China's CXMT Starts Mass Producing HBM As Beijing Moves To Lock Up Chip Tech Samsung Just Licensed",
+     "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+     "source": "zerohedge.com",
+     "url": "https://www.zerohedge.com/ai/memory-blockade-springs-leak-chinas-cxmt-starts-mass-producing-hbm-beijing-moves-lock-chip-tech",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.04979
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -1775,6 +1833,24 @@
        "type": "equity",
        "country": "tw",
        "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-07T00:57:37.000000Z",
+     "title": "RBI's next move: Will repo rate rise another 50 bps to 6.50%?",
+     "description": "The Reserve Bank of India has increased the repo rate to 6% amid ongoing economic evaluations. Economists are divided on whether this rate will peak at 6.25% or 6.50%. Inflation predictions indicate a potential peak at 6.3% in November 2026 before declining significantly. Growth forecasts for FY27 h",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-raises-repo-rate-to-6-economists-debate-future-tightening-cycle-and-inflation-forecasts/articleshow/136511779.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
       }
      ]
     }
@@ -1798,16 +1874,310 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-05T16:09:23.000000Z",
-     "title": "Bank of India Flexi Cap Fund Review: Returns, SIP and Portfolio",
-     "description": "Bank of India Flexi Cap Fund excels in long-term SIP and rolling returns. Explore its portfolio, investment strategy, expense ratio, risks and suitability.",
+     "published_at": "2026-12-07T03:39:36.000000Z",
+     "title": "Clean-tech bets backfire as investors navigate AI ‘Recalibration’",
+     "description": "Green energy bets stumble as AI recalibration, rates, and policy shifts derail 2026 expectations, highlighting undervaluation and renewed opportunities.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/bank-of-india-flexi-cap-fund-review-returns-sip-performance-portfolio/article71770381.ece",
+     "url": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "APO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "JPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5346
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5346
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.7184
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T03:19:30.000000Z",
+     "title": "StanChart restores mobile banking services after major outage",
+     "description": "The bank’s websites in markets including Hong Kong, India, Singapore and Nigeria posted notices earlier about maintenance to digital services, without explaining the cause or expected duration of the disruption",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/stanchart-restores-mobile-banking-services-after-major-outage/article71785664.ece",
+     "entities": [
+      {
+       "symbol": "JPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0516
+      },
+      {
+       "symbol": "HSBC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "HSBC-PA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1531
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T03:10:48.000000Z",
+     "title": "US Stock Apps for 23-Hour Trading: Live Quotes, Earnings and NVDA Data",
+     "description": "US exchanges, including Nasdaq, moved toward five-day weeks with 23-hour trading, giving Asian investors more chances to follow US markets",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241556/us-stock-apps-for-23hour-trading-live-quotes-earnings-and-nvda-data",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.65345
+      },
+      {
+       "symbol": "SINA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:53:41.000000Z",
+     "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing",
+     "description": "Nasdaq and other big U.S. exchanges will keep markets open from Sunday night through Friday evening, with just a one-hour break each day.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/2026/12/06/stock-market-today-23-5-trading-nvidia-jensen-huang-intelligence-hearing-fed-rate-hike-fomc-meeting/",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.10358
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:50:56.000000Z",
+     "title": "Waymo Setbacks Test Alphabet's Growth Story: What GOOG Investors Should Know",
+     "description": "Waymo, the autonomous driving unit of Alphabet (GOOG), faced new regulatory and public-relations setbacks after California regulators limi",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241551/waymo-setbacks-test-alphabets-growth-story-what-goog-investors-should-know",
+     "entities": [
+      {
+       "symbol": "GOOGL.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "GOGLD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "GOOGL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "GOOG.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "GOOGCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.075433
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:50:39.000000Z",
+     "title": "US Exchanges Move to 23/5 Trading With Overnight Sessions for Asian Investors",
+     "description": "Major U.S. stock exchanges moved to a 23-hour, five-day trading schedule, adding an overnight session that creates a meaningful overlap wi",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9241550/us-exchanges-move-to-235-trading-with-overnight-sessions-for-asian-investors",
+     "entities": [
+      {
+       "symbol": "NVDAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.401
+      },
+      {
+       "symbol": "NVDAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.401
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:33:01.000000Z",
+     "title": "Travelstack’s FabHotels Vs SaaS Conundrum",
+     "description": "With the Travelstack IPO opening, investors will decide whether they want to see it as a budget hotel aggregator or a a SaaS platform",
+     "source": "inc42.com",
+     "url": "https://inc42.com/features/travelstacks-fabhotels-vs-saas-conundrum/",
+     "entities": [
+      {
+       "symbol": "HHOF1140DG.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5994
+      },
+      {
+       "symbol": "HHOF1140RG.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5994
+      },
+      {
+       "symbol": "HBANKETF.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5994
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:32:46.000000Z",
+     "title": "Expect more intraday ASX volatility: the NASDAQ just launched 23-hours-a-day trading",
+     "description": "The NASDAQ officially kicked off its new trading hours of twenty three…",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/expect-more-intraday-asx-volatility-the-nasdaq-just-launched-23-hours-a-day-trading-2026-12-07/",
+     "entities": [
+      {
+       "symbol": "WOW.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": -0.5106
+      },
+      {
+       "symbol": "NZX.NZ",
+       "type": "equity",
+       "country": "nz",
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:30:41.000000Z",
+     "title": "From Blackrock to farm robots: how this founder makes his “one shot every year” count",
+     "description": "After near-death in India, Niqo Robotics’ Jaisimha Rao bets on a $350,000 weeder for American farms",
+     "source": "the-ken.com",
+     "url": "https://the-ken.com/story/from-blackrock-to-farm-robots-how-this-founder-makes-his-one-shot-every-year-count/",
+     "entities": [
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.0516
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:30:25.000000Z",
+     "title": "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026",
+     "description": "Indian startups and tech firms cut over 4,300 jobs in 2026 while pivoting towards operational efficiency and rapid AI adoption.",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/",
+     "entities": [
+      {
+       "symbol": "HCSG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.55575
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T02:16:41.000000Z",
+     "title": "PESB recommends Anita Johri for HR director post at BSNL",
+     "description": "Johri is currently principal general manager (restructuring, staff relations, work study and inspection – HR vertical), BSNL.",
+     "source": "telecom.economictimes.indiatimes.com",
+     "url": "https://telecom.economictimes.indiatimes.com/news/industry/pesb-recommends-anita-johri-for-hr-director-post-at-bsnl/136512600",
+     "entities": [
+      {
+       "symbol": "NHPC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "NHPC.BO",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0
@@ -1818,47 +2188,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T18:35:58.000000Z",
-     "title": "Vivo Launches X Fold 6 In Malaysia For RM8,699",
-     "description": "The flagship foldable comes with promotional bundles and rebates valued at RM3,760.",
-     "source": "retailnews.asia",
-     "url": "https://retailnews.asia/vivo-launches-x-fold-6-in-malaysia-for-rm8699",
+     "published_at": "2026-12-07T01:41:38.000000Z",
+     "title": "India quant firms pay new IIT graduates Rs 2.4 crore in talent war with banks",
+     "description": "India's high-frequency trading firms are offering fresh IIT graduates annual pay packages exceeding $200,000 as competition for elite engineering and quantitative talent intensifies. QuadEye is offering up to Rs 2.4 crore, while Dutch firm Da Vinci is offering packages above $217,000, outpacing comp",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/jobs/fresher/india-quant-firms-pay-new-iit-graduates-rs-2-4-crore-in-talent-war-with-banks/articleshow/136512037.cms",
      "entities": [
       {
-       "symbol": "SONY",
+       "symbol": "INDIANB.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T17:01:09.000000Z",
-     "title": "Palantir Stock Falls 2.1% to $178: $20.4M Insider Sales",
-     "description": "Palantir closed at $177.92, down 2.12%, as AI stocks sank and Nvidia lost 7.8%. Inside the $20.4M of insider sales and a Seeking Alpha downgrade.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/palantir-stock-falls-2-1-to-178-amid-ai-sell-off-and-downgrade/",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.277
+       "country": "in",
+       "sentiment_score": 0.6908
       },
       {
-       "symbol": "AVGOP",
+       "symbol": "INDIANB.BO",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.277
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.277
+       "country": "in",
+       "sentiment_score": 0.6908
       }
      ]
     }
@@ -1866,17 +2212,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T17:00:36.000000Z",
-     "title": "Old National Bancorp (ONB) New Position in TimesSquare Q3 2026",
-     "description": "Newly initiated position in an Indiana-based regional bank with Midwest operations.Above-average return on tangible common equity supports the investment…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241503/old-national-bancorp-onb-new-position-in-timessquare-q3-2026",
+     "published_at": "2026-12-07T01:39:43.000000Z",
+     "title": "New Murchison to Acquire Tuckanarra Project from Odyssey Gold for $54.4m",
+     "description": "New Murchison Gold will acquire Tuckanarra for $54.4m from Odyssey Gold, adding 429,000oz and expanding its Murchison gold footprint.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/new-murchison-to-acquire-tuckanarra-project-from-odyssey-gold-for-dollar544m",
      "entities": [
       {
-       "symbol": "ONB",
+       "symbol": "ODY.AX",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
+       "country": "au",
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -1884,473 +2230,47 @@
    [
     "discover",
     {
-     "published_at": "2026-12-06T16:38:19.000000Z",
-     "title": "Nvidia Under DOJ Scrutiny as US Markets Launch 23/5 Trading",
-     "description": "US Attorney General Todd Blanche confirmed on Sunday that the Department of Justice is conducting investigations into Nvidia (NVDA). Speaking on ABC’s",
+     "published_at": "2026-12-07T01:38:59.000000Z",
+     "title": "Uranium Energy: Biggest U.S. Uranium Miner Barely Mines Any Uranium",
+     "description": "Uranium Energy remains unhedged and exposed to uranium spot prices, while losses, cash burn, and continued share issuance threaten returns.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975237-uranium-energy-biggest-us-uranium-miner-barely-mines-any-uranium",
+     "entities": [
+      {
+       "symbol": "U6Z.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.38585
+      },
+      {
+       "symbol": "UEC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.38585
+      },
+      {
+       "symbol": "0LJQ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.38585
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T01:38:30.000000Z",
+     "title": "Global Markets Retreat as AI Growth Fears and US Jobs Data Spark Tech Rout",
+     "description": "Global financial markets are facing a turbulent start to the week on Monday, December 7, 2026, as a \"perfect storm\" of disappointing technology",
      "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/nvidia-under-doj-scrutiny-as-us-markets-launch-23-5-trading/75812/",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-retreat-as-ai-growth-fears-and-us-jobs-data-spark-tech-rout/75826/",
      "entities": [
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.03214
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T16:17:50.000000Z",
-     "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
-     "description": "Warren Buffett’s India ties included Berkshire Hathaway’s investment in Paytm, which ended in a reported loss, and his 2011 visit to meet business & political leaders. His strongest connection was Ajit Jain, Indian-born executive Buffett credited with helping build Berkshire’s insurance business.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5763
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5763
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5763
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T16:07:37.000000Z",
-     "title": "Nvidia delays 10-Q, admits material control weaknesses",
-     "description": "Nvidia's late-filing notice admits material weaknesses in financial-reporting controls and a failure of tone at the top, its first late 10-Q since 2006.",
-     "source": "valuewalk.com",
-     "url": "https://www.valuewalk.com/nvidia-10-q-late-filing-material-weaknesses-tone-at-the-top/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.258
-      },
-      {
-       "symbol": "SMCI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0516
-      },
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": -0.258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:56:48.000000Z",
-     "title": "Corning’s Next AI Opportunity Goes Beyond the Fiber Jim Cramer Likes",
-     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and Corning Incorporated (NYSE:GLW) ranked 8th on this list.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/cornings-next-ai-opportunity-goes-beyond-the-fiber-jim-cramer-likes-1874827/",
-     "entities": [
-      {
-       "symbol": "GLW",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "GLW.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "GLW.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "0R2X.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "G1LW34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "GLW.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:56:36.000000Z",
-     "title": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
-     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and NVIDIA Corporation (NASDAQ:NVDA) ranked 9th on this list.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/nvidias-vera-rubin-rollout-puts-margins-in-focus-for-jim-cramers-stock-pick-1874823/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "NVD.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "NVDA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "NVDC34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "NVDA.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:56:16.000000Z",
-     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer’s Applied Materials Pick",
-     "description": "We just published the list of 10 Jim Cramer Stock Picks With the Most Upside Heading Into 2027, and Applied Materials, Inc. (NASDAQ:AMAT) ranked 6th on this list.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/an-extra-week-complicates-the-growth-picture-for-jim-cramers-applied-materials-pick-1874834/",
-     "entities": [
-      {
-       "symbol": "AMAT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AP2.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AMAT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "4336.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "A1MT34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:52:13.000000Z",
-     "title": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
-     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Broadcom Inc. ranked 6th. Most investors spread their bets.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/broadcom-inc-avgo-custom-ai-chips-are-booming-but-the-stock-isnt-1874829/",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "1YD.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "AVGO.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "0YXG.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "AVGO34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "AVGO.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "AVGOD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2198
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:51:49.000000Z",
-     "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
-     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and NVIDIA Corporation ranked 7th. Most investors spread their bets.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/nvidia-nvda-record-revenue-leadership-turmoil-and-a-falling-entry-price-1874824/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.01855
-      },
-      {
-       "symbol": "NVD.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.01855
-      },
-      {
-       "symbol": "NVDA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.01855
-      },
-      {
-       "symbol": "NVDC34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": -0.01855
-      },
-      {
-       "symbol": "NVDA.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.01855
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:51:21.000000Z",
-     "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls",
-     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Taiwan Semiconductor ranked 8th. Most investors spread their bets.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/taiwan-semiconductor-manufacturing-company-limited-tsm-profit-is-soaring-while-the-stock-falls-1874817/",
-     "entities": [
-      {
-       "symbol": "TSM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4404
-      },
-      {
-       "symbol": "TSMN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4404
-      },
-      {
-       "symbol": "2330.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.4404
-      },
-      {
-       "symbol": "TSM.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:50:56.000000Z",
-     "title": "Visa (V): A Payments Compounder Adapting to Stablecoins",
-     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Visa Inc. ranked 10th. Most investors spread their bets.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/visa-v-a-payments-compounder-adapting-to-stablecoins-1874779/",
-     "entities": [
-      {
-       "symbol": "V",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "3V64.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "V.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "V.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "VISA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "V.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "VD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "VC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2198
-      },
-      {
-       "symbol": "V.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "VCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.2198
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:50:27.000000Z",
-     "title": "Mastercard (MA): Services Growth Is Widening Its Margin Edge",
-     "description": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Mastercard Incorporated ranked 9th.",
-     "source": "insidermonkey.com",
-     "url": "https://www.insidermonkey.com/news/mastercard-ma-services-growth-is-widening-its-margin-edge-1874785/",
-     "entities": [
-      {
-       "symbol": "MA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "M4I.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "MA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4396
-      },
-      {
-       "symbol": "MA.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4396
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-06T15:01:22.000000Z",
-     "title": "How Credit Card Referral Bonuses Work (2026.12 Update: New Chase Sapphire Rule)",
-     "description": "[2026.12 Update] Starting January 7, 2027, you won’t earn a referral bonus when someone who already has a Chase Sapphire card uses your link to open another personal Sapphire card. This matters if you and your spouse refer each other. Say your spouse holds the Sapphire Preferred and uses your link t",
-     "source": "uscreditcardguide.com",
-     "url": "https://www.uscreditcardguide.com/credit-card-refer-friend-benefits-explained/",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.5423
+       "sentiment_score": -0.2023
       }
      ]
     }
