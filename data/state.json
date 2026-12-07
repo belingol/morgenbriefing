@@ -1,72 +1,82 @@
 {
- "updated": "2026-12-07T11:16:34+00:00",
+ "updated": "2026-12-07T15:24:13+00:00",
  "scores": {
-  "UNFI": 3.35,
-  "CASY": 3.062,
-  "SPCX": 3.034,
-  "GLW": 2.345,
-  "SRTTY": 2.0,
-  "NAVN": 1.938,
-  "GOOG": 1.768,
-  "SCBFY": 1.633,
-  "SCBFF": 1.633,
-  "FIGS": 1.527,
-  "QUBT": 1.5,
-  "ALNY": 1.5,
-  "FRBA": 1.447,
-  "EBAY": 1.437,
-  "STT": 1.355,
-  "SFTBF": 1.254,
-  "SATLF": 1.0,
-  "BHF": 1.0,
-  "SLF": 1.0,
-  "GM": 1.0,
-  "COO": 1.0,
-  "CVLT": 1.0,
-  "S": 1.0,
-  "MNST": 1.0,
-  "HTZ": 0.969,
-  "CSX": 0.969,
-  "AVGOP": 0.868,
-  "HCSG": 0.778,
-  "SINA": 0.73,
-  "UEC": 0.693,
-  "APO": 0.601,
-  "ONB": 0.5,
-  "SNDK": 0.484,
-  "MRNA": 0.484
+  "SPCX": 6.517,
+  "UNFI": 3.377,
+  "CASY": 3.086,
+  "SRTTY": 3.0,
+  "SCBFY": 2.449,
+  "SCBFF": 2.449,
+  "FIGS": 2.29,
+  "GLW": 2.173,
+  "FRBA": 2.17,
+  "EBAY": 2.156,
+  "STT": 2.032,
+  "NVO": 2.0,
+  "AD": 2.0,
+  "SFTBF": 1.881,
+  "ALNY": 1.75,
+  "QUBT": 1.75,
+  "SLF": 1.5,
+  "GM": 1.5,
+  "MNST": 1.5,
+  "SATLF": 1.5,
+  "S": 1.5,
+  "ASH": 1.0,
+  "AKAM": 1.0,
+  "MMSI": 1.0,
+  "AIR": 1.0,
+  "DAN": 1.0,
+  "BLSM": 1.0,
+  "QNT": 1.0,
+  "NTWO": 1.0,
+  "BMNR": 1.0,
+  "QXL": 1.0,
+  "HALO": 1.0,
+  "NAVN": 0.969,
+  "GOOG": 0.884,
+  "COO": 0.5,
+  "BHF": 0.5,
+  "CVLT": 0.5,
+  "CSX": 0.484,
+  "HTZ": 0.484,
+  "AVGOP": 0.434,
+  "HCSG": 0.389,
+  "SINA": 0.365,
+  "UEC": 0.346,
+  "APO": 0.3
  },
  "adaptive": [
+  "SPCX",
   "UNFI",
   "CASY",
-  "SPCX",
-  "GLW",
   "SRTTY",
-  "NAVN",
-  "GOOG",
   "SCBFY",
   "SCBFF",
   "FIGS",
-  "QUBT",
-  "ALNY",
+  "GLW",
   "FRBA",
   "EBAY",
   "STT",
+  "NVO",
+  "AD",
   "SFTBF",
-  "SATLF",
-  "BHF",
+  "ALNY",
+  "QUBT",
   "SLF",
   "GM",
-  "COO",
-  "CVLT",
-  "S",
   "MNST",
-  "HTZ",
-  "CSX",
-  "AVGOP",
-  "HCSG",
-  "SINA",
-  "UEC"
+  "SATLF",
+  "S",
+  "ASH",
+  "AKAM",
+  "MMSI",
+  "AIR",
+  "DAN",
+  "BLSM",
+  "QNT",
+  "NTWO",
+  "BMNR"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -387,9 +397,45 @@
   "BHF": "Brighthouse Financial, Inc.",
   "SLF": "Sun Life Financial Inc",
   "GM": "General Motors Co",
-  "MNST": "Monster Beverage Corporation"
+  "MNST": "Monster Beverage Corporation",
+  "AD": "Array Digital Infrastructure Inc",
+  "MMSI": "Merit Medical Systems Inc",
+  "AIR": "AAR CORP.",
+  "DAN": "Dana Inc",
+  "BLSM": "BlossomHill Therapeutics Inc",
+  "NTWO": "Newbury Street II Acquisition Corp",
+  "BMNR": "BitMine Immersion Technologies, Inc."
  },
  "earn": {
+  "MOMO": {
+   "t": 1796657053,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.851,
+     "e": 1.5555,
+     "s": -45.29
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.9,
+     "e": 1.5912,
+     "s": 19.41
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.74,
+     "e": 1.6524,
+     "s": 5.3
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.866,
+     "e": 1.3668,
+     "s": 36.52
+    }
+   ]
+  },
   "UEC": {
    "t": 1796616967,
    "h": [
@@ -1634,35 +1680,6 @@
      "a": 2.97,
      "e": 2.9604,
      "s": 0.32
-    }
-   ]
-  },
-  "MOMO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-09-30",
-     "a": 1.19,
-     "e": 1.9958,
-     "s": -40.37
-    },
-    {
-     "p": "2025-12-31",
-     "a": 0.851,
-     "e": 1.5555,
-     "s": -45.29
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.9,
-     "e": 1.5912,
-     "s": 19.41
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.74,
-     "e": 1.6524,
-     "s": 5.3
     }
    ]
   },
