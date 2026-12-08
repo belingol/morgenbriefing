@@ -1,82 +1,116 @@
 {
- "updated": "2026-12-07T15:24:13+00:00",
+ "updated": "2026-12-08T00:45:11+00:00",
  "scores": {
-  "SPCX": 6.517,
-  "UNFI": 3.377,
-  "CASY": 3.086,
-  "SRTTY": 3.0,
-  "SCBFY": 2.449,
-  "SCBFF": 2.449,
-  "FIGS": 2.29,
-  "GLW": 2.173,
-  "FRBA": 2.17,
-  "EBAY": 2.156,
-  "STT": 2.032,
-  "NVO": 2.0,
-  "AD": 2.0,
-  "SFTBF": 1.881,
-  "ALNY": 1.75,
-  "QUBT": 1.75,
-  "SLF": 1.5,
-  "GM": 1.5,
-  "MNST": 1.5,
-  "SATLF": 1.5,
-  "S": 1.5,
-  "ASH": 1.0,
-  "AKAM": 1.0,
-  "MMSI": 1.0,
-  "AIR": 1.0,
-  "DAN": 1.0,
-  "BLSM": 1.0,
-  "QNT": 1.0,
-  "NTWO": 1.0,
-  "BMNR": 1.0,
-  "QXL": 1.0,
-  "HALO": 1.0,
-  "NAVN": 0.969,
-  "GOOG": 0.884,
-  "COO": 0.5,
-  "BHF": 0.5,
-  "CVLT": 0.5,
-  "CSX": 0.484,
-  "HTZ": 0.484,
-  "AVGOP": 0.434,
-  "HCSG": 0.389,
-  "SINA": 0.365,
-  "UEC": 0.346,
-  "APO": 0.3
+  "SPCX": 12.258,
+  "IREN": 5.0,
+  "AD": 4.0,
+  "DAN": 3.5,
+  "SHOP": 3.47,
+  "UNFI": 3.39,
+  "CASY": 3.098,
+  "NVO": 3.0,
+  "ATEN": 2.539,
+  "ASH": 2.5,
+  "NXST": 2.465,
+  "ABG": 2.432,
+  "ALIT": 2.4,
+  "GME": 2.395,
+  "RVLV": 2.38,
+  "TER": 2.355,
+  "HRSHF": 2.35,
+  "TRVG": 2.0,
+  "CCOI": 2.0,
+  "ALNY": 1.875,
+  "GM": 1.75,
+  "S": 1.75,
+  "MNST": 1.75,
+  "SLF": 1.75,
+  "DLR": 1.605,
+  "HALO": 1.5,
+  "QXL": 1.5,
+  "BLSM": 1.5,
+  "QNT": 1.5,
+  "MMSI": 1.5,
+  "SRTTY": 1.5,
+  "BMNR": 1.5,
+  "AIR": 1.5,
+  "AKAM": 1.5,
+  "NTWO": 1.5,
+  "RCB": 1.369,
+  "RC": 1.369,
+  "PSNL": 1.33,
+  "BHF": 1.25,
+  "SCBFY": 1.224,
+  "SCBFF": 1.224,
+  "FIGS": 1.145,
+  "GLW": 1.087,
+  "FRBA": 1.085,
+  "EBAY": 1.078,
+  "STT": 1.016,
+  "SKHY": 1.0,
+  "WAB": 1.0,
+  "RMR": 1.0,
+  "BR": 1.0,
+  "DOOO": 1.0,
+  "AIM": 1.0,
+  "AZZ": 1.0,
+  "DJT": 1.0,
+  "PLG": 1.0,
+  "ALLE": 1.0,
+  "MOD": 1.0,
+  "ZETA": 1.0,
+  "CBRS": 1.0,
+  "LEN": 1.0,
+  "RILY": 1.0,
+  "OUST": 1.0,
+  "NTAP": 1.0,
+  "CLMB": 1.0,
+  "QIHCF": 1.0,
+  "LTH": 1.0,
+  "MSTR": 1.0,
+  "RMNI": 1.0,
+  "SGA": 1.0,
+  "PCAR": 1.0,
+  "TPC": 1.0,
+  "OLLI": 1.0,
+  "BCMXY": 1.0,
+  "SFTBF": 0.941,
+  "QUBT": 0.875,
+  "SATLF": 0.75,
+  "NAVN": 0.484,
+  "GOOG": 0.442
  },
  "adaptive": [
   "SPCX",
+  "IREN",
+  "AD",
+  "DAN",
+  "SHOP",
   "UNFI",
   "CASY",
-  "SRTTY",
-  "SCBFY",
-  "SCBFF",
-  "FIGS",
-  "GLW",
-  "FRBA",
-  "EBAY",
-  "STT",
   "NVO",
-  "AD",
-  "SFTBF",
-  "ALNY",
-  "QUBT",
-  "SLF",
-  "GM",
-  "MNST",
-  "SATLF",
-  "S",
+  "ATEN",
   "ASH",
-  "AKAM",
-  "MMSI",
-  "AIR",
-  "DAN",
+  "NXST",
+  "ABG",
+  "ALIT",
+  "GME",
+  "RVLV",
+  "TER",
+  "HRSHF",
+  "TRVG",
+  "CCOI",
+  "ALNY",
+  "GM",
+  "S",
+  "MNST",
+  "SLF",
+  "DLR",
+  "HALO",
+  "QXL",
   "BLSM",
   "QNT",
-  "NTWO",
-  "BMNR"
+  "MMSI"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -404,9 +438,303 @@
   "DAN": "Dana Inc",
   "BLSM": "BlossomHill Therapeutics Inc",
   "NTWO": "Newbury Street II Acquisition Corp",
-  "BMNR": "BitMine Immersion Technologies, Inc."
+  "BMNR": "BitMine Immersion Technologies, Inc.",
+  "IREN": "IREN Limited",
+  "SHOP": "Shopify Inc.",
+  "ATEN": "A10 Networks, Inc.",
+  "NXST": "Nexstar Media Group Inc",
+  "ABG": "Asbury Automotive Group Inc",
+  "ALIT": "Alight Inc",
+  "RVLV": "Revolve Group, Inc.",
+  "TER": "Teradyne, Inc.",
+  "HRSHF": "Haier Smart Home Co Ltd",
+  "TRVG": "Trivago NV",
+  "CCOI": "Cogent Communications Holdings, Inc.",
+  "DLR": "Digital Realty Trust, Inc.",
+  "HALO": "Halozyme Therapeutics, Inc.",
+  "ORCL": "Oracle Corporation",
+  "PLCE": "Children's Place Inc",
+  "IMPP": "Imperial Petroleum Inc"
  },
  "earn": {
+  "AZO": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 31.04,
+     "e": 32.8338,
+     "s": -5.46
+    },
+    {
+     "p": "2026-03-31",
+     "a": 27.63,
+     "e": 27.4009,
+     "s": 0.84
+    },
+    {
+     "p": "2026-06-30",
+     "a": 38.07,
+     "e": 36.6474,
+     "s": 3.88
+    },
+    {
+     "p": "2026-09-30",
+     "a": 56.05,
+     "e": 54.4026,
+     "s": 3.03
+    }
+   ]
+  },
+  "SNPS": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.9,
+     "e": 2.8331,
+     "s": 2.36
+    },
+    {
+     "p": "2026-03-31",
+     "a": 3.77,
+     "e": 3.6279,
+     "s": 3.92
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.35,
+     "e": 3.2167,
+     "s": 4.14
+    },
+    {
+     "p": "2026-09-30",
+     "a": 3.91,
+     "e": 3.7394,
+     "s": 4.56
+    }
+   ]
+  },
+  "TOL": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 2.19,
+     "e": 2.1335,
+     "s": 2.65
+    },
+    {
+     "p": "2026-06-30",
+     "a": 2.72,
+     "e": 2.5918,
+     "s": 4.95
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.97,
+     "e": 2.9604,
+     "s": 0.32
+    },
+    {
+     "p": "2026-12-31",
+     "a": 4.11,
+     "e": 4.9526,
+     "s": -17.01
+    }
+   ]
+  },
+  "UNFI": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.56,
+     "e": 0.4226,
+     "s": 32.51
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.62,
+     "e": 0.5161,
+     "s": 20.13
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.77,
+     "e": 0.7925,
+     "s": -2.84
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.69,
+     "e": 0.6242,
+     "s": 10.54
+    }
+   ]
+  },
+  "CASY": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 5.53,
+     "e": 5.2734,
+     "s": 4.87
+    },
+    {
+     "p": "2026-03-31",
+     "a": 3.49,
+     "e": 3.0491,
+     "s": 14.46
+    },
+    {
+     "p": "2026-06-30",
+     "a": 4.37,
+     "e": 3.3622,
+     "s": 29.97
+    },
+    {
+     "p": "2026-09-30",
+     "a": 7.37,
+     "e": 6.8885,
+     "s": 6.99
+    }
+   ]
+  },
+  "SUNB": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2026-06-30",
+     "a": 0.74,
+     "e": 0.7593,
+     "s": -2.54
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.18,
+     "e": 1.0569,
+     "s": 11.65
+    }
+   ]
+  },
+  "CNM": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.52,
+     "e": 0.4231,
+     "s": 22.9
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.52,
+     "e": 0.4231,
+     "s": 22.9
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.72,
+     "e": 0.6756,
+     "s": 6.57
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.94,
+     "e": 0.9337,
+     "s": 0.67
+    }
+   ]
+  },
+  "WOOF": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.06,
+     "e": 0.0163,
+     "s": 268.1
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.04,
+     "e": 0.0272,
+     "s": 47.06
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.03,
+     "e": 0.017,
+     "s": 76.47
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.27,
+     "e": 0.0703,
+     "s": 284.07
+    }
+   ]
+  },
+  "ASO": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 1.14,
+     "e": 1.0737,
+     "s": 6.17
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.97,
+     "e": 2.0853,
+     "s": -5.53
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.93,
+     "e": 0.9168,
+     "s": 1.44
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.25,
+     "e": 2.1012,
+     "s": 7.08
+    }
+   ]
+  },
+  "ORCL": {
+   "t": 1796690711,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.26,
+     "e": 1.6711,
+     "s": 35.24
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.79,
+     "e": 1.7365,
+     "s": 3.08
+    },
+    {
+     "p": "2026-06-30",
+     "a": 2.03,
+     "e": 2.0018,
+     "s": 1.41
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.92,
+     "e": 1.7738,
+     "s": 8.24
+    }
+   ]
+  },
   "MOMO": {
    "t": 1796657053,
    "h": [
@@ -1306,64 +1634,6 @@
     }
    ]
   },
-  "AZO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 31.04,
-     "e": 32.8338,
-     "s": -5.46
-    },
-    {
-     "p": "2026-03-31",
-     "a": 27.63,
-     "e": 27.4009,
-     "s": 0.84
-    },
-    {
-     "p": "2026-06-30",
-     "a": 38.07,
-     "e": 36.6474,
-     "s": 3.88
-    },
-    {
-     "p": "2026-09-30",
-     "a": 56.05,
-     "e": 54.4026,
-     "s": 3.03
-    }
-   ]
-  },
-  "SNPS": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 2.9,
-     "e": 2.8331,
-     "s": 2.36
-    },
-    {
-     "p": "2026-03-31",
-     "a": 3.77,
-     "e": 3.6279,
-     "s": 3.92
-    },
-    {
-     "p": "2026-06-30",
-     "a": 3.35,
-     "e": 3.2167,
-     "s": 4.14
-    },
-    {
-     "p": "2026-09-30",
-     "a": 3.91,
-     "e": 3.7394,
-     "s": 4.56
-    }
-   ]
-  },
   "NIO": {
    "t": 1796225850,
    "h": [
@@ -1653,201 +1923,10 @@
      "s": 5.9
     }
    ]
-  },
-  "TOL": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 4.58,
-     "e": 4.9397,
-     "s": -7.28
-    },
-    {
-     "p": "2026-03-31",
-     "a": 2.19,
-     "e": 2.1335,
-     "s": 2.65
-    },
-    {
-     "p": "2026-06-30",
-     "a": 2.72,
-     "e": 2.5918,
-     "s": 4.95
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.97,
-     "e": 2.9604,
-     "s": 0.32
-    }
-   ]
-  },
-  "UNFI": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.56,
-     "e": 0.4226,
-     "s": 32.51
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.62,
-     "e": 0.5161,
-     "s": 20.13
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.77,
-     "e": 0.7925,
-     "s": -2.84
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.69,
-     "e": 0.6242,
-     "s": 10.54
-    }
-   ]
-  },
-  "CASY": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 5.53,
-     "e": 5.2734,
-     "s": 4.87
-    },
-    {
-     "p": "2026-03-31",
-     "a": 3.49,
-     "e": 3.0491,
-     "s": 14.46
-    },
-    {
-     "p": "2026-06-30",
-     "a": 4.37,
-     "e": 3.3622,
-     "s": 29.97
-    },
-    {
-     "p": "2026-09-30",
-     "a": 7.37,
-     "e": 6.8885,
-     "s": 6.99
-    }
-   ]
-  },
-  "SUNB": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-06-30",
-     "a": 0.74,
-     "e": 0.7593,
-     "s": -2.54
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.18,
-     "e": 1.0569,
-     "s": 11.65
-    }
-   ]
-  },
-  "CNM": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 0.52,
-     "e": 0.4231,
-     "s": 22.9
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.52,
-     "e": 0.4231,
-     "s": 22.9
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.72,
-     "e": 0.6756,
-     "s": 6.57
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.94,
-     "e": 0.9337,
-     "s": 0.67
-    }
-   ]
-  },
-  "WOOF": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.06,
-     "e": 0.0163,
-     "s": 268.1
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.04,
-     "e": 0.0272,
-     "s": 47.06
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.03,
-     "e": 0.017,
-     "s": 76.47
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.27,
-     "e": 0.0703,
-     "s": 284.07
-    }
-   ]
-  },
-  "ASO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.14,
-     "e": 1.0737,
-     "s": 6.17
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.97,
-     "e": 2.0853,
-     "s": -5.53
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.93,
-     "e": 0.9168,
-     "s": 1.44
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.25,
-     "e": 2.1012,
-     "s": 7.08
-    }
-   ]
   }
  },
  "mx": {
-  "t": "2026-12-07T11:16:34+00:00",
+  "t": "2026-12-08T00:45:11+00:00",
   "a": [
    [
     "watch",
@@ -1870,17 +1949,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-07T08:10:48.000000Z",
-     "title": "PDD Stock Rated Buy With $115 Target Price in Latest Research",
-     "description": "A research house reiterated its Buy rating on PDD Holdings Inc. (NASDAQ: PDD) in its latest December coverage of China-related stocks, set",
+     "published_at": "2026-12-07T22:31:12.000000Z",
+     "title": "Chinese ADRs Mixed: (BABA) Leads Gains as (TSM) Slides",
+     "description": "Most US-listed Chinese stocks rose, with the Nasdaq Golden Dragon China Index up 1.15%, as Alibaba Group (BABA) gained 1.24% to close at $",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9241595/pdd-stock-rated-buy-with-115-target-price-in-latest-research",
+     "url": "https://www.gurufocus.com/news/9243131/chinese-adrs-mixed-baba-leads-gains-as-tsm-slides",
      "entities": [
       {
        "symbol": "PDD",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.39385
+       "sentiment_score": 0.6597
       }
      ]
     }
@@ -1888,17 +1967,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-07T05:49:15.000000Z",
-     "title": "Wall Street’s new 23-hour trading day gets underway in Asia",
-     "description": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/wall-streets-new-23-hour-trading-day-gets-underway-in-asia/article71785880.ece",
+     "published_at": "2026-12-07T22:06:33.000000Z",
+     "title": "A Look at SK hynix Inc (SKHY) After 5.8% Decline -- GF Value $174.68 vs Price $124.60",
+     "description": "SK hynix Inc (SKHY) shares fell 5.8% to $124.60, extending a softer stretch that included a 2.2% decline over the past week and a 0.9% sli",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243094/a-look-at-sk-hynix-inc-skhy-after-58-decline-gf-value-17468-vs-price-12460",
      "entities": [
       {
        "symbol": "000660.KS",
        "type": "equity",
        "country": "kr",
-       "sentiment_score": 0.4767
+       "sentiment_score": 0.36366
       }
      ]
     }
@@ -1906,17 +1985,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-07T00:30:00.000000Z",
-     "title": "The Memory Blockade Springs A Leak: China's CXMT Starts Mass Producing HBM As Beijing Moves To Lock Up Chip Tech Samsung Just Licensed",
-     "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-     "source": "zerohedge.com",
-     "url": "https://www.zerohedge.com/ai/memory-blockade-springs-leak-chinas-cxmt-starts-mass-producing-hbm-beijing-moves-lock-chip-tech",
+     "published_at": "2026-12-07T20:24:25.000000Z",
+     "title": "Can TSMC (TSM) Keep AI Growth Ahead of Its Rising Investment Bill?",
+     "description": "Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) takes ninth place in our list of 10 Most Popular Undervalued Stocks Among Hedge Funds.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/can-tsmc-tsm-keep-ai-growth-ahead-of-its-rising-investment-bill-1874990/",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "2330.TW",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.04979
+       "country": "tw",
+       "sentiment_score": 0.6444
       }
      ]
     }
@@ -1924,347 +2003,53 @@
    [
     "watch",
     {
-     "published_at": "2026-12-07T09:38:17.000000Z",
-     "title": "Eurozone Sentiment Slumps as Bank of England Unveils Digital Asset Roadmap",
-     "description": "Investor morale across the Eurozone deteriorated for the third consecutive month in December. The Sentix Investor Confidence Index fell to 0.7, down from 2.4",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/eurozone-sentiment-slumps-as-bank-of-england-unveils-digital-asset-roadmap/75841/",
-     "entities": [
-      {
-       "symbol": "9984.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.2544
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-07T08:46:03.000000Z",
-     "title": "HDFC Bank flat even as RBI MPC lifts banking index",
-     "description": "HDFC Bank steadies near ₹863 as Bank Nifty stays above 64,000 after RBI policy, with subdued volumes and a flat YTD outlook.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-drifts-flat-as-rbi-mpc-lifts-banking-index/article71786298.ece",
-     "entities": [
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2997
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-07T08:24:19.000000Z",
-     "title": "AI threats to markets are becoming real, SEBI says",
-     "description": "SEBI warns AI threats to markets are real, urges global cooperation, oversight, and human accountability amid rising cyberattacks on infrastructure.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/ai-threats-to-markets-are-becoming-real-sebi-says/article71786222.ece",
+     "published_at": "2026-12-07T14:00:01.000000Z",
+     "title": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
+     "description": "Following the RBI's 50-basis-point repo rate hike to 6%, several banks have raised lending benchmarks, potentially increasing home loan EMIs or repayment tenures. Bank of Baroda, PNB and SBI continue to advertise starting rates of 7.40%, 7.45% and 7.50%, respectively.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/home-loans-get-costlier-after-rbi-repo-rate-hike-which-banks-offer-the-lowest-interest-rates-11796649127576.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.4767
+       "sentiment_score": 0.0294
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-07T11:07:12.000000Z",
-     "title": "Tech Sector Drags on Markets as Semis Slump and Crypto Volatility Spikes",
-     "description": "The U.S. stock market opened with a cautious tone on Monday, December 7th, 2026, as investors grappled with a significant pullback in the technology and",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-drags-on-markets-as-semis-slump-and-crypto-volatility-spikes/75844/",
-     "entities": [
-      {
-       "symbol": "0KZC.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T10:49:03.000000Z",
-     "title": "VVSMF: Less Concentration Risks Than SMH, While Owning Nvidia",
-     "description": "VanEck Semiconductor UCITS ETF offers less concentration than SMH, with Nvidia at 10.36% versus 20.2% and a 9.29x earnings multiple versus 11.6x.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975353-vvsmf-less-concentration-risks-than-smh-while-owning-nvidia",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5933
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T10:26:44.000000Z",
-     "title": "AU Small Finance Bank raises $100 million from AIIB to finance small solar, EV projects",
-     "description": "The funds will be deployed to finance eligible climate-focused projects, including renewable energy, electricity transmission and distribution, battery energy storage systems and sustainable transport",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/au-small-finance-bank-raises-100-million-from-aiib-to-finance-small-solar-ev-projects/article71786584.ece",
-     "entities": [
-      {
-       "symbol": "CARBN.OL",
-       "type": "equity",
-       "country": "no",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T10:00:00.000000Z",
-     "title": "Growth & Total Return Bi-Weekly Chat 12/07/2026",
-     "description": "This article introduces GTR Chat as a new contributor on Seeking Alpha and highlights the platform's forum for dividend growth investing discussions.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4960849-growth-and-total-return-bi-weekly-chat-12072026",
-     "entities": [
-      {
-       "symbol": "MU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4509
-      },
-      {
-       "symbol": "MTE.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4509
-      },
-      {
-       "symbol": "MU.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4509
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:59:14.000000Z",
-     "title": "Cyberattacks cause LG Energy shutdown, derail Japan’s biggest IPO",
-     "description": "Efforts to safeguard systems are causing problems of their own, with Standard Chartered Plc suffering one of its most extensive digital banking service outages across key markets in Asia and Africa over the weekend.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/cyberattacks-cause-lg-energy-shutdown-derail-japans-biggest-ipo/article71786409.ece",
-     "entities": [
-      {
-       "symbol": "CRWD",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.7351
-      },
-      {
-       "symbol": "PANW",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "SCBFY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.6328
-      },
-      {
-       "symbol": "TL0.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.7351
-      },
-      {
-       "symbol": "SCBFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.6328
-      },
-      {
-       "symbol": "PANW.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "CRWD.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "TSLA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.7351
-      },
-      {
-       "symbol": "0KF5.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "STAN.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.6328
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:40:17.000000Z",
-     "title": "Fortescue secures key environmental approval for Solomon Hub data centre",
-     "description": "Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.",
-     "source": "abc.net.au",
-     "url": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022",
-     "entities": [
-      {
-       "symbol": "MLMAD.PA",
-       "type": "equity",
-       "country": "fr",
-       "sentiment_score": 0.3612
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:38:35.000000Z",
-     "title": "State Street expands GPIF partnership with research mandate",
-     "description": "State Street Corporation has been appointed by Japan’s Government Pension Investment Fund (GPIF) to provide research and analytical consulting services, expanding a relationship spanning three decades.",
-     "source": "finews.asia",
-     "url": "https://www.finews.asia/finance/45195-state-street-expands-gpif-partnership-with-research-mandate",
-     "entities": [
-      {
-       "symbol": "STT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.354625
-      },
-      {
-       "symbol": "ZYA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.354625
-      },
-      {
-       "symbol": "STT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.354625
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:38:17.000000Z",
-     "title": "Eurozone Sentiment Slumps as Bank of England Unveils Digital Asset Roadmap",
-     "description": "Investor morale across the Eurozone deteriorated for the third consecutive month in December. The Sentix Investor Confidence Index fell to 0.7, down from 2.4",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/eurozone-sentiment-slumps-as-bank-of-england-unveils-digital-asset-roadmap/75841/",
-     "entities": [
-      {
-       "symbol": "9984.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.2544
-      },
-      {
-       "symbol": "SFTBY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2544
-      },
-      {
-       "symbol": "SFTBF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2544
-      },
-      {
-       "symbol": "SOFTN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2544
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:32:18.000000Z",
-     "title": "AIIB: AIIB signs USD 1.25 billion financing agreements with 7 Indian institutions for renewable energy",
-     "description": "The Asian Infrastructure Investment Bank has signed financing agreements totalling USD 1.25 billion with Indian financial institutions. These funds will support investments in renewable energy, sustainable transportation, and battery storage systems. The focus will be on addressing climate goals whi",
+     "published_at": "2026-12-07T13:48:42.000000Z",
+     "title": "OYO IPO at 30% discount to unlisted price: Why pre-IPO investors face a costly reality check",
+     "description": "OYO parent PRISM has priced its IPO at Rs 12-13 per share, nearly 30% below unlisted market quotes. The pricing highlights growing risks in India's unlisted share market, following similar valuation shocks for HDB Financial, Tata Capital and NSDL investors.",
      "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/aiib-signs-usd-1-25-billion-financing-agreements-with-7-indian-institutions-for-renewable-energy/articleshow/136522059.cms",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-at-30-discount-to-unlisted-price-why-pre-ipo-investors-face-a-costly-reality-check/articleshow/136531787.cms",
      "entities": [
       {
-       "symbol": "UNIONBANK.NS",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21075
-      },
-      {
-       "symbol": "FRBA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4467
-      },
-      {
-       "symbol": "CARBN.OL",
-       "type": "equity",
-       "country": "no",
-       "sentiment_score": 0.8221
+       "sentiment_score": 0.296
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-07T09:32:08.000000Z",
-     "title": "FPOs clock ₹1.14 crore sales in trade fair; big demand for desi cow ghee, honey",
-     "description": "FPOs at Delhi trade fair clock ₹1.14 crore sales, led by ghee, honey, nuts, and value-added products amid strong consumer demand.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/agri-business/fpos-clock-114-crore-sales-in-trade-fair-big-demand-for-desi-cow-ghee-honey/article71786362.ece",
+     "published_at": "2026-12-07T12:36:35.000000Z",
+     "title": "Heavyweight IPOs float thinner stakes in India's primary market",
+     "description": "India's largest initial public offerings are floating significantly smaller stakes to the public, driven by high valuations, promoter retention strategies, and revised regulatory frameworks that permit lower minimum dilutions for mega-cap firms.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/heavyweight-ipos-float-thinner-stakes-in-india-primary-market/20261207.htm",
      "entities": [
       {
-       "symbol": "FIGS",
+       "symbol": "RELIANCE.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5267
+       "country": "in",
+       "sentiment_score": 0.6133
       }
      ]
     }
@@ -2272,26 +2057,14 @@
    [
     "discover",
     {
-     "published_at": "2026-12-07T09:31:32.000000Z",
-     "title": "ZOZO, Inc. (SRTTY) Q2 2026 Earnings Call Transcript",
-     "description": "ZOZO, Inc. (SRTTY) Q2 2026 Earnings Call October 29, 2026 4:40 AM EDT Company Participants Kotaro Sawada - Executive Officer, President, CEO &...",
+     "published_at": "2026-12-07T23:35:09.000000Z",
+     "title": "Cogent Communications Holdings, Inc. (CCOI) Presents at UBS Global Media and Communications Conference Transcript",
+     "description": "Cogent Communications Holdings, Inc. (CCOI) UBS Global Media and Communications Conference December 7, 2026 3:00 PM ESTCompany ParticipantsDavid Schaeffer -...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4959164-zozo-inc-srtty-q2-2026-earnings-call-transcript",
+     "url": "https://seekingalpha.com/article/4975579-cogent-communications-holdings-inc-ccoi-presents-at-ubs-global-media-and-communications",
      "entities": [
       {
-       "symbol": "3092.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SRTTY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SATLF",
+       "symbol": "CCOI",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2302,23 +2075,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-07T09:28:39.000000Z",
-     "title": "Chhattisgarh consumer panel finds PNB guilty of not transferring auctioned property; asked to refund ₹74.5 lakh",
-     "description": "The Chhattisgarh State Consumer Commission has held PNB guilty of deficiency in service for failing to hand over an auctioned property despite receiving full payment. The bank has been directed to deliver possession or refund  ₹74.5 lakh with interest, besides paying compensation and costs.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/news/india/chhattisgarh-consumer-panel-finds-pnb-guilty-of-not-transferring-auctioned-property-asked-to-refund-rs-74-5-lakh-11796635010225.html",
+     "published_at": "2026-12-07T23:02:37.000000Z",
+     "title": "BRP Inc. 2027 Q3 - Results - Earnings Call Presentation",
+     "description": "2026-12-07. The following slide deck was published by BRP Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975605-brp-inc-2027-q3-results-earnings-call-presentation",
      "entities": [
       {
-       "symbol": "PNB.NS",
+       "symbol": "DOOO",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2263
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2263
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2326,41 +2093,83 @@
    [
     "discover",
     {
-     "published_at": "2026-12-07T09:22:58.000000Z",
-     "title": "Bombay High Court condoned 121-day delay in appeal against eBay's Flipkart tax ruling",
-     "description": "The Bombay High Court has condoned a 121-day delay by the Income Tax Department in challenging an ITAT ruling that exempted over Rs 2,257 crore in capital gains earned by eBay Singapore from selling Flipkart Singapore shares from Indian tax. The dispute raises questions over India-Singapore tax trea",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/finance/bombay-high-court-condoned-121-day-delay-in-appeal-against-ebays-flipkart-tax-ruling/articleshow/136521695.cms",
+     "published_at": "2026-12-07T23:00:13.000000Z",
+     "title": "Digital Realty Trust, Inc. at Wells Fargo TMT Summit Transcript",
+     "description": "Digital Realty Trust, Inc. at Wells Fargo TMT Summit Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243256/digital-realty-trust-inc-at-wells-fargo-tmt-summit-transcript",
      "entities": [
       {
-       "symbol": "EBAY",
+       "symbol": "DLR",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.437275
+       "sentiment_score": 0.6054
       },
       {
-       "symbol": "EBAY.BA",
+       "symbol": "0I9F.L",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.437275
-      },
+       "country": "gb",
+       "sentiment_score": 0.6054
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:59:55.000000Z",
+     "title": "Asbury Automotive Group (ABG)'s True Worth: A Complete Analysis of Its Market Value",
+     "description": "Asbury Automotive Group Inc (ABG) closed at $202.17, up 3.58% on the day, yet the stock has slipped 6.95% over the past three months. With Earnings Per…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243248/asbury-automotive-group-abgs-true-worth-a-complete-analysis-of-its-market-value",
+     "entities": [
       {
-       "symbol": "EBAYD.BA",
+       "symbol": "ABG",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.437275
-      },
+       "country": "us",
+       "sentiment_score": 0.431773
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:59:54.000000Z",
+     "title": "BRC Group Holdings (RILY) Plans $200M Notes Exchange Into 8% Secured Notes Due 2031",
+     "description": "BRC Group Holdings Inc (RILY) disclosed plans to exchange up to $200 million of its existing senior notes for new 8.00% secured notes matu",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243247/brc-group-holdings-rily-plans-200m-notes-exchange-into-8-secured-notes-due-2031",
+     "entities": [
       {
-       "symbol": "EBA.DE",
+       "symbol": "RMR",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.40085
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:59:30.000000Z",
+     "title": "Revolve Group (RVLV) Stock: Is the Recent Dip a Buying Opportunity?",
+     "description": "As of December 07, 2026, shares of Revolve Group Inc (RVLV) are trading at $19.73, marking a daily gain of 3.62%. However, despite this recent uptick, the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243244/revolve-group-rvlv-stock-is-the-recent-dip-a-buying-opportunity",
+     "entities": [
+      {
+       "symbol": "RVLV",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.380282
       },
       {
-       "symbol": "EBAY.MX",
+       "symbol": "RVLV.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.40085
+       "sentiment_score": 0.380282
       }
      ]
     }
@@ -2368,35 +2177,227 @@
    [
     "discover",
     {
-     "published_at": "2026-12-07T09:20:03.000000Z",
-     "title": "Axis Direct takes NRI demat account opening online",
-     "description": "Axis Direct launches online NRI demat and trading account opening for eligible Axis Bank NRE/NRO customers, enabling remote onboarding worldwide.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/axis-direct-takes-nri-demat-account-opening-online/article71786325.ece",
+     "published_at": "2026-12-07T22:59:06.000000Z",
+     "title": "Personalis (PSNL) Valuation Check: Why the Stock Looks Significantly Overvalued",
+     "description": "Shares of Personalis Inc (PSNL) rose 3.74% in the latest session, even as the stock has slipped about 9% over the past three months. The company reported…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243243/personalis-psnl-valuation-check-why-the-stock-looks-significantly-overvalued",
      "entities": [
       {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.205233
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-07T09:10:48.000000Z",
-     "title": "Shares slip in Asia, Nvidia reporting deadline looms",
-     "description": "Asian share markets slipped today as angst over Nvidia and its essential role in the circular financing of AI showed no sign of abating.",
-     "source": "rte.ie",
-     "url": "https://www.rte.ie/news/business/2026/1207/1601930-markets-asia-nvidia/",
-     "entities": [
-      {
-       "symbol": "NVDA",
+       "symbol": "PSNL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2714
+       "sentiment_score": 0.3302
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:58:49.000000Z",
+     "title": "Teradyne Inc (TER) Shares Fall 5.9% -- What GF Score of 89 Tells Investors",
+     "description": "Teradyne Inc (TER) Valuation Assessment: GF Valueâ„¢ Points to Modest UndervaluationOn December 07, 2026, Teradyne Inc (TER) shares fell 5.9% to $221.76…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243241/teradyne-inc-ter-shares-fall-59-what-gf-score-of-89-tells-investors",
+     "entities": [
+      {
+       "symbol": "TER",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3548
+      },
+      {
+       "symbol": "TEY.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.3548
+      },
+      {
+       "symbol": "TER.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.3548
+      },
+      {
+       "symbol": "0LEF.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3548
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:58:39.000000Z",
+     "title": "Ready Capital (RC) Completes 1-for-10 Reverse Stock Split, Adjusted Trading Begins Dec. 8",
+     "description": "Ready Capital Corp. (RC) finalized a ten-to-one reverse share consolidation, effective at 5:00 PM ET. The stock's split-adjusted trading b",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243239/ready-capital-rc-completes-1for10-reverse-stock-split-adjusted-trading-begins-dec-8",
+     "entities": [
+      {
+       "symbol": "RC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.369033
+      },
+      {
+       "symbol": "RCB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.369033
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:58:16.000000Z",
+     "title": "Shopify (SHOP)'s True Worth: Is the E-Commerce Giant Modestly Undervalued?",
+     "description": "As of December 07, 2026, shares of Shopify Inc (SHOP) are trading at $147.02, reflecting a daily gain of 3.78% and a modest 3-month gain of 1.33%. With an…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243238/shopify-shops-true-worth-is-the-ecommerce-giant-modestly-undervalued",
+     "entities": [
+      {
+       "symbol": "SHOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.470136
+      },
+      {
+       "symbol": "SHOP.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.470136
+      },
+      {
+       "symbol": "SHOPN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.470136
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:58:11.000000Z",
+     "title": "GameStop (GME) Q3 Earnings Preview: Collectibles Growth and eBay Talks in Focus",
+     "description": "GameStop Corp. (GME) was set to report third-quarter results after the market close on December 8, with investors focused on CEO Ryan Cohe",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243237/gamestop-gme-q3-earnings-preview-collectibles-growth-and-ebay-talks-in-focus",
+     "entities": [
+      {
+       "symbol": "GME",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.395033
+      },
+      {
+       "symbol": "GS2C.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.395033
+      },
+      {
+       "symbol": "GME.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.395033
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:57:53.000000Z",
+     "title": "Alight (ALIT) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards",
+     "description": "Value-focused investors are always on the hunt for stocks priced below their intrinsic worth, and Alight Inc (ALIT) certainly catches the eye. The stock…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243236/alight-alit-stock-a-hidden-value-trap-unpacking-the-risks-and-rewards",
+     "entities": [
+      {
+       "symbol": "ALIT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.39967
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:56:41.000000Z",
+     "title": "Nexstar Media Group (NXST)'s True Worth: Is the Stock Really Priced Right?",
+     "description": "Shares of Nexstar Media Group Inc (NXST) have climbed 4.11% in a single session and 24.02% over the past three months, bringing the stock to $217.32 as of…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243228/nexstar-media-group-nxsts-true-worth-is-the-stock-really-priced-right",
+     "entities": [
+      {
+       "symbol": "NXST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4649
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:56:03.000000Z",
+     "title": "A10 Networks (ATEN) Stock Price Surges 49%: Is It Significantly Overvalued?",
+     "description": "A10 Networks Inc (ATEN) has been on a remarkable run. The stock is trading at $36.66 per share, up 4.12% on the day and an impressive 49.4% over the past…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243226/a10-networks-aten-stock-price-surges-49-is-it-significantly-overvalued",
+     "entities": [
+      {
+       "symbol": "ATEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.539336
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-07T22:55:57.000000Z",
+     "title": "Haier Smart Home (HRSHF) Q3 Revenue Falls 10.1% to RMB 69.7 Billion",
+     "description": "Haier Smart Home Co Ltd (HRSHF) reported third-quarter GAAP earnings per share of RMB 0.50 on revenue of RMB 69.7 billion, down 10.1% from",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9243225/haier-smart-home-hrshf-q3-revenue-falls-101-to-rmb-697-billion",
+     "entities": [
+      {
+       "symbol": "600690.SS",
+       "type": "equity",
+       "country": "cn",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HRSHF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.349763
+      },
+      {
+       "symbol": "690D.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "QIHCF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
