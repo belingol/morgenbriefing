@@ -1,140 +1,184 @@
 {
- "updated": "2026-12-08T15:31:16+00:00",
+ "updated": "2026-12-08T22:34:12+00:00",
  "scores": {
-  "SPCX": 18.782,
-  "IREN": 8.375,
-  "DAN": 6.688,
-  "AD": 5.75,
-  "OUST": 4.688,
-  "MYPS": 3.893,
-  "NVO": 3.875,
-  "ASH": 3.812,
-  "TRVG": 3.75,
-  "CMGMF": 3.699,
-  "MOD": 3.625,
-  "SGA": 3.625,
-  "TYEKF": 3.511,
-  "UNFI": 3.402,
-  "PCAR": 3.375,
-  "IPOOF": 3.31,
-  "CASY": 3.109,
-  "ALGT": 3.0,
-  "CBRS": 2.875,
-  "BEPC": 2.812,
-  "DLO": 2.812,
-  "SHOP": 2.801,
-  "HSY": 2.778,
-  "EMA": 2.5,
-  "TKAMY": 2.134,
-  "CMGMY": 2.09,
-  "SLB": 2.0,
-  "FSLR": 1.995,
-  "HALO": 1.938,
-  "BMNR": 1.938,
-  "AIR": 1.938,
-  "QXL": 1.938,
-  "NTWO": 1.938,
-  "BLSM": 1.938,
-  "BHF": 1.906,
-  "OLLI": 1.875,
-  "ALLE": 1.875,
-  "DJT": 1.875,
-  "SKHY": 1.875,
-  "PLG": 1.875,
-  "AIM": 1.875,
-  "BCMXY": 1.875,
-  "WAB": 1.875,
-  "ZETA": 1.875,
-  "NTAP": 1.875,
-  "TPC": 1.875,
-  "LTH": 1.875,
-  "MSTR": 1.875,
-  "CLMB": 1.875,
-  "RMNI": 1.875,
-  "BR": 1.875,
-  "RBRK": 1.75,
-  "SNDK": 1.75,
-  "FCF": 1.75,
-  "ABNB": 1.75,
-  "GLNCY": 1.705,
-  "GOOG": 1.654,
-  "UCL": 1.5,
-  "CHTR": 1.5,
-  "ADT": 1.5,
-  "DTRUY": 1.5,
-  "SLAB": 1.5,
-  "CBOE": 1.5,
-  "RBLX": 1.5,
-  "AMBQ": 1.5,
-  "INFQ": 1.5,
-  "FISV": 1.0,
-  "DRK": 1.0,
-  "CLSK": 1.0,
-  "MOVE": 1.0,
-  "D": 1.0,
-  "RLNDF": 1.0,
-  "ILMN": 1.0,
-  "ANT": 1.0,
-  "LAES": 1.0,
-  "MNST": 0.969,
-  "GM": 0.969,
-  "SLF": 0.969,
-  "S": 0.969,
-  "ATEN": 0.953,
-  "AKAM": 0.938,
-  "QNT": 0.938,
-  "MMSI": 0.938,
-  "NXST": 0.924,
-  "ABG": 0.912,
-  "ALIT": 0.9,
-  "GME": 0.898,
-  "RVLV": 0.892,
-  "TER": 0.883,
-  "HRSHF": 0.881,
-  "NLST": 0.75,
-  "CCOI": 0.75,
-  "XE": 0.75,
-  "DLR": 0.602,
-  "RC": 0.513,
-  "RCB": 0.513,
-  "PSNL": 0.499,
-  "ALNY": 0.484,
-  "RMR": 0.375,
-  "RILY": 0.375,
-  "DOOO": 0.375,
-  "QIHCF": 0.375
+  "SPCX": 20.391,
+  "IREN": 9.188,
+  "ANT": 6.5,
+  "DAN": 6.344,
+  "SNDK": 4.875,
+  "CASY": 4.11,
+  "FITB": 4.0,
+  "SLB": 4.0,
+  "MSTR": 3.938,
+  "PCAR": 3.688,
+  "UNFI": 3.403,
+  "OUST": 3.344,
+  "EMA": 3.25,
+  "PYPL": 3.25,
+  "FITBP": 3.0,
+  "FITBI": 3.0,
+  "FITBO": 3.0,
+  "TPC": 2.938,
+  "AD": 2.875,
+  "TRVG": 2.875,
+  "D": 2.5,
+  "CBRS": 2.438,
+  "MC": 2.0,
+  "COGT": 2.0,
+  "COIN": 2.0,
+  "MYPS": 1.946,
+  "NVO": 1.938,
+  "BR": 1.938,
+  "ZETA": 1.938,
+  "AIM": 1.938,
+  "LTH": 1.938,
+  "DJT": 1.938,
+  "OLLI": 1.938,
+  "SKHY": 1.938,
+  "WAB": 1.938,
+  "ALLE": 1.938,
+  "NTAP": 1.938,
+  "ASH": 1.906,
+  "ABNB": 1.875,
+  "RBRK": 1.875,
+  "CMGMF": 1.849,
+  "MOD": 1.812,
+  "SGA": 1.812,
+  "TYEKF": 1.756,
+  "SLAB": 1.75,
+  "CHTR": 1.75,
+  "AMBQ": 1.75,
+  "RBLX": 1.75,
+  "DTRUY": 1.75,
+  "INFQ": 1.75,
+  "WSFS": 1.691,
+  "IPOOF": 1.655,
+  "SOFI": 1.545,
+  "DRK": 1.5,
+  "RLNDF": 1.5,
+  "FISV": 1.5,
+  "ILMN": 1.5,
+  "MOVE": 1.5,
+  "ALGT": 1.5,
+  "AKAM": 1.469,
+  "LULU": 1.459,
+  "USB": 1.459,
+  "FMCCI": 1.452,
+  "FMCKL": 1.452,
+  "FMCC": 1.452,
+  "GME": 1.449,
+  "BEPC": 1.406,
+  "DLO": 1.406,
+  "SHOP": 1.401,
+  "HSY": 1.389,
+  "IMUX": 1.25,
+  "TKAMY": 1.067,
+  "CMGMY": 1.045,
+  "AFRM": 1.0,
+  "AZO": 1.0,
+  "ARES": 1.0,
+  "PFG": 1.0,
+  "HLUKF": 1.0,
+  "AEC": 1.0,
+  "DCI": 1.0,
+  "DOX": 1.0,
+  "BTI": 1.0,
+  "HLBBF": 1.0,
+  "PMTS": 1.0,
+  "GAP": 1.0,
+  "CRCL": 1.0,
+  "SAIL": 1.0,
+  "QNTM": 1.0,
+  "GLXY": 1.0,
+  "LHX": 1.0,
+  "FRSH": 1.0,
+  "JOBY": 1.0,
+  "LYFT": 1.0,
+  "AVBH": 1.0,
+  "SIG": 1.0,
+  "ACHR": 1.0,
+  "TOL": 1.0,
+  "AVGOP": 1.0,
+  "SERA": 1.0,
+  "PAM": 1.0,
+  "EW": 1.0,
+  "HLUYY": 1.0,
+  "PTON": 1.0,
+  "IDN": 1.0,
+  "FSLY": 1.0,
+  "CVSA": 1.0,
+  "CHYM": 1.0,
+  "APLD": 1.0,
+  "MRCY": 1.0,
+  "FSLR": 0.998,
+  "BLSM": 0.969,
+  "AIR": 0.969,
+  "HALO": 0.969,
+  "NTWO": 0.969,
+  "BMNR": 0.969,
+  "QXL": 0.969,
+  "BHF": 0.953,
+  "PLG": 0.938,
+  "CLMB": 0.938,
+  "RMNI": 0.938,
+  "BCMXY": 0.938,
+  "FCF": 0.875,
+  "GLNCY": 0.853,
+  "GOOG": 0.827,
+  "ADT": 0.75,
+  "UCL": 0.75,
+  "CBOE": 0.75,
+  "LAES": 0.5,
+  "CLSK": 0.5,
+  "MNST": 0.484,
+  "GM": 0.484,
+  "S": 0.484,
+  "SLF": 0.484,
+  "ATEN": 0.476,
+  "QNT": 0.469,
+  "MMSI": 0.469,
+  "NXST": 0.462,
+  "ABG": 0.456,
+  "ALIT": 0.45,
+  "RVLV": 0.446,
+  "TER": 0.442,
+  "HRSHF": 0.441,
+  "CCOI": 0.375,
+  "XE": 0.375,
+  "NLST": 0.375,
+  "DLR": 0.301
  },
  "adaptive": [
   "SPCX",
   "IREN",
+  "ANT",
   "DAN",
-  "AD",
+  "SNDK",
+  "CASY",
+  "FITB",
+  "SLB",
+  "MSTR",
+  "PCAR",
+  "UNFI",
   "OUST",
+  "EMA",
+  "PYPL",
+  "FITBP",
+  "FITBI",
+  "FITBO",
+  "TPC",
+  "AD",
+  "TRVG",
+  "D",
+  "CBRS",
+  "MC",
+  "COGT",
+  "COIN",
   "MYPS",
   "NVO",
-  "ASH",
-  "TRVG",
-  "CMGMF",
-  "MOD",
-  "SGA",
-  "TYEKF",
-  "UNFI",
-  "PCAR",
-  "IPOOF",
-  "CASY",
-  "ALGT",
-  "CBRS",
-  "BEPC",
-  "DLO",
-  "SHOP",
-  "HSY",
-  "EMA",
-  "TKAMY",
-  "CMGMY",
-  "SLB",
-  "FSLR",
-  "HALO",
-  "BMNR"
+  "BR",
+  "ZETA",
+  "AIM"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -492,7 +536,18 @@
   "TKAMY": "thyssenkrupp AG",
   "CMGMY": "Chemring Group PLC",
   "SLB": "SLB N.V.",
-  "FSLR": "First Solar, Inc."
+  "FSLR": "First Solar, Inc.",
+  "FITB": "Fifth Third Bancorp",
+  "PYPL": "PayPal Holdings, Inc.",
+  "FITBP": "Fifth Third Bancorp",
+  "FITBI": "Fifth Third Bancorp",
+  "FITBO": "Fifth Third Bancorp",
+  "TPC": "Tutor Perini Corporation",
+  "D": "Dominion Energy, Inc.",
+  "MC": "Moelis & Company",
+  "COGT": "Cogent Biosciences, Inc.",
+  "BR": "Broadridge Financial Solutions Inc",
+  "AIM": "AIM ImmunoTech Inc"
  },
  "earn": {
   "AVGO": {
@@ -1964,22 +2019,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-08T11:16:23+00:00",
+  "t": "2026-12-08T22:34:12+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-08T00:30:08.000000Z",
-     "title": "Cboe Global Markets (CBOE) Expands Board to 14 Directors With Election of Jatin Mehta and Thomas Stoddard",
-     "description": "Cboe Global Markets, Inc. (CBOE) announced that its Board of Directors has elected Jatin Mehta and Thomas Stoddard as new board members, effective…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9243448/cboe-global-markets-cboe-expands-board-to-14-directors-with-election-of-jatin-mehta-and-thomas-stoddard",
+     "published_at": "2026-12-08T16:04:23.000000Z",
+     "title": "Nestle Probes Possible Cyberattack in New Swiss Incident",
+     "description": "Nestle SA is investigating what it calls a possible",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm",
      "entities": [
       {
-       "symbol": "UBSG.SW",
+       "symbol": "ROG.SW",
        "type": "equity",
        "country": "ch",
-       "sentiment_score": 0.3818
+       "sentiment_score": 0.4767
       }
      ]
     }
@@ -1987,17 +2042,35 @@
    [
     "watch",
     {
-     "published_at": "2026-12-07T06:00:04.000000Z",
-     "title": "Lonza Launches CHF 500 Million Share Buyback Program",
-     "description": "Lonza Group AG    / Key word(s): Share Buyback      Lonza Launches CHF 500 Million Share Buyback Program 07.12.2026 / 07:00 CET/CEST...",
-     "source": "markets.businessinsider.com",
-     "url": "https://markets.businessinsider.com/news/stocks/lonza-launches-chf-500-million-share-buyback-program-1036827595",
+     "published_at": "2026-12-08T12:08:58.000000Z",
+     "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
+     "description": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
      "entities": [
       {
-       "symbol": "LONN.SW",
+       "symbol": "ROG.SW",
        "type": "equity",
        "country": "ch",
-       "sentiment_score": 0.35523
+       "sentiment_score": -0.4767
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-08T11:38:12.000000Z",
+     "title": "J&J Forecasts Growth Through 2027 as US Small Business Sentiment Hits Two-Year Low",
+     "description": "Johnson & Johnson (JNJ) hosted its Enterprise Business Review today, unveiling an ambitious roadmap that targets double-digit operational sales growth by",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/jj-forecasts-growth-through-2027-as-us-small-business-sentiment-hits-two-year-low/75908/",
+     "entities": [
+      {
+       "symbol": "UBSG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2059,17 +2132,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-08T08:27:47.000000Z",
-     "title": "Bharat Forge shares surge 11% as consortium wins AMCA fighter jet project",
-     "description": "Bharat Forge-led consortium wins AMCA fighter jet project, sending stock soaring about 11% with gains for Data Patterns and BEML.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bharat-forge-shares-surge-11-as-consortium-wins-amca-fighter-jet-project/article71790489.ece",
+     "published_at": "2026-12-08T19:11:02.000000Z",
+     "title": "No more SMS alerts from banks for small transactions",
+     "description": "While HDFC Bank will discontinue SMS alerts for Unified Payments Interface (UPI) transactions of Rs 500 or less from January 1, ICICI Bank will extend the measure to small-value electronic banking transactions from January 7. Canara Bank has adopted differential thresholds, retaining SMS alerts for ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-sms-alerts-from-banks-for-small-transactions/articleshow/136572746.cms",
      "entities": [
       {
-       "symbol": "LT.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.296
+       "sentiment_score": -0.296
       }
      ]
     }
@@ -2077,17 +2150,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-08T07:34:40.000000Z",
-     "title": "HDFC Bank gains modestly despite senior banker’s exit",
-     "description": "HDFC Bank edges higher despite senior exits as year-to-date losses narrow and stock trades near highs.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-gains-modestly-despite-senior-bankers-exit/article71790479.ece",
+     "published_at": "2026-12-08T17:14:37.000000Z",
+     "title": "Axis Trustee Services seeks contempt proceedings against Yes Bank over AT-1 bond write-down",
+     "description": "Axis Trustee Services has approached the Supreme Court for contempt proceedings against Yes Bank and its executives. The bank reportedly disobeyed a court ruling regarding a write-off of AT-1 bonds. Yes Bank was required to devise a plan to reactivate these bonds following the court's judgment. The ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-trustee-services-seeks-contempt-proceedings-against-yes-bank-over-at-1-bond-write-down/articleshow/136569256.cms",
      "entities": [
       {
-       "symbol": "HDFCBANK.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.24865
+       "sentiment_score": -0.09875
       }
      ]
     }
@@ -2095,17 +2168,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-08T07:05:44.000000Z",
-     "title": "TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up",
-     "description": "Tata Consultancy Services (TCS) said it has become the first systems integrator to build custom solutions with Mistral’s Crash Dynamics model, a capability demonstrator for applying “Physics AI” in automotive engineering.",
+     "published_at": "2026-12-08T14:55:01.000000Z",
+     "title": "Residential rooftop solar capacity crosses 20 GW led by AP, UP, Maharashtra",
+     "description": "Residential rooftop solar hits 20+ GW milestone under MBY; banks urged to accelerate loans in tier-1/2 villages ahead of March 2027 deadline.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-rise-over-1-as-company-expands-ai-capabilities-through-mistral-tie-up/article71790372.ece",
+     "url": "https://www.thehindubusinessline.com/economy/residential-rooftop-solar-capacity-crosses-20-gw-led-by-ap-up-maharashtra/article71790814.ece",
      "entities": [
       {
-       "symbol": "TCS.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.1591
+       "sentiment_score": 0.62165
       }
      ]
     }
@@ -2113,14 +2186,68 @@
    [
     "discover",
     {
-     "published_at": "2026-12-08T10:55:17.000000Z",
-     "title": "AppLovin Corporation (APP) Presents at 55th Annual Nasdaq Investor Conference Transcript",
-     "description": "AppLovin Corporation (APP) 55th Annual Nasdaq Investor Conference December 8, 2026 3:30 AM ESTCompany ParticipantsAdam Foroughi - Co-Founder, CEO &...",
+     "published_at": "2026-12-08T21:55:19.000000Z",
+     "title": "BlackRock, Inc. (BLK) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+     "description": "BlackRock, Inc. (BLK) Goldman Sachs 2026 U.S.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975707-applovin-corporation-app-presents-at-55th-annual-nasdaq-investor-conference-transcript",
+     "url": "https://seekingalpha.com/article/4976000-blackrock-inc-blk-presents-at-goldman-sachs-2026-u-s-financial-services-conference-transcript",
      "entities": [
       {
-       "symbol": "APP",
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.572967
+      },
+      {
+       "symbol": "BLK.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.572967
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:55:16.000000Z",
+     "title": "Citigroup Inc. (C) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+     "description": "Citigroup Inc. (C) Goldman Sachs 2026 U.S.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975974-citigroup-inc-c-presents-at-goldman-sachs-2026-u-s-financial-services-conference-transcript",
+     "entities": [
+      {
+       "symbol": "C",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "C.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:55:12.000000Z",
+     "title": "H. Lundbeck A/S (HLBBF) Analyst/Investor Day Transcript",
+     "description": "H. Lundbeck A/S (HLBBF) Analyst/Investor Day December 8, 2026 8:00 AM ESTCompany ParticipantsMaria Alfaiate - Executive Vice President of Corporate,...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976018-h-lundbeck-a-s-hlbbf-analyst-investor-day-transcript",
+     "entities": [
+      {
+       "symbol": "HLUYY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HLUKF",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2131,17 +2258,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-08T10:53:07.000000Z",
-     "title": "Playstudios Is A Deep Value Turnaround",
-     "description": "PLAYSTUDIOS (MYPS) stock is a buy, as restructuring and lower licensing payments could support $14.4 million in FCF and $5.9 million after stock compensation.",
+     "published_at": "2026-12-08T21:45:08.000000Z",
+     "title": "Moelis & Company (MC) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+     "description": "Moelis & Company (MC) Goldman Sachs 2026 U.S. Financial Services Conference December 8, 2026 1:40 PM ESTCompany ParticipantsNavid Mahmoodzadegan -...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975709-playstudios-is-a-deep-value-turnaround",
+     "url": "https://seekingalpha.com/article/4975988-moelis-and-company-mc-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
      "entities": [
       {
-       "symbol": "MYPS",
+       "symbol": "MC",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.59515
+       "sentiment_score": 0
       }
      ]
     }
@@ -2149,35 +2276,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-08T10:10:03.000000Z",
-     "title": "USANA shares rise as company expects $180M in proceeds from Built Brands sale to Hershey",
-     "description": "USANA expects approximately $180 million in pre-tax proceeds from Hershey's acquisition of Built Brands, with closing expected in Q1 2027.",
+     "published_at": "2026-12-08T21:40:14.000000Z",
+     "title": "Fifth Third Bancorp declares $0.42 dividend",
+     "description": "Fifth Third Bancorp (FITB) declares $0.42/share quarterly dividend, in line with previous. Forward yield 3.43% Payable Jan. 15; for shareholders of record Dec.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4680243-usana-shares-rise-as-company-expects-180m-in-proceeds-from-built-brands-sale-to-hershey",
+     "url": "https://seekingalpha.com/news/4680528-fifth-third-bancorp-declares-0_42-dividend",
      "entities": [
       {
-       "symbol": "HSY.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8519
-      },
-      {
-       "symbol": "HSY",
+       "symbol": "FITB",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8519
+       "sentiment_score": 0
       },
       {
-       "symbol": "HSY.MX",
+       "symbol": "FITBI",
        "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.8519
+       "country": "us",
+       "sentiment_score": 0
       },
       {
-       "symbol": "0J4X.L",
+       "symbol": "FITBO",
        "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8519
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2185,347 +2312,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-08T10:01:50.000000Z",
-     "title": "Credo: Not The AI Value Opportunity It May Seem",
-     "description": "Credo's (CRDO) AI growth hinges on optics and memory offsetting slowing AECs, which account for 60%-70% of revenue; they could pressure 66% TTM margins.",
+     "published_at": "2026-12-08T21:38:42.000000Z",
+     "title": "Forget Search; Google's AI Supremacy Seems Inevitable",
+     "description": "Alphabet remains a Strong Buy - its integrated chips, models, cloud, and distribution support long-term AI leadership. Keep accumulating on dips.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975696-credo-not-the-ai-value-opportunity-it-may-seem",
+     "url": "https://seekingalpha.com/article/4975999-forget-search-googles-ai-supremacy-seems-inevitable",
      "entities": [
-      {
-       "symbol": "DLO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      },
-      {
-       "symbol": "BEPC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      },
-      {
-       "symbol": "OUST",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:46:17.000000Z",
-     "title": "First Solar: Recent Sell-Off, Backlog And Profitability Justify A Strong Buy",
-     "description": "The bull case for First Solar: its 44 GW, $13.5 billion backlog supports profitability; Section 45X cuts could pressure profits.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975690-first-solar-stock-recent-sell-off-backlog-profitability-justify-strong-buy",
-     "entities": [
-      {
-       "symbol": "FSLR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.32985
-      },
-      {
-       "symbol": "F3A.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.32985
-      },
-      {
-       "symbol": "FSLR.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.32985
-      },
-      {
-       "symbol": "0R06.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.32985
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:41:26.000000Z",
-     "title": "InPlay Oil: More Production, But Limited Upside",
-     "description": "InPlay Oil's (IPOOF) stock is a hold, as next year's 7% production growth guidance is set against 23% higher investment with C$257.5 million in net debt.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975685-inplay-oil-more-production-but-limited-upside",
-     "entities": [
-      {
-       "symbol": "IPOOF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.20665
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:18:35.000000Z",
-     "title": "Intellect Design Arena flags cyber attack on internal IT assets",
-     "description": "Intellect Design Arena reports cyber incident affecting internal IT assets, asserts no cloud/ critical data impact, under investigation.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/intellect-design-arena-flags-cyber-attack-on-internal-it-assets/article71790673.ece",
-     "entities": [
-      {
-       "symbol": "INTELLECT.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.41695
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:18:24.000000Z",
-     "title": "Novartis and Roche among world’s ‘most viable’ companies",
-     "description": "Several Swiss companies feature strongly in IMD business school Future Readiness Indicator.",
-     "source": "swissinfo.ch",
-     "url": "https://www.swissinfo.ch/eng/swiss-industry/novartis-and-roche-secure-top-positions-in-terms-of-future-viability/92504450",
-     "entities": [
-      {
-       "symbol": "JNJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6249
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:12:00.000000Z",
-     "title": "U.S. in talks with Glencore, First Quantum for new copper smelter - report",
-     "description": "The Financial Times reports U.S. talks with Glencore and First Quantum on an Alabama copper smelter. Read more.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4680206-us-in-talks-with-glencore-first-quantum-for-new-copper-smelter",
-     "entities": [
-      {
-       "symbol": "GLNCY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T09:09:52.000000Z",
-     "title": "JSW Steel’s November output rises 16% to 24.40 lakh tonnes",
-     "description": "JSW Steel’s November 2026 crude steel output rose 16% to 24.40 lakh tonnes, with 90% Indian capacity utilisation and strong year‑over‑year growth.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/jsw-steels-november-output-rises-16-to-2440-lakh-tonnes/article71790624.ece",
-     "entities": [
-      {
-       "symbol": "JSWSTEEL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.058875
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T08:56:52.000000Z",
-     "title": "AbbVie (ABBV) Reports Phase 3 LUNA Results for AQUIPTA in Menstrual Migraine",
-     "description": "AbbVie (NYSE: ABBV) published complete Phase 3 LUNA results for AQUIPTA (atogepant) as a seven-day preventive treatment for menstrual migr",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9244282/abbvie-abbv-reports-phase-3-luna-results-for-aquipta-in-menstrual-migraine",
-     "entities": [
-      {
-       "symbol": "ABBV",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.079183
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T08:56:28.000000Z",
-     "title": "Chemring Group (CMGMF) FY2026 Results Beat Growth Targets; Stock Trades Above GF Value™",
-     "description": "Chemring Group (CMGMF) closed fiscal 2026 with higher underlying earnings and margin expansion, and guided to faster growth in fiscal 2027",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9244281/chemring-group-cmgmf-fy2026-results-beat-growth-targets-stock-trades-above-gf-value",
-     "entities": [
-      {
-       "symbol": "CMGMY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3933
-      },
-      {
-       "symbol": "CMGMF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.466218
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T08:56:03.000000Z",
-     "title": "Thyssenkrupp (TYEKF) Lifts Adjusted EBIT 26% as FY27 Guidance Points to Modest Growth",
-     "description": "Thyssenkrupp AG (TYEKF) reported full-year results showing higher adjusted operating profit and a guided return to modest growth for FY27.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9244280/thyssenkrupp-tyekf-lifts-adjusted-ebit-26-as-fy27-guidance-points-to-modest-growth",
-     "entities": [
-      {
-       "symbol": "TKAMY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4226
-      },
-      {
-       "symbol": "TYEKF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.34063
-      },
-      {
-       "symbol": "TKA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4226
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-08T08:42:40.000000Z",
-     "title": "Walmart’s PhonePe said to plan update to IPO filing this month",
-     "description": "PhonePe plans to update its IPO draft with latest finances and begin investor meetings in early January for a potential February listing.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/walmarts-phonepe-said-to-plan-update-to-ipo-filing-this-month/article71790620.ece",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1027
-      },
       {
        "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WMT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "GOOGL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WMTD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "WMTC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WMT.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WALMARTCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "ABEA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WMT.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4834
-      },
-      {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "GOOGL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "GOOG.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "WMT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4834
+       "sentiment_score": -0.03295
       }
      ]
     }
@@ -2533,17 +2330,479 @@
    [
     "discover",
     {
-     "published_at": "2026-12-08T08:35:10.000000Z",
-     "title": "Allegiant Travel Company (ALGT) Analyst/Investor Day Transcript",
-     "description": "Allegiant Travel Company (ALGT) Analyst/Investor Day December 7, 2026 12:15 PM ESTCompany ParticipantsSherry Wilson - Managing Director of Investor...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4975601-allegiant-travel-company-algt-analyst-investor-day-transcript",
+     "published_at": "2026-12-08T21:36:53.000000Z",
+     "title": "People Moves: CFA Names Former Morningstar Exec CEO",
+     "description": "Also, RBC Asset Management hires six, WSFS replaces a COO, and Northern Trust Wealth hires a next-gen focus leader.",
+     "source": "wealthmanagement.com",
+     "url": "https://www.wealthmanagement.com/career-moves/people-moves-cfa-institute-names-former-morningstar-exec-ceo",
      "entities": [
       {
-       "symbol": "ALGT",
+       "symbol": "WSFS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6908
+      },
+      {
+       "symbol": "USB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "UB5.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "USB.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:35:23.000000Z",
+     "title": "Fifth Third Bancorp 6.875 DEP SER M declares $0.4297 dividend",
+     "description": "Fifth Third Bancorp 6.875 DEP SER M (FITB.PR.M) declares $0.4297/share quarterly dividend, in line with previous. Forward yield 6.72% Payable Jan. 1; for shareh",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4680524-fifth-third-bancorp-6_875-dep-ser-m-declares-0_4297-dividend",
+     "entities": [
+      {
+       "symbol": "FITB",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:34:34.000000Z",
+     "title": "Fifth Third Bancorp 4.95 SHS PFD K declares $0.3094 dividend",
+     "description": "Fifth Third Bancorp 4.95 SHS PFD K (FITB.PR.K) declares $0.3094/share quarterly dividend, in line with previous. Forward yield 7.3% Payable Dec. 31; for shareho",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4680523-fifth-third-bancorp-4_95-shs-pfd-k-declares-0_3094-dividend",
+     "entities": [
+      {
+       "symbol": "FITB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "FITBP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:22:28.000000Z",
+     "title": "6 predictions for the housing market as it wraps up the worst year for sales since 2011",
+     "description": "The housing market is on track for its worst sales year since 2011. Real estate economists are rolling out their predictions for what will come next.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/housing-market-predictions-2027-worst-year-for-sales-2008-crisis-2026-12",
+     "entities": [
+      {
+       "symbol": "FMCC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4522
+      },
+      {
+       "symbol": "FMCKL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4522
+      },
+      {
+       "symbol": "FMCCI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4522
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:13:52.000000Z",
+     "title": "SoFi: The Hangover Is Getting Worse (Downgrade)",
+     "description": "SoFi Technologies is downgraded to a Hold, as more hawkish rate hikes, a persistent valuation premium, and untested $12 support warrant patience.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975993-sofi-the-hangover-is-getting-worse-downgrade",
+     "entities": [
+      {
+       "symbol": "SOFI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.54455
+      },
+      {
+       "symbol": "SOFI.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.6124
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:11:47.000000Z",
+     "title": "US stocks rebound as tech stocks gain ahead of Fed rate decision",
+     "description": "Major indexes on Wall Street saw an uptick as renewed investor enthusiasm surged for technology stocks after earlier downturns. The S&P 500's tech sector proved to be the leader in this recovery, easing fears surrounding AI growth stability. Investors monitored Nvidia's stock closely, pending the fo",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms",
+     "entities": [
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2617
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.1218
+      },
+      {
+       "symbol": "MSFT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2617
+      },
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:07:16.000000Z",
+     "title": "Market Flatlines as Investors Eye GameStop Earnings and Inflation Data",
+     "description": "U.S. equity markets remained largely subdued on Tuesday, December 8th, 2026, as investors adopted a cautious stance ahead of critical economic data and",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/market-flatlines-as-investors-eye-gamestop-earnings-and-inflation-data/75939/",
+     "entities": [
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.4284
+      },
+      {
+       "symbol": "MU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "SNPS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "IMUX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      },
+      {
+       "symbol": "AZO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TSLAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.4284
+      },
+      {
+       "symbol": "TSLAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.4284
+      },
+      {
+       "symbol": "AVGO.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AVGOD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GME",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "IWM.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "COSTCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "ADBE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "LULU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "COGT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "CASY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.4284
+      },
+      {
+       "symbol": "MTE.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "SYP.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "1YD.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GS2C.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "ADB.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "33L.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "GME.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TSLA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.4284
+      },
+      {
+       "symbol": "MU.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "LULU.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "ADBE.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AVGO.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AZO.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0HJL.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0LBP.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0KZC.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.6597
+      },
+      {
+       "symbol": "0YXG.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:05:15.000000Z",
+     "title": "Intercontinental Exchange, Inc. (ICE) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+     "description": "Intercontinental Exchange, Inc. (ICE) Goldman Sachs 2026 U.S.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975977-intercontinental-exchange-inc-ice-presents-at-goldman-sachs-2026-u-s-financial-services",
+     "entities": [
+      {
+       "symbol": "ICE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.32325
+      },
+      {
+       "symbol": "ICE.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.32325
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-08T21:05:08.000000Z",
+     "title": "PayPal Holdings, Inc. (PYPL) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+     "description": "PayPal Holdings, Inc. (PYPL) 10th Annual Wells Fargo TMT Summit December 8, 2026 11:45 AM ESTCompany ParticipantsEnrique Lores - President, CEO &...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4975947-paypal-holdings-inc-pypl-presents-at-10th-annual-wells-fargo-tmt-summit-transcript",
+     "entities": [
+      {
+       "symbol": "PYPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      },
+      {
+       "symbol": "2PP.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.25
+      },
+      {
+       "symbol": "PYPL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.25
       }
      ]
     }
