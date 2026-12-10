@@ -1,178 +1,187 @@
 {
- "updated": "2026-12-09T17:56:43+00:00",
+ "updated": "2026-12-10T01:40:09+00:00",
  "scores": {
-  "SPCX": 19.799,
-  "ANT": 15.812,
-  "MOD": 7.726,
-  "LHX": 7.647,
-  "SNDK": 6.11,
-  "COIN": 4.75,
-  "SLB": 4.75,
-  "MSTR": 3.992,
-  "D": 3.812,
-  "GOOG": 3.796,
-  "FRSH": 3.625,
-  "FISV": 3.438,
-  "FSLY": 3.375,
-  "EMA": 2.906,
-  "PYPL": 2.719,
-  "AZO": 2.531,
-  "NTRS": 2.504,
-  "KMI": 2.477,
-  "CHTR": 2.469,
-  "FNV": 2.462,
-  "BNED": 2.355,
-  "COGT": 2.25,
-  "SKHY": 2.242,
-  "UNM": 2.223,
-  "TPC": 2.117,
-  "RIVN": 2.0,
-  "NRIX": 2.0,
-  "DRK": 1.938,
-  "MOVE": 1.938,
-  "RLNDF": 1.938,
-  "AKAM": 1.934,
-  "SIG": 1.875,
-  "IDN": 1.875,
-  "PFG": 1.875,
-  "SERA": 1.875,
-  "CVSA": 1.875,
-  "GLXY": 1.875,
-  "DOX": 1.875,
-  "QNTM": 1.875,
-  "ARES": 1.875,
-  "GAP": 1.875,
-  "MRCY": 1.875,
-  "DCI": 1.875,
-  "PMTS": 1.875,
-  "SAIL": 1.875,
-  "EW": 1.875,
-  "PAM": 1.875,
-  "AEC": 1.875,
-  "AVBH": 1.875,
-  "LYFT": 1.875,
-  "PTON": 1.875,
-  "CRCL": 1.875,
-  "CHYM": 1.875,
-  "APLD": 1.875,
-  "JOBY": 1.875,
-  "TOL": 1.875,
-  "ACHR": 1.875,
-  "AFRM": 1.875,
-  "FTH": 1.75,
-  "DGX": 1.75,
-  "CIFR": 1.75,
-  "MORN": 1.75,
-  "RH": 1.75,
-  "LULU": 1.695,
-  "PATH": 1.691,
-  "RIO": 1.605,
-  "NTRSO": 1.504,
-  "FITB": 1.5,
-  "QRHC": 1.5,
-  "DASH": 1.5,
-  "PDEX": 1.5,
-  "SITM": 1.5,
-  "GRRR": 1.5,
-  "LYB": 1.5,
-  "LUMN": 1.5,
-  "FTNT": 1.5,
-  "PGEN": 1.459,
-  "APO": 1.413,
-  "AON": 1.291,
-  "FMCC": 1.288,
-  "FMCCI": 1.288,
-  "FMCKL": 1.288,
-  "NNWWF": 1.248,
-  "PCAR": 1.211,
-  "CIGI": 1.175,
-  "IREN": 1.149,
-  "FITBO": 1.125,
-  "FITBP": 1.125,
-  "FITBI": 1.125,
-  "HPQ": 1.0,
-  "FCFS": 1.0,
-  "TFC": 1.0,
-  "LIDR": 1.0,
-  "BETA": 1.0,
-  "ODFL": 1.0,
-  "ASTS": 1.0,
-  "JBHT": 1.0,
-  "UPLD": 1.0,
-  "NTSK": 1.0,
-  "WDAY": 1.0,
-  "HCM": 1.0,
-  "HONA": 1.0,
-  "BMNR": 1.0,
-  "ENLV": 1.0,
-  "EBS": 1.0,
-  "NTNX": 1.0,
-  "OWL": 1.0,
-  "FEMY": 1.0,
-  "SKYA": 1.0,
-  "CHKP": 1.0,
-  "INFQ": 0.969,
-  "AMBQ": 0.969,
-  "DTRUY": 0.969,
-  "RBLX": 0.969,
-  "ILMN": 0.938,
-  "BTI": 0.875,
-  "SSUMY": 0.838,
-  "DAN": 0.793,
-  "CASY": 0.764,
-  "MC": 0.75,
-  "PD": 0.708,
-  "WSFS": 0.634,
-  "SOFI": 0.58,
-  "USB": 0.547,
-  "MEQYF": 0.5,
-  "FLEX": 0.5,
-  "RBRK": 0.484,
-  "ABNB": 0.484,
-  "SLAB": 0.469,
-  "IMUX": 0.469,
-  "GME": 0.431,
-  "UNFI": 0.425,
-  "OUST": 0.418,
-  "HLUKF": 0.375,
-  "HLBBF": 0.375,
-  "HLUYY": 0.375,
-  "AVGOP": 0.375,
-  "TRVG": 0.359,
-  "AD": 0.359,
-  "CBRS": 0.305
+  "SPCX": 13.899,
+  "ANT": 9.906,
+  "MOD": 5.863,
+  "LHX": 5.824,
+  "RIVN": 4.0,
+  "GOOG": 3.898,
+  "OWL": 3.5,
+  "COIN": 3.375,
+  "SNDK": 3.055,
+  "HFBL": 2.9,
+  "FRSH": 2.812,
+  "DASH": 2.75,
+  "FISV": 2.719,
+  "FSLY": 2.688,
+  "AVGOP": 2.634,
+  "COMP": 2.506,
+  "CHKP": 2.5,
+  "SLB": 2.375,
+  "CHTR": 2.234,
+  "SKHY": 2.121,
+  "MCHP": 2.0,
+  "JKHY": 2.0,
+  "BRZE": 2.0,
+  "MSTR": 1.996,
+  "GLXY": 1.938,
+  "LYFT": 1.938,
+  "D": 1.906,
+  "CIFR": 1.875,
+  "MORN": 1.875,
+  "FTNT": 1.75,
+  "LUMN": 1.75,
+  "QRHC": 1.75,
+  "GRRR": 1.75,
+  "LYB": 1.75,
+  "PDEX": 1.75,
+  "SITM": 1.75,
+  "GMGSF": 1.532,
+  "HCM": 1.5,
+  "FCFS": 1.5,
+  "FEMY": 1.5,
+  "BETA": 1.5,
+  "NTSK": 1.5,
+  "HPQ": 1.5,
+  "UPLD": 1.5,
+  "EBS": 1.5,
+  "ASTS": 1.5,
+  "TFC": 1.5,
+  "WDAY": 1.5,
+  "EMA": 1.453,
+  "PYPL": 1.359,
+  "AZO": 1.266,
+  "NTRS": 1.252,
+  "KMI": 1.238,
+  "FNV": 1.231,
+  "BNED": 1.177,
+  "COGT": 1.125,
+  "UNM": 1.111,
+  "TPC": 1.058,
+  "VFC": 1.0,
+  "GLOB": 1.0,
+  "PCG": 1.0,
+  "DBI": 1.0,
+  "MDCLF": 1.0,
+  "LAES": 1.0,
+  "MHO": 1.0,
+  "NEXNY": 1.0,
+  "SBKFF": 1.0,
+  "OXM": 1.0,
+  "CTAS": 1.0,
+  "BRBR": 1.0,
+  "NRIX": 1.0,
+  "AMS": 1.0,
+  "SHOP": 1.0,
+  "WHR": 1.0,
+  "RKLB": 1.0,
+  "SMR": 1.0,
+  "BROS": 1.0,
+  "TTWO": 1.0,
+  "NXPRF": 1.0,
+  "RLNDF": 0.969,
+  "MOVE": 0.969,
+  "DRK": 0.969,
+  "AKAM": 0.967,
+  "DOX": 0.938,
+  "PMTS": 0.938,
+  "AVBH": 0.938,
+  "IDN": 0.938,
+  "JOBY": 0.938,
+  "CVSA": 0.938,
+  "AEC": 0.938,
+  "SIG": 0.938,
+  "APLD": 0.938,
+  "EW": 0.938,
+  "PAM": 0.938,
+  "AFRM": 0.938,
+  "TOL": 0.938,
+  "CRCL": 0.938,
+  "MRCY": 0.938,
+  "SERA": 0.938,
+  "GAP": 0.938,
+  "PTON": 0.938,
+  "ARES": 0.938,
+  "PFG": 0.938,
+  "SAIL": 0.938,
+  "ACHR": 0.938,
+  "DCI": 0.938,
+  "QNTM": 0.938,
+  "CHYM": 0.938,
+  "RH": 0.875,
+  "FTH": 0.875,
+  "DGX": 0.875,
+  "LULU": 0.848,
+  "PATH": 0.846,
+  "RIO": 0.802,
+  "NTRSO": 0.752,
+  "FITB": 0.75,
+  "PGEN": 0.73,
+  "APO": 0.707,
+  "AON": 0.645,
+  "FMCC": 0.644,
+  "FMCKL": 0.644,
+  "FMCCI": 0.644,
+  "NNWWF": 0.624,
+  "PCAR": 0.606,
+  "CIGI": 0.588,
+  "IREN": 0.575,
+  "FITBI": 0.562,
+  "FITBP": 0.562,
+  "FITBO": 0.562,
+  "BMNR": 0.5,
+  "ENLV": 0.5,
+  "JBHT": 0.5,
+  "SKYA": 0.5,
+  "NTNX": 0.5,
+  "ODFL": 0.5,
+  "LIDR": 0.5,
+  "HONA": 0.5,
+  "RBLX": 0.484,
+  "INFQ": 0.484,
+  "DTRUY": 0.484,
+  "AMBQ": 0.484,
+  "ILMN": 0.469,
+  "BTI": 0.438,
+  "SSUMY": 0.419,
+  "DAN": 0.397,
+  "CASY": 0.382,
+  "MC": 0.375,
+  "PD": 0.354,
+  "WSFS": 0.317
  },
  "adaptive": [
   "SPCX",
   "ANT",
   "MOD",
   "LHX",
-  "SNDK",
-  "COIN",
-  "SLB",
-  "MSTR",
-  "D",
+  "RIVN",
   "GOOG",
+  "OWL",
+  "COIN",
+  "SNDK",
+  "HFBL",
   "FRSH",
+  "DASH",
   "FISV",
   "FSLY",
-  "EMA",
-  "PYPL",
-  "AZO",
-  "NTRS",
-  "KMI",
+  "AVGOP",
+  "COMP",
+  "CHKP",
+  "SLB",
   "CHTR",
-  "FNV",
-  "BNED",
-  "COGT",
   "SKHY",
-  "UNM",
-  "TPC",
-  "RIVN",
-  "NRIX",
-  "DRK",
-  "MOVE",
-  "RLNDF"
+  "MCHP",
+  "JKHY",
+  "BRZE",
+  "MSTR",
+  "GLXY",
+  "LYFT",
+  "D",
+  "CIFR",
+  "MORN",
+  "FTNT"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -566,9 +575,242 @@
   "NRIX": "Nurix Therapeutics, Inc.",
   "DRK": "Darkhorse Technologies Inc",
   "MOVE": "Corvex Inc",
-  "RLNDF": "RoyaLand Company Ltd"
+  "RLNDF": "RoyaLand Company Ltd",
+  "OWL": "Blue Owl Capital Inc.",
+  "HFBL": "Home Federal Bancorp Inc of Louisiana",
+  "COMP": "Compass Inc",
+  "MCHP": "Microchip Technology Inc",
+  "JKHY": "Jack Henry & Associates Inc",
+  "GLXY": "Galaxy Digital Inc",
+  "CIFR": "Cipher Digital Inc",
+  "MORN": "Morningstar, Inc.",
+  "NKE": "NIKE, Inc.",
+  "JBL": "Jabil Inc.",
+  "ABM": "ABM Industries Inc",
+  "MLKN": "MillerKnoll, Inc.",
+  "CULP": "Culp Inc",
+  "LAKE": "Lakeland Industries Inc",
+  "FCEL": "Fuelcell Energy Inc",
+  "MITK": "Mitek Systems Inc",
+  "DLHC": "DLH Holdings Corp",
+  "KMTS": "Kestra Medical Technologies, Ltd.",
+  "ASYS": "Amtech Systems Inc",
+  "FEIM": "Frequency Electronics Inc",
+  "GNSS": "Genasys Inc",
+  "CSBR": "Champions Oncology Inc",
+  "FWDI": "Forward Industries Inc",
+  "AXR": "AMREP Corp",
+  "ZDGE": "Zedge Inc",
+  "PFX": "PhenixFIN Corp",
+  "BLIN": "Bridgeline Digital Inc",
+  "HYFT": "Mindwalk Holdings Corp.",
+  "AREC": "American Resources Corp",
+  "OPTT": "Ocean Power Technologies Inc"
  },
  "earn": {
+  "AVGO": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 2.05,
+     "e": 2.068,
+     "s": -0.87
+    },
+    {
+     "p": "2026-06-30",
+     "a": 2.44,
+     "e": 2.4458,
+     "s": -0.24
+    },
+    {
+     "p": "2026-09-30",
+     "a": 3.32,
+     "e": 3.3013,
+     "s": 0.57
+    },
+    {
+     "p": "2026-12-31",
+     "a": 3.91,
+     "e": 3.8908,
+     "s": 0.49
+    }
+   ]
+  },
+  "ADBE": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 6.06,
+     "e": 5.9899,
+     "s": 1.17
+    },
+    {
+     "p": "2026-06-30",
+     "a": 5.96,
+     "e": 5.9385,
+     "s": 0.36
+    },
+    {
+     "p": "2026-09-30",
+     "a": 6.13,
+     "e": 6.2084,
+     "s": -1.26
+    },
+    {
+     "p": "2026-12-31",
+     "a": 6.38,
+     "e": 6.4551,
+     "s": -1.16
+    }
+   ]
+  },
+  "NKE": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.53,
+     "e": 0.3807,
+     "s": 39.22
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.35,
+     "e": 0.2848,
+     "s": 22.89
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.2,
+     "e": 0.1332,
+     "s": 50.15
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.48,
+     "e": 0.4364,
+     "s": 9.99
+    }
+   ]
+  },
+  "JBL": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.85,
+     "e": 2.7267,
+     "s": 4.52
+    },
+    {
+     "p": "2026-03-31",
+     "a": 2.69,
+     "e": 2.5329,
+     "s": 6.2
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.16,
+     "e": 3.1303,
+     "s": 0.95
+    },
+    {
+     "p": "2026-09-30",
+     "a": 4.4,
+     "e": 4.109,
+     "s": 7.08
+    }
+   ]
+  },
+  "LEN": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 1.93,
+     "e": 2.2371,
+     "s": -13.73
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.93,
+     "e": 0.9682,
+     "s": -3.95
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.24,
+     "e": 1.254,
+     "s": -1.12
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.19,
+     "e": 1.3108,
+     "s": -9.22
+    }
+   ]
+  },
+  "ABM": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.88,
+     "e": 1.0971,
+     "s": -19.79
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.83,
+     "e": 0.8812,
+     "s": -5.81
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.9,
+     "e": 0.883,
+     "s": 1.93
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.04,
+     "e": 1.0244,
+     "s": 1.52
+    }
+   ]
+  },
+  "MLKN": {
+   "t": 1796866809,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.43,
+     "e": 0.4148,
+     "s": 3.66
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.43,
+     "e": 0.459,
+     "s": -6.32
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.55,
+     "e": 0.5253,
+     "s": 4.7
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.42,
+     "e": 0.3621,
+     "s": 15.99
+    }
+   ]
+  },
   "CHWY": {
    "t": 1796839003,
    "h": [
@@ -798,64 +1040,6 @@
      "a": 1.33,
      "e": 1.3215,
      "s": 0.64
-    }
-   ]
-  },
-  "AVGO": {
-   "t": 1796728583,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.95,
-     "e": 1.8996,
-     "s": 2.65
-    },
-    {
-     "p": "2026-03-31",
-     "a": 2.05,
-     "e": 2.068,
-     "s": -0.87
-    },
-    {
-     "p": "2026-06-30",
-     "a": 2.44,
-     "e": 2.4458,
-     "s": -0.24
-    },
-    {
-     "p": "2026-09-30",
-     "a": 3.32,
-     "e": 3.3013,
-     "s": 0.57
-    }
-   ]
-  },
-  "ADBE": {
-   "t": 1796728583,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 5.5,
-     "e": 5.5024,
-     "s": -0.04
-    },
-    {
-     "p": "2026-03-31",
-     "a": 6.06,
-     "e": 5.9899,
-     "s": 1.17
-    },
-    {
-     "p": "2026-06-30",
-     "a": 5.96,
-     "e": 5.9385,
-     "s": 0.36
-    },
-    {
-     "p": "2026-09-30",
-     "a": 6.13,
-     "e": 6.2084,
-     "s": -1.26
     }
    ]
   },
@@ -2154,44 +2338,8 @@
   }
  },
  "mx": {
-  "t": "2026-12-09T17:56:43+00:00",
+  "t": "2026-12-10T01:40:09+00:00",
   "a": [
-   [
-    "watch",
-    {
-     "published_at": "2026-12-08T16:04:23.000000Z",
-     "title": "Nestle Probes Possible Cyberattack in New Swiss Incident",
-     "description": "Nestle SA is investigating what it calls a possible",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894971.htm",
-     "entities": [
-      {
-       "symbol": "ROG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-08T12:08:58.000000Z",
-     "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-     "description": "In the last quarter of the year, a wave of tech outages and warnings from officials about looming cybersecurity threats has exposed growing concerns that",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/08/894921.htm",
-     "entities": [
-      {
-       "symbol": "ROG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
    [
     "watch",
     {
@@ -2303,14 +2451,38 @@
    [
     "discover",
     {
-     "published_at": "2026-12-09T17:32:17.000000Z",
-     "title": "Nurix Therapeutics, Inc. (NRIX) Discusses Return of STAT6 Program Rights and Inflammation Strategy - Slideshow",
-     "description": "2026-12-09. The following slide deck was published by Nurix Therapeutics, Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976386-nurix-therapeutics-inc-nrix-discusses-return-of-stat6-program-rights-and-inflammation",
+     "published_at": "2026-12-10T00:45:26.000000Z",
+     "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+     "description": "Nvidia's stock prices rose after the release of its quarterly earnings report, coinciding with a drastic cut in CEO Jensen Huang's salary to just $1 annually. Amid scrutiny over personal and governance issues, the company initially postponed filing its report due to financial control lapses. Despite",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
      "entities": [
       {
-       "symbol": "NRIX",
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1564
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:45:08.000000Z",
+     "title": "Jack Henry & Associates, Inc. (JKHY) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+     "description": "Jack Henry & Associates, Inc. (JKHY) Barclays 24th Annual Global Technology Conference December 9, 2026 5:00 PM ESTCompany ParticipantsMimi Carsley -...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976516-jack-henry-and-associates-inc-jkhy-presents-at-barclays-24th-annual-global-technology",
+     "entities": [
+      {
+       "symbol": "0A6D.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "JKHY",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2321,17 +2493,245 @@
    [
     "discover",
     {
-     "published_at": "2026-12-09T17:15:00.000000Z",
-     "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
-     "description": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
-     "source": "retaildive.com",
-     "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
+     "published_at": "2026-12-10T00:35:12.000000Z",
+     "title": "Microchip Technology Incorporated (MCHP) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+     "description": "Microchip Technology Incorporated (MCHP) Barclays 24th Annual Global Technology Conference December 9, 2026 1:30 PM ESTCompany ParticipantsJ.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976536-microchip-technology-incorporated-mchp-presents-at-barclays-24th-annual-global-technology",
+     "entities": [
+      {
+       "symbol": "0K19.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "MCHP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:30:02.000000Z",
+     "title": "Broadcom: Strong Q4, Limited Upside",
+     "description": "Broadcom's custom AI chips are accelerating, with Q4 AI semiconductor revenue reaching $22.3 billion and Q1 forecast at $26 billion in a strong overall report.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976527-broadcom-strong-q4-limited-upside",
+     "entities": [
+      {
+       "symbol": "0YXG.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.27115
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.27115
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.27115
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:28:55.000000Z",
+     "title": "Astral Resources Identifies Broad Zones of Gold Mineralisation at Theia Deeps",
+     "description": "Astral Resources finds broad gold zones at Theia Deeps, including 30m at 2.01g/t, ahead of a planned 2027 resource update.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/astral-resources-identifies-broad-zones-of-gold-mineralisation-at-theia-deeps",
+     "entities": [
+      {
+       "symbol": "AAR.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:15:21.000000Z",
+     "title": "Blue Owl Capital Inc. (OWL) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
+     "description": "Blue Owl Capital Inc. (OWL) Goldman Sachs 2026 U.S.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976459-blue-owl-capital-inc-owl-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
+     "entities": [
+      {
+       "symbol": "OWL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:15:17.000000Z",
+     "title": "Nexans S.A. (NEXNY) M&A Call Transcript",
+     "description": "Nexans S.A. (NEXNY) M&A Call December 9, 2026 3:15 AM ESTCompany ParticipantsJulien Hueber - Chief Executive OfficerVincent Piquet - Chief Financial...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976524-nexans-s-a-nexny-m-and-a-call-transcript",
+     "entities": [
+      {
+       "symbol": "NXPRF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T00:14:40.000000Z",
+     "title": "Banking, cement, IT, FMCG likely to lead next rally: Raamdeo Agrawal",
+     "description": "According to Raamdeo Agrawal, ensuring stability in long-term capital gains taxation may significantly boost foreign portfolio investor inflows. After experiencing net selling trends, November 2026 saw a resurgence of interest from foreign investors. Agrawal noted that the banking and IT sectors are",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/expert-view/banking-cement-it-fmcg-likely-to-lead-next-rally-raamdeo-agrawal/articleshow/136607588.cms",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-09T23:59:01.000000Z",
+     "title": "Haranga Resources lifts Lincoln gold resource by 66% in California",
+     "description": "Hanga Resources has increased the MRE by 66% at the Lincoln gold project located within the legendary Mother Lode Gold Belt in California.",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/haranga-resources-lifts-lincoln-gold-resource-by-66-in-california-2026-12-10/",
+     "entities": [
+      {
+       "symbol": "MIN.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.6369
+      },
+      {
+       "symbol": "AND.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.6597
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-09T23:53:44.000000Z",
+     "title": "Nextdc (ASX:NXT) share price soars 18% as Goodman (ASX:GMG) and Digital Realty raid again",
+     "description": "The Nextdc Ltd (ASX:NXT) share price has jumped 18% after another share raid by Goodman Group (ASX:GMG) and Digital Realty Trust.",
+     "source": "raskmedia.com.au",
+     "url": "https://www.raskmedia.com.au/2026/12/10/nextdc-asxnxt-share-price-soars-18-as-goodman-asxgmg-and-digital-realty-raid-again/",
+     "entities": [
+      {
+       "symbol": "GMGSF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.53245
+      },
+      {
+       "symbol": "NXT.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.58097
+      },
+      {
+       "symbol": "GMG.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.53245
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-09T23:38:15.000000Z",
+     "title": "Tech Futures Rally on Chip Gains Amid Australian Cyber Disruptions",
+     "description": "U.S. equity markets saw a late-session boost on December 9, 2026, as positive earnings and regulatory progress in the semiconductor sector lifted investor",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-futures-rally-on-chip-gains-amid-australian-cyber-disruptions/76012/",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.175833
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.175833
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.575267
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-09T23:37:54.000000Z",
+     "title": "Sky Metals Appoints Ausenco as Lead Consultant for Tallebung DFS",
+     "description": "Sky Metals appoints Ausenco to lead Tallebung tin project DFS, building on PFS economics including $438m pre-tax NPV and 69% IRR.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/sky-metals-appoints-ausenco-as-lead-consultant-for-tallebung-dfs",
+     "entities": [
+      {
+       "symbol": "SKY.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.125
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-09T23:33:05.000000Z",
+     "title": "It’s not all AI doom and gloom, Gen Z’s future in the job market is bright — even without a computer science degree",
+     "description": "“Right now, we are not necessarily seeing AI taking all the jobs, we're seeing AI changing the jobs,",
+     "source": "nypost.com",
+     "url": "https://nypost.com/2026/12/09/us-news/its-not-all-ai-doom-and-gloom-gen-z-has-a-bright-future-in-the-job-market-even-without-a-computer-science-degree/",
      "entities": [
       {
        "symbol": "SONY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.128
+       "sentiment_score": 0.8505
       }
      ]
     }
@@ -2339,53 +2739,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-09T16:38:26.000000Z",
-     "title": "Global Markets Digest: Record Bond Issuance and Geopolitical Shifts Drive Sentiment",
-     "description": "US investment-grade bond sales reached a historic $2.23 trillion in 2026, surpassing the previous record set during the 2020 pandemic. This surge was largely",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-digest-record-bond-issuance-and-geopolitical-shifts-drive-sentiment/75990/",
-     "entities": [
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4939
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:33:50.000000Z",
-     "title": "UiPath: The Buying Opportunity I Have Been Waiting For, Booming Profits Ahead (Upgrade)",
-     "description": "UiPath stock is upgraded to a \"Buy\": The valuation discounts growth uncertainty, while profitability and a strong balance sheet support upside.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976324-uipath-the-buying-opportunity-i-have-been-waiting-for-booming-profits-ahead-upgrade",
-     "entities": [
-      {
-       "symbol": "PATH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6912
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:30:37.000000Z",
-     "title": "Diametric Capital, LP Opens New Position in Enlivex Ltd (ENLV)",
-     "description": "A Fresh Stake in a Micro-Cap Biotech Diametric Capital, LP (Trades, Portfolio) established a new position in Enlivex Ltd (ENLV) on 2026-09-30, acquiring…",
+     "published_at": "2026-12-09T23:28:57.000000Z",
+     "title": "A Look at Compass Inc (COMP) After 4.2% Gain -- GF Value $10.27 vs Price $11.33",
+     "description": "Compass Inc (COMP) shares rose 4.2% to $11.33, extending a 1-week gain of 1.2% and a 1-month gain of 5.0%. The stock trades well inside it",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248168/diametric-capital-lp-opens-new-position-in-enlivex-ltd-enlv",
+     "url": "https://www.gurufocus.com/news/9248950/a-look-at-compass-inc-comp-after-42-gain-gf-value-1027-vs-price-1133",
      "entities": [
       {
-       "symbol": "PGEN",
+       "symbol": "COMP",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4588
+       "sentiment_score": 0.506491
       }
      ]
     }
@@ -2393,233 +2757,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-09T16:26:21.000000Z",
-     "title": "AutoZone (AZO) Price Target Cut to $3,600 by Bank of America on FX and Margin Outlook",
-     "description": "Bank of America trimmed its price target on AutoZone Inc. (AZO) to $3,600 from $3,800 while keeping a Buy rating. Here is what the GuruFoc",
+     "published_at": "2026-12-09T23:28:43.000000Z",
+     "title": "Home Federal Bancorp (HFBL) Approves 15th Buyback for Up to 76,500 Shares",
+     "description": "Home Federal Bancorp, Inc. of Louisiana (NAS: HFBL) board of directors approved its fifteenth share repurchase program, authorizing the bu",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248166/autozone-azo-price-target-cut-to-3600-by-bank-of-america-on-fx-and-margin-outlook",
+     "url": "https://www.gurufocus.com/news/9248949/home-federal-bancorp-hfbl-approves-15th-buyback-for-up-to-76500-shares",
      "entities": [
       {
-       "symbol": "AZO",
+       "symbol": "HFBL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.15572
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:25:55.000000Z",
-     "title": "L3Harris (LHX) Wins $96M Marine Corps Panther II Satellite Terminal Contract",
-     "description": "L3Harris Technologies (NYSE: LHX) was awarded a $96 million indefinite delivery, indefinite quantity contract to keep supporting the U.S.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248165/l3harris-lhx-wins-96m-marine-corps-panther-ii-satellite-terminal-contract",
-     "entities": [
-      {
-       "symbol": "LHX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7717
-      },
-      {
-       "symbol": "HRS.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.128
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:25:32.000000Z",
-     "title": "Alphabet (GOOG) Unveils Gemini-Powered Agentic Workspace for Google Workspace",
-     "description": "Alphabet Inc. (GOOG) announced an \"agentic workspace\" that embeds its Gemini agent and specialized mini agents directly into Google Worksp",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248164/alphabet-goog-unveils-geminipowered-agentic-workspace-for-google-workspace",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7964
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.57338
-      },
-      {
-       "symbol": "ABEA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.57338
-      },
-      {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.57338
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:17:57.000000Z",
-     "title": "‘Account aggregators to support cards business growth'",
-     "description": "HDFC Bank, in collaboration with Mastercard and Times Internet, launched what it calls India’s first entertainment card. This is targeted at Gen-z consumers and other segments, offering access to movies, events and OTT subscriptions and dining out, among others. Ashish Parthasarthy, Group Head of Br",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/account-aggregators-to-support-cards-business-growth/article71796500.ece",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4033
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:15:42.000000Z",
-     "title": "Barnes & Noble Education, Inc. (BNED) Q2 2027 Earnings Call Transcript",
-     "description": "Barnes & Noble Education, Inc. (BNED) Q2 2027 Earnings Call December 9, 2026 8:30 AM ESTCompany ParticipantsChristopher Neumann - Executive VP, General...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976300-barnes-and-noble-education-inc-bned-q2-2027-earnings-call-transcript",
-     "entities": [
-      {
-       "symbol": "BNED",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3548
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:15:32.000000Z",
-     "title": "Kinder Morgan, Inc. (KMI) Presents at 25th Annual Wells Fargo Energy and Power Symposium 2026 Transcript",
-     "description": "Kinder Morgan, Inc. (KMI) 25th Annual Wells Fargo Energy and Power Symposium 2026 December 9, 2026 8:00 AM ESTCompany ParticipantsKimberly Dang - CEO &...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976301-kinder-morgan-inc-kmi-presents-at-25th-annual-wells-fargo-energy-and-power-symposium-2026",
-     "entities": [
-      {
-       "symbol": "KMI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "2KD.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:15:16.000000Z",
-     "title": "Northern Trust Corporation (NTRS) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-     "description": "Northern Trust Corporation (NTRS) Goldman Sachs 2026 U.S.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976286-northern-trust-corporation-ntrs-presents-at-goldman-sachs-2026-u-s-financial-services",
-     "entities": [
-      {
-       "symbol": "NTRS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.503567
-      },
-      {
-       "symbol": "NTRSO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.503567
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:15:13.000000Z",
-     "title": "Unum (UNM) Stock Is Down 4.1% Today Without Company News",
-     "description": "Unum Group (UNM) stock is down 4.1% today, as of 11:15 a.m. ET on Wednesday, Dec. 9, without company-specific news. Shares traded at $76.41, while the S&P…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248161/unum-unm-stock-is-down-41-today-without-company-news",
-     "entities": [
-      {
-       "symbol": "UNM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.223011
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:15:05.000000Z",
-     "title": "Aon trims 2026 margin, cash flow outlook on USI deal",
-     "description": "Aon cut 2026 margin expansion guidance to 40-50bps and free cash flow growth to low-single-digit after the USI close, holding revenue and EPS outlook.",
-     "source": "valuewalk.com",
-     "url": "https://www.valuewalk.com/aon-usi-deal-guidance-update/",
-     "entities": [
-      {
-       "symbol": "AON",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.290533
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T16:13:00.000000Z",
-     "title": "Precious Metals Stock Franco-Nevada's (TSX: FNV) (NYSE: FNV) $2.75 Billion Payout",
-     "description": "Franco-Nevada (TSX: FNV) (NYSE: FNV) agrees a $2.75 billion silver stream with Rio Tinto on its Kennecott copper operation as precious metals stocks react.",
-     "source": "investorideas.com",
-     "url": "https://www.investorideas.com/news/2026/mining/12092-precious-metals-stock-franco-nevadas-tsx-fnv-nyse-fnv-2-75-billion-payout.asp",
-     "entities": [
-      {
-       "symbol": "RIOD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.605144
-      },
-      {
-       "symbol": "FNV",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.462022
-      },
-      {
-       "symbol": "RIO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.605144
-      },
-      {
-       "symbol": "FNV.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.462022
+       "sentiment_score": 0.9001
       }
      ]
     }
