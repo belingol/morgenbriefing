@@ -1,128 +1,169 @@
 {
- "updated": "2026-12-10T11:16:21+00:00",
+ "updated": "2026-12-10T19:44:00+00:00",
  "scores": {
-  "SPCX": 10.475,
-  "OWL": 7.813,
-  "RIVN": 7.5,
-  "ANT": 6.476,
-  "MOD": 5.466,
-  "BRZE": 5.0,
-  "LHX": 4.456,
-  "GOOG": 3.974,
-  "COIN": 3.844,
-  "DASH": 3.688,
-  "CHKP": 3.625,
-  "FTNT": 3.438,
-  "GLOB": 3.25,
-  "SKHY": 3.03,
-  "TTWO": 2.75,
-  "MDU": 2.575,
-  "HFBL": 2.175,
-  "FSLY": 2.172,
-  "CHTR": 2.058,
-  "LYFT": 1.985,
-  "GLXY": 1.985,
-  "LUMN": 1.938,
-  "SITM": 1.938,
-  "GRRR": 1.938,
-  "LYB": 1.938,
-  "AVGOP": 1.882,
-  "COMP": 1.879,
-  "UPLD": 1.875,
-  "EBS": 1.875,
-  "HPQ": 1.875,
-  "TFC": 1.875,
-  "FEMY": 1.875,
-  "BETA": 1.875,
-  "HCM": 1.875,
-  "WDAY": 1.875,
-  "ASTS": 1.875,
-  "FCFS": 1.875,
-  "NTSK": 1.875,
-  "LAES": 1.75,
-  "SHOP": 1.75,
-  "SMR": 1.75,
-  "AMS": 1.75,
-  "OXM": 1.75,
-  "DBI": 1.75,
-  "MDCLF": 1.75,
-  "RKLB": 1.75,
-  "CTAS": 1.75,
-  "BROS": 1.75,
-  "PCG": 1.75,
-  "AMNF": 1.637,
-  "CORZ": 1.5,
-  "JKHY": 1.5,
-  "MCHP": 1.5,
-  "CBRL": 1.5,
-  "VKTX": 1.5,
-  "D": 1.476,
-  "ASBFY": 1.325,
-  "FRSH": 1.203,
-  "FISV": 1.179,
-  "GMGSF": 1.149,
-  "HYMTF": 1.143,
-  "ASBFF": 1.0,
-  "DGNX": 1.0,
-  "ASYS": 1.0,
-  "GWRE": 1.0,
-  "CZMWY": 1.0,
-  "FRVO": 1.0,
-  "BYAGF": 1.0,
-  "CZMWF": 1.0,
-  "NDAQ": 1.0,
-  "CIFR": 0.969,
-  "MORN": 0.969,
-  "QRHC": 0.938,
-  "PDEX": 0.938,
-  "SNDK": 0.764,
-  "WHR": 0.75,
-  "SBKFF": 0.75,
-  "NEXNY": 0.75,
-  "BRBR": 0.75,
-  "VFC": 0.75,
-  "MHO": 0.75,
-  "NXPRF": 0.75,
-  "SLB": 0.594,
-  "MSTR": 0.499,
-  "EMA": 0.363,
-  "PYPL": 0.34,
-  "AZO": 0.317,
-  "NTRS": 0.313,
-  "KMI": 0.309,
-  "FNV": 0.308
+  "SPCX": 10.238,
+  "RIVN": 9.75,
+  "ANT": 9.238,
+  "COIN": 6.433,
+  "BRZE": 5.5,
+  "VKTX": 4.109,
+  "OWL": 3.906,
+  "CHKP": 3.812,
+  "MOD": 3.733,
+  "GLOB": 3.625,
+  "SKHY": 3.515,
+  "AVGOP": 3.413,
+  "TTWO": 3.375,
+  "GLXY": 2.993,
+  "GOOG": 2.987,
+  "LAES": 2.875,
+  "DASH": 2.844,
+  "FTNT": 2.719,
+  "UEC": 2.382,
+  "PCAR": 2.27,
+  "LHX": 2.228,
+  "WULF": 2.0,
+  "BNY": 2.0,
+  "MDCX": 2.0,
+  "LYFT": 1.993,
+  "WDAY": 1.938,
+  "ASTS": 1.938,
+  "HCM": 1.938,
+  "UPLD": 1.938,
+  "EBS": 1.938,
+  "FEMY": 1.938,
+  "HPQ": 1.938,
+  "NTSK": 1.938,
+  "SMR": 1.875,
+  "AMS": 1.875,
+  "DBI": 1.875,
+  "OXM": 1.875,
+  "CTAS": 1.875,
+  "MDCLF": 1.875,
+  "BROS": 1.875,
+  "RKLB": 1.875,
+  "PCG": 1.875,
+  "SHOP": 1.875,
+  "CORZ": 1.75,
+  "CBRL": 1.75,
+  "D": 1.738,
+  "LULU": 1.66,
+  "FRVO": 1.5,
+  "GWRE": 1.5,
+  "NDAQ": 1.5,
+  "AMSSY": 1.464,
+  "MEDD": 1.366,
+  "MDU": 1.288,
+  "MSTR": 1.25,
+  "HFBL": 1.087,
+  "FSLY": 1.086,
+  "TOSBF": 1.075,
+  "TOSYY": 1.075,
+  "CHTR": 1.029,
+  "FDMDF": 1.0,
+  "CELC": 1.0,
+  "CMI": 1.0,
+  "AX": 1.0,
+  "RSSS": 1.0,
+  "TPC": 1.0,
+  "BIRK": 1.0,
+  "MRNA": 1.0,
+  "SPOT": 1.0,
+  "DLTH": 1.0,
+  "AIOT": 1.0,
+  "SNX": 1.0,
+  "EGO": 1.0,
+  "DAL": 1.0,
+  "COF": 1.0,
+  "NABL": 1.0,
+  "IMMP": 1.0,
+  "CXM": 1.0,
+  "GLGDF": 1.0,
+  "CNVS": 1.0,
+  "SPAI": 1.0,
+  "INFQ": 1.0,
+  "LOVE": 1.0,
+  "SPHR": 1.0,
+  "SVAQ": 1.0,
+  "GRPAQ": 1.0,
+  "XYZ": 1.0,
+  "GM": 1.0,
+  "ERIC": 1.0,
+  "CBRS": 1.0,
+  "LION": 1.0,
+  "HALO": 1.0,
+  "AFRM": 1.0,
+  "AIP": 1.0,
+  "FDS": 1.0,
+  "MWC": 1.0,
+  "XLAB": 1.0,
+  "AERO": 1.0,
+  "GRRR": 0.969,
+  "LUMN": 0.969,
+  "SITM": 0.969,
+  "LYB": 0.969,
+  "COMP": 0.94,
+  "FCFS": 0.938,
+  "BETA": 0.938,
+  "TFC": 0.938,
+  "AMNF": 0.819,
+  "JKHY": 0.75,
+  "MCHP": 0.75,
+  "ASBFY": 0.662,
+  "FRSH": 0.602,
+  "FISV": 0.59,
+  "GMGSF": 0.575,
+  "HYMTF": 0.572,
+  "ASYS": 0.5,
+  "CZMWY": 0.5,
+  "CZMWF": 0.5,
+  "ASBFF": 0.5,
+  "BYAGF": 0.5,
+  "DGNX": 0.5,
+  "MORN": 0.484,
+  "CIFR": 0.484,
+  "QRHC": 0.469,
+  "PDEX": 0.469,
+  "SNDK": 0.382,
+  "BRBR": 0.375,
+  "SBKFF": 0.375,
+  "MHO": 0.375,
+  "NEXNY": 0.375,
+  "NXPRF": 0.375,
+  "WHR": 0.375,
+  "VFC": 0.375
  },
  "adaptive": [
   "SPCX",
-  "OWL",
   "RIVN",
   "ANT",
-  "MOD",
-  "BRZE",
-  "LHX",
-  "GOOG",
   "COIN",
-  "DASH",
+  "BRZE",
+  "VKTX",
+  "OWL",
   "CHKP",
-  "FTNT",
+  "MOD",
   "GLOB",
   "SKHY",
-  "TTWO",
-  "MDU",
-  "HFBL",
-  "FSLY",
-  "CHTR",
-  "LYFT",
-  "GLXY",
-  "LUMN",
-  "SITM",
-  "GRRR",
-  "LYB",
   "AVGOP",
-  "COMP",
+  "TTWO",
+  "GLXY",
+  "GOOG",
+  "LAES",
+  "DASH",
+  "FTNT",
+  "UEC",
+  "PCAR",
+  "LHX",
+  "WULF",
+  "BNY",
+  "MDCX",
+  "LYFT",
+  "WDAY",
+  "ASTS",
+  "HCM",
   "UPLD",
-  "EBS",
-  "HPQ"
+  "EBS"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -556,9 +597,74 @@
   "SITM": "SiTime Corporation",
   "LYB": "LyondellBasell Industries N.V.",
   "UPLD": "Upland Software Inc",
-  "EBS": "Emergent BioSolutions Inc."
+  "EBS": "Emergent BioSolutions Inc.",
+  "VKTX": "Viking Therapeutics, Inc.",
+  "LAES": "Sealsq Corp",
+  "BNY": "Bank of New York Mellon Corp",
+  "MDCX": "Medicus Pharma Ltd",
+  "WDAY": "Workday, Inc.",
+  "ASTS": "AST SpaceMobile, Inc.",
+  "HCM": "HUTCHMED (China) Ltd"
  },
  "earn": {
+  "CIEN": {
+   "t": 1796931840,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 1.35,
+     "e": 1.1934,
+     "s": 13.12
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.64,
+     "e": 1.4891,
+     "s": 10.13
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.11,
+     "e": 1.7641,
+     "s": 19.61
+    },
+    {
+     "p": "2026-12-31",
+     "a": 1.89,
+     "e": 2.1299,
+     "s": -11.26
+    }
+   ]
+  },
+  "UEC": {
+   "t": 1796931840,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": -0.03,
+     "e": -0.0404,
+     "s": 25.74
+    },
+    {
+     "p": "2026-06-30",
+     "a": -0.11,
+     "e": -0.0505,
+     "s": -117.82
+    },
+    {
+     "p": "2026-09-30",
+     "a": -0.1,
+     "e": -0.0471,
+     "s": -112.31
+    },
+    {
+     "p": "2027-03-31",
+     "a": -0.09,
+     "e": -0.0556,
+     "s": -61.87
+    }
+   ]
+  },
   "AVGO": {
    "t": 1796866809,
    "h": [
@@ -875,35 +981,6 @@
      "a": 6.6,
      "e": 6.6561,
      "s": -0.84
-    }
-   ]
-  },
-  "CIEN": {
-   "t": 1796814983,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.91,
-     "e": 0.7869,
-     "s": 15.64
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.35,
-     "e": 1.1934,
-     "s": 13.12
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.64,
-     "e": 1.4891,
-     "s": 10.13
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.11,
-     "e": 1.7641,
-     "s": 19.61
     }
    ]
   },
@@ -1356,35 +1433,6 @@
      "a": 1.866,
      "e": 1.3668,
      "s": 36.52
-    }
-   ]
-  },
-  "UEC": {
-   "t": 1796616967,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": -0.02,
-     "e": -0.0455,
-     "s": 56.04
-    },
-    {
-     "p": "2026-03-31",
-     "a": -0.03,
-     "e": -0.0404,
-     "s": 25.74
-    },
-    {
-     "p": "2026-06-30",
-     "a": -0.11,
-     "e": -0.0505,
-     "s": -117.82
-    },
-    {
-     "p": "2026-09-30",
-     "a": -0.1,
-     "e": -0.0471,
-     "s": -112.31
     }
    ]
   },
@@ -2289,7 +2337,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-10T11:16:21+00:00",
+  "t": "2026-12-10T19:44:00+00:00",
   "a": [
    [
     "watch",
@@ -2312,257 +2360,71 @@
    [
     "watch",
     {
-     "published_at": "2026-12-09T12:14:02.000000Z",
-     "title": "Is NTES Undervalued? DCF Says Worth $179",
-     "description": "Our DCF analysis of NetEase Inc (NTES) points to a stock trading well below its modeled value. Shares closed at $104.85, up 0.1% over the",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9247434/is-ntes-undervalued-dcf-says-worth-179",
+     "published_at": "2026-12-10T13:34:35.000000Z",
+     "title": "Bharti Airtel: Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
+     "description": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leadership shifts and mean reversion.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
      "entities": [
       {
-       "symbol": "9999.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.431
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-09T11:00:12.000000Z",
-     "title": "ETF Activity: SPY Leads $3.72 Billion Outflow on Monday",
-     "description": "ETF activity on Monday, Dec. 7 ran net negative, with estimated flows across 369 reporting funds totaling -$3.85 billion as 15,212 positions decreased…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9247233/etf-activity-spy-leads-372-billion-outflow-on-monday",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.4549
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T09:23:49.000000Z",
-     "title": "Hyundai begins work on ₹8,250 crore Telangana R&D unit within 48 hrs of MoU",
-     "description": "Hyundai Motor Company has launched its Rs 8,250 crore global research and development and mega testing centre at Zaheerabad in Telangana within 48 hours of signing an MoU.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/auto-hyundai-rs-8250-cr-telangana-rd-centre-how-the-zaheerabad-project-boosts-jobs-and-auto-growth/20261210.htm",
-     "entities": [
-      {
-       "symbol": "005380.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.142975
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T07:07:32.000000Z",
-     "title": "D-Street pares gains amid US Fed rate hike and IT stocks slide, NSE mcap crosses ₹6 lakh crore",
-     "description": "D-Street gains halved as IT slide weighs after Fed rate hike; NSE market cap hits ₹6 lakh crore amid mixed sector performance.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/d-street-pares-gains-amid-us-fed-rate-hike-and-it-stocks-slide-nse-mcap-crosses-6-lakh-crore/article71798721.ece",
-     "entities": [
-      {
-       "symbol": "RELIANCE.NS",
+       "symbol": "BHARTIARTL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5423
+       "sentiment_score": 0.780533
       },
       {
        "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5423
-      },
-      {
-       "symbol": "BHARTIARTL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T06:48:48.000000Z",
-     "title": "From sushi to semiconductors, Japan is hungry for India",
-     "description": "Japan has announced a target to invest 10 trillion yen in India over the next decade. While investment in sectors like semiconductors and clean energy is rising, Indias exports to Japan are declining. Japanese firms are also making significant investments in Indian financial services, indicating str",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-japan-trade-relations-10-trillion-yen-from-sushi-to-semiconductors-japan-is-hungry-for-india/articleshow/136612187.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T11:04:53.000000Z",
-     "title": "Daniela Amodei 'Confident' Staff Aren't Having Affair With Chinese Spy",
-     "description": "\"I feel like that is hopefully a thing most people should feel at most companies,\" Anthropic President Daniela Amodei said.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12",
-     "entities": [
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.1395
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:50:48.000000Z",
-     "title": "(NVDA) AI Boom Faces Growing Scrutiny Over Returns and Regulation",
-     "description": "AI stocks remained under pressure even as the technology's progress became harder to dispute. Four years after ChatGPT kicked off the curr",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249720/nvda-ai-boom-faces-growing-scrutiny-over-returns-and-regulation",
-     "entities": [
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.006133
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:29:43.000000Z",
-     "title": "Asian Equities Advance Following Federal Reserve Rate Decision – Thailand Business News",
-     "description": "Regional stock markets traded higher on Thursday as investors absorbed the Federal Reserve's 25-basis-point interest rate hike and its projections for further t",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/344979-asian-equities-advance-following-federal-reserve-rate-decision",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:20:23.000000Z",
-     "title": "Carl Zeiss Meditec AG (CZMWF) (Q4 2026) Earnings Call Highlights: Revenue Stabilizes, Microsurgery Shines, and New CEO Charts the Course",
-     "description": "Release Date: December 10, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249708/carl-zeiss-meditec-ag-czmwf-q4-2026-earnings-call-highlights-revenue-stabilizes-microsurgery-shines-and-new-ceo-charts-the-course",
-     "entities": [
-      {
-       "symbol": "JNJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "CZMWY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:08:53.000000Z",
-     "title": "MDU Resources Group Inc's Dividend Analysis",
-     "description": "A Closer Look at the Utility's Upcoming Payout, Yield, and Long-Term Dividend Sustainability MDU Resources Group Inc (MDU) recently announced a total…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249683/mdu-resources-group-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "MDU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.575055
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:05:29.000000Z",
-     "title": "Armanino Foods of Distinction Inc IAccess Alpha Virtual Best Ideas Winter Investment Conference Transcript",
-     "description": "Armanino Foods of Distinction Inc IAccess Alpha Virtual Best Ideas Winter Investment Conference Transcript — full text of the earnings call on GuruFocus.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249674/armanino-foods-of-distinction-inc-iaccess-alpha-virtual-best-ideas-winter-investment-conference-transcript",
-     "entities": [
-      {
-       "symbol": "AMNF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6369
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:05:28.000000Z",
-     "title": "China's DeepSeek eyes 2027 IPO with $250bn valuation",
-     "description": "Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims ⁠to file documents for the planned Shanghai listing by early February next year, two people with knowledge of the matter have said.",
-     "source": "rte.ie",
-     "url": "https://www.rte.ie/news/business/2026/1210/1602430-china-deepseek-ai/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
        "sentiment_score": 0.5719
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-10T10:05:25.000000Z",
-     "title": "Banyan Gold Corp Crux Investor Interview Transcript",
-     "description": "Banyan Gold Corp Crux Investor Interview Transcript — full text of the earnings call on GuruFocus.",
+     "published_at": "2026-12-10T13:10:24.000000Z",
+     "title": "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
+     "description": "The benchmark Nifty 50 slipped 0.94 per cent to close at 25,719.45, while the BSE Sensex closed 0.8 per cent down at 83,839.77",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/it-selloff-reliance-decline-drag-nifty-nearly-1-lower-after-fed-rate-hike-126121001053_1.html",
+     "entities": [
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5994
+      },
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3637
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.0258
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-10T11:55:55.000000Z",
+     "title": "Baidu (BIDU) Declares Debut Cash Dividend of $0.44 Per ADS, Payable February 2027",
+     "description": "Baidu Inc (BIDU) announced its first-ever cash dividend of US$0.055 per ordinary share, or US$0.440 per ADS, totaling roughly $150 million",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249660/banyan-gold-corp-crux-investor-interview-transcript",
+     "url": "https://www.gurufocus.com/news/9249835/baidu-bidu-declares-debut-cash-dividend-of-044-per-ads-payable-february-2027",
      "entities": [
       {
-       "symbol": "BYAGF",
+       "symbol": "9888.HK",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
+       "country": "hk",
+       "sentiment_score": 0.028275
       }
      ]
     }
@@ -2570,107 +2432,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T10:04:54.000000Z",
-     "title": "Associated British Foods PLC's Dividend Analysis",
-     "description": "A Closer Look at the Upcoming Payout, Yield, and Long-Term Sustainability of the Diversified Food and Retail Group Associated British Foods PLC (ASBFF)…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249658/associated-british-foods-plcs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "ASBFY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.325336
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T10:00:35.000000Z",
-     "title": "Taiwan Semiconductor Manufacturing Co Ltd's Dividend Analysis",
-     "description": "Upcoming Payout, Yield Profile and Growth Metrics for the World's Largest Chip Foundry Taiwan Semiconductor Manufacturing Co Ltd (TSM) recently announced…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249648/taiwan-semiconductor-manufacturing-co-ltds-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "TSM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4588
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T09:55:31.000000Z",
-     "title": "Blue Owl Halts Stack Infrastructure Asia-Pacific Data Center Sale; OWL Stock",
-     "description": "Blue Owl Capital (OWL) halted its plan to sell Stack Infrastructure's Asia-Pacific data center portfolio after failing to agree on a valua",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249638/blue-owl-halts-stack-infrastructure-asiapacific-data-center-sale-owl-stock",
-     "entities": [
-      {
-       "symbol": "OWL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.164975
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T09:46:26.000000Z",
-     "title": "Amtech forecasts Q1 FY2027 revenue of $25M-$26.5M as board authorizes $25M buyback",
-     "description": "Amtech expects Q1 FY2027 revenue of $25 million-$26.5 million, as its board authorizes a $25 million share repurchase program over 12 months.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4681103-amtech-forecasts-q1-fy2027-revenue-of-25m-26_5m-as-board-authorizes-25m-buyback",
-     "entities": [
-      {
-       "symbol": "ASYS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T09:39:52.000000Z",
-     "title": "Blue Owl said to shelve sale of Stack's Asia Pacific data centers",
-     "description": "Blue Owl pauses sale of Stack Infrastructure’s Asia-Pacific data centers after valuation talks stall on a proposed $20B-$25B deal, Bloomberg reports.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4681100-blue-owl-said-to-shelve-sale-of-stacks-asia-pacific-data-centers",
-     "entities": [
-      {
-       "symbol": "OWL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T09:38:17.000000Z",
-     "title": "Global Markets Under Pressure as SNB Signals Expansionary Stance and Putin Outlines War Aims",
-     "description": "The Swiss National Bank (SNB) provided a comprehensive update on its policy stance on Thursday. Chairman Martin Schlegel noted that while inflation has risen",
+     "published_at": "2026-12-10T19:07:18.000000Z",
+     "title": "Tech Rout and Economic Jitters: Major Indexes Slide as Volatility Spikes",
+     "description": "U.S. equity markets are experiencing significant downward pressure during Thursday’s afternoon session, as a combination of cooling economic sentiment and a",
      "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-under-pressure-as-snb-signals-expansionary-stance-and-putin-outlines-war-aims/76030/",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rout-and-economic-jitters-major-indexes-slide-as-volatility-spikes/76060/",
      "entities": [
       {
-       "symbol": "OWL",
+       "symbol": "LULU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.2732
+       "sentiment_score": 0.6597
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.21075
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.21075
+      },
+      {
+       "symbol": "COST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0258
       }
      ]
     }
@@ -2678,47 +2474,317 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T09:23:49.000000Z",
-     "title": "Hyundai begins work on ₹8,250 crore Telangana R&D unit within 48 hrs of MoU",
-     "description": "Hyundai Motor Company has launched its Rs 8,250 crore global research and development and mega testing centre at Zaheerabad in Telangana within 48 hours of signing an MoU.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/auto-hyundai-rs-8250-cr-telangana-rd-centre-how-the-zaheerabad-project-boosts-jobs-and-auto-growth/20261210.htm",
+     "published_at": "2026-12-10T18:53:03.000000Z",
+     "title": "Ride-Hailing App InDrive Mulls US Share Sale Amid Expansion",
+     "description": "One of the world’s most downloaded ride-hailing apps is considering a US initial public offering as early as next year as it seeks to broaden a range of services from food deliveries to driverless taxis.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/ridehailing-app-indrive-mulls-us-share-sale-amid-expansion-11796928783781.html",
      "entities": [
       {
-       "symbol": "005380.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.142975
-      },
-      {
-       "symbol": "005385.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.142975
-      },
-      {
-       "symbol": "005387.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.142975
-      },
-      {
-       "symbol": "005389.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.142975
-      },
-      {
-       "symbol": "HYMTF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.142975
-      },
-      {
-       "symbol": "HYUDN.MX",
+       "symbol": "UBER.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.142975
+       "sentiment_score": -0.296
+      },
+      {
+       "symbol": "LYFT.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:49:12.000000Z",
+     "title": "Ciena projects $8.6B fiscal 2027 revenue with 46% adjusted gross margin as supply remains constrained until 2028",
+     "description": "Ciena guides to $8.6 billion in fiscal 2027 revenue and 46% adjusted gross margin, with nearly $11 billion in backlog exiting fiscal 2026.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4681326-ciena-projects-8_6b-fiscal-2027-revenue-with-46-percent-adjusted-gross-margin-as-supply",
+     "entities": [
+      {
+       "symbol": "CIEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5423
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:30:07.000000Z",
+     "title": "PACCAR (PCAR) Names Kevin D. Baney as Next CEO, Preston Feight to Retire in 2027",
+     "description": "PACCAR Inc (PCAR) announced a planned leadership transition, with its Board of Directors electing Kevin D. Baney, age 56, as chief executive officer…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250884/paccar-pcar-names-kevin-d-baney-as-next-ceo-preston-feight-to-retire-in-2027",
+     "entities": [
+      {
+       "symbol": "PCAR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2697
+      },
+      {
+       "symbol": "0KET.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.2697
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:23:09.000000Z",
+     "title": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
+     "description": "Coinbase Global (COIN) is racing to address one of Bitcoin's biggest long-term security threats, announcing Thursday that it expects all Bitcoin stored on…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250387/coinbase-sets-crucial-january-deadline-for-bitcoin-security",
+     "entities": [
+      {
+       "symbol": "COIN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5106
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:20:23.000000Z",
+     "title": "Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged Strategy and a Debt-Free Balance Sheet",
+     "description": "Release Date: December 10, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250883/uranium-energy-corp-uec-q1-2027-earnings-call-highlights-production-growth-unhedged-strategy-and-a-debtfree-balance-sheet",
+     "entities": [
+      {
+       "symbol": "UEC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "0LJQ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:17:10.000000Z",
+     "title": "Toshiba subsidiary inks pact with Telangana govt to invest Rs 737 cr in new manufacturing facilities",
+     "description": "Toshiba Transmission & Distribution Systems (India) has signed an MoU with the Telangana government for a significant investment. This investment of Rs 737 crore will establish new manufacturing facilities in the state, focusing on Ultra High Voltage Transmission equipment. The proposed facilities a",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/india/toshiba-subsidiary-inks-pact-with-telangana-govt-to-invest-rs-737-cr-in-new-manufacturing-facilities/articleshow/136634170.cms",
+     "entities": [
+      {
+       "symbol": "TOSBF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "TOSYY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.075433
+      },
+      {
+       "symbol": "0Q0C.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": -0.075433
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:15:28.000000Z",
+     "title": "Why Viking Therapeutics (VKTX) Stock Is Up Today: AbbVie Buyout Rumors",
+     "description": "Viking Therapeutics (VKTX) stock is up 9.2% today, as of 1:15 p.m. ET on Thursday, Dec. 10, as takeover rumors involving AbbVie lift the shares. The stock…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250882/why-viking-therapeutics-vktx-stock-is-up-today-abbvie-buyout-rumors",
+     "entities": [
+      {
+       "symbol": "VKTX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.359067
+      },
+      {
+       "symbol": "0VQA.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.359067
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:15:18.000000Z",
+     "title": "A Slimmer, Refocused ams-OSRAM Still Offers Upside",
+     "description": "ams-OSRAM stock is a \"Buy\" with a 12-18 month upside into the low-to-mid teens despite substantial execution risk.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976829-a-slimmer-refocused-ams-osram-still-offers-upside",
+     "entities": [
+      {
+       "symbol": "AMSSY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.464
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:11:48.000000Z",
+     "title": "GoGold Resources Inc. GAAP EPS of $0.12, revenue of $120.06M",
+     "description": "GoGold Resources Inc. press release (GGD:CA): FY GAAP EPS of $0.12. Revenue of $120.06M (+65.6% Y/Y).",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4681321-gogold-resources-inc-gaap-eps-of-0_12-revenue-of-120_06m",
+     "entities": [
+      {
+       "symbol": "GGD.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GLGDF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:11:18.000000Z",
+     "title": "DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains",
+     "description": "DeepSeek is targeting a $250 billion IPO valuation, nearly three times its October valuation, driven by premium AI models and growing institutional adoption. The Chinese start-up aims to file for a Shanghai listing by February 2027.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html",
+     "entities": [
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:11:11.000000Z",
+     "title": "Amazon Books 70 More Launches in Its Race With Starlink",
+     "description": "Amazon.com Inc. (AMZN) signed a deal for more than 70 rocket launches with Relativity Space, the startup run by former Google chief Eric Schmidt. Amazon…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250398/amazon-books-70-more-launches-in-its-race-with-starlink",
+     "entities": [
+      {
+       "symbol": "AMZN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8225
+      },
+      {
+       "symbol": "AMZN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.8225
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:10:24.000000Z",
+     "title": "Broadcom (AVGO) Stock Rises 4.3% After $35.4B Quarter, $125B AI Outlook",
+     "description": "Broadcom stock (NASDAQ: AVGO) rose approximately 4.3% to around $330 in Thursday morning trading after the chipmaker reported $35.4 billion in fiscal",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/broadcom-avgo-stock-rises-4-3-after-35-4b-quarter-125b-ai-outlook/",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.261555
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.261555
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:06:55.000000Z",
+     "title": "Grupo Aeroméxico, S.A.B. de C.V. (AERO) Analyst/Investor Day Transcript",
+     "description": "Grupo Aeroméxico, S.A.B. de C.V.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976615-grupo-aeromexico-s-a-b-de-c-v-aero-analyst-investor-day-transcript",
+     "entities": [
+      {
+       "symbol": "GRPAQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AEROMEX.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T18:05:48.000000Z",
+     "title": "4DMedical Ltd OTC Markets Group Life Sciences Virtual Investor Conference Transcript",
+     "description": "4DMedical Ltd OTC Markets Group Life Sciences Virtual Investor Conference Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9250879/4dmedical-ltd-otc-markets-group-life-sciences-virtual-investor-conference-transcript",
+     "entities": [
+      {
+       "symbol": "MEDD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3658
+      },
+      {
+       "symbol": "FDMDF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
       }
      ]
     }
