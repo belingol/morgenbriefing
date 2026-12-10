@@ -1,165 +1,128 @@
 {
- "updated": "2026-12-10T04:16:17+00:00",
+ "updated": "2026-12-10T11:16:21+00:00",
  "scores": {
-  "SPCX": 10.95,
-  "ANT": 6.953,
-  "RIVN": 5.0,
-  "MOD": 4.931,
-  "LHX": 4.912,
-  "OWL": 4.75,
-  "HFBL": 4.35,
-  "BRZE": 4.0,
-  "GOOG": 3.949,
-  "AVGOP": 3.764,
-  "COMP": 3.759,
-  "COIN": 3.688,
-  "DASH": 3.375,
-  "CHKP": 3.25,
-  "JKHY": 3.0,
-  "MCHP": 3.0,
-  "FTNT": 2.875,
-  "GLOB": 2.5,
-  "FRSH": 2.406,
-  "FISV": 2.359,
-  "FSLY": 2.344,
-  "GMGSF": 2.298,
-  "CHTR": 2.117,
-  "SKHY": 2.061,
-  "GLXY": 1.969,
-  "LYFT": 1.969,
-  "CIFR": 1.938,
-  "MORN": 1.938,
-  "LUMN": 1.875,
-  "GRRR": 1.875,
-  "PDEX": 1.875,
-  "LYB": 1.875,
-  "QRHC": 1.875,
-  "SITM": 1.875,
-  "NTSK": 1.75,
-  "HPQ": 1.75,
-  "FCFS": 1.75,
-  "UPLD": 1.75,
-  "TFC": 1.75,
-  "ASTS": 1.75,
-  "BETA": 1.75,
-  "HCM": 1.75,
-  "WDAY": 1.75,
-  "EBS": 1.75,
-  "FEMY": 1.75,
-  "SNDK": 1.528,
-  "NEXNY": 1.5,
-  "DBI": 1.5,
-  "TTWO": 1.5,
-  "BRBR": 1.5,
-  "MDCLF": 1.5,
-  "RKLB": 1.5,
-  "LAES": 1.5,
-  "CTAS": 1.5,
-  "PCG": 1.5,
-  "NXPRF": 1.5,
-  "SMR": 1.5,
-  "OXM": 1.5,
-  "AMS": 1.5,
-  "BROS": 1.5,
-  "SBKFF": 1.5,
-  "VFC": 1.5,
-  "WHR": 1.5,
-  "MHO": 1.5,
-  "SHOP": 1.5,
-  "SLB": 1.188,
-  "CBRL": 1.0,
-  "VKTX": 1.0,
-  "CORZ": 1.0,
-  "MSTR": 0.998,
-  "D": 0.953,
-  "EMA": 0.727,
-  "PYPL": 0.679,
-  "AZO": 0.633,
-  "NTRS": 0.626,
-  "KMI": 0.619,
-  "FNV": 0.616,
-  "BNED": 0.589,
-  "COGT": 0.562,
-  "UNM": 0.555,
-  "TPC": 0.529,
-  "NRIX": 0.5,
-  "DRK": 0.484,
-  "MOVE": 0.484,
-  "RLNDF": 0.484,
-  "AKAM": 0.483,
-  "AFRM": 0.469,
-  "SIG": 0.469,
-  "CHYM": 0.469,
-  "QNTM": 0.469,
-  "ARES": 0.469,
-  "CVSA": 0.469,
-  "CRCL": 0.469,
-  "AEC": 0.469,
-  "EW": 0.469,
-  "PMTS": 0.469,
-  "MRCY": 0.469,
-  "DCI": 0.469,
-  "PAM": 0.469,
-  "IDN": 0.469,
-  "TOL": 0.469,
-  "PFG": 0.469,
-  "PTON": 0.469,
-  "JOBY": 0.469,
-  "SERA": 0.469,
-  "ACHR": 0.469,
-  "GAP": 0.469,
-  "APLD": 0.469,
-  "SAIL": 0.469,
-  "DOX": 0.469,
-  "AVBH": 0.469,
-  "RH": 0.438,
-  "FTH": 0.438,
-  "DGX": 0.438,
-  "LULU": 0.424,
-  "PATH": 0.423,
-  "RIO": 0.401,
-  "NTRSO": 0.376,
-  "FITB": 0.375,
-  "PGEN": 0.365,
-  "APO": 0.353,
-  "AON": 0.323,
-  "FMCC": 0.322,
-  "FMCCI": 0.322,
-  "FMCKL": 0.322,
-  "NNWWF": 0.312,
-  "PCAR": 0.303
+  "SPCX": 10.475,
+  "OWL": 7.813,
+  "RIVN": 7.5,
+  "ANT": 6.476,
+  "MOD": 5.466,
+  "BRZE": 5.0,
+  "LHX": 4.456,
+  "GOOG": 3.974,
+  "COIN": 3.844,
+  "DASH": 3.688,
+  "CHKP": 3.625,
+  "FTNT": 3.438,
+  "GLOB": 3.25,
+  "SKHY": 3.03,
+  "TTWO": 2.75,
+  "MDU": 2.575,
+  "HFBL": 2.175,
+  "FSLY": 2.172,
+  "CHTR": 2.058,
+  "LYFT": 1.985,
+  "GLXY": 1.985,
+  "LUMN": 1.938,
+  "SITM": 1.938,
+  "GRRR": 1.938,
+  "LYB": 1.938,
+  "AVGOP": 1.882,
+  "COMP": 1.879,
+  "UPLD": 1.875,
+  "EBS": 1.875,
+  "HPQ": 1.875,
+  "TFC": 1.875,
+  "FEMY": 1.875,
+  "BETA": 1.875,
+  "HCM": 1.875,
+  "WDAY": 1.875,
+  "ASTS": 1.875,
+  "FCFS": 1.875,
+  "NTSK": 1.875,
+  "LAES": 1.75,
+  "SHOP": 1.75,
+  "SMR": 1.75,
+  "AMS": 1.75,
+  "OXM": 1.75,
+  "DBI": 1.75,
+  "MDCLF": 1.75,
+  "RKLB": 1.75,
+  "CTAS": 1.75,
+  "BROS": 1.75,
+  "PCG": 1.75,
+  "AMNF": 1.637,
+  "CORZ": 1.5,
+  "JKHY": 1.5,
+  "MCHP": 1.5,
+  "CBRL": 1.5,
+  "VKTX": 1.5,
+  "D": 1.476,
+  "ASBFY": 1.325,
+  "FRSH": 1.203,
+  "FISV": 1.179,
+  "GMGSF": 1.149,
+  "HYMTF": 1.143,
+  "ASBFF": 1.0,
+  "DGNX": 1.0,
+  "ASYS": 1.0,
+  "GWRE": 1.0,
+  "CZMWY": 1.0,
+  "FRVO": 1.0,
+  "BYAGF": 1.0,
+  "CZMWF": 1.0,
+  "NDAQ": 1.0,
+  "CIFR": 0.969,
+  "MORN": 0.969,
+  "QRHC": 0.938,
+  "PDEX": 0.938,
+  "SNDK": 0.764,
+  "WHR": 0.75,
+  "SBKFF": 0.75,
+  "NEXNY": 0.75,
+  "BRBR": 0.75,
+  "VFC": 0.75,
+  "MHO": 0.75,
+  "NXPRF": 0.75,
+  "SLB": 0.594,
+  "MSTR": 0.499,
+  "EMA": 0.363,
+  "PYPL": 0.34,
+  "AZO": 0.317,
+  "NTRS": 0.313,
+  "KMI": 0.309,
+  "FNV": 0.308
  },
  "adaptive": [
   "SPCX",
-  "ANT",
-  "RIVN",
-  "MOD",
-  "LHX",
   "OWL",
-  "HFBL",
+  "RIVN",
+  "ANT",
+  "MOD",
   "BRZE",
+  "LHX",
   "GOOG",
-  "AVGOP",
-  "COMP",
   "COIN",
   "DASH",
   "CHKP",
-  "JKHY",
-  "MCHP",
   "FTNT",
   "GLOB",
-  "FRSH",
-  "FISV",
-  "FSLY",
-  "GMGSF",
-  "CHTR",
   "SKHY",
-  "GLXY",
+  "TTWO",
+  "MDU",
+  "HFBL",
+  "FSLY",
+  "CHTR",
   "LYFT",
-  "CIFR",
-  "MORN",
+  "GLXY",
   "LUMN",
-  "GRRR"
+  "SITM",
+  "GRRR",
+  "LYB",
+  "AVGOP",
+  "COMP",
+  "UPLD",
+  "EBS",
+  "HPQ"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -587,7 +550,13 @@
   "GLOB": "GLOBANT S.A.",
   "GMGSF": "Goodman Group",
   "LUMN": "Lumen Technologies, Inc.",
-  "GRRR": "Gorilla Technology Group Inc"
+  "GRRR": "Gorilla Technology Group Inc",
+  "TTWO": "Take-Two Interactive Software, Inc.",
+  "MDU": "MDU Resources Group, Inc.",
+  "SITM": "SiTime Corporation",
+  "LYB": "LyondellBasell Industries N.V.",
+  "UPLD": "Upland Software Inc",
+  "EBS": "Emergent BioSolutions Inc."
  },
  "earn": {
   "AVGO": {
@@ -2320,8 +2289,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-10T01:40:09+00:00",
+  "t": "2026-12-10T11:16:21+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-09T22:03:31.000000Z",
+     "title": "A Look at SK hynix Inc (SKHY) After 4.7% Gain -- GF Value $175.36 vs Price $133.79",
+     "description": "SK hynix Inc (SKHY) shares rose 4.7% to $133.79, extending a 1-week gain of 1.8% and a 1-month gain of 0.8%. The stock still trades well b",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9248686/a-look-at-sk-hynix-inc-skhy-after-47-gain-gf-value-17536-vs-price-13379",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.626833
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2361,17 +2348,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-08T22:50:58.000000Z",
-     "title": "Chinese Stocks Mixed as Golden Dragon Index Edges Higher; BABA, PDD, BILI Lead Gains",
-     "description": "Chinese concept stocks traded mixed, with the Nasdaq Golden Dragon China Index (HXC) closing up 0.06%. Alibaba Group Holding Ltd (BABA) ed",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9245971/chinese-stocks-mixed-as-golden-dragon-index-edges-higher-baba-pdd-bili-lead-gains",
+     "published_at": "2026-12-10T09:23:49.000000Z",
+     "title": "Hyundai begins work on ₹8,250 crore Telangana R&D unit within 48 hrs of MoU",
+     "description": "Hyundai Motor Company has launched its Rs 8,250 crore global research and development and mega testing centre at Zaheerabad in Telangana within 48 hours of signing an MoU.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/auto-hyundai-rs-8250-cr-telangana-rd-centre-how-the-zaheerabad-project-boosts-jobs-and-auto-growth/20261210.htm",
      "entities": [
       {
-       "symbol": "PDD",
+       "symbol": "005380.KS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0772
+       "country": "kr",
+       "sentiment_score": 0.142975
       }
      ]
     }
@@ -2379,17 +2366,29 @@
    [
     "watch",
     {
-     "published_at": "2026-12-09T15:55:17.000000Z",
-     "title": "Where Does Silver Come From? Mines, Countries and Kennecott",
-     "description": "Where does silver come from? Mostly lead-zinc, copper and gold mines. The 2025 split, top countries, companies, US mines and the Kennecott silver stream.",
-     "source": "equedia.com",
-     "url": "https://equedia.com/where-does-silver-come-from",
+     "published_at": "2026-12-10T07:07:32.000000Z",
+     "title": "D-Street pares gains amid US Fed rate hike and IT stocks slide, NSE mcap crosses ₹6 lakh crore",
+     "description": "D-Street gains halved as IT slide weighs after Fed rate hike; NSE market cap hits ₹6 lakh crore amid mixed sector performance.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/d-street-pares-gains-amid-us-fed-rate-hike-and-it-stocks-slide-nse-mcap-crosses-6-lakh-crore/article71798721.ece",
      "entities": [
       {
-       "symbol": "8058.T",
+       "symbol": "RELIANCE.NS",
        "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0
+       "country": "in",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "BHARTIARTL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5423
       }
      ]
     }
@@ -2397,35 +2396,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-09T14:58:26.000000Z",
-     "title": "HDFC Bank in no hurry to partner with Apple Pay",
-     "description": "The bank says limited customer adoption and gaps in the payment experience make it too early to commit to the service, even as it seeks to widen its credit card franchise and retain its market lead.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/hdfc-bank-apple-pay-india-credit-card-dominance-pixel-times-card-11796824836551.html",
+     "published_at": "2026-12-10T06:48:48.000000Z",
+     "title": "From sushi to semiconductors, Japan is hungry for India",
+     "description": "Japan has announced a target to invest 10 trillion yen in India over the next decade. While investment in sectors like semiconductors and clean energy is rising, Indias exports to Japan are declining. Japanese firms are also making significant investments in Indian financial services, indicating str",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-japan-trade-relations-10-trillion-yen-from-sushi-to-semiconductors-japan-is-hungry-for-india/articleshow/136612187.cms",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-09T12:11:18.000000Z",
-     "title": "Is ASX Overvalued? DCF Says Worth $15",
-     "description": "We run a discounted cash flow (DCF) analysis on ASE Technology Holding Co Ltd (ASX), which closed at $32.07 with a market capitalization o",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9247426/is-asx-overvalued-dcf-says-worth-15",
-     "entities": [
-      {
-       "symbol": "3711.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.0516
+       "sentiment_score": 0
       }
      ]
     }
@@ -2433,17 +2414,137 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T00:45:26.000000Z",
-     "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
-     "description": "Nvidia's stock prices rose after the release of its quarterly earnings report, coinciding with a drastic cut in CEO Jensen Huang's salary to just $1 annually. Amid scrutiny over personal and governance issues, the company initially postponed filing its report due to financial control lapses. Despite",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
+     "published_at": "2026-12-10T11:04:53.000000Z",
+     "title": "Daniela Amodei 'Confident' Staff Aren't Having Affair With Chinese Spy",
+     "description": "\"I feel like that is hopefully a thing most people should feel at most companies,\" Anthropic President Daniela Amodei said.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12",
+     "entities": [
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.1395
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:50:48.000000Z",
+     "title": "(NVDA) AI Boom Faces Growing Scrutiny Over Returns and Regulation",
+     "description": "AI stocks remained under pressure even as the technology's progress became harder to dispute. Four years after ChatGPT kicked off the curr",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249720/nvda-ai-boom-faces-growing-scrutiny-over-returns-and-regulation",
+     "entities": [
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.006133
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:29:43.000000Z",
+     "title": "Asian Equities Advance Following Federal Reserve Rate Decision – Thailand Business News",
+     "description": "Regional stock markets traded higher on Thursday as investors absorbed the Federal Reserve's 25-basis-point interest rate hike and its projections for further t",
+     "source": "thailand-business-news.com",
+     "url": "https://www.thailand-business-news.com/news/344979-asian-equities-advance-following-federal-reserve-rate-decision",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:20:23.000000Z",
+     "title": "Carl Zeiss Meditec AG (CZMWF) (Q4 2026) Earnings Call Highlights: Revenue Stabilizes, Microsurgery Shines, and New CEO Charts the Course",
+     "description": "Release Date: December 10, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249708/carl-zeiss-meditec-ag-czmwf-q4-2026-earnings-call-highlights-revenue-stabilizes-microsurgery-shines-and-new-ceo-charts-the-course",
+     "entities": [
+      {
+       "symbol": "JNJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "CZMWY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:08:53.000000Z",
+     "title": "MDU Resources Group Inc's Dividend Analysis",
+     "description": "A Closer Look at the Utility's Upcoming Payout, Yield, and Long-Term Dividend Sustainability MDU Resources Group Inc (MDU) recently announced a total…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249683/mdu-resources-group-incs-dividend-analysis",
+     "entities": [
+      {
+       "symbol": "MDU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.575055
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:05:29.000000Z",
+     "title": "Armanino Foods of Distinction Inc IAccess Alpha Virtual Best Ideas Winter Investment Conference Transcript",
+     "description": "Armanino Foods of Distinction Inc IAccess Alpha Virtual Best Ideas Winter Investment Conference Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249674/armanino-foods-of-distinction-inc-iaccess-alpha-virtual-best-ideas-winter-investment-conference-transcript",
+     "entities": [
+      {
+       "symbol": "AMNF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6369
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:05:28.000000Z",
+     "title": "China's DeepSeek eyes 2027 IPO with $250bn valuation",
+     "description": "Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims ⁠to file documents for the planned Shanghai listing by early February next year, two people with knowledge of the matter have said.",
+     "source": "rte.ie",
+     "url": "https://www.rte.ie/news/business/2026/1210/1602430-china-deepseek-ai/",
      "entities": [
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.1564
+       "sentiment_score": 0.5719
       }
      ]
     }
@@ -2451,20 +2552,14 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T00:45:08.000000Z",
-     "title": "Jack Henry & Associates, Inc. (JKHY) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-     "description": "Jack Henry & Associates, Inc. (JKHY) Barclays 24th Annual Global Technology Conference December 9, 2026 5:00 PM ESTCompany ParticipantsMimi Carsley -...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976516-jack-henry-and-associates-inc-jkhy-presents-at-barclays-24th-annual-global-technology",
+     "published_at": "2026-12-10T10:05:25.000000Z",
+     "title": "Banyan Gold Corp Crux Investor Interview Transcript",
+     "description": "Banyan Gold Corp Crux Investor Interview Transcript — full text of the earnings call on GuruFocus.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249660/banyan-gold-corp-crux-investor-interview-transcript",
      "entities": [
       {
-       "symbol": "0A6D.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "JKHY",
+       "symbol": "BYAGF",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2475,20 +2570,68 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T00:35:12.000000Z",
-     "title": "Microchip Technology Incorporated (MCHP) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-     "description": "Microchip Technology Incorporated (MCHP) Barclays 24th Annual Global Technology Conference December 9, 2026 1:30 PM ESTCompany ParticipantsJ.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976536-microchip-technology-incorporated-mchp-presents-at-barclays-24th-annual-global-technology",
+     "published_at": "2026-12-10T10:04:54.000000Z",
+     "title": "Associated British Foods PLC's Dividend Analysis",
+     "description": "A Closer Look at the Upcoming Payout, Yield, and Long-Term Sustainability of the Diversified Food and Retail Group Associated British Foods PLC (ASBFF)…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249658/associated-british-foods-plcs-dividend-analysis",
      "entities": [
       {
-       "symbol": "0K19.L",
+       "symbol": "ASBFY",
        "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
+       "country": "us",
+       "sentiment_score": 0.325336
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T10:00:35.000000Z",
+     "title": "Taiwan Semiconductor Manufacturing Co Ltd's Dividend Analysis",
+     "description": "Upcoming Payout, Yield Profile and Growth Metrics for the World's Largest Chip Foundry Taiwan Semiconductor Manufacturing Co Ltd (TSM) recently announced…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249648/taiwan-semiconductor-manufacturing-co-ltds-dividend-analysis",
+     "entities": [
       {
-       "symbol": "MCHP",
+       "symbol": "TSM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T09:55:31.000000Z",
+     "title": "Blue Owl Halts Stack Infrastructure Asia-Pacific Data Center Sale; OWL Stock",
+     "description": "Blue Owl Capital (OWL) halted its plan to sell Stack Infrastructure's Asia-Pacific data center portfolio after failing to agree on a valua",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9249638/blue-owl-halts-stack-infrastructure-asiapacific-data-center-sale-owl-stock",
+     "entities": [
+      {
+       "symbol": "OWL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.164975
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T09:46:26.000000Z",
+     "title": "Amtech forecasts Q1 FY2027 revenue of $25M-$26.5M as board authorizes $25M buyback",
+     "description": "Amtech expects Q1 FY2027 revenue of $25 million-$26.5 million, as its board authorizes a $25 million share repurchase program over 12 months.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4681103-amtech-forecasts-q1-fy2027-revenue-of-25m-26_5m-as-board-authorizes-25m-buyback",
+     "entities": [
+      {
+       "symbol": "ASYS",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -2499,59 +2642,11 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T00:30:02.000000Z",
-     "title": "Broadcom: Strong Q4, Limited Upside",
-     "description": "Broadcom's custom AI chips are accelerating, with Q4 AI semiconductor revenue reaching $22.3 billion and Q1 forecast at $26 billion in a strong overall report.",
+     "published_at": "2026-12-10T09:39:52.000000Z",
+     "title": "Blue Owl said to shelve sale of Stack's Asia Pacific data centers",
+     "description": "Blue Owl pauses sale of Stack Infrastructure’s Asia-Pacific data centers after valuation talks stall on a proposed $20B-$25B deal, Bloomberg reports.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976527-broadcom-strong-q4-limited-upside",
-     "entities": [
-      {
-       "symbol": "0YXG.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.27115
-      },
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.27115
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.27115
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T00:28:55.000000Z",
-     "title": "Astral Resources Identifies Broad Zones of Gold Mineralisation at Theia Deeps",
-     "description": "Astral Resources finds broad gold zones at Theia Deeps, including 30m at 2.01g/t, ahead of a planned 2027 resource update.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/astral-resources-identifies-broad-zones-of-gold-mineralisation-at-theia-deeps",
-     "entities": [
-      {
-       "symbol": "AAR.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T00:15:21.000000Z",
-     "title": "Blue Owl Capital Inc. (OWL) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-     "description": "Blue Owl Capital Inc. (OWL) Goldman Sachs 2026 U.S.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976459-blue-owl-capital-inc-owl-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
+     "url": "https://seekingalpha.com/news/4681100-blue-owl-said-to-shelve-sale-of-stacks-asia-pacific-data-centers",
      "entities": [
       {
        "symbol": "OWL",
@@ -2565,191 +2660,65 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T00:15:17.000000Z",
-     "title": "Nexans S.A. (NEXNY) M&A Call Transcript",
-     "description": "Nexans S.A. (NEXNY) M&A Call December 9, 2026 3:15 AM ESTCompany ParticipantsJulien Hueber - Chief Executive OfficerVincent Piquet - Chief Financial...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976524-nexans-s-a-nexny-m-and-a-call-transcript",
-     "entities": [
-      {
-       "symbol": "NXPRF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T00:14:40.000000Z",
-     "title": "Banking, cement, IT, FMCG likely to lead next rally: Raamdeo Agrawal",
-     "description": "According to Raamdeo Agrawal, ensuring stability in long-term capital gains taxation may significantly boost foreign portfolio investor inflows. After experiencing net selling trends, November 2026 saw a resurgence of interest from foreign investors. Agrawal noted that the banking and IT sectors are",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/expert-view/banking-cement-it-fmcg-likely-to-lead-next-rally-raamdeo-agrawal/articleshow/136607588.cms",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:59:01.000000Z",
-     "title": "Haranga Resources lifts Lincoln gold resource by 66% in California",
-     "description": "Hanga Resources has increased the MRE by 66% at the Lincoln gold project located within the legendary Mother Lode Gold Belt in California.",
-     "source": "themarketherald.com.au",
-     "url": "https://themarketonline.com.au/haranga-resources-lifts-lincoln-gold-resource-by-66-in-california-2026-12-10/",
-     "entities": [
-      {
-       "symbol": "MIN.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.6369
-      },
-      {
-       "symbol": "AND.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.6597
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:53:44.000000Z",
-     "title": "Nextdc (ASX:NXT) share price soars 18% as Goodman (ASX:GMG) and Digital Realty raid again",
-     "description": "The Nextdc Ltd (ASX:NXT) share price has jumped 18% after another share raid by Goodman Group (ASX:GMG) and Digital Realty Trust.",
-     "source": "raskmedia.com.au",
-     "url": "https://www.raskmedia.com.au/2026/12/10/nextdc-asxnxt-share-price-soars-18-as-goodman-asxgmg-and-digital-realty-raid-again/",
-     "entities": [
-      {
-       "symbol": "GMGSF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.53245
-      },
-      {
-       "symbol": "NXT.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.58097
-      },
-      {
-       "symbol": "GMG.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.53245
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:38:15.000000Z",
-     "title": "Tech Futures Rally on Chip Gains Amid Australian Cyber Disruptions",
-     "description": "U.S. equity markets saw a late-session boost on December 9, 2026, as positive earnings and regulatory progress in the semiconductor sector lifted investor",
+     "published_at": "2026-12-10T09:38:17.000000Z",
+     "title": "Global Markets Under Pressure as SNB Signals Expansionary Stance and Putin Outlines War Aims",
+     "description": "The Swiss National Bank (SNB) provided a comprehensive update on its policy stance on Thursday. Chairman Martin Schlegel noted that while inflation has risen",
      "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-futures-rally-on-chip-gains-amid-australian-cyber-disruptions/76012/",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-under-pressure-as-snb-signals-expansionary-stance-and-putin-outlines-war-aims/76030/",
      "entities": [
       {
-       "symbol": "AVGO",
+       "symbol": "OWL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.175833
+       "sentiment_score": -0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-10T09:23:49.000000Z",
+     "title": "Hyundai begins work on ₹8,250 crore Telangana R&D unit within 48 hrs of MoU",
+     "description": "Hyundai Motor Company has launched its Rs 8,250 crore global research and development and mega testing centre at Zaheerabad in Telangana within 48 hours of signing an MoU.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/auto-hyundai-rs-8250-cr-telangana-rd-centre-how-the-zaheerabad-project-boosts-jobs-and-auto-growth/20261210.htm",
+     "entities": [
+      {
+       "symbol": "005380.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.142975
       },
       {
-       "symbol": "AVGOP",
+       "symbol": "005385.KS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.175833
+       "country": "kr",
+       "sentiment_score": 0.142975
       },
       {
-       "symbol": "NVDA",
+       "symbol": "005387.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.142975
+      },
+      {
+       "symbol": "005389.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.142975
+      },
+      {
+       "symbol": "HYMTF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.575267
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:37:54.000000Z",
-     "title": "Sky Metals Appoints Ausenco as Lead Consultant for Tallebung DFS",
-     "description": "Sky Metals appoints Ausenco to lead Tallebung tin project DFS, building on PFS economics including $438m pre-tax NPV and 69% IRR.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/sky-metals-appoints-ausenco-as-lead-consultant-for-tallebung-dfs",
-     "entities": [
+       "sentiment_score": 0.142975
+      },
       {
-       "symbol": "SKY.AX",
+       "symbol": "HYUDN.MX",
        "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.125
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:33:05.000000Z",
-     "title": "It’s not all AI doom and gloom, Gen Z’s future in the job market is bright — even without a computer science degree",
-     "description": "“Right now, we are not necessarily seeing AI taking all the jobs, we're seeing AI changing the jobs,",
-     "source": "nypost.com",
-     "url": "https://nypost.com/2026/12/09/us-news/its-not-all-ai-doom-and-gloom-gen-z-has-a-bright-future-in-the-job-market-even-without-a-computer-science-degree/",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8505
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:28:57.000000Z",
-     "title": "A Look at Compass Inc (COMP) After 4.2% Gain -- GF Value $10.27 vs Price $11.33",
-     "description": "Compass Inc (COMP) shares rose 4.2% to $11.33, extending a 1-week gain of 1.2% and a 1-month gain of 5.0%. The stock trades well inside it",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248950/a-look-at-compass-inc-comp-after-42-gain-gf-value-1027-vs-price-1133",
-     "entities": [
-      {
-       "symbol": "COMP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.506491
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-09T23:28:43.000000Z",
-     "title": "Home Federal Bancorp (HFBL) Approves 15th Buyback for Up to 76,500 Shares",
-     "description": "Home Federal Bancorp, Inc. of Louisiana (NAS: HFBL) board of directors approved its fifteenth share repurchase program, authorizing the bu",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248949/home-federal-bancorp-hfbl-approves-15th-buyback-for-up-to-76500-shares",
-     "entities": [
-      {
-       "symbol": "HFBL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.9001
+       "country": "mx",
+       "sentiment_score": 0.142975
       }
      ]
     }
