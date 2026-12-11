@@ -1,169 +1,184 @@
 {
- "updated": "2026-12-10T19:44:00+00:00",
+ "updated": "2026-12-11T04:16:16+00:00",
  "scores": {
-  "SPCX": 10.238,
-  "RIVN": 9.75,
-  "ANT": 9.238,
-  "COIN": 6.433,
-  "BRZE": 5.5,
-  "VKTX": 4.109,
-  "OWL": 3.906,
-  "CHKP": 3.812,
-  "MOD": 3.733,
-  "GLOB": 3.625,
-  "SKHY": 3.515,
-  "AVGOP": 3.413,
-  "TTWO": 3.375,
-  "GLXY": 2.993,
-  "GOOG": 2.987,
-  "LAES": 2.875,
-  "DASH": 2.844,
-  "FTNT": 2.719,
-  "UEC": 2.382,
-  "PCAR": 2.27,
-  "LHX": 2.228,
-  "WULF": 2.0,
-  "BNY": 2.0,
-  "MDCX": 2.0,
-  "LYFT": 1.993,
-  "WDAY": 1.938,
-  "ASTS": 1.938,
-  "HCM": 1.938,
-  "UPLD": 1.938,
-  "EBS": 1.938,
-  "FEMY": 1.938,
-  "HPQ": 1.938,
-  "NTSK": 1.938,
-  "SMR": 1.875,
-  "AMS": 1.875,
-  "DBI": 1.875,
-  "OXM": 1.875,
-  "CTAS": 1.875,
-  "MDCLF": 1.875,
-  "BROS": 1.875,
-  "RKLB": 1.875,
-  "PCG": 1.875,
-  "SHOP": 1.875,
-  "CORZ": 1.75,
-  "CBRL": 1.75,
-  "D": 1.738,
-  "LULU": 1.66,
-  "FRVO": 1.5,
-  "GWRE": 1.5,
-  "NDAQ": 1.5,
-  "AMSSY": 1.464,
-  "MEDD": 1.366,
-  "MDU": 1.288,
-  "MSTR": 1.25,
-  "HFBL": 1.087,
-  "FSLY": 1.086,
-  "TOSBF": 1.075,
-  "TOSYY": 1.075,
-  "CHTR": 1.029,
-  "FDMDF": 1.0,
-  "CELC": 1.0,
-  "CMI": 1.0,
-  "AX": 1.0,
-  "RSSS": 1.0,
-  "TPC": 1.0,
-  "BIRK": 1.0,
-  "MRNA": 1.0,
-  "SPOT": 1.0,
-  "DLTH": 1.0,
-  "AIOT": 1.0,
-  "SNX": 1.0,
-  "EGO": 1.0,
-  "DAL": 1.0,
-  "COF": 1.0,
-  "NABL": 1.0,
-  "IMMP": 1.0,
-  "CXM": 1.0,
-  "GLGDF": 1.0,
-  "CNVS": 1.0,
-  "SPAI": 1.0,
-  "INFQ": 1.0,
-  "LOVE": 1.0,
-  "SPHR": 1.0,
-  "SVAQ": 1.0,
-  "GRPAQ": 1.0,
-  "XYZ": 1.0,
-  "GM": 1.0,
-  "ERIC": 1.0,
-  "CBRS": 1.0,
-  "LION": 1.0,
-  "HALO": 1.0,
-  "AFRM": 1.0,
-  "AIP": 1.0,
-  "FDS": 1.0,
-  "MWC": 1.0,
-  "XLAB": 1.0,
-  "AERO": 1.0,
-  "GRRR": 0.969,
-  "LUMN": 0.969,
-  "SITM": 0.969,
-  "LYB": 0.969,
-  "COMP": 0.94,
-  "FCFS": 0.938,
-  "BETA": 0.938,
-  "TFC": 0.938,
-  "AMNF": 0.819,
-  "JKHY": 0.75,
-  "MCHP": 0.75,
-  "ASBFY": 0.662,
-  "FRSH": 0.602,
-  "FISV": 0.59,
-  "GMGSF": 0.575,
-  "HYMTF": 0.572,
-  "ASYS": 0.5,
-  "CZMWY": 0.5,
-  "CZMWF": 0.5,
-  "ASBFF": 0.5,
-  "BYAGF": 0.5,
-  "DGNX": 0.5,
-  "MORN": 0.484,
-  "CIFR": 0.484,
-  "QRHC": 0.469,
-  "PDEX": 0.469,
-  "SNDK": 0.382,
-  "BRBR": 0.375,
-  "SBKFF": 0.375,
-  "MHO": 0.375,
-  "NEXNY": 0.375,
-  "NXPRF": 0.375,
-  "WHR": 0.375,
-  "VFC": 0.375
+  "NFJ": 11.413,
+  "ANT": 10.619,
+  "SPCX": 10.119,
+  "RIVN": 7.875,
+  "COIN": 4.216,
+  "BRZE": 3.75,
+  "TTWO": 3.688,
+  "AIP": 3.5,
+  "GLXY": 3.497,
+  "VKTX": 3.054,
+  "WULF": 3.0,
+  "BNY": 3.0,
+  "MDCX": 3.0,
+  "MOD": 2.867,
+  "GLOB": 2.812,
+  "SPAI": 2.5,
+  "GOOG": 2.494,
+  "LAES": 2.438,
+  "FTNT": 2.359,
+  "TCPC": 2.351,
+  "UTI": 2.224,
+  "HPQ": 1.969,
+  "OWL": 1.953,
+  "RKLB": 1.938,
+  "CHKP": 1.906,
+  "ASA": 1.886,
+  "CBRL": 1.875,
+  "CORZ": 1.875,
+  "D": 1.869,
+  "MXF": 1.796,
+  "SKHY": 1.758,
+  "NDAQ": 1.75,
+  "GWRE": 1.75,
+  "FRVO": 1.75,
+  "AVGOP": 1.706,
+  "MSTR": 1.625,
+  "LEO": 1.502,
+  "CBRS": 1.5,
+  "RSSS": 1.5,
+  "NABL": 1.5,
+  "TPC": 1.5,
+  "CXM": 1.5,
+  "HALO": 1.5,
+  "AIOT": 1.5,
+  "MWC": 1.5,
+  "CMI": 1.5,
+  "IMMP": 1.5,
+  "XLAB": 1.5,
+  "GM": 1.5,
+  "SPHR": 1.5,
+  "CNVS": 1.5,
+  "AX": 1.5,
+  "SPOT": 1.5,
+  "DAL": 1.5,
+  "COF": 1.5,
+  "AFRM": 1.5,
+  "SNX": 1.5,
+  "LION": 1.5,
+  "LOVE": 1.5,
+  "SVAQ": 1.5,
+  "DLTH": 1.5,
+  "MRNA": 1.5,
+  "INFQ": 1.5,
+  "ERIC": 1.5,
+  "FDS": 1.5,
+  "CELC": 1.5,
+  "EGO": 1.5,
+  "BIRK": 1.5,
+  "XYZ": 1.5,
+  "DASH": 1.422,
+  "GF": 1.421,
+  "CALB": 1.302,
+  "HRI": 1.202,
+  "BLDR": 1.202,
+  "SONO": 1.202,
+  "UEC": 1.191,
+  "KREFP": 1.148,
+  "KREF": 1.148,
+  "PCAR": 1.135,
+  "LHX": 1.114,
+  "ONON": 1.0,
+  "INIO": 1.0,
+  "FRHC": 1.0,
+  "VSXY": 1.0,
+  "EROC": 1.0,
+  "LINK": 1.0,
+  "KTB": 1.0,
+  "ADIA": 1.0,
+  "CCL": 1.0,
+  "CMRC": 1.0,
+  "EHC": 1.0,
+  "KRT": 1.0,
+  "TW": 1.0,
+  "NGVC": 1.0,
+  "SLAB": 1.0,
+  "JBL": 1.0,
+  "ONDS": 1.0,
+  "SAIL": 1.0,
+  "DKS": 1.0,
+  "RDDT": 1.0,
+  "PL": 1.0,
+  "TPR": 1.0,
+  "BCAL": 1.0,
+  "LYFT": 0.997,
+  "UPLD": 0.969,
+  "NTSK": 0.969,
+  "ASTS": 0.969,
+  "EBS": 0.969,
+  "HCM": 0.969,
+  "FEMY": 0.969,
+  "WDAY": 0.969,
+  "DBI": 0.938,
+  "MDCLF": 0.938,
+  "SMR": 0.938,
+  "CTAS": 0.938,
+  "PCG": 0.938,
+  "AMS": 0.938,
+  "SHOP": 0.938,
+  "BROS": 0.938,
+  "OXM": 0.938,
+  "LULU": 0.83,
+  "AMSSY": 0.732,
+  "MEDD": 0.683,
+  "MDU": 0.644,
+  "HFBL": 0.543,
+  "FSLY": 0.543,
+  "TOSBF": 0.537,
+  "TOSYY": 0.537,
+  "CHTR": 0.514,
+  "FDMDF": 0.5,
+  "GLGDF": 0.5,
+  "AERO": 0.5,
+  "GRPAQ": 0.5,
+  "LUMN": 0.484,
+  "SITM": 0.484,
+  "GRRR": 0.484,
+  "LYB": 0.484,
+  "COMP": 0.47,
+  "BETA": 0.469,
+  "TFC": 0.469,
+  "FCFS": 0.469,
+  "AMNF": 0.409,
+  "MCHP": 0.375,
+  "JKHY": 0.375,
+  "ASBFY": 0.331,
+  "FRSH": 0.301
  },
  "adaptive": [
+  "NFJ",
+  "ANT",
   "SPCX",
   "RIVN",
-  "ANT",
   "COIN",
   "BRZE",
-  "VKTX",
-  "OWL",
-  "CHKP",
-  "MOD",
-  "GLOB",
-  "SKHY",
-  "AVGOP",
   "TTWO",
+  "AIP",
   "GLXY",
-  "GOOG",
-  "LAES",
-  "DASH",
-  "FTNT",
-  "UEC",
-  "PCAR",
-  "LHX",
+  "VKTX",
   "WULF",
   "BNY",
   "MDCX",
-  "LYFT",
-  "WDAY",
-  "ASTS",
-  "HCM",
-  "UPLD",
-  "EBS"
+  "MOD",
+  "GLOB",
+  "SPAI",
+  "GOOG",
+  "LAES",
+  "FTNT",
+  "TCPC",
+  "UTI",
+  "HPQ",
+  "OWL",
+  "RKLB",
+  "CHKP",
+  "ASA",
+  "CBRL",
+  "CORZ",
+  "D",
+  "MXF"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -604,9 +619,237 @@
   "MDCX": "Medicus Pharma Ltd",
   "WDAY": "Workday, Inc.",
   "ASTS": "AST SpaceMobile, Inc.",
-  "HCM": "HUTCHMED (China) Ltd"
+  "HCM": "HUTCHMED (China) Ltd",
+  "AIP": "Arteris Inc",
+  "SPAI": "Safe Pro Group Inc",
+  "UTI": "Universal Technical Institute, Inc.",
+  "CORZ": "Core Scientific Inc",
+  "MXF": "Mexico Fund Inc",
+  "MU": "Micron Technology, Inc.",
+  "ACN": "Accenture PLC",
+  "KMX": "Carmax Inc",
+  "CTAS": "Cintas Corporation",
+  "CAG": "Conagra Brands, Inc.",
+  "PAYX": "Paychex, Inc.",
+  "FDS": "FactSet Research Systems Inc.",
+  "AVO": "Mission Produce Inc",
+  "LMNR": "Limoneira Co",
+  "IA": "Innovative Solutions and Support Inc",
+  "CTOR": "Citius Oncology Inc",
+  "OTLK": "Outlook Therapeutics Inc",
+  "ATHR": "Aether Holdings Inc",
+  "BDL": "Flanigan's Enterprises Inc",
+  "BRN": "Barnwell Industries Inc",
+  "BYSI": "Beyondspring Inc",
+  "DFPH": "DFP Holdings Ltd",
+  "DTCKF": "Davis Commodities Ltd",
+  "EMCG": "Embrace Change Acquisition Corp",
+  "JL": "J-Long Group Ltd"
  },
  "earn": {
+  "COST": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 4.58,
+     "e": 4.6516,
+     "s": -1.54
+    },
+    {
+     "p": "2026-06-30",
+     "a": 4.93,
+     "e": 5.0254,
+     "s": -1.9
+    },
+    {
+     "p": "2026-09-30",
+     "a": 6.6,
+     "e": 6.6561,
+     "s": -0.84
+    },
+    {
+     "p": "2026-12-31",
+     "a": 4.93,
+     "e": 5.0201,
+     "s": -1.79
+    }
+   ]
+  },
+  "MU": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 4.78,
+     "e": 4.072,
+     "s": 17.39
+    },
+    {
+     "p": "2026-03-31",
+     "a": 12.2,
+     "e": 9.5849,
+     "s": 27.28
+    },
+    {
+     "p": "2026-06-30",
+     "a": 25.11,
+     "e": 21.4019,
+     "s": 17.33
+    },
+    {
+     "p": "2026-09-30",
+     "a": 33.42,
+     "e": 32.5625,
+     "s": 2.63
+    }
+   ]
+  },
+  "ACN": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 3.94,
+     "e": 3.7767,
+     "s": 4.32
+    },
+    {
+     "p": "2026-03-31",
+     "a": 2.93,
+     "e": 2.869,
+     "s": 2.13
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.8,
+     "e": 3.7466,
+     "s": 1.43
+    },
+    {
+     "p": "2026-09-30",
+     "a": 3.29,
+     "e": 3.2141,
+     "s": 2.36
+    }
+   ]
+  },
+  "KMX": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.51,
+     "e": 0.3791,
+     "s": 34.53
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.34,
+     "e": 0.2316,
+     "s": 46.8
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.31,
+     "e": 0.9898,
+     "s": 32.35
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.16,
+     "e": 0.7429,
+     "s": 56.14
+    }
+   ]
+  },
+  "CTAS": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 1.21,
+     "e": 1.2211,
+     "s": -0.91
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.24,
+     "e": 1.2622,
+     "s": -1.76
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.3,
+     "e": 1.2631,
+     "s": 2.92
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.39,
+     "e": 1.3817,
+     "s": 0.6
+    }
+   ]
+  },
+  "CAG": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.45,
+     "e": 0.4409,
+     "s": 2.06
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.39,
+     "e": 0.4044,
+     "s": -3.56
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.47,
+     "e": 0.4619,
+     "s": 1.75
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.41,
+     "e": 0.285,
+     "s": 43.86
+    }
+   ]
+  },
+  "PAYX": {
+   "t": 1796962576,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 1.26,
+     "e": 1.2532,
+     "s": 0.54
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.71,
+     "e": 1.7056,
+     "s": 0.26
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.32,
+     "e": 1.3301,
+     "s": -0.76
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.34,
+     "e": 1.3465,
+     "s": -0.48
+    }
+   ]
+  },
   "CIEN": {
    "t": 1796931840,
    "h": [
@@ -952,35 +1195,6 @@
      "a": 0.88,
      "e": 0.8568,
      "s": 2.71
-    }
-   ]
-  },
-  "COST": {
-   "t": 1796814983,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 4.5,
-     "e": 4.3571,
-     "s": 3.28
-    },
-    {
-     "p": "2026-03-31",
-     "a": 4.58,
-     "e": 4.6516,
-     "s": -1.54
-    },
-    {
-     "p": "2026-06-30",
-     "a": 4.93,
-     "e": 5.0254,
-     "s": -1.9
-    },
-    {
-     "p": "2026-09-30",
-     "a": 6.6,
-     "e": 6.6561,
-     "s": -0.84
     }
    ]
   },
@@ -2337,22 +2551,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-10T19:44:00+00:00",
+  "t": "2026-12-11T04:16:16+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-09T22:03:31.000000Z",
-     "title": "A Look at SK hynix Inc (SKHY) After 4.7% Gain -- GF Value $175.36 vs Price $133.79",
-     "description": "SK hynix Inc (SKHY) shares rose 4.7% to $133.79, extending a 1-week gain of 1.8% and a 1-month gain of 0.8%. The stock still trades well b",
+     "published_at": "2026-12-11T00:19:48.000000Z",
+     "title": "A Look at Alcon Inc (ALC) After 3.7% Decline -- GF Value $85.95 vs Price $72.21",
+     "description": "Alcon Inc (ALC) shares fell 3.7% to $72.21, extending a 1-week decline of 4.1%. The stock sits about 40% of the way up its 52-week range o",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9248686/a-look-at-sk-hynix-inc-skhy-after-47-gain-gf-value-17536-vs-price-13379",
+     "url": "https://www.gurufocus.com/news/9251562/a-look-at-alcon-inc-alc-after-37-decline-gf-value-8595-vs-price-7221",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "ALC.SW",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.626833
+       "country": "ch",
+       "sentiment_score": 0.464633
       }
      ]
     }
@@ -2360,71 +2574,155 @@
    [
     "watch",
     {
-     "published_at": "2026-12-10T13:34:35.000000Z",
-     "title": "Bharti Airtel: Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
-     "description": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth creators amid market leadership shifts and mean reversion.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
+     "published_at": "2026-12-10T22:35:43.000000Z",
+     "title": "UBS Group AG (UBS) Shares Fall 3.5% -- GF Value Says Still Overvalued",
+     "description": "UBS Group AG (UBS) shares fell 3.5% to $42.99, extending a 1-week decline of 3.9% and a 1-month drop of 12.6%. The stock remains well insi",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251303/ubs-group-ag-ubs-shares-fall-35-gf-value-says-still-overvalued",
      "entities": [
       {
-       "symbol": "BHARTIARTL.NS",
+       "symbol": "UBSG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.3978
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-10T22:17:41.000000Z",
+     "title": "Mitsubishi UFJ Financial Group Inc (MUFG) Stock Down 3.1% but Still Overvalued -- GF Score: 67/100",
+     "description": "Mitsubishi UFJ Financial Group Inc (MUFG) shares fell 3.1% to $19.30, extending a pullback that has taken the stock down 6.0% over the pas",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251256/mitsubishi-ufj-financial-group-inc-mufg-stock-down-31-but-still-overvalued-gf-score-67100",
+     "entities": [
+      {
+       "symbol": "8306.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.212
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T02:54:17.000000Z",
+     "title": "OYO IPO opens today: Should you subscribe? Check price band, valuation, key dates and brokerage views",
+     "description": "Oravel Stays, previously known as OYO, is set to launch an IPO worth Rs 3,350 crore. The public offer will open on December 11 and close on December 15. The company plans to use the proceeds to reduce debt and support its Singapore subsidiary. Share allotment is expected to occur on December 16, wit",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms",
+     "entities": [
+      {
+       "symbol": "ITC.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.780533
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T02:03:50.000000Z",
+     "title": "Bank holiday today: Are SBI, HDFC closed for third day in Gangtok on 11 Dec for Namsoong? Check week ahead, RBI calendar",
+     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-branch-closed-third-day-gangtok-friday-11-december-namsoong-losoong-week-rbi-calendar-11796953615362.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7096
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T01:02:09.000000Z",
+     "title": "Can Fibe IPO deliver long-term growth for high-risk investors?",
+     "description": "Social Worth Technologies reported significant growth in revenue and profit through its Fibe digital lending platform. The company focuses on small-ticket personal loans and purpose-driven financing, with increasing total assets under management. While the exposure to unsecured loans raises credit r",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-fibe-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136639254.cms",
+     "entities": [
+      {
+       "symbol": "BAJFINANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2629
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T03:34:25.000000Z",
+     "title": "Takeda Pharmaceutical Company Limited (TAK) Analyst/Investor Day - Slideshow",
+     "description": "2026-12-10. The following slide deck was published by Takeda Pharmaceutical Company Limited in conjunction with this event.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976960-takeda-pharmaceutical-company-limited-tak-analyst-investor-day-slideshow",
+     "entities": [
+      {
+       "symbol": "4502.S",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T03:18:11.000000Z",
+     "title": "Medtronic plc (MDT) Analyst/Investor Day Transcript",
+     "description": "Medtronic plc (MDT) Analyst/Investor Day December 10, 2026 5:00 PM ESTCompany ParticipantsGeoffrey Martha - Chairman of the Board & CEOThierry Pieton -...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4976942-medtronic-plc-mdt-analyst-investor-day-transcript",
+     "entities": [
+      {
+       "symbol": "MDT.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.38795
       },
       {
-       "symbol": "INFY.NS",
+       "symbol": "MDT",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5719
+       "country": "us",
+       "sentiment_score": 0.38795
       }
      ]
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-10T13:10:24.000000Z",
-     "title": "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
-     "description": "The benchmark Nifty 50 slipped 0.94 per cent to close at 25,719.45, while the BSE Sensex closed 0.8 per cent down at 83,839.77",
+     "published_at": "2026-12-11T03:15:01.000000Z",
+     "title": "Nvidia CEO Jensen Huang apologises in Congress over China security lapses",
+     "description": "Nvidia's embattled CEO, Jensen Huang, apologised Thursday for exercising",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/it-selloff-reliance-decline-drag-nifty-nearly-1-lower-after-fed-rate-hike-126121001053_1.html",
+     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-apologises-in-congress-over-china-security-lapses-126121100020_1.html",
      "entities": [
       {
-       "symbol": "HDFCBANK.NS",
+       "symbol": "NVDAD.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5994
+       "country": "ar",
+       "sentiment_score": 0.038664
       },
       {
-       "symbol": "RELIANCE.NS",
+       "symbol": "NVDAC.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3637
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T11:55:55.000000Z",
-     "title": "Baidu (BIDU) Declares Debut Cash Dividend of $0.44 Per ADS, Payable February 2027",
-     "description": "Baidu Inc (BIDU) announced its first-ever cash dividend of US$0.055 per ordinary share, or US$0.440 per ADS, totaling roughly $150 million",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9249835/baidu-bidu-declares-debut-cash-dividend-of-044-per-ads-payable-february-2027",
-     "entities": [
-      {
-       "symbol": "9888.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.028275
+       "country": "ar",
+       "sentiment_score": 0.038664
       }
      ]
     }
@@ -2432,179 +2730,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T19:07:18.000000Z",
-     "title": "Tech Rout and Economic Jitters: Major Indexes Slide as Volatility Spikes",
-     "description": "U.S. equity markets are experiencing significant downward pressure during Thursday’s afternoon session, as a combination of cooling economic sentiment and a",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rout-and-economic-jitters-major-indexes-slide-as-volatility-spikes/76060/",
-     "entities": [
-      {
-       "symbol": "LULU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6597
-      },
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.21075
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.21075
-      },
-      {
-       "symbol": "COST",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:53:03.000000Z",
-     "title": "Ride-Hailing App InDrive Mulls US Share Sale Amid Expansion",
-     "description": "One of the world’s most downloaded ride-hailing apps is considering a US initial public offering as early as next year as it seeks to broaden a range of services from food deliveries to driverless taxis.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/ridehailing-app-indrive-mulls-us-share-sale-amid-expansion-11796928783781.html",
-     "entities": [
-      {
-       "symbol": "UBER.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.296
-      },
-      {
-       "symbol": "LYFT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:49:12.000000Z",
-     "title": "Ciena projects $8.6B fiscal 2027 revenue with 46% adjusted gross margin as supply remains constrained until 2028",
-     "description": "Ciena guides to $8.6 billion in fiscal 2027 revenue and 46% adjusted gross margin, with nearly $11 billion in backlog exiting fiscal 2026.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4681326-ciena-projects-8_6b-fiscal-2027-revenue-with-46-percent-adjusted-gross-margin-as-supply",
-     "entities": [
-      {
-       "symbol": "CIEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:30:07.000000Z",
-     "title": "PACCAR (PCAR) Names Kevin D. Baney as Next CEO, Preston Feight to Retire in 2027",
-     "description": "PACCAR Inc (PCAR) announced a planned leadership transition, with its Board of Directors electing Kevin D. Baney, age 56, as chief executive officer…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250884/paccar-pcar-names-kevin-d-baney-as-next-ceo-preston-feight-to-retire-in-2027",
-     "entities": [
-      {
-       "symbol": "PCAR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2697
-      },
-      {
-       "symbol": "0KET.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2697
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:23:09.000000Z",
-     "title": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
-     "description": "Coinbase Global (COIN) is racing to address one of Bitcoin's biggest long-term security threats, announcing Thursday that it expects all Bitcoin stored on…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250387/coinbase-sets-crucial-january-deadline-for-bitcoin-security",
-     "entities": [
-      {
-       "symbol": "COIN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:20:23.000000Z",
-     "title": "Uranium Energy Corp (UEC) (Q1 2027) Earnings Call Highlights: Production Growth, Unhedged Strategy and a Debt-Free Balance Sheet",
-     "description": "Release Date: December 10, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250883/uranium-energy-corp-uec-q1-2027-earnings-call-highlights-production-growth-unhedged-strategy-and-a-debtfree-balance-sheet",
-     "entities": [
-      {
-       "symbol": "UEC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "0LJQ.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:17:10.000000Z",
-     "title": "Toshiba subsidiary inks pact with Telangana govt to invest Rs 737 cr in new manufacturing facilities",
-     "description": "Toshiba Transmission & Distribution Systems (India) has signed an MoU with the Telangana government for a significant investment. This investment of Rs 737 crore will establish new manufacturing facilities in the state, focusing on Ultra High Voltage Transmission equipment. The proposed facilities a",
+     "published_at": "2026-12-11T03:00:56.000000Z",
+     "title": "SAIL OFS opens for retail investors today: Should you participate in Rs 4,279 crore offer?",
+     "description": "In a strategic move, the government is set to sell a 3.5% stake in Steel Authority of India (SAIL) today, inviting attention from medium-to-long-term investors. Analysts highlight the offer's floor price of Rs 148 as an attractive entry point despite prior declines in share prices. The initial inter",
      "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/india/toshiba-subsidiary-inks-pact-with-telangana-govt-to-invest-rs-737-cr-in-new-manufacturing-facilities/articleshow/136634170.cms",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sail-ofs-opens-for-retail-investors-today-should-you-participate-in-rs-4279-crore-offer/articleshow/136641180.cms",
      "entities": [
       {
-       "symbol": "TOSBF",
+       "symbol": "BSE.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.075433
-      },
-      {
-       "symbol": "TOSYY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.075433
-      },
-      {
-       "symbol": "0Q0C.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.075433
+       "country": "in",
+       "sentiment_score": 0.3182
       }
      ]
     }
@@ -2612,65 +2748,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T18:15:28.000000Z",
-     "title": "Why Viking Therapeutics (VKTX) Stock Is Up Today: AbbVie Buyout Rumors",
-     "description": "Viking Therapeutics (VKTX) stock is up 9.2% today, as of 1:15 p.m. ET on Thursday, Dec. 10, as takeover rumors involving AbbVie lift the shares. The stock…",
+     "published_at": "2026-12-11T02:57:20.000000Z",
+     "title": "California BanCorp (BCAL) Declares $0.12 Dividend, Expands Buyback",
+     "description": "California BanCorp (NAS: BCAL) declared a quarterly dividend of $0.12 per share, unchanged from its previous payout, and expanded its shar",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250882/why-viking-therapeutics-vktx-stock-is-up-today-abbvie-buyout-rumors",
+     "url": "https://www.gurufocus.com/news/9251704/california-bancorp-bcal-declares-012-dividend-expands-buyback",
      "entities": [
       {
-       "symbol": "VKTX",
+       "symbol": "CALB",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.359067
+       "sentiment_score": 0.301567
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:54:17.000000Z",
+     "title": "OYO IPO opens today: Should you subscribe? Check price band, valuation, key dates and brokerage views",
+     "description": "Oravel Stays, previously known as OYO, is set to launch an IPO worth Rs 3,350 crore. The public offer will open on December 11 and close on December 15. The company plans to use the proceeds to reduce debt and support its Singapore subsidiary. Share allotment is expected to occur on December 16, wit",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms",
+     "entities": [
+      {
+       "symbol": "BSE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0258
       },
       {
-       "symbol": "0VQA.L",
+       "symbol": "LEMONTREE.NS",
        "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.359067
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:15:18.000000Z",
-     "title": "A Slimmer, Refocused ams-OSRAM Still Offers Upside",
-     "description": "ams-OSRAM stock is a \"Buy\" with a 12-18 month upside into the low-to-mid teens despite substantial execution risk.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976829-a-slimmer-refocused-ams-osram-still-offers-upside",
-     "entities": [
-      {
-       "symbol": "AMSSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.464
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:11:48.000000Z",
-     "title": "GoGold Resources Inc. GAAP EPS of $0.12, revenue of $120.06M",
-     "description": "GoGold Resources Inc. press release (GGD:CA): FY GAAP EPS of $0.12. Revenue of $120.06M (+65.6% Y/Y).",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4681321-gogold-resources-inc-gaap-eps-of-0_12-revenue-of-120_06m",
-     "entities": [
-      {
-       "symbol": "GGD.TO",
-       "type": "equity",
-       "country": "ca",
+       "country": "in",
        "sentiment_score": 0
       },
       {
-       "symbol": "GLGDF",
+       "symbol": "ITC.NS",
        "type": "equity",
-       "country": "us",
+       "country": "in",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "RVNL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6666
+      },
+      {
+       "symbol": "LEMONTREE.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "ITC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "RVNL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6666
+      },
+      {
+       "symbol": "SWASTIKA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8481
       }
      ]
     }
@@ -2678,17 +2826,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T18:11:18.000000Z",
-     "title": "DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains",
-     "description": "DeepSeek is targeting a $250 billion IPO valuation, nearly three times its October valuation, driven by premium AI models and growing institutional adoption. The Chinese start-up aims to file for a Shanghai listing by February 2027.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html",
+     "published_at": "2026-12-11T02:38:17.000000Z",
+     "title": "Global Markets Retreat as AI Financing Fears and Cyber Threats Mount",
+     "description": "U.S. equity futures extended their decline in early Friday trading, with Nasdaq 100 futures falling 1.1% and S&P 500 futures losing 0.5%. The selloff was",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-retreat-as-ai-financing-fears-and-cyber-threats-mount/76080/",
      "entities": [
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.128
+       "sentiment_score": 0
       }
      ]
     }
@@ -2696,23 +2844,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T18:11:11.000000Z",
-     "title": "Amazon Books 70 More Launches in Its Race With Starlink",
-     "description": "Amazon.com Inc. (AMZN) signed a deal for more than 70 rocket launches with Relativity Space, the startup run by former Google chief Eric Schmidt. Amazon…",
+     "published_at": "2026-12-11T02:33:11.000000Z",
+     "title": "Coliseum Capital Management, LLC Adds Universal Technical Institute Inc (UTI) -- Shares Look 27% Undervalued on GF Value",
+     "description": "A Fresh Add Disclosed in the Latest Filing Coliseum Capital Management, LLC (Trades, Portfolio) has expanded its stake in Universal Technical Institute…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250398/amazon-books-70-more-launches-in-its-race-with-starlink",
+     "url": "https://www.gurufocus.com/news/9251699/coliseum-capital-management-llc-adds-universal-technical-institute-inc-uti-shares-look-27-undervalued-on-gf-value",
      "entities": [
       {
-       "symbol": "AMZN",
+       "symbol": "BLDR",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8225
+       "sentiment_score": 0.2023
       },
       {
-       "symbol": "AMZN.MX",
+       "symbol": "SONO",
        "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.8225
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "HRI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "UTI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.22405
       }
      ]
     }
@@ -2720,71 +2880,173 @@
    [
     "discover",
     {
-     "published_at": "2026-12-10T18:10:24.000000Z",
-     "title": "Broadcom (AVGO) Stock Rises 4.3% After $35.4B Quarter, $125B AI Outlook",
-     "description": "Broadcom stock (NASDAQ: AVGO) rose approximately 4.3% to around $330 in Thursday morning trading after the chipmaker reported $35.4 billion in fiscal",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/broadcom-avgo-stock-rises-4-3-after-35-4b-quarter-125b-ai-outlook/",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.261555
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.261555
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:06:55.000000Z",
-     "title": "Grupo Aeroméxico, S.A.B. de C.V. (AERO) Analyst/Investor Day Transcript",
-     "description": "Grupo Aeroméxico, S.A.B. de C.V.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4976615-grupo-aeromexico-s-a-b-de-c-v-aero-analyst-investor-day-transcript",
-     "entities": [
-      {
-       "symbol": "GRPAQ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AEROMEX.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-10T18:05:48.000000Z",
-     "title": "4DMedical Ltd OTC Markets Group Life Sciences Virtual Investor Conference Transcript",
-     "description": "4DMedical Ltd OTC Markets Group Life Sciences Virtual Investor Conference Transcript — full text of the earnings call on GuruFocus.",
+     "published_at": "2026-12-11T02:32:49.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to NEW GERMANY FUND INC (GF) Stake With 2,527-Share Purchase",
+     "description": "A Modest but Meaningful Addition to a Concentrated Position Saba Capital Management, L.P. (Trades, Portfolio) reported an incremental purchase of NEW…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9250879/4dmedical-ltd-otc-markets-group-life-sciences-virtual-investor-conference-transcript",
+     "url": "https://www.gurufocus.com/news/9251698/saba-capital-management-lp-adds-to-new-germany-fund-inc-gf-stake-with-2527share-purchase",
      "entities": [
       {
-       "symbol": "MEDD",
+       "symbol": "NFJ",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3658
+       "sentiment_score": 0.9022
       },
       {
-       "symbol": "FDMDF",
+       "symbol": "GF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.4215
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:32:19.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Mexico Fund Inc (MXF) Stake -- Shares Trade 36% Below GF Value",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) disclosed a modest addition to its position in The Mexico Fund Inc (MXF), purchasing 13,659 shares on…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251697/saba-capital-management-lp-adds-to-mexico-fund-inc-mxf-stake-shares-trade-36-below-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "MXF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.79595
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:32:10.000000Z",
+     "title": "KKR Real Estate Finance Trust (KREF) Weighs a Sale as Its Loan Cleanup Continues",
+     "description": "KKR Real Estate Finance Trust Inc. (NYSE:KREF) ranks sixth in our list of The Wall Street Trick for Spotting 10 Stocks Quietly Putting Themselves Up for Sale.",
+     "source": "insidermonkey.com",
+     "url": "https://www.insidermonkey.com/news/kkr-real-estate-finance-trust-kref-weighs-a-sale-as-its-loan-cleanup-continues-1876869/",
+     "entities": [
+      {
+       "symbol": "KREF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.148
+      },
+      {
+       "symbol": "KREF-PA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.148
+      },
+      {
+       "symbol": "KREFP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.148
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:31:57.000000Z",
+     "title": "Saba Capital Management, L.P. Adds BNY Mellon Strategic Municipals, Inc. (LEO) -- Shares Look 24% Undervalued on GF Value",
+     "description": "A Small Add With a Concentrated Footprint Saba Capital Management, L.P. (Trades, Portfolio) added to its stake in BNY Mellon Strategic Municipals, Inc…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251696/saba-capital-management-lp-adds-bny-mellon-strategic-municipals-inc-leo-shares-look-24-undervalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "LEO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.501867
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:31:30.000000Z",
+     "title": "Saba Capital Management, L.P. Adds 1,427,889 Shares of abrdn Income Credit Strategies Fund (ACP)",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its stake in abrdn Income Credit Strategies Fund (ACP), a closed-end management investment…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251695/saba-capital-management-lp-adds-1427889-shares-of-abrdn-income-credit-strategies-fund-acp",
+     "entities": [
+      {
+       "symbol": "ASA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:31:06.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Blackstone Long-Short Credit Income Fund (BGX) -- Shares Look 5% Undervalued on GF Value",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its stake in Blackstone Long-Short Credit Income Fund (BGX), a closed-end management…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251694/saba-capital-management-lp-adds-to-blackstone-longshort-credit-income-fund-bgx-shares-look-5-undervalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-11T02:30:39.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to BlackRock TCP Capital Corp (TCPC) Stake With 1,228,876-Share Purchase",
+     "description": "A 1.23 Million-Share Add at $3.99 Saba Capital Management, L.P. (Trades, Portfolio) added to its position in BlackRock TCP Capital Corp (TCPC) on…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9251693/saba-capital-management-lp-adds-to-blackrock-tcp-capital-corp-tcpc-stake-with-1228876share-purchase",
+     "entities": [
+      {
+       "symbol": "TCPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.350767
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
       }
      ]
     }
