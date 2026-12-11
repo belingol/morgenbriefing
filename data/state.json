@@ -1,180 +1,176 @@
 {
- "updated": "2026-12-11T11:16:27+00:00",
+ "updated": "2026-12-11T20:55:29+00:00",
  "scores": {
-  "ANT": 11.309,
-  "SPCX": 9.059,
-  "GOOG": 6.565,
-  "NFJ": 5.707,
-  "RIVN": 4.938,
-  "AIP": 4.75,
-  "WULF": 3.5,
-  "MDCX": 3.5,
-  "BNY": 3.5,
-  "SPAI": 3.25,
-  "TTWO": 2.844,
-  "NABL": 2.75,
-  "BIRK": 2.75,
-  "GLXY": 2.748,
-  "PL": 2.5,
-  "MOD": 2.433,
-  "SMPNY": 2.286,
-  "LAES": 2.219,
-  "COIN": 2.108,
-  "HPQ": 1.985,
-  "RKLB": 1.969,
-  "D": 1.934,
-  "GWRE": 1.875,
-  "FRVO": 1.875,
-  "NDAQ": 1.875,
-  "BRZE": 1.875,
-  "MSTR": 1.812,
-  "CELC": 1.75,
-  "MRNA": 1.75,
-  "CNVS": 1.75,
-  "DAL": 1.75,
-  "TPC": 1.75,
-  "EGO": 1.75,
-  "COF": 1.75,
-  "DLTH": 1.75,
-  "AIOT": 1.75,
-  "CMI": 1.75,
-  "FDS": 1.75,
-  "SNX": 1.75,
-  "XYZ": 1.75,
-  "HALO": 1.75,
-  "SPHR": 1.75,
-  "AFRM": 1.75,
-  "IMMP": 1.75,
-  "MWC": 1.75,
-  "LOVE": 1.75,
-  "XLAB": 1.75,
-  "SPOT": 1.75,
-  "CXM": 1.75,
-  "SVAQ": 1.75,
-  "INFQ": 1.75,
-  "LION": 1.75,
-  "GM": 1.75,
-  "RSSS": 1.75,
-  "ERIC": 1.75,
-  "CBRS": 1.75,
-  "AX": 1.75,
-  "PRMY": 1.681,
-  "VKTX": 1.527,
-  "TPR": 1.5,
-  "KRT": 1.5,
-  "CMRC": 1.5,
-  "VSXY": 1.5,
-  "ONON": 1.5,
-  "ADIA": 1.5,
-  "DKS": 1.5,
-  "EHC": 1.5,
-  "EROC": 1.5,
-  "FRHC": 1.5,
-  "KTB": 1.5,
-  "RDDT": 1.5,
-  "SLAB": 1.5,
-  "JBL": 1.5,
-  "CCL": 1.5,
-  "NGVC": 1.5,
-  "TW": 1.5,
-  "LINK": 1.5,
-  "ONDS": 1.5,
-  "BRKR": 1.447,
-  "GLOB": 1.406,
-  "NHOLF": 1.331,
-  "FTNT": 1.179,
-  "TCPC": 1.175,
-  "UTI": 1.112,
-  "SHCAF": 1.026,
-  "GCMG": 1.0,
-  "GAMG": 1.0,
-  "GCMGW": 1.0,
-  "MAMA": 1.0,
-  "MOS": 1.0,
-  "IGC": 1.0,
-  "APLD": 1.0,
-  "FRGAP": 1.0,
-  "GENI": 1.0,
-  "CATL": 1.0,
-  "TPG": 1.0,
-  "FPS": 1.0,
-  "PODD": 1.0,
-  "OWL": 0.977,
-  "CHKP": 0.953,
-  "ASA": 0.943,
-  "CBRL": 0.938,
-  "CORZ": 0.938,
-  "MXF": 0.898,
-  "SKHY": 0.879,
-  "AVGOP": 0.853,
-  "LEO": 0.751,
-  "GF": 0.711,
-  "DASH": 0.711,
-  "CALB": 0.651,
-  "BLDR": 0.601,
-  "HRI": 0.601,
-  "SONO": 0.601,
-  "UEC": 0.596,
-  "KREF": 0.574,
-  "KREFP": 0.574,
-  "PCAR": 0.568,
-  "LHX": 0.557,
-  "BCAL": 0.5,
-  "SAIL": 0.5,
-  "INIO": 0.5,
-  "LYFT": 0.498,
-  "UPLD": 0.484,
-  "ASTS": 0.484,
-  "HCM": 0.484,
-  "EBS": 0.484,
-  "WDAY": 0.484,
-  "NTSK": 0.484,
-  "FEMY": 0.484,
-  "CTAS": 0.469,
-  "DBI": 0.469,
-  "AMS": 0.469,
-  "SMR": 0.469,
-  "PCG": 0.469,
-  "MDCLF": 0.469,
-  "OXM": 0.469,
-  "SHOP": 0.469,
-  "BROS": 0.469,
-  "LULU": 0.415,
-  "AMSSY": 0.366,
-  "MEDD": 0.342,
-  "MDU": 0.322
+  "ANT": 12.654,
+  "SPCX": 9.529,
+  "GOOG": 5.283,
+  "BIRK": 4.375,
+  "AIP": 4.375,
+  "PL": 4.25,
+  "BNY": 3.75,
+  "WULF": 3.75,
+  "AFRM": 2.875,
+  "FDS": 2.875,
+  "XYZ": 2.875,
+  "NFJ": 2.853,
+  "MDCX": 2.75,
+  "SPAI": 2.625,
+  "TPG": 2.5,
+  "RIVN": 2.469,
+  "SKHY": 2.439,
+  "TTWO": 2.422,
+  "NABL": 2.375,
+  "MOD": 2.216,
+  "LAES": 2.109,
+  "COIN": 2.054,
+  "PFG": 2.0,
+  "HPQ": 1.993,
+  "RKLB": 1.985,
+  "MSTR": 1.906,
+  "LION": 1.875,
+  "CMI": 1.875,
+  "LOVE": 1.875,
+  "CBRS": 1.875,
+  "SPHR": 1.875,
+  "TPC": 1.875,
+  "COF": 1.875,
+  "GM": 1.875,
+  "TPR": 1.75,
+  "FRHC": 1.75,
+  "VSXY": 1.75,
+  "KRT": 1.75,
+  "EHC": 1.75,
+  "JBL": 1.75,
+  "ONDS": 1.75,
+  "EROC": 1.75,
+  "KTB": 1.75,
+  "CCL": 1.75,
+  "SLAB": 1.75,
+  "LINK": 1.75,
+  "DKS": 1.75,
+  "NGVC": 1.75,
+  "ADIA": 1.75,
+  "RDDT": 1.75,
+  "TW": 1.75,
+  "CMRC": 1.75,
+  "ONON": 1.75,
+  "GENI": 1.5,
+  "CATL": 1.5,
+  "APLD": 1.5,
+  "IGC": 1.5,
+  "PODD": 1.5,
+  "FPS": 1.5,
+  "MAMA": 1.5,
+  "GLXY": 1.374,
+  "ASTS": 1.242,
+  "SMPNY": 1.143,
+  "DVN": 1.0,
+  "EP": 1.0,
+  "HONA": 1.0,
+  "ASH": 1.0,
+  "GPN": 1.0,
+  "AKAM": 1.0,
+  "ILMN": 1.0,
+  "ARCO": 1.0,
+  "EGY": 1.0,
+  "SN": 1.0,
+  "TOST": 1.0,
+  "FIX": 1.0,
+  "NRIX": 1.0,
+  "CP": 1.0,
+  "AVT": 1.0,
+  "SDA": 1.0,
+  "ECG": 1.0,
+  "CHYM": 1.0,
+  "SHEL": 1.0,
+  "SERV": 1.0,
+  "NOC": 1.0,
+  "SNDK": 1.0,
+  "MLM": 1.0,
+  "D": 0.967,
+  "GWRE": 0.938,
+  "NDAQ": 0.938,
+  "FRVO": 0.938,
+  "BRZE": 0.938,
+  "MRNA": 0.875,
+  "MWC": 0.875,
+  "INFQ": 0.875,
+  "CNVS": 0.875,
+  "EGO": 0.875,
+  "SPOT": 0.875,
+  "IMMP": 0.875,
+  "SVAQ": 0.875,
+  "AIOT": 0.875,
+  "SNX": 0.875,
+  "RSSS": 0.875,
+  "DLTH": 0.875,
+  "CXM": 0.875,
+  "ERIC": 0.875,
+  "DAL": 0.875,
+  "XLAB": 0.875,
+  "HALO": 0.875,
+  "CELC": 0.875,
+  "AX": 0.875,
+  "PRMY": 0.841,
+  "VKTX": 0.763,
+  "BRKR": 0.724,
+  "GLOB": 0.703,
+  "NHOLF": 0.665,
+  "FTNT": 0.59,
+  "TCPC": 0.588,
+  "UTI": 0.556,
+  "SHCAF": 0.513,
+  "MOS": 0.5,
+  "GCMGW": 0.5,
+  "GCMG": 0.5,
+  "GAMG": 0.5,
+  "FRGAP": 0.5,
+  "OWL": 0.488,
+  "CHKP": 0.476,
+  "ASA": 0.471,
+  "CORZ": 0.469,
+  "CBRL": 0.469,
+  "MXF": 0.449,
+  "AVGOP": 0.426,
+  "LEO": 0.376,
+  "DASH": 0.355,
+  "GF": 0.355,
+  "CALB": 0.326,
+  "BLDR": 0.3,
+  "HRI": 0.3,
+  "SONO": 0.3
  },
  "adaptive": [
   "ANT",
   "SPCX",
   "GOOG",
-  "NFJ",
-  "RIVN",
+  "BIRK",
   "AIP",
-  "WULF",
-  "MDCX",
+  "PL",
   "BNY",
+  "WULF",
+  "AFRM",
+  "FDS",
+  "XYZ",
+  "NFJ",
+  "MDCX",
   "SPAI",
+  "TPG",
+  "RIVN",
+  "SKHY",
   "TTWO",
   "NABL",
-  "BIRK",
-  "GLXY",
-  "PL",
   "MOD",
-  "SMPNY",
   "LAES",
   "COIN",
+  "PFG",
   "HPQ",
   "RKLB",
-  "D",
-  "GWRE",
-  "FRVO",
-  "NDAQ",
-  "BRZE",
   "MSTR",
-  "CELC",
-  "MRNA",
-  "CNVS"
+  "LION",
+  "CMI",
+  "LOVE",
+  "CBRS"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -645,9 +641,70 @@
   "SMPNY": "Sompo Holdings Inc",
   "NDAQ": "Nasdaq Inc",
   "CELC": "Celcuity Inc.",
-  "CNVS": "Cineverse Corp"
+  "CNVS": "Cineverse Corp",
+  "PFG": "Principal Financial Group Inc",
+  "LION": "Lionsgate Studios Corp.",
+  "CMI": "Cummins Inc"
  },
  "earn": {
+  "LOVE": {
+   "t": 1797022529,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 2.19,
+     "e": 2.0502,
+     "s": 6.82
+    },
+    {
+     "p": "2026-06-30",
+     "a": -0.76,
+     "e": -1.0183,
+     "s": 25.37
+    },
+    {
+     "p": "2026-09-30",
+     "a": -0.35,
+     "e": -0.3652,
+     "s": 4.16
+    },
+    {
+     "p": "2026-12-31",
+     "a": -0.93,
+     "e": -0.6895,
+     "s": -34.88
+    }
+   ]
+  },
+  "FDS": {
+   "t": 1797022529,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 4.51,
+     "e": 4.4122,
+     "s": 2.22
+    },
+    {
+     "p": "2026-03-31",
+     "a": 4.46,
+     "e": 4.4193,
+     "s": 0.92
+    },
+    {
+     "p": "2026-06-30",
+     "a": 4.53,
+     "e": 4.5014,
+     "s": 0.64
+    },
+    {
+     "p": "2026-09-30",
+     "a": 4.52,
+     "e": 4.3779,
+     "s": 3.25
+    }
+   ]
+  },
   "BIRK": {
    "t": 1796987787,
    "h": [
@@ -2610,7 +2667,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-11T11:16:27+00:00",
+  "t": "2026-12-11T20:55:29+00:00",
   "a": [
    [
     "watch",
@@ -2647,439 +2704,8 @@
       }
      ]
     }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T22:17:41.000000Z",
-     "title": "Mitsubishi UFJ Financial Group Inc (MUFG) Stock Down 3.1% but Still Overvalued -- GF Score: 67/100",
-     "description": "Mitsubishi UFJ Financial Group Inc (MUFG) shares fell 3.1% to $19.30, extending a pullback that has taken the stock down 6.0% over the pas",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9251256/mitsubishi-ufj-financial-group-inc-mufg-stock-down-31-but-still-overvalued-gf-score-67100",
-     "entities": [
-      {
-       "symbol": "8306.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.212
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T08:18:09.000000Z",
-     "title": "Supreme Court hails mediation as RIL, Centre settle KG Basin gas migration case amicably",
-     "description": "RIL’s counsel Harish Salve clarified that the company’s agreement to pay its share of the settlement in instalments does not amount to an admission of wrongdoing.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/supreme-court-hails-mediation-as-ril-centre-settle-kg-basin-gas-migration-case-amicably/article71803264.ece",
-     "entities": [
-      {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3243
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T06:14:44.000000Z",
-     "title": "Shilpa Medicare shares up 4% after arm inks pact with Fujifilm and Itochu",
-     "description": "Shilpa Medicare's subsidiary signed an MoU with Fujifilm and Itochu to explore supplying high-purity semiconductor chemicals.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/shilpa-medicare-shares-up-4-after-arm-inks-pact-with-fujifilm-and-itochu-126121100348_1.html",
-     "entities": [
-      {
-       "symbol": "8001.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.505533
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T06:10:21.000000Z",
-     "title": "KG Basin Case: Reliance Industries, Govt reach settlement through mediation - What was the matter all about? Explained",
-     "description": "KG Basin case: Reliance Industries Limited (RIL) and the Central government on Friday reached a settlement in the KG Basin case through a mediation.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/kg-basin-case-reliance-industries-govt-reach-settlement-through-mediation-what-was-the-matter-all-about-explained-11796968951142.html",
-     "entities": [
-      {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0181
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T10:12:54.000000Z",
-     "title": "Australia Cyber Assault Worsens as Woolworths Crisis Persists",
-     "description": "The unprecedented wave of cyber assaults in Australia worsened on Friday with a breach of a federal government department, while the crippling crisis at",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/11/895399.htm",
-     "entities": [
-      {
-       "symbol": "PRMY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.6808
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T10:08:08.000000Z",
-     "title": "GCM Grosvenor: Steady Stock Performance Amongst Market Volatility",
-     "description": "GCM Grosvenor's bull case: 3Q26 fee-paying AUM grew 11% and fee-related earnings rose 15%, with its fundraising pipeline 20% larger year over year.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977015-gcm-grosvenor-steady-stock-performance-amongst-market-volatility",
-     "entities": [
-      {
-       "symbol": "GCMG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "GCMGW",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:59:44.000000Z",
-     "title": "8th Pay Commission may lift fiscal burden by 0.6% of GDP in FY28: Icra",
-     "description": "The Eighth Central Pay Commission could impose an additional cost of 0.4-0.6 per cent of GDP on the Centre in 2027-28, squeezing its fiscal space while affecting over 5 million central government employees.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/8th-pay-commission-fiscal-impact-icra-estimates-06-percent-gdp-burden-in-fy28/20261211.htm",
-     "entities": [
-      {
-       "symbol": "JPM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:51:51.000000Z",
-     "title": "Tesla (TSLA) Faces Key EU Vote on Full Self-Driving Rollout",
-     "description": "Tesla Inc. (TSLA) shares fell more than 2% in premarket trading, to around $340.56, as investors weighed the outlook for its Full Self-Dri",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252174/tesla-tsla-faces-key-eu-vote-on-full-selfdriving-rollout",
-     "entities": [
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.37094
-      },
-      {
-       "symbol": "TSLA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.37094
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:50:32.000000Z",
-     "title": "Google (GOOGL) Accelerates Post-Quantum Encryption on Pixel 11 and Android 17",
-     "description": "Alphabet Inc. (NASDAQ: GOOGL) outlined a post-quantum cryptography (PQC) migration plan that targets completion by 2029, starting with the",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252172/google-googl-accelerates-postquantum-encryption-on-pixel-11-and-android-17",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5106
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.431091
-      },
-      {
-       "symbol": "GOOGL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.3404
-      },
-      {
-       "symbol": "GOOG.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.3404
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:38:17.000000Z",
-     "title": "Global Markets Slide on AI Funding Fears and Heightened Geopolitical Risks",
-     "description": "The International Energy Agency (IEA) released its December 2026 report today, significantly lowering its 2027 global oil supply outlook. The agency now",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-slide-on-ai-funding-fears-and-heightened-geopolitical-risks/76093/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5409
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:33:15.000000Z",
-     "title": "Mosaic: Cheap On A Recovery, It Still Has To Deliver",
-     "description": "Mosaic's potash strength contrasts with phosphate weakness: Q3 EBITDA was $284 million and $49 million, respectively, while projected 2028 cash falls short.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977007-mosaic-cheap-on-a-recovery-it-still-has-to-deliver",
-     "entities": [
-      {
-       "symbol": "MOS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "02M.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MOS.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0K3B.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:31:30.000000Z",
-     "title": "Google Engineer Quits Over AI Weapons and Safety Concerns (GOOGL)",
-     "description": "A Google engineer with 14 years at the company publicly resigned, citing deep concerns about AI safety and accusing Google of abandoning e",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252170/google-engineer-quits-over-ai-weapons-and-safety-concerns-googl",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8074
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.52053
-      },
-      {
-       "symbol": "GOOGL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.587933
-      },
-      {
-       "symbol": "GOOG.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.587933
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T09:05:17.000000Z",
-     "title": "Bruker Corp Nasdaq Investor Conference Transcript",
-     "description": "Bruker Corp Nasdaq Investor Conference Transcript — full text of the earnings call on GuruFocus.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252166/bruker-corp-nasdaq-investor-conference-transcript",
-     "entities": [
-      {
-       "symbol": "FRGAP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "BRKR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4474
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:57:57.000000Z",
-     "title": "Sompo Holdings Names Katsuyuki Tajiri Group CEO Effective April 2027 (SMPNY)",
-     "description": "Sompo Holdings (SMPNY) announced that Group CFO and Deputy President Katsuyuki Tajiri will become Group CEO effective April 1, 2027, succe",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252164/sompo-holdings-names-katsuyuki-tajiri-group-ceo-effective-april-2027-smpny",
-     "entities": [
-      {
-       "symbol": "4480.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "SMPNY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.28627
-      },
-      {
-       "symbol": "NHOLF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.33136
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:57:23.000000Z",
-     "title": "GAMG Signs 25-Site Distributed-Energy Program Across Five States",
-     "description": "Global Asset Management Group Inc (NASDAQ: GAMG) announced definitive agreements through subsidiary GAMG BESS, LLC for 25 planned distribu",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9252163/gamg-signs-25site-distributedenergy-program-across-five-states",
-     "entities": [
-      {
-       "symbol": "SHCAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0257
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:56:55.000000Z",
-     "title": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list - Under Pressure",
-     "description": "The record-breaking influx of foreign funds that fuelled Dalal Street's November rally might have failed to push the benchmark indices into positive territory for 2026. Despite the late-year rebound, the Nifty remains in the red, with several heavyweight stocks continuing to weigh on its performance",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:52:45.000000Z",
-     "title": "Lalbaba Engineering IPO: Rs 967-crore issue subscribed 77% so far on Day 2, NII and retail portions fully booked",
-     "description": "Lalbaba Engineering is looking to raise Rs 967 crore through its IPO, comprising a fresh issue of 1.61 crore shares and an offer for sale of 68.01 lakh shares. The Kolkata-based manufacturer of seamless tubes, precision forgings and railway components has set a price band of Rs 400-422 per share.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-rs-967-crore-issue-subscribed-77-so-far-on-day-2-nii-and-retail-portions-fully-booked/articleshow/136648973.cms",
-     "entities": [
-      {
-       "symbol": "TEXRAIL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6249
-      },
-      {
-       "symbol": "TEXRAIL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6249
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:43:41.000000Z",
-     "title": "SpiceJet tells SAT share trading suspension could drive away potential investors",
-     "description": "Suspension of share trading will drive away potential investors, SpiceJet told Securities and Appellate Tribunal (SAT) on Friday.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-tells-sat-share-trading-suspension-could-drive-away-potential-investors/article71803353.ece",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.234967
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-11T08:41:48.000000Z",
-     "title": "Morgan Stanley: The Selloff Has Improved The Buy Case",
-     "description": "The bull case for Morgan Stanley: $232 billion in net new assets and $80 billion in fee-based flows support growth at 13.06x forward earnings.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977002-morgan-stanley-the-selloff-has-improved-the-buy-case",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.23835
-      }
-     ]
-    }
    ]
-  ]
+  ],
+  "block": "2026-12-11"
  }
 }
