@@ -1,180 +1,161 @@
 {
- "updated": "2026-12-12T04:16:03+00:00",
+ "updated": "2026-12-12T11:16:16+00:00",
  "scores": {
-  "ANT": 11.327,
-  "SPCX": 6.764,
-  "SKHY": 4.22,
-  "BIRK": 4.188,
-  "PL": 4.125,
-  "GOOG": 3.642,
-  "NFJ": 3.329,
-  "TPG": 3.25,
-  "RL": 3.059,
-  "PFG": 3.0,
-  "VKTX": 2.828,
-  "NDAQ": 2.765,
-  "APA": 2.744,
-  "FNKO": 2.6,
-  "ETSY": 2.513,
-  "LYV": 2.467,
-  "AFRM": 2.438,
-  "XYZ": 2.438,
-  "FDS": 2.438,
-  "GIL": 2.383,
-  "GYRO": 2.374,
-  "AEYE": 2.328,
-  "RIVN": 2.234,
-  "Z": 2.231,
-  "TTWO": 2.211,
-  "PESI": 2.189,
-  "NABL": 2.188,
-  "AIP": 2.188,
-  "MOD": 2.108,
-  "LAES": 2.054,
-  "COIN": 2.027,
-  "TPC": 1.938,
-  "GM": 1.938,
-  "KRT": 1.875,
-  "EROC": 1.875,
-  "SLAB": 1.875,
-  "BNY": 1.875,
-  "TW": 1.875,
-  "ADIA": 1.875,
-  "WULF": 1.875,
-  "MXF": 1.827,
-  "CATL": 1.75,
-  "PODD": 1.75,
-  "GENI": 1.75,
-  "FPS": 1.75,
-  "APLD": 1.75,
-  "IGC": 1.75,
-  "MAMA": 1.75,
-  "ASTS": 1.621,
-  "NOC": 1.5,
-  "ILMN": 1.5,
-  "NRIX": 1.5,
-  "SN": 1.5,
-  "SNDK": 1.5,
-  "SHEL": 1.5,
-  "ASH": 1.5,
-  "CHYM": 1.5,
-  "HONA": 1.5,
-  "MLM": 1.5,
-  "EP": 1.5,
-  "FIX": 1.5,
-  "ECG": 1.5,
-  "EGY": 1.5,
-  "AKAM": 1.5,
-  "DVN": 1.5,
-  "GPN": 1.5,
-  "AVT": 1.5,
-  "TOST": 1.5,
-  "SERV": 1.5,
-  "CP": 1.5,
-  "ARCO": 1.5,
-  "SDA": 1.5,
-  "MDCX": 1.375,
-  "DXCM": 1.361,
-  "SPAI": 1.312,
-  "SBKFF": 1.296,
-  "ZG": 1.231,
-  "JMIA": 1.202,
-  "CTRN": 1.202,
-  "TTMI": 1.202,
-  "TLYS": 1.202,
-  "FANG": 1.052,
-  "PRM": 1.0,
-  "BBY": 1.0,
-  "HLT": 1.0,
-  "SHOP": 1.0,
-  "MDLN": 1.0,
-  "OGN": 1.0,
-  "GFF": 1.0,
-  "KMB": 1.0,
-  "HPQ": 0.997,
-  "RKLB": 0.993,
-  "MSTR": 0.953,
-  "CMI": 0.938,
-  "COF": 0.938,
-  "LOVE": 0.938,
-  "CBRS": 0.938,
-  "LION": 0.938,
-  "SPHR": 0.938,
-  "ONON": 0.875,
-  "EHC": 0.875,
-  "NGVC": 0.875,
-  "CCL": 0.875,
-  "LINK": 0.875,
-  "KTB": 0.875,
-  "CMRC": 0.875,
-  "JBL": 0.875,
-  "FRHC": 0.875,
-  "DKS": 0.875,
-  "TPR": 0.875,
-  "RDDT": 0.875,
-  "VSXY": 0.875,
-  "ONDS": 0.875,
-  "GLXY": 0.687,
-  "SMPNY": 0.572,
-  "D": 0.483,
-  "GWRE": 0.469,
-  "BRZE": 0.469,
-  "FRVO": 0.469,
-  "AX": 0.438,
-  "ERIC": 0.438,
-  "CNVS": 0.438,
-  "XLAB": 0.438,
-  "HALO": 0.438,
-  "EGO": 0.438,
-  "IMMP": 0.438,
-  "MWC": 0.438,
-  "SNX": 0.438,
-  "DLTH": 0.438,
-  "SPOT": 0.438,
-  "DAL": 0.438,
-  "RSSS": 0.438,
-  "MRNA": 0.438,
-  "AIOT": 0.438,
-  "CXM": 0.438,
-  "SVAQ": 0.438,
-  "CELC": 0.438,
-  "INFQ": 0.438,
-  "PRMY": 0.42,
-  "BRKR": 0.362,
-  "GLOB": 0.351,
-  "NHOLF": 0.333
+  "ANT": 9.663,
+  "SPCX": 5.382,
+  "SKHY": 5.11,
+  "SBKFF": 4.348,
+  "BIRK": 4.094,
+  "TPG": 3.625,
+  "PFG": 3.5,
+  "PL": 3.062,
+  "GOOG": 2.847,
+  "NDAQ": 2.383,
+  "AFRM": 2.219,
+  "FDS": 2.219,
+  "XYZ": 2.219,
+  "RIVN": 2.117,
+  "TTWO": 2.106,
+  "NABL": 2.094,
+  "MOD": 2.054,
+  "LAES": 2.027,
+  "COIN": 2.014,
+  "GM": 1.969,
+  "TPC": 1.969,
+  "FPS": 1.875,
+  "PODD": 1.875,
+  "IGC": 1.875,
+  "MAMA": 1.875,
+  "GENI": 1.875,
+  "BEN": 1.859,
+  "ASTS": 1.81,
+  "DVN": 1.75,
+  "EGY": 1.75,
+  "AKAM": 1.75,
+  "NRIX": 1.75,
+  "SNDK": 1.75,
+  "NOC": 1.75,
+  "AVT": 1.75,
+  "MLM": 1.75,
+  "FIX": 1.75,
+  "ARCO": 1.75,
+  "HONA": 1.75,
+  "CHYM": 1.75,
+  "GPN": 1.75,
+  "TOST": 1.75,
+  "EP": 1.75,
+  "ILMN": 1.75,
+  "CP": 1.75,
+  "SHEL": 1.75,
+  "SN": 1.75,
+  "ECG": 1.75,
+  "ASH": 1.75,
+  "SERV": 1.75,
+  "NFJ": 1.665,
+  "TGOPF": 1.641,
+  "COWNL": 1.572,
+  "COWN": 1.572,
+  "RL": 1.53,
+  "AVGOP": 1.507,
+  "HLT": 1.5,
+  "SHOP": 1.5,
+  "MDLN": 1.5,
+  "BBY": 1.5,
+  "KMB": 1.5,
+  "OGN": 1.5,
+  "PRM": 1.5,
+  "VKTX": 1.414,
+  "APA": 1.372,
+  "FNKO": 1.3,
+  "ETSY": 1.256,
+  "LYV": 1.234,
+  "GIL": 1.192,
+  "FICO": 1.191,
+  "GYRO": 1.187,
+  "AEYE": 1.164,
+  "Z": 1.115,
+  "PESI": 1.095,
+  "AIP": 1.094,
+  "CRCL": 1.0,
+  "AA": 1.0,
+  "HUM": 1.0,
+  "ADIA": 0.938,
+  "SLAB": 0.938,
+  "TW": 0.938,
+  "KRT": 0.938,
+  "BNY": 0.938,
+  "EROC": 0.938,
+  "WULF": 0.938,
+  "MXF": 0.913,
+  "CATL": 0.875,
+  "APLD": 0.875,
+  "SDA": 0.75,
+  "MDCX": 0.688,
+  "DXCM": 0.68,
+  "SPAI": 0.656,
+  "ZG": 0.616,
+  "TLYS": 0.601,
+  "JMIA": 0.601,
+  "CTRN": 0.601,
+  "TTMI": 0.601,
+  "FANG": 0.526,
+  "GFF": 0.5,
+  "HPQ": 0.498,
+  "RKLB": 0.496,
+  "MSTR": 0.476,
+  "COF": 0.469,
+  "SPHR": 0.469,
+  "CMI": 0.469,
+  "LION": 0.469,
+  "CBRS": 0.469,
+  "LOVE": 0.469,
+  "ONDS": 0.438,
+  "KTB": 0.438,
+  "LINK": 0.438,
+  "ONON": 0.438,
+  "JBL": 0.438,
+  "DKS": 0.438,
+  "EHC": 0.438,
+  "TPR": 0.438,
+  "VSXY": 0.438,
+  "CMRC": 0.438,
+  "NGVC": 0.438,
+  "FRHC": 0.438,
+  "CCL": 0.438,
+  "RDDT": 0.438,
+  "GLXY": 0.344
  },
  "adaptive": [
   "ANT",
   "SPCX",
   "SKHY",
+  "SBKFF",
   "BIRK",
+  "TPG",
+  "PFG",
   "PL",
   "GOOG",
-  "NFJ",
-  "TPG",
-  "RL",
-  "PFG",
-  "VKTX",
   "NDAQ",
-  "APA",
-  "FNKO",
-  "ETSY",
-  "LYV",
   "AFRM",
-  "XYZ",
   "FDS",
-  "GIL",
-  "GYRO",
-  "AEYE",
+  "XYZ",
   "RIVN",
-  "Z",
   "TTWO",
-  "PESI",
   "NABL",
-  "AIP",
   "MOD",
-  "LAES"
+  "LAES",
+  "COIN",
+  "GM",
+  "TPC",
+  "FPS",
+  "PODD",
+  "IGC",
+  "MAMA",
+  "GENI",
+  "BEN",
+  "ASTS",
+  "DVN",
+  "EGY"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -674,7 +655,13 @@
   "SDCH": "SideChannel Inc",
   "TOUR": "Tuniu Corp",
   "UXIN": "Uxin Ltd",
-  "AMEN": "AMEN Properties Inc"
+  "AMEN": "AMEN Properties Inc",
+  "FPS": "Forgent Power Solutions, Inc.",
+  "PODD": "Insulet Corporation",
+  "IGC": "IGC Pharma Inc",
+  "GENI": "Genius Sports Ltd",
+  "DVN": "Devon Energy Corporation",
+  "EGY": "VAALCO Energy Inc"
  },
  "earn": {
   "CCL": {
@@ -2755,44 +2742,8 @@
   }
  },
  "mx": {
-  "t": "2026-12-12T04:16:03+00:00",
+  "t": "2026-12-12T11:16:16+00:00",
   "a": [
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T00:19:48.000000Z",
-     "title": "A Look at Alcon Inc (ALC) After 3.7% Decline -- GF Value $85.95 vs Price $72.21",
-     "description": "Alcon Inc (ALC) shares fell 3.7% to $72.21, extending a 1-week decline of 4.1%. The stock sits about 40% of the way up its 52-week range o",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9251562/a-look-at-alcon-inc-alc-after-37-decline-gf-value-8595-vs-price-7221",
-     "entities": [
-      {
-       "symbol": "ALC.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.464633
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-10T22:35:43.000000Z",
-     "title": "UBS Group AG (UBS) Shares Fall 3.5% -- GF Value Says Still Overvalued",
-     "description": "UBS Group AG (UBS) shares fell 3.5% to $42.99, extending a 1-week decline of 3.9% and a 1-month drop of 12.6%. The stock remains well insi",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9251303/ubs-group-ag-ubs-shares-fall-35-gf-value-says-still-overvalued",
-     "entities": [
-      {
-       "symbol": "UBSG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.3978
-      }
-     ]
-    }
-   ],
    [
     "watch",
     {
@@ -2850,6 +2801,42 @@
    [
     "watch",
     {
+     "published_at": "2026-12-12T07:30:00.000000Z",
+     "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
+     "description": "Section 157 (old 89(1)) relief on salary, DA and pension arrears for tax year 2026-27: Form 39 (old 10E), worked example and free online calculator.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-12T02:12:12.000000Z",
      "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
      "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
@@ -2884,229 +2871,85 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-11T18:08:58.000000Z",
-     "title": "Of divided houses: How recent mediations failed to solve corporate logjams",
-     "description": "Over the last few years, several high-profile commercial disputes sent for mediation by the Supreme Court have failed and returned to litigation",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/industry/news/of-divided-houses-how-recent-mediations-failed-to-solve-corporate-logjams-126121101435_1.html",
-     "entities": [
-      {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6249
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-12T03:19:10.000000Z",
-     "title": "Medtronic plc (MDT) Analyst/Investor Day Transcript",
-     "description": "Medtronic plc (MDT) Analyst/Investor Day December 11, 2026 8:00 AM ESTCompany ParticipantsGeoffrey Martha - Chairman of the Board & CEOHarry Kiil -...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977206-medtronic-plc-mdt-analyst-investor-day-transcript",
-     "entities": [
-      {
-       "symbol": "MDT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.17
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:55:51.000000Z",
-     "title": "APA Shares Drop 8% in Energy Selloff; Dividend and Guru Ownership in Focus",
-     "description": "APA Corporation (APA) shares fell 8% in a sector-wide energy selloff, sliding $3.50 to $40.08. The stock is still priced well above its Gu",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253704/apa-shares-drop-8-in-energy-selloff-dividend-and-guru-ownership-in-focus",
-     "entities": [
-      {
-       "symbol": "APA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.74405
-      },
-      {
-       "symbol": "FANG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0516
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:38:15.000000Z",
-     "title": "Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100",
-     "description": "The US Senate cleared a critical funding measure late Friday, hours before the midnight deadline, to prevent a federal government shutdown. The bill, which",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/senate-averts-shutdown-with-173b-funding-bill-anthropic-joins-nasdaq-100/76136/",
-     "entities": [
-      {
-       "symbol": "AAPL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "DXCM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3612
-      },
-      {
-       "symbol": "NDAQ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:33:14.000000Z",
-     "title": "Saba Capital Management, L.P. Adds to Mexico Fund Inc (MXF) Stake -- Shares Look 36% Undervalued on GF Value",
-     "description": "Saba Capital Management, L.P. (Trades, Portfolio) disclosed a modest addition to its long-standing position in The Mexico Fund Inc (MXF), purchasing…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253702/saba-capital-management-lp-adds-to-mexico-fund-inc-mxf-stake-shares-look-36-undervalued-on-gf-value",
-     "entities": [
-      {
-       "symbol": "MXF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.603
-      },
-      {
-       "symbol": "LQD.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.9337
-      },
-      {
-       "symbol": "NFJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.9022
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:30:52.000000Z",
-     "title": "Fund 1 Investments, LLC Trims Funko Inc (FNKO) Stake -- Shares Look 30% Overvalued on GF Value",
-     "description": "Fund 1 Investments, LLC (Trades, Portfolio) has reduced its position in Funko Inc (FNKO), according to a current report dated 2026-12-12. The transaction…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253696/fund-1-investments-llc-trims-funko-inc-fnko-stake-shares-look-30-overvalued-on-gf-value",
-     "entities": [
-      {
-       "symbol": "TLYS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "CTRN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "FNKO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.599536
-      },
-      {
-       "symbol": "TTMI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "JMIA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:12:12.000000Z",
-     "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
-     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+     "published_at": "2026-12-12T10:06:01.000000Z",
+     "title": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
+     "description": "SBI sees US Fed tightening clouding global outlook while India holds rates, rupee strengthening to ₹90-92 by FY27 end.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece",
      "entities": [
       {
        "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.296
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T09:30:44.000000Z",
+     "title": "10 Indian Startup Controversies That Defined 2026",
+     "description": "We revisit the flashpoints that dominated headlines, unsettled investors and raised tough questions about accountability and transparency",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/",
+     "entities": [
+      {
+       "symbol": "MSFT.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": -0.5267
       },
       {
-       "symbol": "SBIN.NS",
+       "symbol": "NVDA.MI",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.296
-      },
+       "country": "it",
+       "sentiment_score": -0.2294
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T09:09:19.000000Z",
+     "title": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research",
+     "description": "SBI Research warned that the US Fed's restrictive monetary policy despite signs of labour market weakness could unsettle financial markets and heighten global economic uncertainty",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T08:41:44.000000Z",
+     "title": "‘Retirees can’t be treated as spent force’: Supreme Court orders banks to revise pension per RBI staff formula—Details",
+     "description": "The Supreme Court has directed banks to revise pensions for retirees as per formula applicable for Reserve Bank of India staff, adding that retirees cannot be treated as “spent force” whose contribution to the institution ceases to matter at superannuation.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/retirees-cant-be-treated-as-spent-force-supreme-court-orders-banks-iba-revise-pension-rbi-staff-employees-formula-11797063405267.html",
+     "entities": [
       {
        "symbol": "PNB.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.06275
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.296
+       "sentiment_score": 0.34
       },
       {
        "symbol": "PNB.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4215
+       "sentiment_score": 0.34
       }
      ]
     }
@@ -3114,17 +2957,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T02:02:03.000000Z",
-     "title": "Director James Hawkins Buys 6,000 Shares of AudioEye (AEYE)",
-     "description": "AudioEye Inc (AEYE) director James Hawkins added to his stake in the digital accessibility software company, purchasing 6,000 shares on 2026-12-11…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253693/director-james-hawkins-buys-6000-shares-of-audioeye-aeye",
+     "published_at": "2026-12-12T08:18:57.000000Z",
+     "title": "3i Group: Action's Growth Engine Remains Intact Despite Europe's Consumer Slowdown",
+     "description": "3i Group remains a Strong Buy, as Action grew first-half sales 13.6% despite softer European demand, with approximately 4% like-for-like growth targeted.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977331-3i-group-actions-growth-engine-remains-intact-despite-europes-consumer-slowdown",
      "entities": [
       {
-       "symbol": "AEYE",
+       "symbol": "TGOPF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.328344
+       "sentiment_score": 0.6411
       }
      ]
     }
@@ -3132,155 +2975,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T02:01:47.000000Z",
-     "title": "Live Nation Entertainment (LYV) Director Jeffrey Hinson Sells 1,000 Shares",
-     "description": "Director Jeffrey Hinson of Live Nation Entertainment Inc (LYV) sold 1,000 shares of the company on 2026-12-10, according to a SEC Filing. Following the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253692/live-nation-entertainment-lyv-director-jeffrey-hinson-sells-1000-shares",
+     "published_at": "2026-12-12T08:16:18.000000Z",
+     "title": "Fair Isaac: Losing The Monopoly Status",
+     "description": "The bear case on Fair Isaac: VantageScore threatens pricing power as mortgage volumes falter, while scores generate approximately 86% of operating income.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977329-fico-losing-the-monopoly-status",
      "entities": [
       {
-       "symbol": "LYV",
+       "symbol": "FICO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.467363
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:01:32.000000Z",
-     "title": "Viking Therapeutics (VKTX) Director Rowland Charles A Jr Sells 32,000 Shares",
-     "description": "Viking Therapeutics Inc (VKTX) Director Rowland Charles A Jr sold 32,000 shares of the company on 2026-12-10, according to a SEC Filing. Following the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253691/viking-therapeutics-vktx-director-rowland-charles-a-jr-sells-32000-shares",
-     "entities": [
-      {
-       "symbol": "VKTX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.446467
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:01:03.000000Z",
-     "title": "Director Larry Shelton Buys 1,000 Shares of Perma-Fix Environmental Services Inc (PESI)",
-     "description": "Larry Shelton, a Director at Perma-Fix Environmental Services Inc (PESI), purchased 1,000 shares of the company on 2026-12-10, according to a recent SEC…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253689/director-larry-shelton-buys-1000-shares-of-permafix-environmental-services-inc-pesi",
-     "entities": [
-      {
-       "symbol": "PESI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.188967
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T02:00:43.000000Z",
-     "title": "10% Owner Llc Towerview Buys 487 Shares of Gyrodyne LLC (GYRO)",
-     "description": "In a Form 4 filing with the SEC Filing, 10% owner Llc Towerview disclosed the purchase of 487 shares of Gyrodyne LLC (GYRO) on 2026-12-11. Following the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253688/10-owner-llc-towerview-buys-487-shares-of-gyrodyne-llc-gyro",
-     "entities": [
-      {
-       "symbol": "GYRO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.374267
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T01:55:27.000000Z",
-     "title": "Ralph Lauren (RL) Declares $1.00 Quarterly Dividend, Unchanged From Prior Payout",
-     "description": "Ralph Lauren Corp. (NYSE: RL) declared a quarterly dividend of $1.00 per share, unchanged from its previous payout. The announcement arriv",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253685/ralph-lauren-rl-declares-100-quarterly-dividend-unchanged-from-prior-payout",
-     "entities": [
-      {
-       "symbol": "RL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0592
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T01:22:25.000000Z",
-     "title": "Gildan Activewear Inc (GIL) Stock Up 4.8% and Still Undervalued -- GF Score: 80/100",
-     "description": "Gildan Activewear Inc (GIL) shares rose 4.8% to $34.41, but the stock remains well off its highs. It is down 1.1% over one week, 3.2% over",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253684/gildan-activewear-inc-gil-stock-up-48-and-still-undervalued-gf-score-80100",
-     "entities": [
-      {
-       "symbol": "GIL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3828
+       "sentiment_score": -0.1909
       },
       {
-       "symbol": "GIL.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.3828
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T01:18:25.000000Z",
-     "title": "Etsy Inc (ETSY) Shares Surge 3.2% -- What GF Score of 82 Tells Investors",
-     "description": "Etsy Inc (ETSY) shares rose 3.2% to $76.02, though the stock remains down 5.9% over one week and 14.0% over one month. Year to date, share",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253680/etsy-inc-etsy-shares-surge-32-what-gf-score-of-82-tells-investors",
-     "entities": [
-      {
-       "symbol": "ETSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.513436
-      },
-      {
-       "symbol": "ETSY.MX",
+       "symbol": "FICO1.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.513436
+       "sentiment_score": -0.1909
       },
       {
-       "symbol": "0IIW.L",
+       "symbol": "0TIQ.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": 0.513436
-      },
-      {
-       "symbol": "ETSY.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.513436
-      },
-      {
-       "symbol": "ETSYD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.513436
+       "sentiment_score": -0.1909
       }
      ]
     }
@@ -3288,29 +3005,377 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T01:17:24.000000Z",
-     "title": "Zillow Group Inc (Z) Stock Up 3.6% and Still Undervalued -- GF Score: 67/100",
-     "description": "Zillow Group Inc (Z) shares rose 3.6% to $29.47, though the stock remains down 56.8% year to date and 61.1% over the past year. The shares",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253679/zillow-group-inc-z-stock-up-36-and-still-undervalued-gf-score-67100",
+     "published_at": "2026-12-12T07:50:58.000000Z",
+     "title": "JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more",
+     "description": "JioBlackRock Flexi Cap Fund reduced holdings in SBI, Dixon Technologies, HDFC Bank and 17 other stocks in November, while completely exiting 16 stocks, including Escorts Kubota and Titan Company. The fund also increased exposure to 17 stocks, added eight new stocks and trimmed its portfolio to 123 s",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms",
      "entities": [
       {
-       "symbol": "Z",
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.1366
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T07:36:06.000000Z",
+     "title": "HDFC Bank customers receive duplicate debit alerts for November transactions; bank clarifies it was technical error",
+     "description": "HDFC Bank customers received duplicate debit transaction alerts for November 2026 due to a technical error. While the bank asked customers to ignore the notifications, several users reported panic and raised concerns over the inconvenience.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/hdfc-bank-customers-receive-duplicate-debit-alerts-for-november-transactions-bank-clarifies-it-was-technical-error-11797059011903.html",
+     "entities": [
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.483675
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T07:30:00.000000Z",
+     "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
+     "description": "Section 157 (old 89(1)) relief on salary, DA and pension arrears for tax year 2026-27: Form 39 (old 10E), worked example and free online calculator.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.231125
+       "sentiment_score": -0.064
       },
       {
-       "symbol": "ZG",
+       "symbol": "AXISBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "BANKINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "IFCI.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ICDSLTD.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ACC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1027
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "INFY.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "IFCI.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T07:23:20.000000Z",
+     "title": "Sun Pharma completes $11.75 bn Organon buyout ahead of schedule",
+     "description": "Sun Pharmaceutical Industries has completed its $11.75 billion acquisition of US-based Organon ahead of schedule, entering the global top 25 pharmaceutical companies and strengthening its position in women's health and biosimilars.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/sun-pharma-completes-1175-billion-organon-acquisition-ahead-of-schedule/20261212.htm",
+     "entities": [
+      {
+       "symbol": "SUNPHARMA-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0129
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T07:05:42.000000Z",
+     "title": "Bill Gates opens up on the time Warren Buffett didn’t talk to him over Epstein files revelations: ‘I missed him’",
+     "description": "Bill Gates has recalled a brief period when longtime friend Warren Buffett stopped speaking to him following revelations about his association with Jeffrey Epstein. Gates said he missed talking to the legendary investor during the silence, before the two reunited for a lengthy conversation in Omaha ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bill-gates-opens-up-on-the-time-warren-buffett-didnt-talk-to-him-over-epstein-files-revelations-i-missed-him/articleshow/136674752.cms",
+     "entities": [
+      {
+       "symbol": "BRKB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3862
+      },
+      {
+       "symbol": "BRKBD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3862
+      },
+      {
+       "symbol": "BRKBB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3862
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T06:50:28.000000Z",
+     "title": "GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead",
+     "description": "Alphabet's GOOG closed at $264.80, down 6.02% on the week after a Piper Sandler ad-buyer survey. Bull $280, bear $259 as Oracle and Micron report.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/",
+     "entities": [
+      {
+       "symbol": "GOOG",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.231125
+       "sentiment_score": -0.0258
       },
       {
-       "symbol": "Z.MX",
+       "symbol": "GOOGL",
        "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.231125
+       "country": "us",
+       "sentiment_score": -0.181143
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0772
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T06:50:08.000000Z",
+     "title": "Oracle Stock $97.18: One Session Left Before Q2 Results",
+     "description": "Oracle stock closed at $97.18 before Monday's fiscal Q2 report. The Street sees $1.89 EPS on $21.3bn revenue; options imply a 13-17% move. Bull $104, bear $92.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/oracle-orcl-stock-97-saturday-one-session-before-q2-results-bull-104-bear-92/",
+     "entities": [
+      {
+       "symbol": "COWN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5719
+      },
+      {
+       "symbol": "COWNL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5719
+      },
+      {
+       "symbol": "ORCL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.1509
+      },
+      {
+       "symbol": "SPGI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.27958
+      },
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.5719
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T06:50:00.000000Z",
+     "title": "Franklin Rising Dividends SMA Q3 2026 Commentary",
+     "description": "Franklin Rising Dividends SMA outperformed its benchmark in Q3 2026, led by Microsoft and tech selection. Read the full Q3 2026 commentary and outlook.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977321-franklin-rising-dividends-sma-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "F1RA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "FRK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "0RT6.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.8591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T06:49:46.000000Z",
+     "title": "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss",
+     "description": "The Dow closed at 48,993.88, down 3.48% on the week and 80 points above correction territory. Bull 50,480, bear 48,150 as Oracle, PPI and Micron loom.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/dow-jones-48994-saturday-week-ahead-after-3-5-percent-weekly-loss-bull-50480-bear-48150/",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.507133
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.507133
       }
      ]
     }
