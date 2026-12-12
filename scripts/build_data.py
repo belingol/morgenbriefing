@@ -696,6 +696,12 @@ def main():
     elif mx_age_h < min_h:
         log(f"Marketaux: letzter Abruf vor {mx_age_h:.1f} h, nehme die gespeicherten Artikel (neu frühestens nach {min_h:g} h).")
         budget = 0
+    # Tageszähler: das Gratis-Limit (25 Abrufe pro UTC-Tag) zählt alle Läufe zusammen, nicht pro Lauf
+    day_max = int(os.environ.get("MARKETAUX_DAY_MAX") or cfg.get("marketaux_max_per_day", 20))
+    used_today = int(mx_cache.get("n", 0)) if mx_cache.get("day") == today_utc else 0
+    if budget > 0 and used_today + budget > day_max:
+        budget = max(0, day_max - used_today)
+        log(f"Marketaux: heute schon {used_today} Abrufe, höchstens noch {budget} (Tagesgrenze {day_max}).")
     pub_after = since.strftime("%Y-%m-%dT%H:%M")
     mx_groups = [[i for i in fixed if i.get("mx") and i["market"] == "ch"]]
     asia_mx = [i for i in fixed if i.get("mx") and i["market"] == "asia"]
@@ -716,12 +722,19 @@ def main():
             break
         mx_articles += [(a, "discover") for a in res["data"]]
         page += 1
+    if mx_used[0]:
+        # Jeder Abruf zählt, auch wenn er nichts liefert: Zeitpunkt und Tageszähler immer nachführen
+        mx_cache["t"] = NOW.isoformat(timespec="seconds")
+        mx_cache["day"] = today_utc
+        mx_cache["n"] = used_today + mx_used[0]
     if mx_articles:
-        mx_cache = {"t": NOW.isoformat(timespec="seconds"), "a": [[k, mx_slim(a)] for a, k in mx_articles]}
+        mx_cache["a"] = [[k, mx_slim(a)] for a, k in mx_articles]
     elif mx_cache.get("a"):
         mx_articles = [(a, k) for k, a in mx_cache["a"]]
     if mx_blocked[0]:
         mx_cache["block"] = today_utc
+    elif mx_cache.get("block") and mx_cache["block"] != today_utc:
+        mx_cache.pop("block")
         log("Marketaux: Tageslimit erreicht, weitere Abrufe erst morgen.")
     log(f"Marketaux: {mx_used[0]} Abrufe, {len(mx_articles)} Artikel" + ("" if mx_used[0] else " aus dem Zwischenspeicher"))
     for a, kind in mx_articles:
