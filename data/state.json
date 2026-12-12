@@ -1,176 +1,180 @@
 {
- "updated": "2026-12-11T20:55:29+00:00",
+ "updated": "2026-12-12T04:16:03+00:00",
  "scores": {
-  "ANT": 12.654,
-  "SPCX": 9.529,
-  "GOOG": 5.283,
-  "BIRK": 4.375,
-  "AIP": 4.375,
-  "PL": 4.25,
-  "BNY": 3.75,
-  "WULF": 3.75,
-  "AFRM": 2.875,
-  "FDS": 2.875,
-  "XYZ": 2.875,
-  "NFJ": 2.853,
-  "MDCX": 2.75,
-  "SPAI": 2.625,
-  "TPG": 2.5,
-  "RIVN": 2.469,
-  "SKHY": 2.439,
-  "TTWO": 2.422,
-  "NABL": 2.375,
-  "MOD": 2.216,
-  "LAES": 2.109,
-  "COIN": 2.054,
-  "PFG": 2.0,
-  "HPQ": 1.993,
-  "RKLB": 1.985,
-  "MSTR": 1.906,
-  "LION": 1.875,
-  "CMI": 1.875,
-  "LOVE": 1.875,
-  "CBRS": 1.875,
-  "SPHR": 1.875,
-  "TPC": 1.875,
-  "COF": 1.875,
-  "GM": 1.875,
-  "TPR": 1.75,
-  "FRHC": 1.75,
-  "VSXY": 1.75,
-  "KRT": 1.75,
-  "EHC": 1.75,
-  "JBL": 1.75,
-  "ONDS": 1.75,
-  "EROC": 1.75,
-  "KTB": 1.75,
-  "CCL": 1.75,
-  "SLAB": 1.75,
-  "LINK": 1.75,
-  "DKS": 1.75,
-  "NGVC": 1.75,
-  "ADIA": 1.75,
-  "RDDT": 1.75,
-  "TW": 1.75,
-  "CMRC": 1.75,
-  "ONON": 1.75,
-  "GENI": 1.5,
-  "CATL": 1.5,
-  "APLD": 1.5,
-  "IGC": 1.5,
-  "PODD": 1.5,
-  "FPS": 1.5,
-  "MAMA": 1.5,
-  "GLXY": 1.374,
-  "ASTS": 1.242,
-  "SMPNY": 1.143,
-  "DVN": 1.0,
-  "EP": 1.0,
-  "HONA": 1.0,
-  "ASH": 1.0,
-  "GPN": 1.0,
-  "AKAM": 1.0,
-  "ILMN": 1.0,
-  "ARCO": 1.0,
-  "EGY": 1.0,
-  "SN": 1.0,
-  "TOST": 1.0,
-  "FIX": 1.0,
-  "NRIX": 1.0,
-  "CP": 1.0,
-  "AVT": 1.0,
-  "SDA": 1.0,
-  "ECG": 1.0,
-  "CHYM": 1.0,
-  "SHEL": 1.0,
-  "SERV": 1.0,
-  "NOC": 1.0,
-  "SNDK": 1.0,
-  "MLM": 1.0,
-  "D": 0.967,
-  "GWRE": 0.938,
-  "NDAQ": 0.938,
-  "FRVO": 0.938,
-  "BRZE": 0.938,
-  "MRNA": 0.875,
-  "MWC": 0.875,
-  "INFQ": 0.875,
-  "CNVS": 0.875,
-  "EGO": 0.875,
-  "SPOT": 0.875,
-  "IMMP": 0.875,
-  "SVAQ": 0.875,
-  "AIOT": 0.875,
-  "SNX": 0.875,
-  "RSSS": 0.875,
-  "DLTH": 0.875,
-  "CXM": 0.875,
-  "ERIC": 0.875,
-  "DAL": 0.875,
-  "XLAB": 0.875,
-  "HALO": 0.875,
-  "CELC": 0.875,
-  "AX": 0.875,
-  "PRMY": 0.841,
-  "VKTX": 0.763,
-  "BRKR": 0.724,
-  "GLOB": 0.703,
-  "NHOLF": 0.665,
-  "FTNT": 0.59,
-  "TCPC": 0.588,
-  "UTI": 0.556,
-  "SHCAF": 0.513,
-  "MOS": 0.5,
-  "GCMGW": 0.5,
-  "GCMG": 0.5,
-  "GAMG": 0.5,
-  "FRGAP": 0.5,
-  "OWL": 0.488,
-  "CHKP": 0.476,
-  "ASA": 0.471,
-  "CORZ": 0.469,
-  "CBRL": 0.469,
-  "MXF": 0.449,
-  "AVGOP": 0.426,
-  "LEO": 0.376,
-  "DASH": 0.355,
-  "GF": 0.355,
-  "CALB": 0.326,
-  "BLDR": 0.3,
-  "HRI": 0.3,
-  "SONO": 0.3
+  "ANT": 11.327,
+  "SPCX": 6.764,
+  "SKHY": 4.22,
+  "BIRK": 4.188,
+  "PL": 4.125,
+  "GOOG": 3.642,
+  "NFJ": 3.329,
+  "TPG": 3.25,
+  "RL": 3.059,
+  "PFG": 3.0,
+  "VKTX": 2.828,
+  "NDAQ": 2.765,
+  "APA": 2.744,
+  "FNKO": 2.6,
+  "ETSY": 2.513,
+  "LYV": 2.467,
+  "AFRM": 2.438,
+  "XYZ": 2.438,
+  "FDS": 2.438,
+  "GIL": 2.383,
+  "GYRO": 2.374,
+  "AEYE": 2.328,
+  "RIVN": 2.234,
+  "Z": 2.231,
+  "TTWO": 2.211,
+  "PESI": 2.189,
+  "NABL": 2.188,
+  "AIP": 2.188,
+  "MOD": 2.108,
+  "LAES": 2.054,
+  "COIN": 2.027,
+  "TPC": 1.938,
+  "GM": 1.938,
+  "KRT": 1.875,
+  "EROC": 1.875,
+  "SLAB": 1.875,
+  "BNY": 1.875,
+  "TW": 1.875,
+  "ADIA": 1.875,
+  "WULF": 1.875,
+  "MXF": 1.827,
+  "CATL": 1.75,
+  "PODD": 1.75,
+  "GENI": 1.75,
+  "FPS": 1.75,
+  "APLD": 1.75,
+  "IGC": 1.75,
+  "MAMA": 1.75,
+  "ASTS": 1.621,
+  "NOC": 1.5,
+  "ILMN": 1.5,
+  "NRIX": 1.5,
+  "SN": 1.5,
+  "SNDK": 1.5,
+  "SHEL": 1.5,
+  "ASH": 1.5,
+  "CHYM": 1.5,
+  "HONA": 1.5,
+  "MLM": 1.5,
+  "EP": 1.5,
+  "FIX": 1.5,
+  "ECG": 1.5,
+  "EGY": 1.5,
+  "AKAM": 1.5,
+  "DVN": 1.5,
+  "GPN": 1.5,
+  "AVT": 1.5,
+  "TOST": 1.5,
+  "SERV": 1.5,
+  "CP": 1.5,
+  "ARCO": 1.5,
+  "SDA": 1.5,
+  "MDCX": 1.375,
+  "DXCM": 1.361,
+  "SPAI": 1.312,
+  "SBKFF": 1.296,
+  "ZG": 1.231,
+  "JMIA": 1.202,
+  "CTRN": 1.202,
+  "TTMI": 1.202,
+  "TLYS": 1.202,
+  "FANG": 1.052,
+  "PRM": 1.0,
+  "BBY": 1.0,
+  "HLT": 1.0,
+  "SHOP": 1.0,
+  "MDLN": 1.0,
+  "OGN": 1.0,
+  "GFF": 1.0,
+  "KMB": 1.0,
+  "HPQ": 0.997,
+  "RKLB": 0.993,
+  "MSTR": 0.953,
+  "CMI": 0.938,
+  "COF": 0.938,
+  "LOVE": 0.938,
+  "CBRS": 0.938,
+  "LION": 0.938,
+  "SPHR": 0.938,
+  "ONON": 0.875,
+  "EHC": 0.875,
+  "NGVC": 0.875,
+  "CCL": 0.875,
+  "LINK": 0.875,
+  "KTB": 0.875,
+  "CMRC": 0.875,
+  "JBL": 0.875,
+  "FRHC": 0.875,
+  "DKS": 0.875,
+  "TPR": 0.875,
+  "RDDT": 0.875,
+  "VSXY": 0.875,
+  "ONDS": 0.875,
+  "GLXY": 0.687,
+  "SMPNY": 0.572,
+  "D": 0.483,
+  "GWRE": 0.469,
+  "BRZE": 0.469,
+  "FRVO": 0.469,
+  "AX": 0.438,
+  "ERIC": 0.438,
+  "CNVS": 0.438,
+  "XLAB": 0.438,
+  "HALO": 0.438,
+  "EGO": 0.438,
+  "IMMP": 0.438,
+  "MWC": 0.438,
+  "SNX": 0.438,
+  "DLTH": 0.438,
+  "SPOT": 0.438,
+  "DAL": 0.438,
+  "RSSS": 0.438,
+  "MRNA": 0.438,
+  "AIOT": 0.438,
+  "CXM": 0.438,
+  "SVAQ": 0.438,
+  "CELC": 0.438,
+  "INFQ": 0.438,
+  "PRMY": 0.42,
+  "BRKR": 0.362,
+  "GLOB": 0.351,
+  "NHOLF": 0.333
  },
  "adaptive": [
   "ANT",
   "SPCX",
-  "GOOG",
-  "BIRK",
-  "AIP",
-  "PL",
-  "BNY",
-  "WULF",
-  "AFRM",
-  "FDS",
-  "XYZ",
-  "NFJ",
-  "MDCX",
-  "SPAI",
-  "TPG",
-  "RIVN",
   "SKHY",
-  "TTWO",
-  "NABL",
-  "MOD",
-  "LAES",
-  "COIN",
+  "BIRK",
+  "PL",
+  "GOOG",
+  "NFJ",
+  "TPG",
+  "RL",
   "PFG",
-  "HPQ",
-  "RKLB",
-  "MSTR",
-  "LION",
-  "CMI",
-  "LOVE",
-  "CBRS"
+  "VKTX",
+  "NDAQ",
+  "APA",
+  "FNKO",
+  "ETSY",
+  "LYV",
+  "AFRM",
+  "XYZ",
+  "FDS",
+  "GIL",
+  "GYRO",
+  "AEYE",
+  "RIVN",
+  "Z",
+  "TTWO",
+  "PESI",
+  "NABL",
+  "AIP",
+  "MOD",
+  "LAES"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -644,9 +648,93 @@
   "CNVS": "Cineverse Corp",
   "PFG": "Principal Financial Group Inc",
   "LION": "Lionsgate Studios Corp.",
-  "CMI": "Cummins Inc"
+  "CMI": "Cummins Inc",
+  "RL": "Ralph Lauren Corporation",
+  "APA": "APA Corporation",
+  "FNKO": "Funko, Inc.",
+  "ETSY": "Etsy, Inc.",
+  "LYV": "Live Nation Entertainment, Inc.",
+  "GIL": "Gildan Activewear Inc",
+  "GYRO": "Gyrodyne LLC",
+  "AEYE": "AudioEye Inc",
+  "Z": "Zillow Group, Inc.",
+  "PESI": "Perma-Fix Environmental Services Inc",
+  "CCL": "Carnival Corporation Ltd",
+  "DRI": "Darden Restaurants Inc",
+  "WGO": "Winnebago Industries, Inc.",
+  "SIF": "SIFCO Industries Inc",
+  "MB": "Masterbeef Group",
+  "MSBB": "Mercer Bancorp Inc",
+  "RYSMF": "Royal Standard Minerals Inc",
+  "SODI": "Solitron Devices Inc",
+  "PKTX": "ProtoKinetix Inc",
+  "PMCB": "PharmaCyte Biotech Inc",
+  "PURE": "PURE Biosciences Inc",
+  "RFL": "Rafael Holdings Inc",
+  "SDCH": "SideChannel Inc",
+  "TOUR": "Tuniu Corp",
+  "UXIN": "Uxin Ltd",
+  "AMEN": "AMEN Properties Inc"
  },
  "earn": {
+  "CCL": {
+   "t": 1797048963,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.34,
+     "e": 0.2478,
+     "s": 37.21
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.2,
+     "e": 0.1864,
+     "s": 7.3
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.41,
+     "e": 0.3496,
+     "s": 17.28
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.43,
+     "e": 1.3694,
+     "s": 4.43
+    }
+   ]
+  },
+  "DRI": {
+   "t": 1797048963,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.08,
+     "e": 2.1235,
+     "s": -2.05
+    },
+    {
+     "p": "2026-03-31",
+     "a": 2.95,
+     "e": 2.9738,
+     "s": -0.8
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.66,
+     "e": 3.6697,
+     "s": -0.26
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.05,
+     "e": 2.0756,
+     "s": -1.23
+    }
+   ]
+  },
   "LOVE": {
    "t": 1797022529,
    "h": [
@@ -2667,7 +2755,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-11T20:55:29+00:00",
+  "t": "2026-12-12T04:16:03+00:00",
   "a": [
    [
     "watch",
@@ -2704,8 +2792,529 @@
       }
      ]
     }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T23:18:45.000000Z",
+     "title": "Is It Too Late to Buy JD.com Inc (JD) After 3.3% Rally? GF Value Says Undervalued",
+     "description": "JD.com Inc (JD) shares rose 3.3% to $27.25, extending a 1-week gain of 8.4%, though the stock remains down 2.1% over one month and 1.7% ye",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253498/is-it-too-late-to-buy-jdcom-inc-jd-after-33-rally-gf-value-says-undervalued",
+     "entities": [
+      {
+       "symbol": "9618.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.57375
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T22:38:30.000000Z",
+     "title": "A Look at NetEase Inc (NTES) After 3.1% Gain -- GF Value $125.10 vs Price $110.24",
+     "description": "NetEase Inc (NTES) shares rose 3.1% to $110.24, extending a 1-week gain of 5.7%. The stock remains down 9.2% over the past month, 17.8% ye",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253384/a-look-at-netease-inc-ntes-after-31-gain-gf-value-12510-vs-price-11024",
+     "entities": [
+      {
+       "symbol": "9999.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.731233
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T22:04:28.000000Z",
+     "title": "A Look at SK hynix Inc (SKHY) After 3.4% Gain -- GF Value $176.61 vs Price $128.85",
+     "description": "SK hynix Inc (SKHY) shares rose 3.4% to $128.85, but the stock remains down 2.6% over the past week and 8.3% over the past month. The shar",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253325/a-look-at-sk-hynix-inc-skhy-after-34-gain-gf-value-17661-vs-price-12885",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.587667
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-12T02:12:12.000000Z",
+     "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
+     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.296
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T23:09:46.000000Z",
+     "title": "A Look at KB Financial Group Inc (KB) After 4.1% Decline -- GF Value $94.71 vs Price $107.92",
+     "description": "KB Financial Group Inc (KB) shares fell 4.1% to $107.92, extending a 5.0% decline over the past week and a 5.2% slide over the past month.",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253488/a-look-at-kb-financial-group-inc-kb-after-41-decline-gf-value-9471-vs-price-10792",
+     "entities": [
+      {
+       "symbol": "105560.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.139433
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-11T18:08:58.000000Z",
+     "title": "Of divided houses: How recent mediations failed to solve corporate logjams",
+     "description": "Over the last few years, several high-profile commercial disputes sent for mediation by the Supreme Court have failed and returned to litigation",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/industry/news/of-divided-houses-how-recent-mediations-failed-to-solve-corporate-logjams-126121101435_1.html",
+     "entities": [
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6249
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T03:19:10.000000Z",
+     "title": "Medtronic plc (MDT) Analyst/Investor Day Transcript",
+     "description": "Medtronic plc (MDT) Analyst/Investor Day December 11, 2026 8:00 AM ESTCompany ParticipantsGeoffrey Martha - Chairman of the Board & CEOHarry Kiil -...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977206-medtronic-plc-mdt-analyst-investor-day-transcript",
+     "entities": [
+      {
+       "symbol": "MDT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.17
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:55:51.000000Z",
+     "title": "APA Shares Drop 8% in Energy Selloff; Dividend and Guru Ownership in Focus",
+     "description": "APA Corporation (APA) shares fell 8% in a sector-wide energy selloff, sliding $3.50 to $40.08. The stock is still priced well above its Gu",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253704/apa-shares-drop-8-in-energy-selloff-dividend-and-guru-ownership-in-focus",
+     "entities": [
+      {
+       "symbol": "APA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.74405
+      },
+      {
+       "symbol": "FANG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0516
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:38:15.000000Z",
+     "title": "Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100",
+     "description": "The US Senate cleared a critical funding measure late Friday, hours before the midnight deadline, to prevent a federal government shutdown. The bill, which",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/senate-averts-shutdown-with-173b-funding-bill-anthropic-joins-nasdaq-100/76136/",
+     "entities": [
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DXCM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3612
+      },
+      {
+       "symbol": "NDAQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:33:14.000000Z",
+     "title": "Saba Capital Management, L.P. Adds to Mexico Fund Inc (MXF) Stake -- Shares Look 36% Undervalued on GF Value",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) disclosed a modest addition to its long-standing position in The Mexico Fund Inc (MXF), purchasing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253702/saba-capital-management-lp-adds-to-mexico-fund-inc-mxf-stake-shares-look-36-undervalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "MXF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.603
+      },
+      {
+       "symbol": "LQD.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.9337
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:30:52.000000Z",
+     "title": "Fund 1 Investments, LLC Trims Funko Inc (FNKO) Stake -- Shares Look 30% Overvalued on GF Value",
+     "description": "Fund 1 Investments, LLC (Trades, Portfolio) has reduced its position in Funko Inc (FNKO), according to a current report dated 2026-12-12. The transaction…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253696/fund-1-investments-llc-trims-funko-inc-fnko-stake-shares-look-30-overvalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "TLYS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "CTRN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "FNKO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.599536
+      },
+      {
+       "symbol": "TTMI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "JMIA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:12:12.000000Z",
+     "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
+     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.296
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.296
+      },
+      {
+       "symbol": "PNB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "CANBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.06275
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.296
+      },
+      {
+       "symbol": "PNB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:02:03.000000Z",
+     "title": "Director James Hawkins Buys 6,000 Shares of AudioEye (AEYE)",
+     "description": "AudioEye Inc (AEYE) director James Hawkins added to his stake in the digital accessibility software company, purchasing 6,000 shares on 2026-12-11…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253693/director-james-hawkins-buys-6000-shares-of-audioeye-aeye",
+     "entities": [
+      {
+       "symbol": "AEYE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.328344
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:01:47.000000Z",
+     "title": "Live Nation Entertainment (LYV) Director Jeffrey Hinson Sells 1,000 Shares",
+     "description": "Director Jeffrey Hinson of Live Nation Entertainment Inc (LYV) sold 1,000 shares of the company on 2026-12-10, according to a SEC Filing. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253692/live-nation-entertainment-lyv-director-jeffrey-hinson-sells-1000-shares",
+     "entities": [
+      {
+       "symbol": "LYV",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.467363
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:01:32.000000Z",
+     "title": "Viking Therapeutics (VKTX) Director Rowland Charles A Jr Sells 32,000 Shares",
+     "description": "Viking Therapeutics Inc (VKTX) Director Rowland Charles A Jr sold 32,000 shares of the company on 2026-12-10, according to a SEC Filing. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253691/viking-therapeutics-vktx-director-rowland-charles-a-jr-sells-32000-shares",
+     "entities": [
+      {
+       "symbol": "VKTX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.446467
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:01:03.000000Z",
+     "title": "Director Larry Shelton Buys 1,000 Shares of Perma-Fix Environmental Services Inc (PESI)",
+     "description": "Larry Shelton, a Director at Perma-Fix Environmental Services Inc (PESI), purchased 1,000 shares of the company on 2026-12-10, according to a recent SEC…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253689/director-larry-shelton-buys-1000-shares-of-permafix-environmental-services-inc-pesi",
+     "entities": [
+      {
+       "symbol": "PESI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.188967
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T02:00:43.000000Z",
+     "title": "10% Owner Llc Towerview Buys 487 Shares of Gyrodyne LLC (GYRO)",
+     "description": "In a Form 4 filing with the SEC Filing, 10% owner Llc Towerview disclosed the purchase of 487 shares of Gyrodyne LLC (GYRO) on 2026-12-11. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253688/10-owner-llc-towerview-buys-487-shares-of-gyrodyne-llc-gyro",
+     "entities": [
+      {
+       "symbol": "GYRO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.374267
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T01:55:27.000000Z",
+     "title": "Ralph Lauren (RL) Declares $1.00 Quarterly Dividend, Unchanged From Prior Payout",
+     "description": "Ralph Lauren Corp. (NYSE: RL) declared a quarterly dividend of $1.00 per share, unchanged from its previous payout. The announcement arriv",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253685/ralph-lauren-rl-declares-100-quarterly-dividend-unchanged-from-prior-payout",
+     "entities": [
+      {
+       "symbol": "RL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0592
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T01:22:25.000000Z",
+     "title": "Gildan Activewear Inc (GIL) Stock Up 4.8% and Still Undervalued -- GF Score: 80/100",
+     "description": "Gildan Activewear Inc (GIL) shares rose 4.8% to $34.41, but the stock remains well off its highs. It is down 1.1% over one week, 3.2% over",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253684/gildan-activewear-inc-gil-stock-up-48-and-still-undervalued-gf-score-80100",
+     "entities": [
+      {
+       "symbol": "GIL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3828
+      },
+      {
+       "symbol": "GIL.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.3828
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T01:18:25.000000Z",
+     "title": "Etsy Inc (ETSY) Shares Surge 3.2% -- What GF Score of 82 Tells Investors",
+     "description": "Etsy Inc (ETSY) shares rose 3.2% to $76.02, though the stock remains down 5.9% over one week and 14.0% over one month. Year to date, share",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253680/etsy-inc-etsy-shares-surge-32-what-gf-score-of-82-tells-investors",
+     "entities": [
+      {
+       "symbol": "ETSY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.513436
+      },
+      {
+       "symbol": "ETSY.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.513436
+      },
+      {
+       "symbol": "0IIW.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.513436
+      },
+      {
+       "symbol": "ETSY.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.513436
+      },
+      {
+       "symbol": "ETSYD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.513436
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T01:17:24.000000Z",
+     "title": "Zillow Group Inc (Z) Stock Up 3.6% and Still Undervalued -- GF Score: 67/100",
+     "description": "Zillow Group Inc (Z) shares rose 3.6% to $29.47, though the stock remains down 56.8% year to date and 61.1% over the past year. The shares",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9253679/zillow-group-inc-z-stock-up-36-and-still-undervalued-gf-score-67100",
+     "entities": [
+      {
+       "symbol": "Z",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.231125
+      },
+      {
+       "symbol": "ZG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.231125
+      },
+      {
+       "symbol": "Z.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.231125
+      }
+     ]
+    }
    ]
-  ],
-  "block": "2026-12-11"
+  ]
  }
 }
