@@ -1,117 +1,97 @@
 {
- "updated": "2026-12-12T21:17:24+00:00",
+ "updated": "2026-12-13T03:08:56+00:00",
  "scores": {
-  "ANT": 6.916,
-  "SBKFF": 6.637,
-  "SKHY": 4.277,
-  "SPCX": 3.845,
-  "GOOG": 3.75,
-  "BEN": 3.254,
-  "PFG": 2.875,
-  "TGOPF": 2.872,
-  "COWN": 2.751,
-  "COWNL": 2.751,
-  "AVGOP": 2.638,
-  "BIRK": 2.524,
-  "NDAQ": 2.096,
-  "FICO": 2.084,
-  "RIVN": 2.029,
-  "TTWO": 2.026,
-  "COIN": 2.003,
-  "GM": 1.993,
-  "ASTS": 1.953,
-  "ARCO": 1.938,
-  "EP": 1.938,
-  "SHEL": 1.938,
-  "MLM": 1.938,
-  "ILMN": 1.938,
-  "HONA": 1.938,
-  "CP": 1.938,
-  "DVN": 1.938,
-  "SN": 1.938,
-  "AKAM": 1.938,
-  "PRM": 1.875,
-  "SHOP": 1.875,
-  "MDLN": 1.875,
-  "BBY": 1.875,
-  "HLT": 1.875,
-  "KMB": 1.875,
-  "HUM": 1.75,
-  "CRCL": 1.75,
-  "AA": 1.75,
-  "RKLB": 1.624,
-  "PFS": 1.5,
-  "CHRD": 1.5,
-  "GMAB": 1.5,
-  "AGXI": 1.5,
-  "GDRX": 1.5,
-  "TE": 1.5,
-  "ECG": 0.938,
-  "TPG": 0.906,
-  "PL": 0.765,
-  "XYZ": 0.554,
-  "FDS": 0.554,
-  "AFRM": 0.554,
-  "NABL": 0.523,
-  "MOD": 0.513,
-  "LAES": 0.507,
-  "TPC": 0.492,
-  "IGC": 0.469,
-  "MAMA": 0.469,
-  "FPS": 0.469,
-  "PODD": 0.469,
-  "GENI": 0.469,
-  "ASH": 0.438,
-  "CHYM": 0.438,
-  "GPN": 0.438,
-  "EGY": 0.438,
-  "SERV": 0.438,
-  "NRIX": 0.438,
-  "AVT": 0.438,
-  "FIX": 0.438,
-  "TOST": 0.438,
-  "SNDK": 0.438,
-  "NOC": 0.438,
-  "NFJ": 0.416,
-  "RL": 0.383,
-  "OGN": 0.375,
-  "VKTX": 0.353,
-  "APA": 0.343,
-  "FNKO": 0.325,
-  "ETSY": 0.314,
-  "LYV": 0.308
+  "SBKFF": 6.443,
+  "ANT": 4.458,
+  "SPCX": 2.923,
+  "GOOG": 2.875,
+  "SKHY": 2.139,
+  "NDAQ": 2.048,
+  "RIVN": 2.014,
+  "RGLXY": 2.0,
+  "GM": 1.997,
+  "ASTS": 1.977,
+  "HLT": 1.938,
+  "MDLN": 1.938,
+  "SHOP": 1.938,
+  "KMB": 1.938,
+  "AA": 1.875,
+  "CRCL": 1.875,
+  "HUM": 1.875,
+  "RKLB": 1.812,
+  "RGLD": 1.791,
+  "TE": 1.75,
+  "CHRD": 1.75,
+  "GMAB": 1.75,
+  "AGXI": 1.75,
+  "PFS": 1.75,
+  "GDRX": 1.75,
+  "BEN": 1.627,
+  "PFG": 1.438,
+  "TGOPF": 1.436,
+  "COWNL": 1.375,
+  "COWN": 1.375,
+  "AVGOP": 1.319,
+  "WPM": 1.318,
+  "FRBA": 1.296,
+  "BIRK": 1.262,
+  "FICO": 1.042,
+  "ALK": 1.031,
+  "TTWO": 1.013,
+  "COIN": 1.002,
+  "TCLCF": 1.0,
+  "TCLAF": 1.0,
+  "SKHSY": 1.0,
+  "SKHSF": 1.0,
+  "RR": 1.0,
+  "DLHC": 1.0,
+  "DVN": 0.969,
+  "CP": 0.969,
+  "HONA": 0.969,
+  "MLM": 0.969,
+  "ILMN": 0.969,
+  "SHEL": 0.969,
+  "ARCO": 0.969,
+  "AKAM": 0.969,
+  "EP": 0.969,
+  "SN": 0.969,
+  "PRM": 0.938,
+  "BBY": 0.938,
+  "ECG": 0.469,
+  "TPG": 0.453,
+  "PL": 0.383
  },
  "adaptive": [
-  "ANT",
   "SBKFF",
-  "SKHY",
+  "ANT",
   "SPCX",
   "GOOG",
+  "SKHY",
+  "NDAQ",
+  "RIVN",
+  "RGLXY",
+  "GM",
+  "ASTS",
+  "HLT",
+  "MDLN",
+  "SHOP",
+  "KMB",
+  "AA",
+  "CRCL",
+  "HUM",
+  "RKLB",
+  "RGLD",
+  "TE",
+  "CHRD",
+  "GMAB",
+  "AGXI",
+  "PFS",
+  "GDRX",
   "BEN",
   "PFG",
   "TGOPF",
-  "COWN",
   "COWNL",
-  "AVGOP",
-  "BIRK",
-  "NDAQ",
-  "FICO",
-  "RIVN",
-  "TTWO",
-  "COIN",
-  "GM",
-  "ASTS",
-  "ARCO",
-  "EP",
-  "SHEL",
-  "MLM",
-  "ILMN",
-  "HONA",
-  "CP",
-  "DVN",
-  "SN",
-  "AKAM",
-  "PRM"
+  "COWN"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -631,9 +611,53 @@
   "EP": "Empire Petroleum Corp",
   "MLM": "Martin Marietta Materials, Inc.",
   "FICO": "Fair Isaac Corporation",
-  "PRM": "Perimeter Solutions, Inc."
+  "PRM": "Perimeter Solutions, Inc.",
+  "RGLXY": "RTL Group SA",
+  "HLT": "Hilton Worldwide Holdings Inc.",
+  "MDLN": "Medline Inc.",
+  "KMB": "Kimberly-Clark Corporation",
+  "AA": "Alcoa Corp",
+  "CRCL": "Circle Internet Group, Inc",
+  "HUM": "Humana Inc.",
+  "RGLD": "Royal Gold, Inc.",
+  "TE": "T1 Energy Inc.",
+  "CHRD": "Chord Energy Corporation",
+  "AGXI": "AGXI",
+  "PFS": "Provident Financial Services Inc",
+  "AQUC": "Aquaron Acquisition Corp",
+  "BACK": "IMAC Holdings Inc",
+  "HUBC": "Hub Cyber Security Ltd"
  },
  "earn": {
+  "ORCL": {
+   "t": 1797131336,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.26,
+     "e": 1.6711,
+     "s": 35.24
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.79,
+     "e": 1.7365,
+     "s": 3.08
+    },
+    {
+     "p": "2026-06-30",
+     "a": 2.03,
+     "e": 2.0018,
+     "s": 1.41
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.92,
+     "e": 1.7738,
+     "s": 8.24
+    }
+   ]
+  },
   "CCL": {
    "t": 1797048963,
    "h": [
@@ -1753,35 +1777,6 @@
     }
    ]
   },
-  "ORCL": {
-   "t": 1796690711,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 2.26,
-     "e": 1.6711,
-     "s": 35.24
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.79,
-     "e": 1.7365,
-     "s": 3.08
-    },
-    {
-     "p": "2026-06-30",
-     "a": 2.03,
-     "e": 2.0018,
-     "s": 1.41
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.92,
-     "e": 1.7738,
-     "s": 8.24
-    }
-   ]
-  },
   "MOMO": {
    "t": 1796657053,
    "h": [
@@ -2712,58 +2707,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-12T11:16:16+00:00",
+  "t": "2026-12-13T03:08:56+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-11T23:18:45.000000Z",
-     "title": "Is It Too Late to Buy JD.com Inc (JD) After 3.3% Rally? GF Value Says Undervalued",
-     "description": "JD.com Inc (JD) shares rose 3.3% to $27.25, extending a 1-week gain of 8.4%, though the stock remains down 2.1% over one month and 1.7% ye",
+     "published_at": "2026-12-12T17:01:14.000000Z",
+     "title": "SK hynix (KRX:000660) -- Memory Sell-Off | Q4 2026",
+     "description": "SK hynix was among the largest detractors in the attribution table, with a -0.75% contribution effect.The stock was part of a broader sell-off in…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253498/is-it-too-late-to-buy-jdcom-inc-jd-after-33-rally-gf-value-says-undervalued",
-     "entities": [
-      {
-       "symbol": "9618.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.57375
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T22:38:30.000000Z",
-     "title": "A Look at NetEase Inc (NTES) After 3.1% Gain -- GF Value $125.10 vs Price $110.24",
-     "description": "NetEase Inc (NTES) shares rose 3.1% to $110.24, extending a 1-week gain of 5.7%. The stock remains down 9.2% over the past month, 17.8% ye",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253384/a-look-at-netease-inc-ntes-after-31-gain-gf-value-12510-vs-price-11024",
-     "entities": [
-      {
-       "symbol": "9999.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.731233
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-11T22:04:28.000000Z",
-     "title": "A Look at SK hynix Inc (SKHY) After 3.4% Gain -- GF Value $176.61 vs Price $128.85",
-     "description": "SK hynix Inc (SKHY) shares rose 3.4% to $128.85, but the stock remains down 2.6% over the past week and 8.3% over the past month. The shar",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253325/a-look-at-sk-hynix-inc-skhy-after-34-gain-gf-value-17661-vs-price-12885",
+     "url": "https://www.gurufocus.com/news/9254166/sk-hynix-krx000660-memory-selloff-q4-2026",
      "entities": [
       {
        "symbol": "000660.KS",
        "type": "equity",
        "country": "kr",
-       "sentiment_score": 0.587667
+       "sentiment_score": 0.098667
       }
      ]
     }
@@ -2771,35 +2730,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-12T07:30:00.000000Z",
-     "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
-     "description": "Section 157 (old 89(1)) relief on salary, DA and pension arrears for tax year 2026-27: Form 39 (old 10E), worked example and free online calculator.",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
+     "published_at": "2026-12-12T17:01:14.000000Z",
+     "title": "Samsung Electronics (KRX:005930) -- Memory Rotation | Q4 2026",
+     "description": "Samsung Electronics was the largest contributor to portfolio returns in the attribution table, with a 1.60% contribution effect.The stock's gains…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254165/samsung-electronics-krx005930-memory-rotation-q4-2026",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "000660.KS",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
+       "country": "kr",
+       "sentiment_score": 0.5106
       }
      ]
     }
@@ -2807,365 +2748,455 @@
    [
     "watch",
     {
-     "published_at": "2026-12-12T02:12:12.000000Z",
-     "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
-     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "published_at": "2026-12-12T17:00:54.000000Z",
+     "title": "SK hynix (KRX:000660) -- Janus Henderson Global Technology Leaders Q4 2026",
+     "description": "Memory supply remained constrained, supporting the company's position in high-performance memory.Demand for high-performance memory continued to grow in…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254143/sk-hynix-krx000660-janus-henderson-global-technology-leaders-q4-2026",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": -0.11715
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-13T02:06:15.000000Z",
+     "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
+     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-three-days-14-20-december-check-rbi-calendar-shillong-weekend-11797126204388.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-12T19:30:01.000000Z",
+     "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+     "description": "The CBI has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”.",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.743
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-12T17:01:14.000000Z",
+     "title": "Delta Electronics (TWSE:2308) -- AI Selloff | Q4 2026",
+     "description": "Delta Electronics detracted from November returns amid a broader selloff in AI- and technology-related companies.The stock's weight in the portfolio was…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254169/delta-electronics-twse2308-ai-selloff-q4-2026",
+     "entities": [
+      {
+       "symbol": "2308.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T02:06:15.000000Z",
+     "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
+     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-three-days-14-20-december-check-rbi-calendar-shillong-weekend-11797126204388.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "PNB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5994
+      },
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5994
+      },
+      {
+       "symbol": "CANBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5994
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5994
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.1088
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "PNB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5994
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T01:50:53.000000Z",
+     "title": "Bank of England to accept DIGIT as gilt collateral",
+     "description": "HM Treasury's progress report says the Bank of England aims to accept digital gilt DIGIT as eligible collateral, with an HSBC Orion debut targeted for Q1 2027.",
+     "source": "forexcrunch.com",
+     "url": "https://www.forexcrunch.com/blog/2026/12/13/bank-of-england-digital-gilt-digit-collateral/",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.5423
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T01:43:36.000000Z",
+     "title": "8th Pay Commission: From fitment factor to arrears, 7 key decisions employees and pensioners are waiting for",
+     "description": "The 8th Pay Commission is expected to bring major changes to central government salaries and pensions. Here are seven key decisions employees and pensioners await, covering the fitment factor, minimum basic pay, salary hikes, arrears and implementation date.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-from-fitment-factor-to-arrears-7-key-decisions-employees-and-pensioners-are-waiting-for-11797091837762.html",
+     "entities": [
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5994
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T00:28:41.000000Z",
+     "title": "Meta Stock Jumps 5.85% on JPMorgan 2027 Internet Pick",
+     "description": "Meta shares rose 5.85% to $687.34 after JPMorgan named it a 2027 internet pick. Its $775 target implies 12.8% upside, while Citi's sits at $905.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/meta-stock-jumps-5-85-after-jpmorgan-names-it-a-top-2027-internet-pick/",
+     "entities": [
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.42775
+      },
+      {
+       "symbol": "META",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.5081
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T23:13:49.000000Z",
+     "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
+     "description": "2026-12-12. The following slide deck was published by RTL Group S.A.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow",
+     "entities": [
+      {
+       "symbol": "RGLXY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "RRTL.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "MMT.PA",
+       "type": "equity",
+       "country": "fr",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T23:08:49.000000Z",
+     "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
+     "description": "2026-12-12. The following slide deck was published by DLH Holdings Corp.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation",
+     "entities": [
+      {
+       "symbol": "DLHC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T23:08:39.000000Z",
+     "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
+     "description": "2026-12-12. The following slide deck was published by Sekisui House, Ltd.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation",
+     "entities": [
+      {
+       "symbol": "SKHSY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "SKHSF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T23:07:56.000000Z",
+     "title": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
+     "description": "2026-12-12. The following slide deck was published by Transcontinental Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977402-transcontinental-inc-2026-q4-results-earnings-call-presentation",
+     "entities": [
+      {
+       "symbol": "TCLAF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TCLCF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TCL-A.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TCL-B.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T22:31:12.000000Z",
+     "title": "PepsiCo (PEP) Weighs CEO Successor Amid Sales Slump",
+     "description": "PepsiCo (NASDAQ: PEP) became the focus of succession speculation as its board reportedly weighs internal candidates to eventually replace",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254178/pepsico-pep-weighs-ceo-successor-amid-sales-slump",
+     "entities": [
+      {
+       "symbol": "PEP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.271
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T20:32:37.000000Z",
+     "title": "How to Prevent Exercise of Covered Calls to Avoid Realized Share Price Losses?",
+     "description": "How to Prevent Exercise of Covered Calls to Avoid Realized Share Price Losses?\n\n\n\nclick ↑ 4 Featured\n\nScenario: You write covered calls on shares that are at ...",
+     "source": "thebluecollarinvestor.com",
+     "url": "https://www.thebluecollarinvestor.com/how-to-prevent-exercise-of-covered-calls-to-avoid-realized-share-price-losses/",
+     "entities": [
+      {
+       "symbol": "WPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3178
+      },
+      {
+       "symbol": "0KZF.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5719
+      },
+      {
+       "symbol": "WPM.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3178
+      },
+      {
+       "symbol": "0KXS.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.7906
+      },
+      {
+       "symbol": "RGLD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7906
+      },
+      {
+       "symbol": "WPM.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.3178
+      },
+      {
+       "symbol": "RGLD.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.7906
+      },
+      {
+       "symbol": "WPMN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.3178
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T20:01:22.000000Z",
+     "title": "Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade",
+     "description": "The bull case for Alaska Air Group: lower jet fuel prices could ease costs, while Q3 fuel absorbed 84% of revenue growth and margin was 1.9%.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977401-alaska-air-falling-oil-prices-trigger-risky-buy-upgrade",
+     "entities": [
+      {
+       "symbol": "ALK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.03095
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-12T19:48:58.000000Z",
+     "title": "Scott Morrison sees India at economic turning point",
+     "description": "Former Australian Prime Minister Scott Morrison said India could become a force in the world economy. He cited India's population, technology, finance and urbanisation, and credited Narendra Modi with strengthening confidence among Indians. Morrison addressed rivalry between the United States and Ch",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/economy/finance/scott-morrison-says-india-is-at-an-economic-turning-point-poised-for-global-leadership/articleshow/136689084.cms",
+     "entities": [
+      {
+       "symbol": "FRBA",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": -0.296
       }
      ]
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-11T23:09:46.000000Z",
-     "title": "A Look at KB Financial Group Inc (KB) After 4.1% Decline -- GF Value $94.71 vs Price $107.92",
-     "description": "KB Financial Group Inc (KB) shares fell 4.1% to $107.92, extending a 5.0% decline over the past week and a 5.2% slide over the past month.",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9253488/a-look-at-kb-financial-group-inc-kb-after-41-decline-gf-value-9471-vs-price-10792",
-     "entities": [
-      {
-       "symbol": "105560.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.139433
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-12T10:06:01.000000Z",
-     "title": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
-     "description": "SBI sees US Fed tightening clouding global outlook while India holds rates, rupee strengthening to ₹90-92 by FY27 end.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T09:30:44.000000Z",
-     "title": "10 Indian Startup Controversies That Defined 2026",
-     "description": "We revisit the flashpoints that dominated headlines, unsettled investors and raised tough questions about accountability and transparency",
+     "published_at": "2026-12-12T19:30:01.000000Z",
+     "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+     "description": "The CBI has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”.",
      "source": "inc42.com",
-     "url": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/",
+     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
      "entities": [
-      {
-       "symbol": "MSFT.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": -0.5267
-      },
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": -0.2294
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T09:09:19.000000Z",
-     "title": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research",
-     "description": "SBI Research warned that the US Fed's restrictive monetary policy despite signs of labour market weakness could unsettle financial markets and heighten global economic uncertainty",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T08:41:44.000000Z",
-     "title": "‘Retirees can’t be treated as spent force’: Supreme Court orders banks to revise pension per RBI staff formula—Details",
-     "description": "The Supreme Court has directed banks to revise pensions for retirees as per formula applicable for Reserve Bank of India staff, adding that retirees cannot be treated as “spent force” whose contribution to the institution ceases to matter at superannuation.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/retirees-cant-be-treated-as-spent-force-supreme-court-orders-banks-iba-revise-pension-rbi-staff-employees-formula-11797063405267.html",
-     "entities": [
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.34
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.34
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T08:18:57.000000Z",
-     "title": "3i Group: Action's Growth Engine Remains Intact Despite Europe's Consumer Slowdown",
-     "description": "3i Group remains a Strong Buy, as Action grew first-half sales 13.6% despite softer European demand, with approximately 4% like-for-like growth targeted.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977331-3i-group-actions-growth-engine-remains-intact-despite-europes-consumer-slowdown",
-     "entities": [
-      {
-       "symbol": "TGOPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6411
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T08:16:18.000000Z",
-     "title": "Fair Isaac: Losing The Monopoly Status",
-     "description": "The bear case on Fair Isaac: VantageScore threatens pricing power as mortgage volumes falter, while scores generate approximately 86% of operating income.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977329-fico-losing-the-monopoly-status",
-     "entities": [
-      {
-       "symbol": "FICO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1909
-      },
-      {
-       "symbol": "FICO1.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.1909
-      },
-      {
-       "symbol": "0TIQ.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.1909
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T07:50:58.000000Z",
-     "title": "JioBlackRock Flexi Cap Fund reduces stake in SBI, Dixon Technologies, HDFC Bank and 17 others; exits Escorts Kubota and 15 more",
-     "description": "JioBlackRock Flexi Cap Fund reduced holdings in SBI, Dixon Technologies, HDFC Bank and 17 other stocks in November, while completely exiting 16 stocks, including Escorts Kubota and Titan Company. The fund also increased exposure to 17 stocks, added eight new stocks and trimmed its portfolio to 123 s",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T07:36:06.000000Z",
-     "title": "HDFC Bank customers receive duplicate debit alerts for November transactions; bank clarifies it was technical error",
-     "description": "HDFC Bank customers received duplicate debit transaction alerts for November 2026 due to a technical error. While the bank asked customers to ignore the notifications, several users reported panic and raised concerns over the inconvenience.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/hdfc-bank-customers-receive-duplicate-debit-alerts-for-november-transactions-bank-clarifies-it-was-technical-error-11797059011903.html",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.483675
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T07:30:00.000000Z",
-     "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
-     "description": "Section 157 (old 89(1)) relief on salary, DA and pension arrears for tax year 2026-27: Form 39 (old 10E), worked example and free online calculator.",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.064
+       "sentiment_score": -0.743
       },
       {
-       "symbol": "ICICIBANK.NS",
+       "symbol": "SBKFF",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "BANKINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "IFCI.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "ICDSLTD.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2732
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "ACC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1027
+       "country": "us",
+       "sentiment_score": -0.743
       },
       {
        "symbol": "SBIN.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "HDFCBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "ICICIBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "INFY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "IFCI.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
+       "sentiment_score": -0.743
       }
      ]
     }
@@ -3173,77 +3204,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T07:23:20.000000Z",
-     "title": "Sun Pharma completes $11.75 bn Organon buyout ahead of schedule",
-     "description": "Sun Pharmaceutical Industries has completed its $11.75 billion acquisition of US-based Organon ahead of schedule, entering the global top 25 pharmaceutical companies and strengthening its position in women's health and biosimilars.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/sun-pharma-completes-1175-billion-organon-acquisition-ahead-of-schedule/20261212.htm",
-     "entities": [
-      {
-       "symbol": "SUNPHARMA-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0129
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T07:05:42.000000Z",
-     "title": "Bill Gates opens up on the time Warren Buffett didn’t talk to him over Epstein files revelations: ‘I missed him’",
-     "description": "Bill Gates has recalled a brief period when longtime friend Warren Buffett stopped speaking to him following revelations about his association with Jeffrey Epstein. Gates said he missed talking to the legendary investor during the silence, before the two reunited for a lengthy conversation in Omaha ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bill-gates-opens-up-on-the-time-warren-buffett-didnt-talk-to-him-over-epstein-files-revelations-i-missed-him/articleshow/136674752.cms",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3862
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3862
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3862
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T06:50:28.000000Z",
-     "title": "GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead",
-     "description": "Alphabet's GOOG closed at $264.80, down 6.02% on the week after a Piper Sandler ad-buyer survey. Bull $280, bear $259 as Oracle and Micron report.",
+     "published_at": "2026-12-12T19:02:30.000000Z",
+     "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks End",
+     "description": "The advance came on a mixed session for US equities. The Dow Jones Industrial Average fell 0.31%, while the Nasdaq Composite gained 1.09% and the S&P 500",
      "source": "financefeeds.com",
-     "url": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/",
+     "url": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
      "entities": [
       {
-       "symbol": "GOOG",
+       "symbol": "TSLA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0258
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.181143
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0772
+       "sentiment_score": 0.48068
       }
      ]
     }
@@ -3251,106 +3222,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T06:50:08.000000Z",
-     "title": "Oracle Stock $97.18: One Session Left Before Q2 Results",
-     "description": "Oracle stock closed at $97.18 before Monday's fiscal Q2 report. The Street sees $1.89 EPS on $21.3bn revenue; options imply a 13-17% move. Bull $104, bear $92.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/oracle-orcl-stock-97-saturday-one-session-before-q2-results-bull-104-bear-92/",
+     "published_at": "2026-12-12T19:01:53.000000Z",
+     "title": "Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
+     "description": "More than 133,000 troy ounces of pure gold arrived via five shipments carrying 334 bars.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/",
      "entities": [
       {
-       "symbol": "COWN",
+       "symbol": "2840.HK",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5719
-      },
-      {
-       "symbol": "COWNL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5719
-      },
-      {
-       "symbol": "ORCL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1509
-      },
-      {
-       "symbol": "SPGI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.27958
-      },
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.5719
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T06:50:00.000000Z",
-     "title": "Franklin Rising Dividends SMA Q3 2026 Commentary",
-     "description": "Franklin Rising Dividends SMA outperformed its benchmark in Q3 2026, led by Microsoft and tech selection. Read the full Q3 2026 commentary and outlook.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977321-franklin-rising-dividends-sma-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "BEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "FRK.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T06:49:46.000000Z",
-     "title": "Dow Jones 48,994: Week Ahead After a 3.5% Weekly Loss",
-     "description": "The Dow closed at 48,993.88, down 3.48% on the week and 80 points above correction territory. Bull 50,480, bear 48,150 as Oracle, PPI and Micron loom.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/dow-jones-48994-saturday-week-ahead-after-3-5-percent-weekly-loss-bull-50480-bear-48150/",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.507133
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.507133
+       "country": "hk",
+       "sentiment_score": 0.7579
       }
      ]
     }
    ]
   ],
-  "block": "2026-12-12"
+  "day": "2026-12-13",
+  "n": 8
  }
 }
