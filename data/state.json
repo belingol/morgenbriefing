@@ -1,85 +1,82 @@
 {
- "updated": "2026-12-13T11:16:31+00:00",
+ "updated": "2026-12-13T19:08:36+00:00",
  "scores": {
-  "SBKFF": 4.237,
-  "GOOG": 3.322,
-  "SPCX": 2.231,
-  "GM": 1.999,
-  "ASTS": 1.994,
-  "AA": 1.969,
-  "CRCL": 1.969,
-  "RKLB": 1.953,
-  "CHRD": 1.938,
-  "PFS": 1.938,
-  "GMAB": 1.938,
-  "TE": 1.938,
-  "GDRX": 1.938,
-  "AVGOP": 1.856,
-  "RR": 1.75,
-  "ANT": 1.615,
-  "RGLXY": 1.5,
-  "SFIX": 1.494,
-  "AAL": 1.464,
-  "RGLD": 1.343,
-  "NDAQ": 1.012,
-  "RIVN": 1.004,
-  "TRLN": 1.0,
-  "SNDK": 1.0,
-  "SAIC": 1.0,
-  "RXRX": 1.0,
-  "WPM": 0.989,
-  "KMB": 0.985,
-  "MDLN": 0.985,
-  "HLT": 0.985,
-  "SHOP": 0.985,
-  "FRBA": 0.972,
-  "HUM": 0.969,
-  "AGXI": 0.938,
-  "ALK": 0.773,
-  "SKHSY": 0.75,
-  "TCLAF": 0.75,
-  "TCLCF": 0.75,
-  "DLHC": 0.75,
-  "SKHSF": 0.75,
-  "SKHY": 0.534,
-  "BEN": 0.407,
-  "PFG": 0.359,
-  "TGOPF": 0.359,
-  "COWNL": 0.344,
-  "COWN": 0.344,
-  "BIRK": 0.316
+  "ANT": 2.808,
+  "GOOG": 2.661,
+  "SBKFF": 2.119,
+  "SPCX": 2.115,
+  "GM": 2.0,
+  "ASTS": 1.997,
+  "RKLB": 1.977,
+  "PFS": 1.969,
+  "CHRD": 1.969,
+  "TE": 1.969,
+  "RR": 1.875,
+  "SNDK": 1.5,
+  "BL": 1.0,
+  "VNET": 1.0,
+  "FUN": 1.0,
+  "DORM": 1.0,
+  "CRCL": 0.985,
+  "AA": 0.985,
+  "GDRX": 0.969,
+  "GMAB": 0.969,
+  "AVGOP": 0.928,
+  "RGLXY": 0.75,
+  "SFIX": 0.747,
+  "AAL": 0.732,
+  "RGLD": 0.671,
+  "NDAQ": 0.506,
+  "RIVN": 0.502,
+  "SAIC": 0.5,
+  "RXRX": 0.5,
+  "TRLN": 0.5,
+  "WPM": 0.494,
+  "SHOP": 0.492,
+  "MDLN": 0.492,
+  "HLT": 0.492,
+  "KMB": 0.492,
+  "FRBA": 0.486,
+  "HUM": 0.484,
+  "AGXI": 0.469,
+  "ALK": 0.387,
+  "TCLAF": 0.375,
+  "DLHC": 0.375,
+  "SKHSF": 0.375,
+  "TCLCF": 0.375,
+  "SKHSY": 0.375
  },
  "adaptive": [
-  "SBKFF",
+  "ANT",
   "GOOG",
+  "SBKFF",
   "SPCX",
   "GM",
   "ASTS",
-  "AA",
-  "CRCL",
   "RKLB",
-  "CHRD",
   "PFS",
-  "GMAB",
+  "CHRD",
   "TE",
-  "GDRX",
-  "AVGOP",
   "RR",
-  "ANT",
+  "SNDK",
+  "BL",
+  "VNET",
+  "FUN",
+  "DORM",
+  "CRCL",
+  "AA",
+  "GDRX",
+  "GMAB",
+  "AVGOP",
   "RGLXY",
   "SFIX",
   "AAL",
   "RGLD",
   "NDAQ",
   "RIVN",
-  "TRLN",
-  "SNDK",
   "SAIC",
   "RXRX",
-  "WPM",
-  "KMB",
-  "MDLN",
-  "HLT"
+  "TRLN"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -623,7 +620,11 @@
   "RR": "Richtech Robotics Inc.",
   "AAL": "American Airlines Group Inc.",
   "TRLN": "TRLN",
-  "RXRX": "Recursion Pharmaceuticals, Inc."
+  "RXRX": "Recursion Pharmaceuticals, Inc.",
+  "BL": "BlackLine, Inc.",
+  "VNET": "VNET Group, Inc.",
+  "FUN": "Six Flags Entertainment Corp",
+  "DORM": "Dorman Products, Inc."
  },
  "earn": {
   "ORCL": {
@@ -2704,7 +2705,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-13T11:16:31+00:00",
+  "t": "2026-12-13T19:08:36+00:00",
   "a": [
    [
     "watch",
@@ -2763,6 +2764,24 @@
    [
     "watch",
     {
+     "published_at": "2026-12-13T11:12:11.000000Z",
+     "title": "Why India Needs A Robust AI Governance Framework",
+     "description": "Salesforce South Asia President and CEO Arundhati Bhattacharya advocates for a comprehensive AI governance framework in India, emphasising its importance for scaling AI adoption in regulated sectors like banking and healthcare. She highlights trust as a key barrier and discusses AI's real-world impa",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/clear-guardrails-build-confidence-for-ai-adoption-salesforce/20261213.htm",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-13T07:30:00.000000Z",
      "title": "TDS on Job Work, Contractor and Transport Charges Under Section 393 (Old 194C): Rates and Limits 2026-27",
      "description": "TDS on job work, contractor and transport under Section 393 (old 194C) for 2026-27: 1%/2% rates, ₹30,000/₹1 lakh limits, transporter rule, calculator.",
@@ -2799,251 +2818,71 @@
    [
     "watch",
     {
-     "published_at": "2026-12-13T02:06:15.000000Z",
-     "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
-     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
+     "published_at": "2026-12-13T03:30:00.000000Z",
+     "title": "Income Tax Calculator for Tax Year 2026-27: Old vs New Regime Online – Slabs, Rebate and Examples",
+     "description": "Free calculator for Tax Year 2026-27: compare old vs new regime tax with slabs, ₹12 lakh rebate, standard deduction and worked examples.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/income-tax-calculator-for-tax-year-2026.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T18:00:04.000000Z",
+     "title": "Why did Salman Khan mortgage his Mumbai building to get ₹125 crore despite having ₹3,000 crore wealth?",
+     "description": "Salman Khan has reportedly mortgaged his Mumbai commercial building to secure a  ₹125 crore credit facility from Axis Bank. But why borrow when his estimated wealth is  ₹3,000 crore? The answer lies in how wealthy people use their assets.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-three-days-14-20-december-check-rbi-calendar-shillong-weekend-11797126204388.html",
+     "url": "https://www.livemint.com/news/india/why-did-salman-khan-mortgage-his-mumbai-building-to-get-rs-125-crore-despite-having-rs-3-000-crore-wealth-11797181973496.html",
      "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-12T19:30:01.000000Z",
-     "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-     "description": "The CBI has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”.",
-     "source": "inc42.com",
-     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.743
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T10:31:14.000000Z",
-     "title": "Investor Who Passed on Anthropic Before IPO Says He Has No Regrets",
-     "description": "Luke Hallard didn't invest in Anthropic before its record-breaking IPO this year. He says he has no regrets.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/investor-passed-on-anthropic-before-ipo-has-no-regrets-2026-12",
-     "entities": [
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2732
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T09:22:06.000000Z",
-     "title": "ONGC’s 13-year gas migration battle ends with ₹16,371-cr Reliance settlement",
-     "description": "What began as a writ petition against Reliance Industries, the government and the upstream regulator in 2014 has culminated in a settlement over gas allegedly migrating from ONGC’s Krishna-Godavari basin fields.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/ongcs-13-year-gas-migration-battle-ends-with-16371-cr-reliance-settlement/article71810308.ece",
-     "entities": [
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T07:41:18.000000Z",
-     "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years - Wealth creators",
-     "description": "Motilal Oswal Financial Services' latest annual wealth creation study identifies 10 stocks that emerged as the fastest midcap wealth creators between 2021 and 2026. Bharat Electronics topped the list with a 58% total return CAGR, followed by Solar Industries at 57%. Adani Power and Oil India also fe",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
-     "entities": [
-      {
-       "symbol": "UNIONBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6597
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T07:30:00.000000Z",
-     "title": "TDS on Job Work, Contractor and Transport Charges Under Section 393 (Old 194C): Rates and Limits 2026-27",
-     "description": "TDS on job work, contractor and transport under Section 393 (old 194C) for 2026-27: 1%/2% rates, ₹30,000/₹1 lakh limits, transporter rule, calculator.",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/tds-on-job-work-contractor-and.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "BANKINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "IFCI.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
-      },
       {
        "symbol": "AXISBANK-BL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21505
-      },
+       "sentiment_score": 0.76945
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T17:34:13.000000Z",
+     "title": "Can Gilead Sciences Recover Despite Its Short-Term Technical Weakness?",
+     "description": "",
+     "source": "indian-share-tips.com",
+     "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/3463872853497645498",
+     "entities": [
       {
-       "symbol": "ICDSLTD.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2732
-      },
-      {
-       "symbol": "HDB.BA",
+       "symbol": "GILDD.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "ACC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "HDFCBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "ICICIBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "INFY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "IFCI.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
+       "sentiment_score": -0.4215
       }
      ]
     }
@@ -3051,245 +2890,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-13T07:26:09.000000Z",
-     "title": "IRDAI fines HDFC Ergo ₹2 crore; orders refund of excess premiums to loan customers",
-     "description": "IRDAI fined HDFC Ergo  ₹2 crore for charging excessive premiums on loan-linked policies and making disguised commission payments to HDFC Bank. It ordered refunds of excess premiums on affected policies sold since 2017-18 within six months.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/irdai-fines-hdfc-ergo-2-crore-orders-refund-of-excess-premiums-to-loan-customers-11797144642379.html",
+     "published_at": "2026-12-13T17:00:23.000000Z",
+     "title": "Catapult (ASX:CAT) -- Video Growth vs Acquisition Noise",
+     "description": "Annualised contract value (ACV) grew 25% in the half-year to December, or 18% excluding acquisitions.Video products are selling well into the existing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254200/catapult-asxcat-video-growth-vs-acquisition-noise",
      "entities": [
       {
-       "symbol": "HDB.BA",
+       "symbol": "FOR.AX",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.5188
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T07:17:13.000000Z",
-     "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
-     "description": "Recursion Pharmaceuticals faces a potentially short US exclusivity window, while intermittent dosing could undermine full-year pricing assumed in its market estimate.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
-     "entities": [
-      {
-       "symbol": "RXRX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T07:02:50.000000Z",
-     "title": "Sadirat recommends recovery plan to address accumulated losses",
-     "description": "Saudi Industrial Export Company (Sadirat) has called an extraordinary general meeting for December 31, 2026, to seek shareholder approval for continuing…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21592517/Sadirat-recommends-recovery-plan-to-address-accumulated-losses",
-     "entities": [
-      {
-       "symbol": "4140.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.0679
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:56:15.000000Z",
-     "title": "Silicon carbide wafer making a starting point, more opportunities in value chain, says CUMI MD",
-     "description": "CUMI eyes Silicon Carbide wafers with a $141M plant, exploring value-chain expansion and global opportunities.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/silicon-carbide-wafer-making-a-starting-point-more-opportunities-in-value-chain-says-cumi-md/article71810158.ece",
-     "entities": [
-      {
-       "symbol": "CARBORUNIV.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6444
-      },
-      {
-       "symbol": "CARBORUNIV.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6444
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:55:34.000000Z",
-     "title": "Cenomi Centers obtains SAR 1.8bn financing for Westfield Jeddah Project",
-     "description": "Arabian Centers Company's special purpose vehicle has secured a SAR 1.80 billion Murabaha financing facility from Riyad Bank for an eight-and-a-half-year term…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21592515/Cenomi-Centers-obtains-SAR-1-8bn-financing-for-Westfield-Jeddah-Project",
-     "entities": [
-      {
-       "symbol": "1010.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.7717
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:50:52.000000Z",
-     "title": "MU Stock $757: Options Price a 13.5% Move on Q1 Results",
-     "description": "Micron closed at $756.75. Options price a move of about 13.5% after Q1 results on Thursday 17 December, vs a 7.3% average. Bull $777, bear $705.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/micron-mu-stock-757-sunday-options-price-13-5-percent-results-move-bull-777-bear-705/",
-     "entities": [
-      {
-       "symbol": "SNDK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:50:21.000000Z",
-     "title": "GOOG Stock $264.80: Lowest Close Since November 20",
-     "description": "GOOG closed at $264.80, its lowest since 20 November and 10.7% below the 1 December close, after a Piper Sandler search warning. Bull $280, bear $259.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/alphabet-goog-stock-265-sunday-lowest-close-since-november-20-bull-280-bear-259/",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.103714
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:35:48.000000Z",
-     "title": "fadnavis: CM Fadnavis orders probe into alleged Adani Green irregularities in Maharashtra's Tarali project",
-     "description": "Fadnavis said the government would investigate claims concerning Adani Green Energy’s application for the Tarali Pumped Storage Project. He said the company paid one per cent of its DPR preparation cost, although approval required a four per cent contribution. The proposed project uses non-forest la",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/renewables/cm-fadnavis-orders-probe-into-alleged-adani-green-irregularities-in-maharashtras-tarali-project/articleshow/136695586.cms",
-     "entities": [
-      {
-       "symbol": "ADANIGREEN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.189733
-      },
-      {
-       "symbol": "ADANIGREEN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.189733
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:06:24.000000Z",
-     "title": "SAIC inks MoU to increase equity in Masar Alnumou Finance to 51%",
-     "description": "Saudi Advanced Industries Company (SAIC) has signed a non-binding memorandum of understanding to acquire a 19.38% stake in Masar Alnumou Finance, which would…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21592497/SAIC-inks-MoU-to-increase-equity-in-Masar-Alnumou-Finance-to-51",
-     "entities": [
-      {
-       "symbol": "2120.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:06:13.000000Z",
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "description": "The US stock market held firmer Friday following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence (AI) data centres. The S&P 500 added 0.3 per cent, coming off its 2.9 per cent pummelling from the ",
-     "source": "jamaica-gleaner.com",
-     "url": "https://jamaica-gleaner.com/article/business/20261213/wall-street-halts-global-sell-after-oil-prices-drop-and-ai-stocks",
-     "entities": [
-      {
-       "symbol": "SFIX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "AAL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4638
-      },
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.121133
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T06:06:11.000000Z",
-     "title": "US ‘Labor Department’ suspends Kroger green card applications, investigates foreign hiring",
-     "description": "The US Department of Labor said on Thursday that it had suspended processing of permanent labour certification, or PERM, applications filed by supermarket operator Kroger while it investigates the company’s use of foreign labour programmes. The department said its review had identified potential inc",
-     "source": "jamaica-gleaner.com",
-     "url": "https://jamaica-gleaner.com/article/business/20261213/us-labor-department-suspends-kroger-green-card-applications-investigates",
-     "entities": [
-      {
-       "symbol": "HCLTECH-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4767
+       "country": "au",
+       "sentiment_score": 0.05905
       }
      ]
     }
    ]
   ],
   "day": "2026-12-13",
-  "n": 16
+  "n": 20
  }
 }
