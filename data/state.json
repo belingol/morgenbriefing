@@ -1,94 +1,85 @@
 {
- "updated": "2026-12-13T04:16:17+00:00",
+ "updated": "2026-12-13T11:16:31+00:00",
  "scores": {
-  "SBKFF": 6.346,
-  "ANT": 3.229,
-  "RGLXY": 3.0,
-  "RGLD": 2.686,
-  "SPCX": 2.462,
-  "GOOG": 2.438,
-  "NDAQ": 2.024,
-  "RIVN": 2.007,
-  "GM": 1.998,
-  "ASTS": 1.989,
-  "WPM": 1.977,
-  "KMB": 1.969,
-  "HLT": 1.969,
-  "SHOP": 1.969,
-  "MDLN": 1.969,
-  "FRBA": 1.944,
-  "AA": 1.938,
-  "CRCL": 1.938,
-  "HUM": 1.938,
-  "RKLB": 1.906,
-  "GDRX": 1.875,
-  "GMAB": 1.875,
-  "TE": 1.875,
-  "AGXI": 1.875,
-  "PFS": 1.875,
-  "CHRD": 1.875,
-  "ALK": 1.546,
-  "SKHSY": 1.5,
-  "TCLAF": 1.5,
-  "SKHSF": 1.5,
-  "TCLCF": 1.5,
-  "DLHC": 1.5,
-  "RR": 1.5,
-  "SKHY": 1.069,
-  "BEN": 0.814,
-  "PFG": 0.719,
-  "TGOPF": 0.718,
-  "COWN": 0.688,
-  "COWNL": 0.688,
-  "AVGOP": 0.659,
-  "BIRK": 0.631,
-  "FICO": 0.521,
-  "TTWO": 0.506,
-  "COIN": 0.501,
-  "ILMN": 0.484,
-  "EP": 0.484,
-  "DVN": 0.484,
-  "MLM": 0.484,
-  "ARCO": 0.484,
-  "SHEL": 0.484,
-  "AKAM": 0.484,
-  "CP": 0.484,
-  "SN": 0.484,
-  "HONA": 0.484,
-  "BBY": 0.469,
-  "PRM": 0.469
+  "SBKFF": 4.237,
+  "GOOG": 3.322,
+  "SPCX": 2.231,
+  "GM": 1.999,
+  "ASTS": 1.994,
+  "AA": 1.969,
+  "CRCL": 1.969,
+  "RKLB": 1.953,
+  "CHRD": 1.938,
+  "PFS": 1.938,
+  "GMAB": 1.938,
+  "TE": 1.938,
+  "GDRX": 1.938,
+  "AVGOP": 1.856,
+  "RR": 1.75,
+  "ANT": 1.615,
+  "RGLXY": 1.5,
+  "SFIX": 1.494,
+  "AAL": 1.464,
+  "RGLD": 1.343,
+  "NDAQ": 1.012,
+  "RIVN": 1.004,
+  "TRLN": 1.0,
+  "SNDK": 1.0,
+  "SAIC": 1.0,
+  "RXRX": 1.0,
+  "WPM": 0.989,
+  "KMB": 0.985,
+  "MDLN": 0.985,
+  "HLT": 0.985,
+  "SHOP": 0.985,
+  "FRBA": 0.972,
+  "HUM": 0.969,
+  "AGXI": 0.938,
+  "ALK": 0.773,
+  "SKHSY": 0.75,
+  "TCLAF": 0.75,
+  "TCLCF": 0.75,
+  "DLHC": 0.75,
+  "SKHSF": 0.75,
+  "SKHY": 0.534,
+  "BEN": 0.407,
+  "PFG": 0.359,
+  "TGOPF": 0.359,
+  "COWNL": 0.344,
+  "COWN": 0.344,
+  "BIRK": 0.316
  },
  "adaptive": [
   "SBKFF",
-  "ANT",
-  "RGLXY",
-  "RGLD",
-  "SPCX",
   "GOOG",
-  "NDAQ",
-  "RIVN",
+  "SPCX",
   "GM",
   "ASTS",
-  "WPM",
-  "KMB",
-  "HLT",
-  "SHOP",
-  "MDLN",
-  "FRBA",
   "AA",
   "CRCL",
-  "HUM",
   "RKLB",
-  "GDRX",
+  "CHRD",
+  "PFS",
   "GMAB",
   "TE",
-  "AGXI",
-  "PFS",
-  "CHRD",
-  "ALK",
-  "SKHSY",
-  "TCLAF",
-  "SKHSF"
+  "GDRX",
+  "AVGOP",
+  "RR",
+  "ANT",
+  "RGLXY",
+  "SFIX",
+  "AAL",
+  "RGLD",
+  "NDAQ",
+  "RIVN",
+  "TRLN",
+  "SNDK",
+  "SAIC",
+  "RXRX",
+  "WPM",
+  "KMB",
+  "MDLN",
+  "HLT"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -628,7 +619,11 @@
   "ALK": "Alaska Air Group Inc",
   "SKHSY": "Sekisui House Ltd",
   "TCLAF": "Transcontinental Inc",
-  "SKHSF": "Sekisui House Ltd"
+  "SKHSF": "Sekisui House Ltd",
+  "RR": "Richtech Robotics Inc.",
+  "AAL": "American Airlines Group Inc.",
+  "TRLN": "TRLN",
+  "RXRX": "Recursion Pharmaceuticals, Inc."
  },
  "earn": {
   "ORCL": {
@@ -2709,7 +2704,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-13T03:08:56+00:00",
+  "t": "2026-12-13T11:16:31+00:00",
   "a": [
    [
     "watch",
@@ -2768,6 +2763,42 @@
    [
     "watch",
     {
+     "published_at": "2026-12-13T07:30:00.000000Z",
+     "title": "TDS on Job Work, Contractor and Transport Charges Under Section 393 (Old 194C): Rates and Limits 2026-27",
+     "description": "TDS on job work, contractor and transport under Section 393 (old 194C) for 2026-27: 1%/2% rates, ₹30,000/₹1 lakh limits, transporter rule, calculator.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/tds-on-job-work-contractor-and.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-13T02:06:15.000000Z",
      "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
      "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
@@ -2802,151 +2833,19 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-12T17:01:14.000000Z",
-     "title": "Delta Electronics (TWSE:2308) -- AI Selloff | Q4 2026",
-     "description": "Delta Electronics detracted from November returns amid a broader selloff in AI- and technology-related companies.The stock's weight in the portfolio was…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254169/delta-electronics-twse2308-ai-selloff-q4-2026",
-     "entities": [
-      {
-       "symbol": "2308.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-13T02:06:15.000000Z",
-     "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
-     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-three-days-14-20-december-check-rbi-calendar-shillong-weekend-11797126204388.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5994
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5994
-      },
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5994
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5994
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.1088
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5994
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T01:50:53.000000Z",
-     "title": "Bank of England to accept DIGIT as gilt collateral",
-     "description": "HM Treasury's progress report says the Bank of England aims to accept digital gilt DIGIT as eligible collateral, with an HSBC Orion debut targeted for Q1 2027.",
-     "source": "forexcrunch.com",
-     "url": "https://www.forexcrunch.com/blog/2026/12/13/bank-of-england-digital-gilt-digit-collateral/",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T01:43:36.000000Z",
-     "title": "8th Pay Commission: From fitment factor to arrears, 7 key decisions employees and pensioners are waiting for",
-     "description": "The 8th Pay Commission is expected to bring major changes to central government salaries and pensions. Here are seven key decisions employees and pensioners await, covering the fitment factor, minimum basic pay, salary hikes, arrears and implementation date.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-from-fitment-factor-to-arrears-7-key-decisions-employees-and-pensioners-are-waiting-for-11797091837762.html",
-     "entities": [
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5994
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-13T00:28:41.000000Z",
-     "title": "Meta Stock Jumps 5.85% on JPMorgan 2027 Internet Pick",
-     "description": "Meta shares rose 5.85% to $687.34 after JPMorgan named it a 2027 internet pick. Its $775 target implies 12.8% upside, while Citi's sits at $905.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/meta-stock-jumps-5-85-after-jpmorgan-names-it-a-top-2027-internet-pick/",
+     "published_at": "2026-12-13T10:31:14.000000Z",
+     "title": "Investor Who Passed on Anthropic Before IPO Says He Has No Regrets",
+     "description": "Luke Hallard didn't invest in Anthropic before its record-breaking IPO this year. He says he has no regrets.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/investor-passed-on-anthropic-before-ipo-has-no-regrets-2026-12",
      "entities": [
       {
        "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.42775
-      },
-      {
-       "symbol": "META",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4588
-      },
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.5081
+       "sentiment_score": 0.2732
       }
      ]
     }
@@ -2954,251 +2853,197 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T23:13:49.000000Z",
-     "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
-     "description": "2026-12-12. The following slide deck was published by RTL Group S.A.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow",
+     "published_at": "2026-12-13T09:22:06.000000Z",
+     "title": "ONGC’s 13-year gas migration battle ends with ₹16,371-cr Reliance settlement",
+     "description": "What began as a writ petition against Reliance Industries, the government and the upstream regulator in 2014 has culminated in a settlement over gas allegedly migrating from ONGC’s Krishna-Godavari basin fields.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/companies/ongcs-13-year-gas-migration-battle-ends-with-16371-cr-reliance-settlement/article71810308.ece",
      "entities": [
       {
-       "symbol": "RGLXY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RRTL.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MMT.PA",
-       "type": "equity",
-       "country": "fr",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T23:08:49.000000Z",
-     "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
-     "description": "2026-12-12. The following slide deck was published by DLH Holdings Corp.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation",
-     "entities": [
-      {
-       "symbol": "DLHC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T23:08:39.000000Z",
-     "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
-     "description": "2026-12-12. The following slide deck was published by Sekisui House, Ltd.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation",
-     "entities": [
-      {
-       "symbol": "SKHSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SKHSF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T23:07:56.000000Z",
-     "title": "Transcontinental Inc. 2026 Q4 - Results - Earnings Call Presentation",
-     "description": "2026-12-12. The following slide deck was published by Transcontinental Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977402-transcontinental-inc-2026-q4-results-earnings-call-presentation",
-     "entities": [
-      {
-       "symbol": "TCLAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TCLCF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TCL-A.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TCL-B.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T22:31:12.000000Z",
-     "title": "PepsiCo (PEP) Weighs CEO Successor Amid Sales Slump",
-     "description": "PepsiCo (NASDAQ: PEP) became the focus of succession speculation as its board reportedly weighs internal candidates to eventually replace",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254178/pepsico-pep-weighs-ceo-successor-amid-sales-slump",
-     "entities": [
-      {
-       "symbol": "PEP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.271
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T20:32:37.000000Z",
-     "title": "How to Prevent Exercise of Covered Calls to Avoid Realized Share Price Losses?",
-     "description": "How to Prevent Exercise of Covered Calls to Avoid Realized Share Price Losses?\n\n\n\nclick ↑ 4 Featured\n\nScenario: You write covered calls on shares that are at ...",
-     "source": "thebluecollarinvestor.com",
-     "url": "https://www.thebluecollarinvestor.com/how-to-prevent-exercise-of-covered-calls-to-avoid-realized-share-price-losses/",
-     "entities": [
-      {
-       "symbol": "WPM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3178
-      },
-      {
-       "symbol": "0KZF.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5719
-      },
-      {
-       "symbol": "WPM.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.3178
-      },
-      {
-       "symbol": "0KXS.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.7906
-      },
-      {
-       "symbol": "RGLD",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7906
-      },
-      {
-       "symbol": "WPM.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.3178
-      },
-      {
-       "symbol": "RGLD.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.7906
-      },
-      {
-       "symbol": "WPMN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.3178
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T20:01:22.000000Z",
-     "title": "Alaska Air: Falling Oil Prices Trigger A Risky Buy Upgrade",
-     "description": "The bull case for Alaska Air Group: lower jet fuel prices could ease costs, while Q3 fuel absorbed 84% of revenue growth and margin was 1.9%.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977401-alaska-air-falling-oil-prices-trigger-risky-buy-upgrade",
-     "entities": [
-      {
-       "symbol": "ALK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.03095
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T19:48:58.000000Z",
-     "title": "Scott Morrison sees India at economic turning point",
-     "description": "Former Australian Prime Minister Scott Morrison said India could become a force in the world economy. He cited India's population, technology, finance and urbanisation, and credited Narendra Modi with strengthening confidence among Indians. Morrison addressed rivalry between the United States and Ch",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/finance/scott-morrison-says-india-is-at-an-economic-turning-point-poised-for-global-leadership/articleshow/136689084.cms",
-     "entities": [
-      {
-       "symbol": "FRBA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-12T19:30:01.000000Z",
-     "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-     "description": "The CBI has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”.",
-     "source": "inc42.com",
-     "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
+       "symbol": "RELIANCEPP.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.743
-      },
+       "sentiment_score": 0.1366
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T07:41:18.000000Z",
+     "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years - Wealth creators",
+     "description": "Motilal Oswal Financial Services' latest annual wealth creation study identifies 10 stocks that emerged as the fastest midcap wealth creators between 2021 and 2026. Bharat Electronics topped the list with a 58% total return CAGR, followed by Solar Industries at 57%. Adani Power and Oil India also fe",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+     "entities": [
+      {
+       "symbol": "UNIONBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6597
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T07:30:00.000000Z",
+     "title": "TDS on Job Work, Contractor and Transport Charges Under Section 393 (Old 194C): Rates and Limits 2026-27",
+     "description": "TDS on job work, contractor and transport under Section 393 (old 194C) for 2026-27: 1%/2% rates, ₹30,000/₹1 lakh limits, transporter rule, calculator.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/tds-on-job-work-contractor-and.html",
+     "entities": [
       {
        "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.743
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AXISBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "BANKINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "IFCI.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ICDSLTD.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ACC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1027
       },
       {
        "symbol": "SBIN.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.743
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "INFY.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "IFCI.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
       }
      ]
     }
@@ -3206,17 +3051,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T19:02:30.000000Z",
-     "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks End",
-     "description": "The advance came on a mixed session for US equities. The Dow Jones Industrial Average fell 0.31%, while the Nasdaq Composite gained 1.09% and the S&P 500",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
+     "published_at": "2026-12-13T07:26:09.000000Z",
+     "title": "IRDAI fines HDFC Ergo ₹2 crore; orders refund of excess premiums to loan customers",
+     "description": "IRDAI fined HDFC Ergo  ₹2 crore for charging excessive premiums on loan-linked policies and making disguised commission payments to HDFC Bank. It ordered refunds of excess premiums on affected policies sold since 2017-18 within six months.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/irdai-fines-hdfc-ergo-2-crore-orders-refund-of-excess-premiums-to-loan-customers-11797144642379.html",
      "entities": [
       {
-       "symbol": "TSLA",
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.5188
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T07:17:13.000000Z",
+     "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
+     "description": "Recursion Pharmaceuticals faces a potentially short US exclusivity window, while intermittent dosing could undermine full-year pricing assumed in its market estimate.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
+     "entities": [
+      {
+       "symbol": "RXRX",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.48068
+       "sentiment_score": 0
       }
      ]
     }
@@ -3224,23 +3087,209 @@
    [
     "discover",
     {
-     "published_at": "2026-12-12T19:01:53.000000Z",
-     "title": "Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
-     "description": "More than 133,000 troy ounces of pure gold arrived via five shipments carrying 334 bars.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/",
+     "published_at": "2026-12-13T07:02:50.000000Z",
+     "title": "Sadirat recommends recovery plan to address accumulated losses",
+     "description": "Saudi Industrial Export Company (Sadirat) has called an extraordinary general meeting for December 31, 2026, to seek shareholder approval for continuing…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21592517/Sadirat-recommends-recovery-plan-to-address-accumulated-losses",
      "entities": [
       {
-       "symbol": "2840.HK",
+       "symbol": "4140.SR",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.7579
+       "country": "sa",
+       "sentiment_score": 0.0679
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:56:15.000000Z",
+     "title": "Silicon carbide wafer making a starting point, more opportunities in value chain, says CUMI MD",
+     "description": "CUMI eyes Silicon Carbide wafers with a $141M plant, exploring value-chain expansion and global opportunities.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/silicon-carbide-wafer-making-a-starting-point-more-opportunities-in-value-chain-says-cumi-md/article71810158.ece",
+     "entities": [
+      {
+       "symbol": "CARBORUNIV.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6444
+      },
+      {
+       "symbol": "CARBORUNIV.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6444
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:55:34.000000Z",
+     "title": "Cenomi Centers obtains SAR 1.8bn financing for Westfield Jeddah Project",
+     "description": "Arabian Centers Company's special purpose vehicle has secured a SAR 1.80 billion Murabaha financing facility from Riyad Bank for an eight-and-a-half-year term…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21592515/Cenomi-Centers-obtains-SAR-1-8bn-financing-for-Westfield-Jeddah-Project",
+     "entities": [
+      {
+       "symbol": "1010.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.7717
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:50:52.000000Z",
+     "title": "MU Stock $757: Options Price a 13.5% Move on Q1 Results",
+     "description": "Micron closed at $756.75. Options price a move of about 13.5% after Q1 results on Thursday 17 December, vs a 7.3% average. Bull $777, bear $705.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/micron-mu-stock-757-sunday-options-price-13-5-percent-results-move-bull-777-bear-705/",
+     "entities": [
+      {
+       "symbol": "SNDK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:50:21.000000Z",
+     "title": "GOOG Stock $264.80: Lowest Close Since November 20",
+     "description": "GOOG closed at $264.80, its lowest since 20 November and 10.7% below the 1 December close, after a Piper Sandler search warning. Bull $280, bear $259.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/alphabet-goog-stock-265-sunday-lowest-close-since-november-20-bull-280-bear-259/",
+     "entities": [
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.1027
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.103714
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:35:48.000000Z",
+     "title": "fadnavis: CM Fadnavis orders probe into alleged Adani Green irregularities in Maharashtra's Tarali project",
+     "description": "Fadnavis said the government would investigate claims concerning Adani Green Energy’s application for the Tarali Pumped Storage Project. He said the company paid one per cent of its DPR preparation cost, although approval required a four per cent contribution. The proposed project uses non-forest la",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/renewables/cm-fadnavis-orders-probe-into-alleged-adani-green-irregularities-in-maharashtras-tarali-project/articleshow/136695586.cms",
+     "entities": [
+      {
+       "symbol": "ADANIGREEN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.189733
+      },
+      {
+       "symbol": "ADANIGREEN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.189733
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:06:24.000000Z",
+     "title": "SAIC inks MoU to increase equity in Masar Alnumou Finance to 51%",
+     "description": "Saudi Advanced Industries Company (SAIC) has signed a non-binding memorandum of understanding to acquire a 19.38% stake in Masar Alnumou Finance, which would…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21592497/SAIC-inks-MoU-to-increase-equity-in-Masar-Alnumou-Finance-to-51",
+     "entities": [
+      {
+       "symbol": "2120.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:06:13.000000Z",
+     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "description": "The US stock market held firmer Friday following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence (AI) data centres. The S&P 500 added 0.3 per cent, coming off its 2.9 per cent pummelling from the ",
+     "source": "jamaica-gleaner.com",
+     "url": "https://jamaica-gleaner.com/article/business/20261213/wall-street-halts-global-sell-after-oil-prices-drop-and-ai-stocks",
+     "entities": [
+      {
+       "symbol": "SFIX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4939
+      },
+      {
+       "symbol": "AAL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4638
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5267
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.121133
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T06:06:11.000000Z",
+     "title": "US ‘Labor Department’ suspends Kroger green card applications, investigates foreign hiring",
+     "description": "The US Department of Labor said on Thursday that it had suspended processing of permanent labour certification, or PERM, applications filed by supermarket operator Kroger while it investigates the company’s use of foreign labour programmes. The department said its review had identified potential inc",
+     "source": "jamaica-gleaner.com",
+     "url": "https://jamaica-gleaner.com/article/business/20261213/us-labor-department-suspends-kroger-green-card-applications-investigates",
+     "entities": [
+      {
+       "symbol": "HCLTECH-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4767
       }
      ]
     }
    ]
   ],
   "day": "2026-12-13",
-  "n": 8
+  "n": 16
  }
 }
