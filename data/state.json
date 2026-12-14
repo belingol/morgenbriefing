@@ -1,85 +1,102 @@
 {
- "updated": "2026-12-14T11:16:29+00:00",
+ "updated": "2026-12-14T20:54:59+00:00",
  "scores": {
-  "ANT": 5.851,
-  "GOOG": 4.832,
-  "NKE": 3.239,
-  "JBL": 3.227,
-  "LEN": 3.064,
-  "BP": 2.833,
-  "SPCX": 2.764,
-  "ES": 2.387,
-  "RIO": 2.382,
-  "CACI": 2.359,
-  "NSANY": 2.075,
-  "GM": 2.0,
-  "SNDK": 1.938,
-  "VNET": 1.875,
-  "MSN": 1.75,
-  "SYF": 1.75,
-  "RGNX": 1.75,
-  "UHS": 1.727,
-  "LUMN": 1.5,
-  "ALLO": 1.5,
-  "VKTX": 1.5,
-  "SHOP": 1.5,
-  "AEG": 1.418,
-  "N": 1.402,
-  "RTNTF": 1.382,
-  "RTPPF": 1.382,
-  "BIIB": 1.313,
-  "HBCYF": 1.302,
-  "SBKFF": 1.301,
-  "MCQEF": 1.26,
-  "MQBKY": 1.26,
-  "APO": 1.168,
-  "JPMMV": 1.121,
-  "JPMML": 1.121,
-  "RSVR": 1.0,
-  "DLEGF": 1.0,
-  "LNG": 1.0,
-  "SQZZF": 1.0,
-  "NSANF": 1.0,
-  "TTE": 1.0,
-  "KBR": 1.0,
-  "EFLVF": 0.797,
-  "XPRO": 0.75,
-  "BKR": 0.75,
-  "ELVA": 0.75,
-  "SER": 0.75,
-  "DORM": 0.375
+  "ANT": 13.925,
+  "GOOG": 7.416,
+  "SNDK": 7.138,
+  "SPCX": 5.382,
+  "BMY": 5.0,
+  "NKE": 3.47,
+  "JBL": 3.457,
+  "LEN": 3.283,
+  "ZDGE": 2.013,
+  "RGNX": 1.875,
+  "MSN": 1.875,
+  "SYF": 1.875,
+  "LUMN": 1.75,
+  "VKTX": 1.75,
+  "SHOP": 1.75,
+  "LNG": 1.5,
+  "RSVR": 1.5,
+  "BP": 1.417,
+  "ES": 1.194,
+  "RIO": 1.191,
+  "CACI": 1.179,
+  "NSANY": 1.038,
+  "PPG": 1.0,
+  "TKOMY": 1.0,
+  "GM": 1.0,
+  "MWH": 1.0,
+  "ESP": 1.0,
+  "MAPS": 1.0,
+  "GMAB": 1.0,
+  "QXL": 1.0,
+  "IPWR": 1.0,
+  "COMP": 1.0,
+  "QUIK": 1.0,
+  "EMA": 1.0,
+  "AMBA": 1.0,
+  "MTVA": 1.0,
+  "UAL": 1.0,
+  "CHYM": 1.0,
+  "OLOX": 1.0,
+  "VNET": 0.938,
+  "UHS": 0.864,
+  "ALLO": 0.75,
+  "AEG": 0.709,
+  "N": 0.701,
+  "RTPPF": 0.691,
+  "RTNTF": 0.691,
+  "BIIB": 0.656,
+  "HBCYF": 0.651,
+  "SBKFF": 0.65,
+  "MQBKY": 0.63,
+  "MCQEF": 0.63,
+  "APO": 0.584,
+  "JPMMV": 0.56,
+  "JPMML": 0.56,
+  "SQZZF": 0.5,
+  "DLEGF": 0.5,
+  "TTE": 0.5,
+  "KBR": 0.5,
+  "NSANF": 0.5,
+  "EFLVF": 0.399,
+  "BKR": 0.375,
+  "XPRO": 0.375,
+  "SER": 0.375,
+  "ELVA": 0.375
  },
  "adaptive": [
   "ANT",
   "GOOG",
+  "SNDK",
+  "SPCX",
+  "BMY",
   "NKE",
   "JBL",
   "LEN",
+  "ZDGE",
+  "RGNX",
+  "MSN",
+  "SYF",
+  "LUMN",
+  "VKTX",
+  "SHOP",
+  "LNG",
+  "RSVR",
   "BP",
-  "SPCX",
   "ES",
   "RIO",
   "CACI",
   "NSANY",
+  "PPG",
+  "TKOMY",
   "GM",
-  "SNDK",
-  "VNET",
-  "MSN",
-  "SYF",
-  "RGNX",
-  "UHS",
-  "LUMN",
-  "ALLO",
-  "VKTX",
-  "SHOP",
-  "AEG",
-  "N",
-  "RTNTF",
-  "RTPPF",
-  "BIIB",
-  "HBCYF",
-  "SBKFF",
-  "MCQEF"
+  "MWH",
+  "ESP",
+  "MAPS",
+  "GMAB",
+  "QXL"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -653,9 +670,45 @@
   "AEG": "Aegon Ltd",
   "N": "N",
   "RTNTF": "Rio Tinto Ltd",
-  "RTPPF": "Rio Tinto PLC"
+  "RTPPF": "Rio Tinto PLC",
+  "BMY": "Bristol-Myers Squibb Company",
+  "RSVR": "Reservoir Media Inc",
+  "PPG": "PPG Industries, Inc.",
+  "TKOMY": "Tokio Marine Holdings Inc",
+  "MWH": "Solv Energy Inc",
+  "ESP": "Espey MFG & Electronics Corp",
+  "MAPS": "WM Technology Inc"
  },
  "earn": {
+  "ZDGE": {
+   "t": 1797281699,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.13,
+     "e": 0.0714,
+     "s": 82.07
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.08,
+     "e": 0.051,
+     "s": 56.86
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.04,
+     "e": 0.0408,
+     "s": -1.96
+    },
+    {
+     "p": "2027-03-31",
+     "a": 0.0,
+     "e": 0.0204,
+     "s": -100.0
+    }
+   ]
+  },
   "GIS": {
    "t": 1797221763,
    "h": [
@@ -2734,8 +2787,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-14T11:16:29+00:00",
+  "t": "2026-12-14T20:54:59+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-14T15:05:37.000000Z",
+     "title": "ALC Initiated Underweight by Morgan Stanley, $69 Target",
+     "description": "Morgan Stanley initiated coverage of Alcon Inc. (ALC) with an Underweight rating and a $69.00 price target, a call that arrives as the sto",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9255010/alc-initiated-underweight-by-morgan-stanley-69-target",
+     "entities": [
+      {
+       "symbol": "ALC.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.164633
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2757,17 +2828,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T09:07:39.000000Z",
-     "title": "Bajaj Finance invests $1 million in Vaani AI to scale voice technology",
-     "description": "Bajaj Finance invests $1 million in Vaani AI to develop cost-efficient speech models and voice technology for India and other linguistically diverse markets.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bajaj-finance-invests-1-million-in-vaani-ai-to-advance-speech-technology/article71813305.ece",
+     "published_at": "2026-12-14T17:00:59.000000Z",
+     "title": "SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory",
+     "description": "SK hynix Inc (SKHY) rose 2.23% to 1,191,000 won at the December 14 regular-session close in Seoul, extending a morning rebound as buyers returned to…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9255077/sk-hynix-stocks-climb-223-as-bargain-hunters-return-to-korean-memory",
      "entities": [
       {
-       "symbol": "BAJFINANCE.NS",
+       "symbol": "000660.KS",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4897
+       "country": "kr",
+       "sentiment_score": 0.467117
       }
      ]
     }
@@ -2775,17 +2846,71 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T08:23:10.000000Z",
-     "title": "Sensex falls 292 points, Nifty below 25,900 as banking stocks drag",
-     "description": "Sensex fell 292 points and Nifty slipped below 25,900 as banking stocks dragged markets. Investors await India’s inflation data and key global policy decisions.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-falls-292-points-as-banking-it-stocks-weigh/article71813256.ece",
+     "published_at": "2026-12-14T16:59:23.000000Z",
+     "title": "Samsung Electronics Stocks Edge Lower as Foreign Funds Sell 960 Billion Won",
+     "description": "Samsung Electronics Co Ltd (SSNLF) closed at 175,500 won, down 0.23%, at the December 14 regular-session close in Seoul, reversing a morning advance that…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9255078/samsung-electronics-stocks-edge-lower-as-foreign-funds-sell-960-billion-won",
+     "entities": [
+      {
+       "symbol": "005930.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.6249
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-14T12:18:43.000000Z",
+     "title": "Is MUFG Undervalued? DCF Says Worth $33",
+     "description": "Our DCF analysis of Mitsubishi UFJ Financial Group Inc (MUFG) produces a sharp disagreement. The earnings-based model says the stock is un",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254605/is-mufg-undervalued-dcf-says-worth-33",
+     "entities": [
+      {
+       "symbol": "8306.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": -0.0258
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-14T18:05:00.000000Z",
+     "title": "Tokio Marine Holdings, Inc. (TKOMY) Investor Forum: International Business Strategy for Sustainable Profit Growth - Slideshow",
+     "description": "2026-12-14. The following slide deck was published by Tokio Marine Holdings, Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977711-tokio-marine-holdings-inc-tkomy-investor-forum-international-business-strategy-for",
+     "entities": [
+      {
+       "symbol": "8766.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.6705
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-14T17:51:51.000000Z",
+     "title": "State Bank of India sanctions Vodafone Idea loan, other PSBs may follow",
+     "description": "Vi is seeking ₹35,000 crore in funding to support a ₹45,000 crore capital expenditure programme over the next three years",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/companies/news/state-bank-of-india-sanctions-vodafone-idea-loan-other-psbs-may-follow-126121401559_1.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4767
+       "sentiment_score": 0
       }
      ]
     }
@@ -2793,17 +2918,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T07:22:23.000000Z",
-     "title": "Sun Pharma shares rise 2.87% after completing its Organon acquisition",
-     "description": "Shares of Sun Pharmaceutical Industries rose 2.87% to ₹1,982.30 on the NSE as of 12.12 pm on Monday, in the first trading session since the company announced it had completed its acquisition of US-based Organon & Co.",
+     "published_at": "2026-12-14T16:42:16.000000Z",
+     "title": "Microsoft Azure, Meta outages trigger widespread disruption across India’s digital ecosystem",
+     "description": "Twin global outages hit India’s digital ecosystem, exposing cloud concentration risks as airlines, banks, and Meta services disrupted nationwide.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/sun-pharma-shares-rise-nearly-3-after-completing-14-a-share-organon-acquisition/article71813064.ece",
+     "url": "https://www.thehindubusinessline.com/info-tech/microsoft-azure-meta-outages-trigger-widespread-disruption-across-indias-digital-ecosystem/article71814174.ece",
      "entities": [
       {
-       "symbol": "SUNPHARMA.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.296
+       "sentiment_score": 0.1779
       }
      ]
     }
@@ -2811,17 +2936,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-14T10:49:32.000000Z",
-     "title": "Introducing Numocity",
-     "description": "When we talk about the electric vehicle transition in India, most of the conversation gravitates towards the vehicles themselves: batteries, motors,",
-     "source": "zerodha.com",
-     "url": "https://zerodha.com/z-connect/rainmatter/introducing-numocity",
+     "published_at": "2026-12-14T19:42:06.000000Z",
+     "title": "Margin Debt Plunged as Semiconductor Stocks Crashed amid Forced Selling due to Sky-High Leverage",
+     "description": "Massive spikes in stock market leverage are predictors of trouble for speculative stocks that were driven up by leveraged buying.\n\nMargin debt plunged by $88 bi...",
+     "source": "wolfstreet.com",
+     "url": "https://wolfstreet.com/2026/12/14/margin-debt-plunged-as-semiconductor-stocks-crashed-amid-forced-selling-due-to-sky-high-leverage/",
      "entities": [
       {
-       "symbol": "DLEGF",
+       "symbol": "AMBA",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1689
+      },
+      {
+       "symbol": "SNDK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1689
       }
      ]
     }
@@ -2829,17 +2966,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-14T10:05:58.000000Z",
-     "title": "KBR, Inc.: The Market Priced In The LNG Roll-Off, Not The Spin-Off",
-     "description": "KBR, Inc. is a Buy with a $44.62 price target, implying 18.5% upside and 19.0% total return including the dividend.",
+     "published_at": "2026-12-14T19:34:17.000000Z",
+     "title": "Zedge, Inc. (ZDGE) Q1 2027 Earnings Call Transcript",
+     "description": "Zedge, Inc. (ZDGE) Q1 2027 Earnings Call December 14, 2026 11:00 AM ESTCompany ParticipantsMorris Berger - Chief Executive OfficerJonathan Reich - COO &...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977561-kbr-stock-market-priced-in-lng-roll-off-not-spin-off",
+     "url": "https://seekingalpha.com/article/4977696-zedge-inc-zdge-q1-2027-earnings-call-transcript",
      "entities": [
       {
-       "symbol": "KBR",
+       "symbol": "ZDGE",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.0129
       }
      ]
     }
@@ -2847,305 +2984,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-14T10:05:49.000000Z",
-     "title": "KP Group enters battery manufacturing with 20 GWh park in Gujarat",
-     "description": "KP Group on Monday laid the foundation stone for an integrated battery manufacturing and energy storage park in Ajamnagar, Gujarat, marking its strategic entry into battery manufacturing.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/kp-group-enters-battery-manufacturing-with-20-gwh-park-in-gujarat-126121400669_1.html",
-     "entities": [
-      {
-       "symbol": "BSE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T10:04:16.000000Z",
-     "title": "Rio Tinto Group (RIO) Discusses 12 Billion Capital Release and Accelerated Copper Growth Transcript",
-     "description": "Rio Tinto Group (RIO) Discusses 12 Billion Capital Release and Accelerated Copper Growth December 14, 2026 2:00 AM ESTCompany ParticipantsRachel Arellano -...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977556-rio-tinto-group-rio-discusses-12-billion-capital-release-and-accelerated-copper-growth",
-     "entities": [
-      {
-       "symbol": "RIO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "RIOD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "RTPPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "RTNTF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T10:00:31.000000Z",
-     "title": "Eversource Energy's Dividend Analysis",
-     "description": "A Closer Look at the Upcoming Payout, Track Record, and Sustainability of Eversource Energy's Dividend Eversource Energy (ES) recently announced a total…",
+     "published_at": "2026-12-14T19:26:25.000000Z",
+     "title": "OpenAI Launches Skydive in ChatGPT for macOS: What It Means for AAPL Investors",
+     "description": "OpenAI began rolling out Skydive, a new interface inside the ChatGPT desktop app for macOS, a development that drew attention across the t",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254354/eversource-energys-dividend-analysis",
+     "url": "https://www.gurufocus.com/news/9255419/openai-launches-skydive-in-chatgpt-for-macos-what-it-means-for-aapl-investors",
      "entities": [
       {
-       "symbol": "ES",
+       "symbol": "AAPL.NE",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3866
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:56:40.000000Z",
-     "title": "Aegon (AEG) Names New CFO as Dividend Yield Holds Near 5.9%",
-     "description": "Aegon Ltd (NYSE: AEG) announced that Edward Spehar will become chief financial officer and a member of its executive committee starting Ma",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254348/aegon-aeg-names-new-cfo-as-dividend-yield-holds-near-59",
-     "entities": [
-      {
-       "symbol": "AEG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.418443
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:55:30.000000Z",
-     "title": "CACI Lands $150M Marine Corps Logistics Contract Modification (NYSE: CACI)",
-     "description": "CACI International (NYSE: CACI) disclosed a $150M modification to a U.S. Marine Corps logistics contract. Here is where the stock stands o",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254345/caci-lands-150m-marine-corps-logistics-contract-modification-nyse-caci",
-     "entities": [
-      {
-       "symbol": "CACI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.359075
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:50:43.000000Z",
-     "title": "Oracle (ORCL) Faces Earnings Test as Micron (MU) Eyes Memory Chip Boom",
-     "description": "Oracle Corp (NYSE: ORCL) faces a closely watched fiscal second-quarter report after a difficult year in which its shares have fallen nearl",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254343/oracle-orcl-faces-earnings-test-as-micron-mu-eyes-memory-chip-boom",
-     "entities": [
-      {
-       "symbol": "N",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
+       "country": "ca",
+       "sentiment_score": 0.579733
       },
       {
-       "symbol": "ORCL",
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.579733
+      },
+      {
+       "symbol": "AAPL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.013133
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:47:48.000000Z",
-     "title": "eClerx makes Forrester Customer Analytics report",
-     "description": "eClerx named in Forrester's Customer Analytics Services Landscape Q4 2026, highlighting AI-enabled analytics, global reach, and industry-focused solutions.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/eclerx-makes-forrester-customer-analytics-report/article71813344.ece",
-     "entities": [
-      {
-       "symbol": "ECLERX.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.148
+       "sentiment_score": 0.579733
       },
       {
-       "symbol": "ECLERX.BO",
+       "symbol": "AAPL.MX",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.148
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:47:26.000000Z",
-     "title": "Universal Health Services: Hospital Growth And Talkspace Offer Promise",
-     "description": "The bull case for Universal Health Services: 177 acute-care beds, 43 behavioral facilities, and Talkspace support growth; margins fell 260 basis points.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977559-universal-health-services-stock-hospital-growth-and-talkspace-offer-promise",
-     "entities": [
-      {
-       "symbol": "0LJL.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.72745
-      },
-      {
-       "symbol": "UHS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.72745
-      },
-      {
-       "symbol": "U1HS34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.72745
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:43:59.000000Z",
-     "title": "Banque Saudi Fransi records SAR 4m negotiated deal on Tadawul",
-     "description": "Banque Saudi Fransi executed a negotiated deal on December 14 involving 198,899 shares at SAR 19.08 per share, valued at approximately SAR 3.79 million. The…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21592806/Banque-Saudi-Fransi-records-SAR-4m-negotiated-deal-on-Tadawul",
-     "entities": [
-      {
-       "symbol": "1050.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.4088
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:43:49.000000Z",
-     "title": "Nissan Motor Co., Ltd. (NSANY) Q2 2026 Earnings Call Transcript",
-     "description": "Nissan Motor Co., Ltd. (NSANY) Q2 2026 Earnings Conference Call November 11, 2026, 03:30 AM ET Company Participants George Leondis - Executive Officer &...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4973182-nissan-motor-co-ltd-nsany-q2-2026-earnings-call-transcript",
-     "entities": [
-      {
-       "symbol": "C",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.2263
-      },
-      {
-       "symbol": "C.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.2263
-      },
-      {
-       "symbol": "7201.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "NSANY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.075433
-      },
-      {
-       "symbol": "NSANF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:43:19.000000Z",
-     "title": "SpiceJet appoints SRGA & Co as new auditor, moves to clear pending results",
-     "description": "Trading in the airline's shares remains suspended on the BSE, while the government is awaiting a revised flight schedule from the carrier",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/spicejet-appoints-new-auditor-moves-to-clear-pending-financial-results-126121400695_1.html",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4926
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:37:16.000000Z",
-     "title": "How Unilever is quietly carving out a corner of the luxury beauty market",
-     "description": "Unilever is scaling up its Prestige beauty business as CEO Fernando Fernandez shifts the company further towards beauty and wellness, with brands such as Tatcha, Hourglass and Dermalogica driving growth. Prestige sales rose about 12% in the third quarter and turnover is estimated at around €2 billio",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market/articleshow/136722847.cms",
-     "entities": [
-      {
-       "symbol": "UNA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.595767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-14T09:31:09.000000Z",
-     "title": "(NVDA) NVIDIA Shifts to Chip Leasing, Reshaping the Neocloud Market",
-     "description": "NVIDIA (NVDA) reported plans to lease its AI chips to select regional cloud providers instead of selling them outright, a shift that could",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254342/nvda-nvidia-shifts-to-chip-leasing-reshaping-the-neocloud-market",
-     "entities": [
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.2732
+       "country": "mx",
+       "sentiment_score": 0.579733
       }
      ]
     }
    ]
   ],
   "day": "2026-12-14",
-  "n": 16
+  "n": 20
  }
 }
