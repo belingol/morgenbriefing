@@ -1,82 +1,84 @@
 {
- "updated": "2026-12-13T19:08:36+00:00",
+ "updated": "2026-12-14T02:36:34+00:00",
  "scores": {
-  "ANT": 2.808,
-  "GOOG": 2.661,
-  "SBKFF": 2.119,
-  "SPCX": 2.115,
+  "BP": 3.778,
+  "ANT": 3.404,
+  "GOOG": 3.33,
+  "SBKFF": 2.441,
+  "ALLO": 2.0,
   "GM": 2.0,
-  "ASTS": 1.997,
-  "RKLB": 1.977,
-  "PFS": 1.969,
-  "CHRD": 1.969,
-  "TE": 1.969,
-  "RR": 1.875,
-  "SNDK": 1.5,
-  "BL": 1.0,
-  "VNET": 1.0,
-  "FUN": 1.0,
-  "DORM": 1.0,
-  "CRCL": 0.985,
-  "AA": 0.985,
-  "GDRX": 0.969,
-  "GMAB": 0.969,
-  "AVGOP": 0.928,
-  "RGLXY": 0.75,
-  "SFIX": 0.747,
-  "AAL": 0.732,
-  "RGLD": 0.671,
-  "NDAQ": 0.506,
-  "RIVN": 0.502,
-  "SAIC": 0.5,
-  "RXRX": 0.5,
-  "TRLN": 0.5,
-  "WPM": 0.494,
-  "SHOP": 0.492,
-  "MDLN": 0.492,
-  "HLT": 0.492,
-  "KMB": 0.492,
-  "FRBA": 0.486,
-  "HUM": 0.484,
-  "AGXI": 0.469,
-  "ALK": 0.387,
-  "TCLAF": 0.375,
-  "DLHC": 0.375,
-  "SKHSF": 0.375,
-  "TCLCF": 0.375,
-  "SKHSY": 0.375
+  "NKE": 1.851,
+  "JBL": 1.844,
+  "LEN": 1.751,
+  "BIIB": 1.751,
+  "SNDK": 1.75,
+  "HBCYF": 1.735,
+  "MCQEF": 1.681,
+  "MQBKY": 1.681,
+  "APO": 1.557,
+  "DORM": 1.5,
+  "VNET": 1.5,
+  "JPMMV": 1.494,
+  "JPMML": 1.494,
+  "SQZZF": 1.333,
+  "EFLVF": 1.063,
+  "SPCX": 1.058,
+  "RGNX": 1.0,
+  "SER": 1.0,
+  "MSN": 1.0,
+  "XPRO": 1.0,
+  "SYF": 1.0,
+  "BKR": 1.0,
+  "ELVA": 1.0,
+  "ASTS": 0.999,
+  "RKLB": 0.989,
+  "CHRD": 0.985,
+  "TE": 0.985,
+  "PFS": 0.985,
+  "RR": 0.938,
+  "FUN": 0.5,
+  "BL": 0.5,
+  "AA": 0.492,
+  "CRCL": 0.492,
+  "GDRX": 0.484,
+  "GMAB": 0.484,
+  "AVGOP": 0.464,
+  "RGLXY": 0.375,
+  "SFIX": 0.373,
+  "AAL": 0.366,
+  "RGLD": 0.336
  },
  "adaptive": [
+  "BP",
   "ANT",
   "GOOG",
   "SBKFF",
-  "SPCX",
+  "ALLO",
   "GM",
-  "ASTS",
-  "RKLB",
-  "PFS",
-  "CHRD",
-  "TE",
-  "RR",
+  "NKE",
+  "JBL",
+  "LEN",
+  "BIIB",
   "SNDK",
-  "BL",
-  "VNET",
-  "FUN",
+  "HBCYF",
+  "MCQEF",
+  "MQBKY",
+  "APO",
   "DORM",
-  "CRCL",
-  "AA",
-  "GDRX",
-  "GMAB",
-  "AVGOP",
-  "RGLXY",
-  "SFIX",
-  "AAL",
-  "RGLD",
-  "NDAQ",
-  "RIVN",
-  "SAIC",
-  "RXRX",
-  "TRLN"
+  "VNET",
+  "JPMMV",
+  "JPMML",
+  "SQZZF",
+  "EFLVF",
+  "SPCX",
+  "RGNX",
+  "SER",
+  "MSN",
+  "XPRO",
+  "SYF",
+  "BKR",
+  "ELVA",
+  "ASTS"
  ],
  "names": {
   "CBRS": "Cerebras Systems Inc",
@@ -624,7 +626,24 @@
   "BL": "BlackLine, Inc.",
   "VNET": "VNET Group, Inc.",
   "FUN": "Six Flags Entertainment Corp",
-  "DORM": "Dorman Products, Inc."
+  "DORM": "Dorman Products, Inc.",
+  "BP": "BP PLC",
+  "ALLO": "Allogene Therapeutics, Inc.",
+  "BIIB": "Biogen Inc.",
+  "HBCYF": "HSBC Holdings PLC",
+  "MCQEF": "Macquarie Group Ltd",
+  "MQBKY": "Macquarie Group Ltd",
+  "JPMMV": "JPMMV",
+  "JPMML": "JPMML",
+  "SQZZF": "SQZZF",
+  "EFLVF": "EFLVF",
+  "RGNX": "REGENXBIO Inc.",
+  "MSN": "Emerson Radio Corp",
+  "XPRO": "Expro Ltd",
+  "SYF": "Synchrony Financial",
+  "BKR": "Baker Hughes Company",
+  "ELVA": "Electrovaya Inc",
+  "JOB": "GEE Group Inc"
  },
  "earn": {
   "ORCL": {
@@ -2705,62 +2724,8 @@
   }
  },
  "mx": {
-  "t": "2026-12-13T19:08:36+00:00",
+  "t": "2026-12-14T02:36:34+00:00",
   "a": [
-   [
-    "watch",
-    {
-     "published_at": "2026-12-12T17:01:14.000000Z",
-     "title": "SK hynix (KRX:000660) -- Memory Sell-Off | Q4 2026",
-     "description": "SK hynix was among the largest detractors in the attribution table, with a -0.75% contribution effect.The stock was part of a broader sell-off in…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254166/sk-hynix-krx000660-memory-selloff-q4-2026",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.098667
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-12T17:01:14.000000Z",
-     "title": "Samsung Electronics (KRX:005930) -- Memory Rotation | Q4 2026",
-     "description": "Samsung Electronics was the largest contributor to portfolio returns in the attribution table, with a 1.60% contribution effect.The stock's gains…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254165/samsung-electronics-krx005930-memory-rotation-q4-2026",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-12T17:00:54.000000Z",
-     "title": "SK hynix (KRX:000660) -- Janus Henderson Global Technology Leaders Q4 2026",
-     "description": "Memory supply remained constrained, supporting the company's position in high-performance memory.Demand for high-performance memory continued to grow in…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254143/sk-hynix-krx000660-janus-henderson-global-technology-leaders-q4-2026",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": -0.11715
-      }
-     ]
-    }
-   ],
    [
     "watch",
     {
@@ -2854,17 +2819,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-13T18:00:04.000000Z",
-     "title": "Why did Salman Khan mortgage his Mumbai building to get ₹125 crore despite having ₹3,000 crore wealth?",
-     "description": "Salman Khan has reportedly mortgaged his Mumbai commercial building to secure a  ₹125 crore credit facility from Axis Bank. But why borrow when his estimated wealth is  ₹3,000 crore? The answer lies in how wealthy people use their assets.",
+     "published_at": "2026-12-14T02:06:50.000000Z",
+     "title": "Bank holidays this week: SBI, HDFC branches in these states will be closed from 14-20 Dec. See week ahead",
+     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/news/india/why-did-salman-khan-mortgage-his-mumbai-building-to-get-rs-125-crore-despite-having-rs-3-000-crore-wealth-11797181973496.html",
+     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-icici-axis-branch-goa-liberation-meghalaya-u-soso-tham-states-closeclosed-14-20-dec-rbi-11797212985977.html",
      "entities": [
       {
-       "symbol": "AXISBANK-BL.NS",
+       "symbol": "SBKFF",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.76945
+       "country": "us",
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -2872,17 +2837,107 @@
    [
     "discover",
     {
-     "published_at": "2026-12-13T17:34:13.000000Z",
-     "title": "Can Gilead Sciences Recover Despite Its Short-Term Technical Weakness?",
-     "description": "",
-     "source": "indian-share-tips.com",
-     "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/3463872853497645498",
+     "published_at": "2026-12-14T01:56:29.000000Z",
+     "title": "BP to sell U.K. North Sea business to Serica Energy in deal worth up to $3.6B",
+     "description": "BP to sell its UK North Sea business to Serica Energy in a deal valued at as much as $3.6B, making BP the latest international producer to pull back in the North Sea.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4681953-bp-to-sell-u-k-north-sea-business-to-serica-energy-in-deal-worth-up-to-3_6b",
      "entities": [
       {
-       "symbol": "GILDD.BA",
+       "symbol": "SQZZF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.33335
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T01:14:15.000000Z",
+     "title": "Allogene Therapeutics, Inc. (ALLO) Discusses Allogeneic CAR-T Access Barriers in Large B-Cell Lymphoma Transcript",
+     "description": "Allogene Therapeutics, Inc. (ALLO) Discusses Allogeneic CAR-T Access Barriers in Large B-Cell Lymphoma December 13, 2026 9:00 AM ESTCompany...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977479-allogene-therapeutics-inc-allo-discusses-allogeneic-car-t-access-barriers-in-large-b-cell",
+     "entities": [
+      {
+       "symbol": "ALLO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T01:12:24.000000Z",
+     "title": "Tech turbulence set to fuel more volatility spikes in 2027",
+     "description": "Markets could remain unusually composed even as investors worry about missing AI gains and question profitability. Low correlations among stocks in 2026 encouraged hedge funds to use dispersion trades, with shares beating indexes. Looking ahead, analysts see central-bank intervention limiting volati",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
+     "entities": [
+      {
+       "symbol": "BNPN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T01:00:00.000000Z",
+     "title": "Bank stocks back in business: Is there more upside left in ICICI Bank, Axis Bank and HDFC Bank?",
+     "description": "Banking stocks rose in November as credit growth outpaced deposits and supported sector earnings forecasts. RBI rate hikes may lift yields, while private banks may benefit sooner from loan repricing. FCNR(B) deposits pressured margins but analysts expect improvement as surplus funds are deployed nex",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/wealth/invest/bank-stocks-back-in-business-is-there-more-upside-left-in-icici-bank-axis-bank-and-hdfc-bank/articleshow/136660536.cms",
+     "entities": [
+      {
+       "symbol": "HDB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": -0.4215
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "MOTILALOFS.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.836
+      },
+      {
+       "symbol": "CRISIL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.54135
       }
      ]
     }
@@ -2890,23 +2945,311 @@
    [
     "discover",
     {
-     "published_at": "2026-12-13T17:00:23.000000Z",
-     "title": "Catapult (ASX:CAT) -- Video Growth vs Acquisition Noise",
-     "description": "Annualised contract value (ACV) grew 25% in the half-year to December, or 18% excluding acquisitions.Video products are selling well into the existing…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9254200/catapult-asxcat-video-growth-vs-acquisition-noise",
+     "published_at": "2026-12-14T00:51:09.000000Z",
+     "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
+     "description": "Asian stocks rose Monday after US gains as investors awaited central-bank decisions and technology earnings. Three major central banks were expected to raise rates by 25 basis points this week. Oracle and Micron results, along with congressional testimony on Nvidia, could sway tech sentiment. Oil st",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
      "entities": [
       {
-       "symbol": "FOR.AX",
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7506
+      },
+      {
+       "symbol": "BIIB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7506
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0678
+      },
+      {
+       "symbol": "MU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6249
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T00:50:01.000000Z",
+     "title": "Why Wall Street expects the US dollar rally to continue into 2027",
+     "description": "The US dollar is entering a new year stronger, as the AI boom, higher interest rates and investor demand fuel Wall Street’s bullish outlook into 2027 and beyond.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/forex/from-sell-america-fears-to-a-dollar-rally-what-has-changed/article71812594.ece",
+     "entities": [
+      {
+       "symbol": "JPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4939
+      },
+      {
+       "symbol": "HSBC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "HSBC-PA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "APO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5574
+      },
+      {
+       "symbol": "HBC1.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "HSB.PA",
+       "type": "equity",
+       "country": "fr",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "HBCYF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "HBCN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "JPMMV",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4939
+      },
+      {
+       "symbol": "JPMML",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4939
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T00:38:20.000000Z",
+     "title": "Global Markets: BP Exits North Sea in $3.6B Deal as Gold Stabilizes Near $3,740",
+     "description": "Energy giant BP (BP) is divesting its UK North Sea portfolio to Serica Energy (SER) in a deal worth up to $3.6 billion. The transaction includes an upfront",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-bp-exits-north-sea-in-3-6b-deal-as-gold-stabilizes-near-3740/76188/",
+     "entities": [
+      {
+       "symbol": "DJNJ2.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5719
+      },
+      {
+       "symbol": "DJNJ3.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5719
+      },
+      {
+       "symbol": "JNJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5719
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T00:30:00.000000Z",
+     "title": "Nomura Corporate Bond Fund Q3 2026 Commentary",
+     "description": "Nomura Corporate Bond Fund underperformed its benchmark in 3Q26 amid rising rates. Read the full quarterly commentary and 2026 credit outlook now.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977475-nomura-corporate-bond-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "MQG.AX",
        "type": "equity",
        "country": "au",
-       "sentiment_score": 0.05905
+       "sentiment_score": 0.680875
+      },
+      {
+       "symbol": "MQGPD.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.680875
+      },
+      {
+       "symbol": "MQGPC.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.680875
+      },
+      {
+       "symbol": "MQGPE.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.680875
+      },
+      {
+       "symbol": "MQBKY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.680875
+      },
+      {
+       "symbol": "MCQEF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.680875
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T00:05:46.000000Z",
+     "title": "Great Boulder Resources hits further high-grade gold at Peak Hill",
+     "description": "Great Boulder Resources has obtained exceptional assay results at its Peak Hill gold project in the Murchison region of Western Australia.",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/great-boulder-resources-hits-further-high-grade-gold-at-peak-hill-2026-12-14/",
+     "entities": [
+      {
+       "symbol": "WGX.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.9468
+      },
+      {
+       "symbol": "GBR.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.400733
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-14T00:00:41.000000Z",
+     "title": "Will Indian drugmakers consider a US shift after latest policy change?",
+     "description": "The FDA has created a priority review pathway for generic drugs made in the US with local active ingredients and US-based bioequivalence testing. The change could encourage Indian firms to shift select, low-competition goods to US plants, but high costs and thin margins make relocation unlikely",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/fda-anda-priority-review-indian-pharma-us-manufacturing-generics-tariffs-drugs-11797145283323.html",
+     "entities": [
+      {
+       "symbol": "APOLLOHOSP-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.8074
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T23:51:06.000000Z",
+     "title": "WhiteHawk launches Project Kestrel supply chain cyber initiative",
+     "description": "WhiteHawk (ASX: WHK) launched Project Kestrel, a no-fee, non-binding CISO supply chain cyber initiative backed by a 12-person 24/7 team.",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/whitehawk-launches-project-kestrel-supply-chain-cyber-initiative-2026-12-14/",
+     "entities": [
+      {
+       "symbol": "WHK.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.0505
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T23:40:00.000000Z",
+     "title": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner",
+     "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+     "source": "zerohedge.com",
+     "url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner",
+     "entities": [
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": -0.14845
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T23:30:37.000000Z",
+     "title": "(BP) BP Agrees to Sell UK North Sea Business to Serica Energy for Up to $3.6B",
+     "description": "BP PLC (NYSE: BP) agreed to sell its UK North Sea business to Serica Energy for up to $3.6 billion, a deal that ends more than half a cent",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254256/bp-bp-agrees-to-sell-uk-north-sea-business-to-serica-energy-for-up-to-36b",
+     "entities": [
+      {
+       "symbol": "BP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7783
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-13T22:55:54.000000Z",
+     "title": "Electrovaya (ELVA) Reports Q4 Results Monday as Estimate Revisions Turn Negative",
+     "description": "Electrovaya Inc. (ELVA) announced it will report fourth-quarter results Monday, December 14, after the market closes. Here is what the Gur",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9254250/electrovaya-elva-reports-q4-results-monday-as-estimate-revisions-turn-negative",
+     "entities": [
+      {
+       "symbol": "EFLVF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.06285
+      },
+      {
+       "symbol": "EFL.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.06285
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-13",
-  "n": 20
+  "day": "2026-12-14",
+  "n": 8
  }
 }
