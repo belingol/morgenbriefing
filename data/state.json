@@ -1,65 +1,69 @@
 {
- "updated": "2026-12-15T08:51:49+00:00",
+ "updated": "2026-12-15T11:16:29+00:00",
  "scores": {
-  "ANT": 19.981,
-  "BMY": 11.75,
-  "GOOG": 10.957,
-  "SNDK": 10.785,
-  "SPCX": 8.845,
-  "BEN": 5.577,
-  "MCB": 3.665,
-  "NKE": 3.644,
-  "JBL": 3.63,
-  "AIRI": 3.555,
-  "APPF": 3.452,
-  "LEN": 3.447,
-  "OXBR": 3.0,
-  "LTOUF": 2.658,
-  "JPMML": 2.519,
-  "JPMMV": 2.519,
-  "KMX": 2.441,
-  "APAJF": 2.421,
-  "PLAY": 2.266,
-  "SHOP": 1.938,
-  "VKTX": 1.938,
-  "LNG": 1.875,
-  "RSVR": 1.875,
-  "IPWR": 1.75,
-  "MWH": 1.75,
-  "TKOMY": 1.75,
-  "UAL": 1.75,
-  "CHYM": 1.75,
-  "MAPS": 1.75,
-  "ESP": 1.75,
-  "GMAB": 1.75,
-  "QXL": 1.75,
-  "QUIK": 1.75,
-  "PPG": 1.75,
-  "OLOX": 1.75,
-  "MTVA": 1.75,
-  "EMA": 1.75,
-  "ELVA": 1.594,
-  "PYXS": 1.5,
-  "ADPT": 1.5,
-  "SKHY": 1.5,
-  "IOND": 1.5,
-  "BE": 1.5,
-  "COIN": 1.5,
-  "DPU": 1.5,
-  "SA": 1.5,
-  "PFG": 1.5,
-  "SDA": 1.5,
-  "APLD": 1.5,
-  "OXBRW": 1.5,
-  "RF": 1.5,
-  "DOX": 1.5,
-  "MGNI": 1.0,
-  "MSN": 0.969,
-  "LUMN": 0.938,
-  "ZDGE": 0.503,
-  "SYF": 0.469,
-  "RGNX": 0.469,
-  "BP": 0.354
+  "ANT": 19.991,
+  "BMY": 12.875,
+  "GOOG": 12.323,
+  "SNDK": 11.393,
+  "SPCX": 9.422,
+  "NKE": 3.673,
+  "JBL": 3.659,
+  "LEN": 3.474,
+  "KMX": 2.848,
+  "BEN": 2.788,
+  "HZRGF": 2.365,
+  "CMG": 2.25,
+  "CIVB": 2.0,
+  "GPC": 2.0,
+  "RSVR": 1.938,
+  "QUIK": 1.875,
+  "IPWR": 1.875,
+  "EMA": 1.875,
+  "CHYM": 1.875,
+  "GMAB": 1.875,
+  "PPG": 1.875,
+  "OLOX": 1.875,
+  "ESP": 1.875,
+  "MTVA": 1.875,
+  "QXL": 1.875,
+  "MAPS": 1.875,
+  "MWH": 1.875,
+  "UAL": 1.875,
+  "MCB": 1.833,
+  "ELVA": 1.797,
+  "AIRI": 1.778,
+  "PYXS": 1.75,
+  "SDA": 1.75,
+  "RF": 1.75,
+  "BE": 1.75,
+  "APLD": 1.75,
+  "IOND": 1.75,
+  "COIN": 1.75,
+  "DOX": 1.75,
+  "SKHY": 1.75,
+  "SA": 1.75,
+  "PFG": 1.75,
+  "APPF": 1.726,
+  "AVGOP": 1.619,
+  "OXBR": 1.5,
+  "MGNI": 1.5,
+  "JDLGF": 1.382,
+  "LTOUF": 1.329,
+  "JPMML": 1.26,
+  "JPMMV": 1.26,
+  "APAJF": 1.21,
+  "PLAY": 1.133,
+  "STT": 1.0,
+  "PRI": 1.0,
+  "VKTX": 0.969,
+  "SHOP": 0.969,
+  "LNG": 0.938,
+  "TKOMY": 0.875,
+  "DPU": 0.75,
+  "ADPT": 0.75,
+  "OXBRW": 0.75,
+  "MSN": 0.484,
+  "LUMN": 0.469
  },
  "adaptive": [
   "ANT",
@@ -67,38 +71,33 @@
   "GOOG",
   "SNDK",
   "SPCX",
-  "BEN",
-  "MCB",
   "NKE",
   "JBL",
-  "AIRI",
-  "APPF",
   "LEN",
-  "OXBR",
-  "LTOUF",
-  "JPMML",
-  "JPMMV",
   "KMX",
-  "APAJF",
-  "PLAY",
-  "SHOP",
-  "VKTX",
-  "LNG",
+  "BEN",
+  "HZRGF",
+  "CMG",
+  "CIVB",
+  "GPC",
   "RSVR",
+  "QUIK",
   "IPWR",
-  "MWH",
-  "TKOMY",
-  "UAL",
+  "EMA",
   "CHYM",
+  "GMAB",
+  "PPG",
+  "OLOX",
+  "ESP",
+  "MTVA",
+  "QXL",
   "MAPS",
-  "ESP"
+  "MWH",
+  "UAL",
+  "MCB",
+  "ELVA"
  ],
  "names": {
-  "NBIS": "Nebius Group NV",
-  "CRM": "Salesforce, Inc.",
-  "DG": "Dollar General Corp",
-  "UNFI": "United Natural Foods Inc",
-  "CASY": "Caseys General Stores Inc",
   "AZO": "AutoZone, Inc.",
   "M": "Macy's, Inc.",
   "TOL": "Toll Brothers Inc",
@@ -693,7 +692,12 @@
   "ANT": "Anthropic, PBC",
   "SPCX": "Space Exploration Technologies Corp",
   "UAL": "United Airlines Holdings, Inc.",
-  "CHYM": "Chime Financial, Inc."
+  "CHYM": "Chime Financial, Inc.",
+  "LEN": "Lennar Corporation",
+  "HZRGF": "Hazer Group Ltd",
+  "CIVB": "Civista Bancshares Inc",
+  "GPC": "Genuine Parts Co",
+  "OLOX": "Olenox Industries Inc"
  },
  "earn": {
   "ORCL": {
@@ -2803,8 +2807,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-15T04:16:14+00:00",
+  "t": "2026-12-15T11:16:29+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-15T05:31:47.000000Z",
+     "title": "State Street Explores Acquiring UBS Business Units (STT, UBS)",
+     "description": "Reports emerged that State Street Corporation (NYSE: STT) is considering a potential acquisition of certain business units from UBS Group",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9256119/state-street-explores-acquiring-ubs-business-units-stt-ubs",
+     "entities": [
+      {
+       "symbol": "UBSG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.2732
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2837,24 +2859,6 @@
        "type": "equity",
        "country": "ch",
        "sentiment_score": 0.164633
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-14T03:59:57.000000Z",
-     "title": "From origin to UK atomic: Tracking cyberattacks and outages",
-     "description": "Global AI-fueled cyberattacks disrupt energy, finance, and critical services worldwide, highlighting escalating outages, data leaks, and security gaps.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
-     "entities": [
-      {
-       "symbol": "ROG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.4767
       }
      ]
     }
@@ -2916,17 +2920,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T22:39:13.000000Z",
-     "title": "ASE Technology Holding Co Ltd (ASX) Stock Down 3.8% but Still Overvalued -- GF Score: 77/100",
-     "description": "ASE Technology Holding Co Ltd (ASX) shares fell 3.8% to $30.02, extending a 1-week decline of 6.7% and a 1-month drop of 15.6%. The stock",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9255731/ase-technology-holding-co-ltd-asx-stock-down-38-but-still-overvalued-gf-score-77100",
+     "published_at": "2026-12-15T08:59:37.000000Z",
+     "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+     "description": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
      "entities": [
       {
-       "symbol": "3711.TW",
+       "symbol": "0005.HK",
        "type": "equity",
-       "country": "tw",
-       "sentiment_score": -0.013933
+       "country": "hk",
+       "sentiment_score": 0.6486
       }
      ]
     }
@@ -2934,17 +2938,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T18:59:24.000000Z",
-     "title": "Pension scheme revision set to raise PSBs' annuity provisions",
-     "description": "A two-judge bench of the apex court asked PSU banks to implement a pension plan that is on the lines of the programme applicable to RBI employees. The court has asked these banks to revise pension and consequential arrears-with effect from March 1, 2019-and pay the eligible retirees within three mon",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/pension-scheme-revision-set-to-raise-psbs-annuity-provisions/articleshow/136738987.cms",
+     "published_at": "2026-12-15T07:19:48.000000Z",
+     "title": "Vodafone Idea Share Price: Vodafone Idea snaps 5-day losing run, jumps 5%; what's driving the stock?",
+     "description": "Vodafone Idea Share Price: Vodafone Idea is looking to raise ₹35,000 crore in funding to support a ₹45,000 crore capital expenditure (capex) programme over the next three years.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3612
+       "sentiment_score": 0.5859
       }
      ]
     }
@@ -2952,17 +2956,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T18:05:00.000000Z",
-     "title": "Tokio Marine Holdings, Inc. (TKOMY) Investor Forum: International Business Strategy for Sustainable Profit Growth - Slideshow",
-     "description": "2026-12-14. The following slide deck was published by Tokio Marine Holdings, Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977711-tokio-marine-holdings-inc-tkomy-investor-forum-international-business-strategy-for",
+     "published_at": "2026-12-15T06:44:23.000000Z",
+     "title": "Sun Pharma shares rally 5% in 3 days, near record high; here's why",
+     "description": "Despite near-term US challenges, analysts believes Sun Pharma remains on track to sustain healthy growth, supported by a strong launch pipeline, particularly in innovative medicine.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html",
      "entities": [
       {
-       "symbol": "8766.T",
+       "symbol": "SUNPHARMA.NS",
        "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.6705
+       "country": "in",
+       "sentiment_score": 0.3182
       }
      ]
     }
@@ -2970,272 +2974,74 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T03:36:22.000000Z",
-     "title": "Kotak Mahindra Bank to double cybersecurity budget share to 20%",
-     "description": "Kotak Mahindra Bank plans to raise cybersecurity’s share of its technology budget to 20% from 10% as AI-powered cyberattacks threaten digital banking.",
+     "published_at": "2026-12-15T10:14:08.000000Z",
+     "title": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+     "description": "OpenAI partners with Chinese ad firms to boost revenue ahead of a 2027 IPO, expanding its global ad business despite geopolitical sensitivities.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/kotak-bank-to-double-cybersecurity-spending-share-to-20-of-technology-budget/article71816422.ece",
+     "url": "https://www.thehindubusinessline.com/markets/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo/article71817543.ece",
      "entities": [
-      {
-       "symbol": "2888.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": -0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T03:23:13.000000Z",
-     "title": "Australian Vanadium Named Preferred Proponent for Kalgoorlie Battery Project",
-     "description": "Australian Vanadium named preferred proponent for Kalgoorlie’s 500MWh battery, opening talks for up to $150m in WA government support.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/australian-vanadium-named-preferred-proponent-for-kalgoorlie-battery-project",
-     "entities": [
-      {
-       "symbol": "AVL.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.4433
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T03:18:23.000000Z",
-     "title": "G20 leaders warn of AI catastrophe, cybersecurity risks as Trump backs US AI push",
-     "description": "G20 leaders warn of AI catastrophe, cybersecurity threats and risks, calling for safeguards as Trump pushes US dominance in the artificial intelligence race.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/world/g20-leaders-warn-of-ai-catastrophe-as-trump-pushes-us-dominance-in-technology-race/article71816359.ece",
-     "entities": [
-      {
-       "symbol": "GOOGL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "GOOG.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.4019
-      },
       {
        "symbol": "GOOG",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4019
+       "sentiment_score": 0
       },
       {
        "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "JPM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5859
-      },
-      {
-       "symbol": "JPMMV",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5859
-      },
-      {
-       "symbol": "JPMML",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T03:18:02.000000Z",
-     "title": "NextEra Energy: The Stock Sold Off With The Neoclouds, But The Earnings Are Already Signed",
-     "description": "The bull case for NextEra Energy: 21.6 GW is signed or operating, representing 91.9% of expected FY26-FY27 renewables capacity.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977826-nextera-energy-stock-sold-off-with-neoclouds-earnings-already-signed",
-     "entities": [
-      {
-       "symbol": "NEE.MX",
-       "type": "equity",
-       "country": "mx",
        "sentiment_score": 0
       },
       {
-       "symbol": "0K80.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "NEE-PQ",
+       "symbol": "META",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
       },
       {
-       "symbol": "NEE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "NEXT34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T03:15:00.000000Z",
-     "title": "Franklin Intermediate High Yield Municipal SMA Portfolio Q3 2026 Commentary",
-     "description": "Franklin Intermediate High Yield Municipal SMA Q3 2026 commentary covers rising rates, duration detractors, and muni valuations. Read the full outlook.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977831-franklin-intermediate-high-yield-municipal-sma-portfolio-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "BEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T02:20:00.000000Z",
-     "title": "Franklin Intermediate Fixed Income SMA Portfolio Q3 2026 Commentary",
-     "description": "Franklin Intermediate Fixed Income SMA reviews Q3 2026 performance, Fed rate hikes, and IG corporate bond outlook. Read the full commentary now.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977825-franklin-intermediate-fixed-income-sma-portfolio-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "BEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T02:15:38.000000Z",
-     "title": "Stocks to Watch: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
-     "description": "Buzzing stocks: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech, Acme Solar, PNC Infratech, Dynacons",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
-     "entities": [
-      {
-       "symbol": "LTOUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7717
-      },
-      {
-       "symbol": "NVD.DE",
+       "symbol": "ABEA.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.652667
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.652667
-      },
-      {
-       "symbol": "NVDA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.652667
-      },
-      {
-       "symbol": "NVDC34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.652667
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T02:15:20.000000Z",
-     "title": "Dave & Buster’s expects over $30M in Q4 free cash flow as cost savings rise to $45M",
-     "description": "Dave & Buster’s reports Q3 revenue of $449.4 million and comparable sales down 2.9%, or 2% after adjusting for the Halloween calendar shift.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4682397-dave-and-buster-s-expects-over-30m-in-q4-free-cash-flow-as-cost-savings-rise-to-45m",
-     "entities": [
-      {
-       "symbol": "PLAY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T02:04:19.000000Z",
-     "title": "Oxbridge Re Holdings Limited (OXBR) Discusses AI Gridlock Strategy and Targeted Returns Transcript",
-     "description": "Oxbridge Re Holdings Limited (OXBR) Discusses AI Gridlock Strategy and Targeted Returns December 14, 2026 4:15 PM ESTCompany ParticipantsWrendon Timothy -...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977807-oxbridge-re-holdings-limited-oxbr-discusses-ai-gridlock-strategy-and-targeted-returns",
-     "entities": [
-      {
-       "symbol": "OXBRW",
-       "type": "equity",
-       "country": "us",
        "sentiment_score": 0
       },
       {
-       "symbol": "OXBR",
+       "symbol": "ABEC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T10:10:09.000000Z",
+     "title": "Michael Burry steps up buying in Hong Kong stocks",
+     "description": "Michael Burry buys Hong Kong-listed Samsonite and JD Logistics, adds to JD.com and Haidilao, citing JD.com's price-to-sales ratio below 0.20.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4682427-michael-burry-steps-up-buying-in-hong-kong-stocks",
+     "entities": [
+      {
+       "symbol": "JDLGF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T10:00:41.000000Z",
+     "title": "Civista Bancshares, Inc. (CIVB) First Farmers Financial Corporation - M&A Call - Slideshow",
+     "description": "2026-12-15. The following slide deck was published by Civista Bancshares, Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977880-civista-bancshares-inc-civb-first-farmers-financial-corporation-m-and-a-call-slideshow",
+     "entities": [
+      {
+       "symbol": "CIVB",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -3246,53 +3052,155 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T02:04:11.000000Z",
-     "title": "APA Group successfully completes $1.1b institutional placement to fund growth",
-     "description": "Leading energy infrastructure owner-operator APA Group has successfully completed a $1.1 billion ‘pro-rata’1 institutional placement.",
-     "source": "themarketherald.com.au",
-     "url": "https://themarketonline.com.au/apa-group-successfully-completes-1-1b-institutional-placement-to-fund-growth-2026-12-15/",
+     "published_at": "2026-12-15T09:53:18.000000Z",
+     "title": "Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion",
+     "description": "The bull case for Broadcom: AI revenue rose 245% YoY, and management sees $125 billion in FY2027 AI semiconductor revenue if customer spending holds.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977870-broadcom-up-2-5-percent-yoy-while-ai-revenue-surges-245-percent-a-clear-path-beyond-2-trillion",
      "entities": [
       {
-       "symbol": "APAJF",
+       "symbol": "AVGO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.61365
+       "sentiment_score": 0.61865
       },
       {
-       "symbol": "APA.AX",
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.61865
+      },
+      {
+       "symbol": "1YD.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.61865
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:48:06.000000Z",
+     "title": "Chipotle: Falling Operating Leverage, Low Same-Store Sales, And Low Traffic Don't Convince; Sell",
+     "description": "Chipotle (CMG) stock is rated sell, as Q3 operating income fell, and valuation prices in earnings and sales are unlikely to materialize soon.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977868-chipotle-falling-operating-leverage-low-same-store-sales-and-low-traffic-dont-convince-sell",
+     "entities": [
+      {
+       "symbol": "CMG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      },
+      {
+       "symbol": "C9F.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:47:50.000000Z",
+     "title": "SpiceJet extends scheduled flight cancellations till December 31 amid financial crisis: Report",
+     "description": "The airline had initially cancelled scheduled services from December 5 to 10, before extending the cancellations until December 17. It has now decided to extend the suspension of scheduled flights for the remainder of the month.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/india/spicejet-extends-scheduled-flight-cancellations-till-december-31-amid-financial-crisis-11797327798288.html",
+     "entities": [
+      {
+       "symbol": "SPICEJET.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.218264
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:47:05.000000Z",
+     "title": "Indian Bank raises one-year FD rate by 30 bps to 6.4%",
+     "description": "Indian Bank raises 1-year FD to 6.40% and launches 444-day at 7% and 333-day at 6.5%, with senior citizens extra 50 bps.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-raises-one-year-fd-rate-by-30-bps-to-64/article71817511.ece",
+     "entities": [
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.473933
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.473933
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:44:17.000000Z",
+     "title": "Genuine Parts Company (GPC) Analyst/Investor Day Transcript",
+     "description": "Genuine Parts Company (GPC) Analyst/Investor Day December 9, 2026 8:30 AM ESTCompany ParticipantsWilliam Stengel - CEO & ChairmanLisa SolomonJames Howe...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977879-genuine-parts-company-gpc-analyst-investor-day-transcript",
+     "entities": [
+      {
+       "symbol": "GPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:36:33.000000Z",
+     "title": "Refex Industries bags ₹244 crore ash handling order from state power generation utility",
+     "description": "Refex Industries wins ₹244 crore three-year ash handling and disposal contract from a state power utility.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/companies/refex-industries-bags-244-crore-ash-handling-order-from-state-power-generation-utility/article71817416.ece",
+     "entities": [
+      {
+       "symbol": "REFEX.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2893
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:34:16.000000Z",
+     "title": "Hazer Group Limited (HZRGF) Shareholder/Analyst Call Transcript",
+     "description": "Hazer Group Limited (HZRGF) Shareholder/Analyst Call December 14, 2026 7:00 PM ESTCompany ParticipantsGlenn Corrie - MD, CEO & Executive DirectorTom...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977855-hazer-group-limited-hzrgf-shareholder-analyst-call-transcript",
+     "entities": [
+      {
+       "symbol": "HZR.AX",
        "type": "equity",
        "country": "au",
-       "sentiment_score": 0.61365
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T02:02:08.000000Z",
-     "title": "Snowflake (SNOW) CEO Sridhar Ramaswamy Sells 1,936 Shares",
-     "description": "Sridhar Ramaswamy, Chief Executive Officer of Snowflake Inc (SNOW), sold 1,936 shares of the company on 2026-12-11, according to a recent SEC Filing…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256080/snowflake-snow-ceo-sridhar-ramaswamy-sells-1936-shares",
-     "entities": [
+       "sentiment_score": 0.364633
+      },
       {
-       "symbol": "SNOW",
+       "symbol": "HZRGF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.308611
-      },
-      {
-       "symbol": "SNOW.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.308611
-      },
-      {
-       "symbol": "S2NW34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.308611
+       "sentiment_score": 0.364633
       }
      ]
     }
@@ -3300,17 +3208,65 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T02:01:47.000000Z",
-     "title": "Adaptive Biotechnologies (ADPT) CEO and Chairman Chad Robins Sells 497,530 Shares",
-     "description": "Chad Robins, CEO and Chairman of Adaptive Biotechnologies Corp (ADPT), sold 497,530 shares of the company on 2026-12-14, according to a SEC Filing…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256079/adaptive-biotechnologies-adpt-ceo-and-chairman-chad-robins-sells-497530-shares",
+     "published_at": "2026-12-15T09:33:16.000000Z",
+     "title": "Nvidia offers Amazon extended payment window of up to a year for AI chips, Meta gets 90 days; here's why",
+     "description": "Nvidia is reportedly giving Amazon up to 364 days and Meta 90 days to pay for AI chips, marking a shift in its usual payment terms as major customers ramp up AI spending and develop their own processors.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/nvidia-offers-amazon-extended-payment-window-of-up-to-a-year-for-ai-chips-meta-gets-90-days-heres-why-11797326320892.html",
      "entities": [
       {
-       "symbol": "1HM.DE",
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8442
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "GOOGL.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "GOGLD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "GOOGL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "GOOG.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "GOOGCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "ABEA.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.411364
+       "sentiment_score": 0.434333
+      },
+      {
+       "symbol": "ABEC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.434333
       }
      ]
     }
@@ -3318,17 +3274,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T02:01:27.000000Z",
-     "title": "Director Wolf George J Jr Buys 2,000 Shares of Metropolitan Bank Holding Corp (MCB)",
-     "description": "In a recent regulatory disclosure, Wolf George J Jr, a Director at Metropolitan Bank Holding Corp (MCB), reported the purchase of 2,000 shares of the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256078/director-wolf-george-j-jr-buys-2000-shares-of-metropolitan-bank-holding-corp-mcb",
+     "published_at": "2026-12-15T09:25:23.000000Z",
+     "title": "Laurus Labs Share Price: Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
+     "description": "Laurus Labs Share Price: In the past month, the stock price of the company engaged in Contract Development and Manufacturing Organization business surged 27% on healthy outlook.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/laurus-labs-market-cap-tops-1-5-trn-stock-zooms-200-in-9-months-126121500675_1.html",
      "entities": [
       {
-       "symbol": "MCB",
+       "symbol": "BHEL.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.443213
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BHEL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TATAMTRDVR.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.2263
+      },
+      {
+       "symbol": "TATAMOTORS.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.2263
+      },
+      {
+       "symbol": "LAURUSLABS.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.31746
       }
      ]
     }
@@ -3336,17 +3316,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T02:00:46.000000Z",
-     "title": "AppFolio (APPF) CFO Timothy Eaton Sells 1,499 Shares -- Insider Ownership Now 14,266 Shares",
-     "description": "Timothy Eaton, Chief Financial Officer of AppFolio Inc (APPF), sold 1,499 shares of the company on 2026-12-11, according to a SEC Filing. Following the…",
+     "published_at": "2026-12-15T09:21:27.000000Z",
+     "title": "Autins Group PLC (LSE:AUTG) (Q2 2027) Earnings Call Highlights: Revenue Growth and Record Neptune Output Offset by Delayed UK Contract and Margin Pressure",
+     "description": "Release Date: December 15, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Autins…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256076/appfolio-appf-cfo-timothy-eaton-sells-1499-shares-insider-ownership-now-14266-shares",
+     "url": "https://www.gurufocus.com/news/9256609/autins-group-plc-lseautg-q2-2027-earnings-call-highlights-revenue-growth-and-record-neptune-output-offset-by-delayed-uk-contract-and-margin-pressure",
      "entities": [
       {
-       "symbol": "APPF",
+       "symbol": "AUTG.L",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.30115
+       "country": "gb",
+       "sentiment_score": -0.05083
       }
      ]
     }
@@ -3354,23 +3334,65 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T02:00:26.000000Z",
-     "title": "Director and 10% Owner Michael Taglich Buys 10,000 Shares of Air Industries Group (AIRI)",
-     "description": "Michael Taglich, a Director and 10% Owner of Air Industries Group (AIRI), purchased 10,000 shares of the company on 2026-12-11, according to a recent SEC…",
+     "published_at": "2026-12-15T09:11:11.000000Z",
+     "title": "Shidai Global Sells 13,000 Tesla (TSLA) Shares Worth $4.7 Million",
+     "description": "Shidai Global (00487.HK) disclosed that its indirect wholly owned subsidiary, BTL, sold 13,000 shares of Tesla Inc (TSLA) on the open mark",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256075/director-and-10-owner-michael-taglich-buys-10000-shares-of-air-industries-group-airi",
+     "url": "https://www.gurufocus.com/news/9256608/shidai-global-sells-13000-tesla-tsla-shares-worth-47-million",
      "entities": [
       {
-       "symbol": "AIRI",
+       "symbol": "TSLA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.36999
+       "sentiment_score": 0.50878
+      },
+      {
+       "symbol": "TSLA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.50878
+      },
+      {
+       "symbol": "TSLAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.50878
+      },
+      {
+       "symbol": "TSLAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.50878
+      },
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.50878
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T09:09:43.000000Z",
+     "title": "UnitedHealth wins dismissal of DOJ’s $2.1B Medicare fraud case",
+     "description": "A judge dismisses UnitedHealth's decade-long Medicare Advantage case, finding DOJ lacked evidence for claims of at least $2.1 billion in overbilling.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/news/4682419-unitedhealth-wins-dismissal-of-dojs-21b-medicare-fraud-case",
+     "entities": [
+      {
+       "symbol": "UNHD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3696
       }
      ]
     }
    ]
   ],
   "day": "2026-12-15",
-  "n": 8
+  "n": 16
  }
 }
