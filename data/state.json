@@ -1,158 +1,160 @@
 {
- "updated": "2026-12-16T15:25:05+00:00",
+ "updated": "2026-12-16T20:24:02+00:00",
  "scores": {
-  "GOOG": 6.197,
-  "GM": 5.812,
-  "ANT": 4.562,
-  "EYE": 3.955,
-  "CMG": 3.946,
-  "SG": 3.875,
-  "KOD": 3.875,
-  "PFS": 3.875,
-  "CNH": 3.875,
-  "RICK": 3.793,
+  "ANT": 9.281,
+  "GOOG": 6.098,
+  "GM": 4.906,
+  "JBL": 4.687,
+  "COIN": 4.215,
+  "CRTO": 4.0,
+  "EC": 4.0,
+  "CMG": 3.973,
+  "SG": 3.938,
+  "KOD": 3.938,
   "NKE": 3.701,
-  "PATH": 3.69,
-  "JBL": 3.687,
-  "TPVG": 3.687,
-  "KMX": 3.679,
-  "CSTM": 3.632,
-  "GWRS": 3.504,
   "LEN": 3.501,
-  "RAND": 3.443,
-  "MANH": 3.277,
-  "GIS": 3.222,
-  "CCL": 3.122,
-  "PRI": 2.906,
-  "BMY": 2.777,
-  "CBRS": 2.5,
-  "SDA": 2.429,
-  "SA": 2.429,
-  "COIN": 2.429,
-  "PGZ": 2.128,
-  "DMB": 2.052,
-  "CRTO": 2.0,
-  "EC": 2.0,
-  "APLD": 1.993,
-  "LNG": 1.967,
-  "TNGX": 1.938,
-  "CRSP": 1.938,
-  "MSI": 1.938,
-  "DNZOY": 1.938,
-  "GDRX": 1.938,
-  "OXY": 1.938,
-  "ATI": 1.938,
-  "DGX": 1.938,
-  "OI": 1.938,
-  "ACI": 1.938,
-  "JEF": 1.938,
-  "RLNDF": 1.938,
-  "AVPT": 1.938,
-  "IQMX": 1.938,
-  "RDDT": 1.938,
-  "BRUN": 1.938,
-  "MITSY": 1.938,
-  "NVAX": 1.938,
-  "GKOS": 1.938,
-  "MSTR": 1.938,
-  "RVTY": 1.938,
-  "MBX": 1.938,
-  "PINS": 1.938,
-  "EXFY": 1.938,
-  "LHX": 1.938,
-  "SLB": 1.938,
-  "BBW": 1.938,
-  "ARCT": 1.938,
-  "ACHR": 1.938,
-  "VG": 1.938,
-  "SIBN": 1.875,
-  "SYM": 1.875,
-  "ESAB": 1.875,
-  "RACE": 1.875,
-  "YTRA": 1.851,
-  "NEN": 1.839,
-  "ABSI": 1.539,
-  "BCS": 1.5,
-  "IQ": 1.5,
-  "AMKR": 1.5,
-  "WD": 1.5,
-  "DASH": 1.5,
-  "MMYT": 1.5,
-  "CUVL": 1.5,
-  "BP": 1.188,
-  "SKHY": 1.054,
-  "S": 1.05,
-  "PNR": 1.024,
-  "IP": 1.0,
-  "ADEA": 1.0,
-  "ADT": 1.0,
-  "MMED": 1.0,
-  "DC": 1.0,
-  "DXCM": 1.0,
-  "HSY": 1.0,
-  "HWM": 1.0,
-  "ULS": 1.0,
-  "IREN": 1.0,
-  "STLA": 1.0,
-  "LAES": 1.0,
-  "STT": 0.969,
-  "DAVA": 0.938,
-  "SNDK": 0.793,
-  "BPAQF": 0.75,
-  "SPCX": 0.732,
-  "PDYPY": 0.57,
-  "PDYPF": 0.57,
-  "RF": 0.492,
-  "BE": 0.492,
-  "MGNI": 0.484,
-  "HUBS": 0.438,
-  "LULU": 0.438,
-  "TTD": 0.438,
-  "AGIO": 0.438,
-  "CCK": 0.438,
-  "ASH": 0.438,
-  "FLUT": 0.438
+  "KMX": 3.467,
+  "CBRS": 3.25,
+  "CCL": 3.172,
+  "CNH": 2.938,
+  "BMY": 2.389,
+  "GHM": 2.382,
+  "KRYS": 2.0,
+  "APLD": 1.997,
+  "EYE": 1.978,
+  "AVPT": 1.969,
+  "MSTR": 1.969,
+  "JEF": 1.969,
+  "RDDT": 1.969,
+  "GDRX": 1.969,
+  "SLB": 1.969,
+  "MSI": 1.969,
+  "LHX": 1.969,
+  "BBW": 1.969,
+  "ATI": 1.969,
+  "ACHR": 1.969,
+  "MITSY": 1.969,
+  "RLNDF": 1.969,
+  "ARCT": 1.969,
+  "CRSP": 1.969,
+  "PFS": 1.938,
+  "SYM": 1.938,
+  "RACE": 1.938,
+  "SIBN": 1.938,
+  "ESAB": 1.938,
+  "RICK": 1.897,
+  "PATH": 1.845,
+  "TPVG": 1.843,
+  "CSTM": 1.816,
+  "GWRS": 1.752,
+  "IQ": 1.75,
+  "AMKR": 1.75,
+  "DASH": 1.75,
+  "WD": 1.75,
+  "RAND": 1.722,
+  "MANH": 1.639,
+  "GIS": 1.611,
+  "PNR": 1.512,
+  "ULS": 1.5,
+  "ADT": 1.5,
+  "LAES": 1.5,
+  "STLA": 1.5,
+  "DC": 1.5,
+  "HSY": 1.5,
+  "ADEA": 1.5,
+  "MMED": 1.5,
+  "DXCM": 1.5,
+  "IP": 1.5,
+  "PRI": 1.453,
+  "SPCX": 1.366,
+  "SA": 1.214,
+  "SDA": 1.214,
+  "PGZ": 1.064,
+  "DMB": 1.026,
+  "EPC": 1.0,
+  "NOC": 1.0,
+  "SMR": 1.0,
+  "RMNI": 1.0,
+  "OMDA": 1.0,
+  "WOLF": 1.0,
+  "REGN": 1.0,
+  "SPHR": 1.0,
+  "NVT": 1.0,
+  "KMI": 1.0,
+  "GRAL": 1.0,
+  "LDOS": 1.0,
+  "GD": 1.0,
+  "WOR": 1.0,
+  "FISV": 1.0,
+  "SPOT": 1.0,
+  "FLO": 1.0,
+  "HONA": 1.0,
+  "TTC": 1.0,
+  "LNG": 0.984,
+  "EXFY": 0.969,
+  "RVTY": 0.969,
+  "OI": 0.969,
+  "OXY": 0.969,
+  "NVAX": 0.969,
+  "IQMX": 0.969,
+  "DNZOY": 0.969,
+  "ACI": 0.969,
+  "VG": 0.969,
+  "TNGX": 0.969,
+  "BRUN": 0.969,
+  "PINS": 0.969,
+  "GKOS": 0.969,
+  "DGX": 0.969,
+  "MBX": 0.969,
+  "YTRA": 0.925,
+  "NEN": 0.919,
+  "ABSI": 0.769,
+  "MMYT": 0.75,
+  "CUVL": 0.75,
+  "BCS": 0.75,
+  "BP": 0.594,
+  "SKHY": 0.527,
+  "S": 0.525,
+  "HWM": 0.5,
+  "IREN": 0.5,
+  "STT": 0.484,
+  "DAVA": 0.469,
+  "SNDK": 0.397,
+  "BPAQF": 0.375
  },
  "adaptive": [
+  "ANT",
   "GOOG",
   "GM",
-  "ANT",
-  "EYE",
+  "JBL",
+  "COIN",
+  "CRTO",
+  "EC",
   "CMG",
   "SG",
   "KOD",
-  "PFS",
-  "CNH",
-  "RICK",
   "NKE",
-  "PATH",
-  "JBL",
-  "TPVG",
-  "KMX",
-  "CSTM",
-  "GWRS",
   "LEN",
-  "RAND",
-  "MANH",
-  "GIS",
-  "CCL",
-  "PRI",
-  "BMY",
+  "KMX",
   "CBRS",
-  "SDA",
-  "SA",
-  "COIN",
-  "PGZ",
-  "DMB"
+  "CCL",
+  "CNH",
+  "BMY",
+  "GHM",
+  "KRYS",
+  "APLD",
+  "EYE",
+  "AVPT",
+  "MSTR",
+  "JEF",
+  "RDDT",
+  "GDRX",
+  "SLB",
+  "MSI",
+  "LHX",
+  "BBW"
  ],
  "names": {
-  "GME": "GAMESTOP CORP-CLASS A",
-  "DBI": "DESIGNER BRANDS INC-CLASS A",
-  "BRC": "BRADY CORPORATION - CL A",
-  "OLLI": "OLLIE'S BARGAIN OUTLET HOLDI",
-  "BNED": "BARNES & NOBLE EDUCATION INC",
-  "GCO": "GENESCO INC",
-  "BLBD": "BLUE BIRD CORP",
   "CRDO": "CREDO TECHNOLOGY GROUP HOLDI",
   "SY": "SO-YOUNG INTERNATIONAL-ADR",
   "IOT": "SAMSARA INC-CL A",
@@ -745,7 +747,14 @@
   "MANH": "Manhattan Associates, Inc.",
   "CBRS": "Cerebras Systems Inc",
   "PGZ": "Principal Real Estate Income Fund",
-  "DMB": "BNY Mellon Municipal Bond Infrastructure Fund Inc"
+  "DMB": "BNY Mellon Municipal Bond Infrastructure Fund Inc",
+  "CRTO": "Criteo SA (Pre-Reincorporation)",
+  "EC": "Ecopetrol SA",
+  "GHM": "Graham Corp",
+  "KRYS": "Krystal Biotech, Inc.",
+  "AVPT": "AvePoint, Inc.",
+  "JEF": "Jefferies Financial Group Inc",
+  "MSI": "Motorola Solutions Inc"
  },
  "earn": {
   "JBL": {
@@ -2855,22 +2864,40 @@
   }
  },
  "mx": {
-  "t": "2026-12-16T11:16:29+00:00",
+  "t": "2026-12-16T20:24:02+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-15T05:31:47.000000Z",
-     "title": "State Street Explores Acquiring UBS Business Units (STT, UBS)",
-     "description": "Reports emerged that State Street Corporation (NYSE: STT) is considering a potential acquisition of certain business units from UBS Group",
+     "published_at": "2026-12-16T11:01:18.000000Z",
+     "title": "ALC Price Target Raised to $80 by BTIG",
+     "description": "BTIG analyst Ryan Zimmerman raised his price target on Alcon Inc. (NYSE: ALC) to $80.00 from $74.00, an 8.11% increase, and maintained a B",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256119/state-street-explores-acquiring-ubs-business-units-stt-ubs",
+     "url": "https://www.gurufocus.com/news/9259009/alc-price-target-raised-to-80-by-btig",
      "entities": [
       {
-       "symbol": "UBSG.SW",
+       "symbol": "ALC.SW",
        "type": "equity",
        "country": "ch",
-       "sentiment_score": 0.2732
+       "sentiment_score": 0.521467
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-16T12:10:55.000000Z",
+     "title": "NTES DCF Analysis: Intrinsic Value $179 vs Price $109",
+     "description": "We ran a discounted cash flow (DCF) analysis on NetEase Inc (NTES), which closed at $108.61 with a market capitalization of $69,375M. The",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9259177/ntes-dcf-analysis-intrinsic-value-179-vs-price-109",
+     "entities": [
+      {
+       "symbol": "9999.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": -0.4854
       }
      ]
     }
@@ -2914,16 +2941,34 @@
    [
     "watch",
     {
-     "published_at": "2026-12-15T11:43:05.000000Z",
-     "title": "Alibaba: Increasing Uncertainty, But Still A \"Buy\" (Rating Downgrade)",
-     "description": "Alibaba's cloud revenue grew 52.8% in Q2/27, while management expects cloud growth of 30%-45% next year amid compute restrictions.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977899-alibaba-increasing-uncertainty-but-still-a-buy-rating-downgrade",
+     "published_at": "2026-12-16T17:55:21.000000Z",
+     "title": "Reality check for priority sector lending amid gaps in credit delivery",
+     "description": "Banks meet the 40% priority sector lending target, but gaps in direct credit delivery and regional reach raise questions over the framework's effectiveness.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/news/reality-check-for-priority-sector-lending-amid-gaps-in-credit-delivery-126121601691_1.html",
      "entities": [
       {
-       "symbol": "9988.HK",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "hk",
+       "country": "in",
+       "sentiment_score": 0.6597
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-16T17:31:40.000000Z",
+     "title": "Starlink applies for experimental spectrum to test India-made user terminals",
+     "description": "Starlink seeks two-year experimental spectrum to test India-made user terminals amid ongoing approvals for licenses and security-compliant operations.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/Industry/starlink-applies-for-experimental-spectrum-to-test-india-made-user-terminals/article71824342.ece",
+     "entities": [
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -2932,65 +2977,29 @@
    [
     "watch",
     {
-     "published_at": "2026-12-16T07:47:27.000000Z",
-     "title": "Sensex tanks 880 pts intraday, Nifty below 25,700: Top factors behind fall",
-     "description": "In intraday trading, Sensex plunged 879 points or 1.04 per cent to 83,581. Nifty 50 index declined 238 points or 0.92 per cent to 25,663.",
+     "published_at": "2026-12-16T17:11:35.000000Z",
+     "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
+     "description": "Sensex drops 1.09%; weakness in microfinance segment adds to concerns",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/sensex-tanks-880-pts-intraday-nifty-below-25-700-top-factors-behind-fall-126121600518_1.html",
+     "url": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
      "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4404
-      },
       {
        "symbol": "ICICIBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.4404
+       "sentiment_score": 0.6486
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7506
       },
       {
        "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-16T07:27:18.000000Z",
-     "title": "Sensex crashes over 800 points, Nifty sheds 215 points as PSU banks, IT stocks drag",
-     "description": "Indian markets slide as Sensex falls 800+, Nifty drops 215pts; PSU banks, IT drag, metals/FMCG resilient amid broad weakness.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-crashes-over-800-points-nifty-sheds-215-points-as-psu-banks-it-stocks-drag/article71821459.ece",
-     "entities": [
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-16T07:24:33.000000Z",
-     "title": "Sapta Nidhi-777 FD: ₹20 lakh in SBI’s new fixed deposit scheme may earn over ₹3 lakh in interest; here’s how",
-     "description": "SBI introduced the 777-day Sapta Nidhi-777 fixed deposit on December 15, 2026, offering annual rates of 6.75% for general depositors, 7.25% for senior citizens and 7.35% for those aged 80 and above.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/sapta-nidhi-777-fd-20-lakh-in-sbi-s-new-fixed-deposit-scheme-may-earn-over-3-lakh-in-interest-here-s-how-11797405492743.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8481
+       "sentiment_score": 0.4939
       }
      ]
     }
@@ -2998,17 +3007,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-16T10:49:53.000000Z",
-     "title": "National Vision Holdings, Inc. (EYE) Investor and Analyst Meeting: Unified Commerce Growth Strategy Transcript",
-     "description": "National Vision Holdings, Inc. (EYE) Investor and Analyst Meeting: Unified Commerce Growth Strategy December 15, 2026 8:30 AM ESTCompany ParticipantsAlex...",
+     "published_at": "2026-12-16T19:31:50.000000Z",
+     "title": "Graham Corporation (GHM) Presents at Northland Growth Conference - Slideshow",
+     "description": "2026-12-16. The following slide deck was published by Graham Corporation in conjunction with this event.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978022-national-vision-holdings-inc-eye-investor-and-analyst-meeting-unified-commerce-growth",
+     "url": "https://seekingalpha.com/article/4978407-graham-corporation-ghm-presents-at-northland-growth-conference-slideshow",
      "entities": [
       {
-       "symbol": "EYE",
+       "symbol": "GHM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6369
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -3016,64 +3025,16 @@
    [
     "discover",
     {
-     "published_at": "2026-12-16T10:42:06.000000Z",
-     "title": "Ixigo to Buy Controlling Stake in Yatra for Rs 1,100 Crore",
-     "description": "Prosus-backed Ixigo has agreed to acquire a controlling stake in Yatra Online Limited in a cash deal valued at approximately Rs 1,081.49 crore, marking significant consolidation in India's burgeoning travel sector.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/ixigo-acquires-controlling-stake-in-yatra-online-for-rs-1100-crore/20261216.htm",
-     "entities": [
-      {
-       "symbol": "MMYT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "YTRA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.233567
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:30:26.000000Z",
-     "title": "GIS Initiated by BMO Capital at Market Perform, $32 Target",
-     "description": "BMO Capital initiated coverage of General Mills Inc. (NYSE: GIS) with a Market Perform rating and a $32.00 price target, according to anal",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258973/gis-initiated-by-bmo-capital-at-market-perform-32-target",
-     "entities": [
-      {
-       "symbol": "BCS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "GIS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.148
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:29:54.000000Z",
-     "title": "Clinuvel Pharmaceuticals Limited (CUVL) Shareholder/Analyst Call Transcript",
-     "description": "Clinuvel Pharmaceuticals Limited (CUVL) Shareholder/Analyst Call December 16, 2026 2:00 AM ESTCompany ParticipantsLachlan Hay - Chief Operations...",
+     "published_at": "2026-12-16T19:30:47.000000Z",
+     "title": "The Toro Company 2026 Q4 - Results - Earnings Call Presentation",
+     "description": "2026-12-16. The following slide deck was published by The Toro Company in conjunction with their 2026 Q4 earnings call.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978209-clinuvel-pharmaceuticals-limited-cuvl-shareholder-analyst-call-transcript",
+     "url": "https://seekingalpha.com/article/4978405-the-toro-company-2026-q4-results-earnings-call-presentation",
      "entities": [
       {
-       "symbol": "CUV.AX",
+       "symbol": "TTC",
        "type": "equity",
-       "country": "au",
+       "country": "us",
        "sentiment_score": 0
       }
      ]
@@ -3082,215 +3043,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-16T10:28:44.000000Z",
-     "title": "New research shows shortage fears are pulling Christmas shopping forward, despite widespread confidence in supermarkets",
-     "description": "Manhattan Associates Inc. (NASDAQ: MANH) today announced findings from a new study revealing that concerns about food shortages are changing how Britons",
-     "source": "retailtimes.co.uk",
-     "url": "https://retailtimes.co.uk/new-research-shows-shortage-fears-are-pulling-christmas-shopping-forward-despite-widespread-confidence-in-supermarkets/",
-     "entities": [
-      {
-       "symbol": "MANH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1849
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:26:12.000000Z",
-     "title": "Constellium (CSTM) Earns ASI Chain of Custody Certification for Muscle Shoals Plant",
-     "description": "Constellium (CSTM) announced Chain of Custody certification under the Aluminum Stewardship Initiative (ASI) for its Muscle Shoals, Alabama",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258971/constellium-cstm-earns-asi-chain-of-custody-certification-for-muscle-shoals-plant",
-     "entities": [
-      {
-       "symbol": "CSTM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:23:44.000000Z",
-     "title": "Absci: Despite Stock Price Decline, Maintaining 'Buy' On Q2 Inflection Point",
-     "description": "The bull case for Absci: interim ABS-201 data showed a 52.3 hairs/cm² placebo-adjusted gain at 26 weeks; full data are due in Q2 2027.",
+     "published_at": "2026-12-16T19:29:55.000000Z",
+     "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease Transcript",
+     "description": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease December 16, 2026 8:30 AM ESTCompany...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978221-absci-despite-stock-price-decline-maintaining-buy-on-q2-inflection-point",
+     "url": "https://seekingalpha.com/article/4978341-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
      "entities": [
       {
-       "symbol": "ABSI",
+       "symbol": "KRYS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:13:27.000000Z",
-     "title": "Rand Capital Corp's Dividend Analysis",
-     "description": "Evaluating the Sustainability of Rand Capital Corp's Upcoming Payout Rand Capital Corp (RAND) recently announced a total dividend of $0.29 per share, with…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258967/rand-capital-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "RAND",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.295191
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:12:44.000000Z",
-     "title": "Principal Real Estate Income Fund's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield Profile, and Sustainability of This Monthly Dividend Fund Principal Real Estate Income Fund (PGZ) recently announced…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258965/principal-real-estate-income-funds-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "PGZ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.41872
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:12:42.000000Z",
-     "title": "The Fragrance Shop joins forces with UiPath to deliver AI forecasting at scale",
-     "description": "UiPath, Inc. (NYSE: PATH), a leader in business orchestration and automation, is working with The Fragrance Shop to transform the retailer’s inventory",
-     "source": "retailtimes.co.uk",
-     "url": "https://retailtimes.co.uk/the-fragrance-shop-joins-forces-with-uipath-to-deliver-ai-forecasting-at-scale/",
-     "entities": [
-      {
-       "symbol": "PATH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.460025
-      },
-      {
-       "symbol": "P2AT34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.460025
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:11:35.000000Z",
-     "title": "New England Realty Associates LP's Dividend Analysis",
-     "description": "An Upcoming Payout and a Long Dividend Track Record Under the Microscope New England Realty Associates LP (NEN) recently announced a total dividend of…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258962/new-england-realty-associates-lps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "NEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.2263
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:11:13.000000Z",
-     "title": "TriplePoint Venture Growth BDC Corp's Dividend Analysis",
-     "description": "Assessing the Sustainability of TPVG's Upcoming Payout and Long-Term Dividend Track Record TriplePoint Venture Growth BDC Corp (TPVG) recently announced a…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258961/triplepoint-venture-growth-bdc-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "TPVG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.458
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:10:52.000000Z",
-     "title": "RCI Hospitality Holdings Inc's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Track Record, and Sustainability of RCI Hospitality Holdings Inc's Dividend RCI Hospitality Holdings Inc (RICK) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258960/rci-hospitality-holdings-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "0KT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.528673
-      },
-      {
-       "symbol": "RICK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.528673
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:10:32.000000Z",
-     "title": "BNY Mellon Municipal Bond Infrastructure Fund, Inc.'s Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Historical Yield, and Sustainability of This Municipal Bond Closed-End Fund BNY Mellon Municipal Bond Infrastructure Fund…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258959/bny-mellon-municipal-bond-infrastructure-fund-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "DMB",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.368255
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T10:09:52.000000Z",
-     "title": "Global Water Resources Inc's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Regulated Water Utility Global Water Resources Inc (GWRS) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9258957/global-water-resources-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "GWRS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.335818
+       "sentiment_score": 0
       }
      ]
     }
    ]
   ],
   "day": "2026-12-16",
-  "n": 16
+  "n": 20
  }
 }
