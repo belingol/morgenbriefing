@@ -1,120 +1,152 @@
 {
- "updated": "2026-12-15T11:16:29+00:00",
+ "updated": "2026-12-16T00:23:52+00:00",
  "scores": {
-  "ANT": 19.991,
-  "BMY": 12.875,
-  "GOOG": 12.323,
-  "SNDK": 11.393,
-  "SPCX": 9.422,
-  "NKE": 3.673,
-  "JBL": 3.659,
-  "LEN": 3.474,
-  "KMX": 2.848,
-  "BEN": 2.788,
-  "HZRGF": 2.365,
-  "CMG": 2.25,
-  "CIVB": 2.0,
-  "GPC": 2.0,
-  "RSVR": 1.938,
-  "QUIK": 1.875,
-  "IPWR": 1.875,
-  "EMA": 1.875,
-  "CHYM": 1.875,
-  "GMAB": 1.875,
-  "PPG": 1.875,
-  "OLOX": 1.875,
-  "ESP": 1.875,
-  "MTVA": 1.875,
-  "QXL": 1.875,
-  "MAPS": 1.875,
-  "MWH": 1.875,
-  "UAL": 1.875,
-  "MCB": 1.833,
-  "ELVA": 1.797,
-  "AIRI": 1.778,
-  "PYXS": 1.75,
-  "SDA": 1.75,
-  "RF": 1.75,
-  "BE": 1.75,
-  "APLD": 1.75,
-  "IOND": 1.75,
-  "COIN": 1.75,
-  "DOX": 1.75,
-  "SKHY": 1.75,
-  "SA": 1.75,
-  "PFG": 1.75,
-  "APPF": 1.726,
-  "AVGOP": 1.619,
-  "OXBR": 1.5,
-  "MGNI": 1.5,
-  "JDLGF": 1.382,
-  "LTOUF": 1.329,
-  "JPMML": 1.26,
-  "JPMMV": 1.26,
-  "APAJF": 1.21,
-  "PLAY": 1.133,
-  "STT": 1.0,
-  "PRI": 1.0,
-  "VKTX": 0.969,
-  "SHOP": 0.969,
-  "LNG": 0.938,
-  "TKOMY": 0.875,
-  "DPU": 0.75,
-  "ADPT": 0.75,
-  "OXBRW": 0.75,
-  "MSN": 0.484,
-  "LUMN": 0.469
+  "ANT": 10.995,
+  "GOOG": 9.162,
+  "BMY": 8.438,
+  "SNDK": 6.697,
+  "SPCX": 5.711,
+  "KMX": 4.051,
+  "NKE": 3.687,
+  "JBL": 3.673,
+  "LEN": 3.488,
+  "CMG": 3.125,
+  "GM": 3.0,
+  "COIN": 2.875,
+  "SA": 2.875,
+  "SKHY": 2.875,
+  "SDA": 2.875,
+  "BP": 2.715,
+  "PRI": 2.5,
+  "S": 2.4,
+  "PNR": 2.34,
+  "KOD": 2.0,
+  "PFS": 2.0,
+  "CNH": 2.0,
+  "SG": 2.0,
+  "APLD": 1.875,
+  "BE": 1.875,
+  "RF": 1.875,
+  "MGNI": 1.75,
+  "BPAQF": 1.715,
+  "CCL": 1.611,
+  "STT": 1.5,
+  "LNG": 1.469,
+  "BEN": 1.394,
+  "PDYPY": 1.303,
+  "PDYPF": 1.303,
+  "HZRGF": 1.183,
+  "GKOS": 1.0,
+  "MSTR": 1.0,
+  "PINS": 1.0,
+  "BRUN": 1.0,
+  "DNZOY": 1.0,
+  "FLUT": 1.0,
+  "RVTY": 1.0,
+  "OI": 1.0,
+  "DAVA": 1.0,
+  "TTD": 1.0,
+  "JEF": 1.0,
+  "AVPT": 1.0,
+  "LHX": 1.0,
+  "GDRX": 1.0,
+  "SLB": 1.0,
+  "ARCT": 1.0,
+  "CRSP": 1.0,
+  "MBX": 1.0,
+  "MHO": 1.0,
+  "VG": 1.0,
+  "ACHR": 1.0,
+  "EXFY": 1.0,
+  "MSI": 1.0,
+  "CIVB": 1.0,
+  "ASH": 1.0,
+  "MITSY": 1.0,
+  "RLNDF": 1.0,
+  "GPC": 1.0,
+  "BBW": 1.0,
+  "IQMX": 1.0,
+  "ATI": 1.0,
+  "LULU": 1.0,
+  "NVAX": 1.0,
+  "OXY": 1.0,
+  "DGX": 1.0,
+  "RDDT": 1.0,
+  "HUBS": 1.0,
+  "CCK": 1.0,
+  "ACI": 1.0,
+  "AGIO": 1.0,
+  "TNGX": 1.0,
+  "RSVR": 0.969,
+  "EMA": 0.938,
+  "OLOX": 0.938,
+  "GMAB": 0.938,
+  "PPG": 0.938,
+  "UAL": 0.938,
+  "MTVA": 0.938,
+  "IPWR": 0.938,
+  "MWH": 0.938,
+  "MAPS": 0.938,
+  "CHYM": 0.938,
+  "QUIK": 0.938,
+  "ESP": 0.938,
+  "QXL": 0.938,
+  "MCB": 0.916,
+  "ELVA": 0.898,
+  "AIRI": 0.889,
+  "PFG": 0.875,
+  "DOX": 0.875,
+  "IOND": 0.875,
+  "PYXS": 0.875,
+  "APPF": 0.863,
+  "AVGOP": 0.809,
+  "OXBR": 0.75,
+  "JDLGF": 0.691,
+  "LTOUF": 0.664,
+  "JPMMV": 0.63,
+  "JPMML": 0.63,
+  "APAJF": 0.605,
+  "PLAY": 0.567,
+  "SHOP": 0.484,
+  "VKTX": 0.484,
+  "TKOMY": 0.438,
+  "DPU": 0.375,
+  "OXBRW": 0.375,
+  "ADPT": 0.375
  },
  "adaptive": [
   "ANT",
-  "BMY",
   "GOOG",
+  "BMY",
   "SNDK",
   "SPCX",
+  "KMX",
   "NKE",
   "JBL",
   "LEN",
-  "KMX",
-  "BEN",
-  "HZRGF",
   "CMG",
-  "CIVB",
-  "GPC",
-  "RSVR",
-  "QUIK",
-  "IPWR",
-  "EMA",
-  "CHYM",
-  "GMAB",
-  "PPG",
-  "OLOX",
-  "ESP",
-  "MTVA",
-  "QXL",
-  "MAPS",
-  "MWH",
-  "UAL",
-  "MCB",
-  "ELVA"
+  "GM",
+  "COIN",
+  "SA",
+  "SKHY",
+  "SDA",
+  "BP",
+  "PRI",
+  "S",
+  "PNR",
+  "KOD",
+  "PFS",
+  "CNH",
+  "SG",
+  "APLD",
+  "BE",
+  "RF",
+  "MGNI",
+  "BPAQF",
+  "CCL",
+  "STT"
  ],
  "names": {
-  "AZO": "AutoZone, Inc.",
-  "M": "Macy's, Inc.",
-  "TOL": "Toll Brothers Inc",
-  "SUNB": "Sunbelt Rentals Holdings Inc",
-  "HRL": "Hormel Foods Corp",
-  "ULTA": "Ulta Beauty Inc",
-  "SNPS": "Synopsys, Inc.",
-  "MOMO": "Hello Group Inc.",
-  "CNM": "Core & Main Inc",
-  "SAIC": "Science Applications International Corp",
-  "SNOW": "Snowflake Inc.",
-  "VSXY": "Victoria's Secret & Co.",
-  "WOOF": "Petco Health and Wellness Company Inc",
-  "AEO": "American Eagle Outfitters, Inc.",
-  "ASO": "Academy Sports and Outdoors, Inc.",
-  "SIG": "Signet Jewelers Limited",
-  "CSIQ": "Canadian Solar Inc.",
   "FIVE": "Five Below, Inc.",
   "VFS": "VinFast Auto Ltd",
   "COO": "The Cooper Companies, Inc.",
@@ -697,9 +729,55 @@
   "HZRGF": "Hazer Group Ltd",
   "CIVB": "Civista Bancshares Inc",
   "GPC": "Genuine Parts Co",
-  "OLOX": "Olenox Industries Inc"
+  "OLOX": "Olenox Industries Inc",
+  "SA": "Seabridge Gold Inc",
+  "SDA": "SunCar Technology Group Inc",
+  "PRI": "Primerica, Inc.",
+  "PNR": "Pentair plc",
+  "KOD": "Kodiak Sciences Inc.",
+  "CNH": "CNH Industrial N.V.",
+  "SG": "Sweetgreen, Inc.",
+  "APLD": "Applied Digital Corporation",
+  "RF": "Regions Financial Corporation",
+  "MGNI": "Magnite, Inc.",
+  "BPAQF": "BP PLC",
+  "EPAC": "Enerpac Tool Group Corp.",
+  "CRZY": "Crazy Woman Creek Bancorp Inc",
+  "EFR": "Eaton Vance Senior Floating-Rate Trust",
+  "ENGN": "enGene Therapeutics Inc.",
+  "JHS": "John Hancock Income Securities Trust",
+  "MBAI": "Mbody Ai Ltd"
  },
  "earn": {
+  "HEI": {
+   "t": 1797380632,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 1.35,
+     "e": 1.2913,
+     "s": 4.55
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.66,
+     "e": 1.3463,
+     "s": 23.3
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.67,
+     "e": 1.5283,
+     "s": 9.27
+    },
+    {
+     "p": "2026-12-31",
+     "a": 1.77,
+     "e": 1.6647,
+     "s": 6.33
+    }
+   ]
+  },
   "ORCL": {
    "t": 1797308174,
    "h": [
@@ -929,35 +1007,6 @@
      "a": 0.75,
      "e": 0.7265,
      "s": 3.23
-    }
-   ]
-  },
-  "HEI": {
-   "t": 1797221763,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.33,
-     "e": 1.2291,
-     "s": 8.21
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.35,
-     "e": 1.2913,
-     "s": 4.55
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.66,
-     "e": 1.3463,
-     "s": 23.3
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.67,
-     "e": 1.5283,
-     "s": 9.27
     }
    ]
   },
@@ -2807,7 +2856,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-15T11:16:29+00:00",
+  "t": "2026-12-16T00:23:52+00:00",
   "a": [
    [
     "watch",
@@ -2848,17 +2897,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T15:05:37.000000Z",
-     "title": "ALC Initiated Underweight by Morgan Stanley, $69 Target",
-     "description": "Morgan Stanley initiated coverage of Alcon Inc. (ALC) with an Underweight rating and a $69.00 price target, a call that arrives as the sto",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9255010/alc-initiated-underweight-by-morgan-stanley-69-target",
+     "published_at": "2026-12-15T11:43:05.000000Z",
+     "title": "Alibaba: Increasing Uncertainty, But Still A \"Buy\" (Rating Downgrade)",
+     "description": "Alibaba's cloud revenue grew 52.8% in Q2/27, while management expects cloud growth of 30%-45% next year amid compute restrictions.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4977899-alibaba-increasing-uncertainty-but-still-a-buy-rating-downgrade",
      "entities": [
       {
-       "symbol": "ALC.SW",
+       "symbol": "9988.HK",
        "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.164633
+       "country": "hk",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2902,17 +2951,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-14T17:00:59.000000Z",
-     "title": "SK hynix Stocks Climb 2.23% as Bargain Hunters Return to Korean Memory",
-     "description": "SK hynix Inc (SKHY) rose 2.23% to 1,191,000 won at the December 14 regular-session close in Seoul, extending a morning rebound as buyers returned to…",
+     "published_at": "2026-12-15T17:00:49.000000Z",
+     "title": "HDFC Bank (NSE:HDFCBANK) in Harding Loevner Global Developed Q4 2026",
+     "description": "HDFC Bank rose in November, contributing 0.17% to relative return.The rally reflected investor optimism about a turnaround under the bank's incoming…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9255077/sk-hynix-stocks-climb-223-as-bargain-hunters-return-to-korean-memory",
+     "url": "https://www.gurufocus.com/news/9257658/hdfc-bank-nsehdfcbank-in-harding-loevner-global-developed-q4-2026",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.467117
+       "country": "in",
+       "sentiment_score": 0.328933
       }
      ]
     }
@@ -2920,35 +2969,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-15T08:59:37.000000Z",
-     "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
-     "description": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
-     "entities": [
-      {
-       "symbol": "0005.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-15T07:19:48.000000Z",
-     "title": "Vodafone Idea Share Price: Vodafone Idea snaps 5-day losing run, jumps 5%; what's driving the stock?",
-     "description": "Vodafone Idea Share Price: Vodafone Idea is looking to raise ₹35,000 crore in funding to support a ₹45,000 crore capital expenditure (capex) programme over the next three years.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html",
+     "published_at": "2026-12-15T14:30:03.000000Z",
+     "title": "Bharat Anand, Anshula Kant and Shanti Lal Jain appointed Independent Directors of HDFC Bank",
+     "description": "HDFC Bank appoints Bharat Anand, Anshula Kant, and Shanti Lal Jain as Independent Directors, with tenure transitions for Parekh and Ranganath.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/bharat-anand-anshula-kant-and-shanti-lal-jain-appointed-independent-directors-of-hdfc-bank/article71818847.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5859
+       "sentiment_score": 0
       }
      ]
     }
@@ -2956,359 +2987,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-15T06:44:23.000000Z",
-     "title": "Sun Pharma shares rally 5% in 3 days, near record high; here's why",
-     "description": "Despite near-term US challenges, analysts believes Sun Pharma remains on track to sustain healthy growth, supported by a strong launch pipeline, particularly in innovative medicine.",
+     "published_at": "2026-12-15T14:08:31.000000Z",
+     "title": "HDFC Bank appoints Anshula Kant, two others as new independent directors",
+     "description": "The appointments come ahead of the completion of the tenures of existing independent directors Sandeep Parekh and M D Ranganath in January and are subject to shareholders' approval",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/sun-pharma-shares-rally-5-in-3-days-near-record-high-here-s-why-126121500439_1.html",
+     "url": "https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html",
      "entities": [
       {
-       "symbol": "SUNPHARMA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T10:14:08.000000Z",
-     "title": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
-     "description": "OpenAI partners with Chinese ad firms to boost revenue ahead of a 2027 IPO, expanding its global ad business despite geopolitical sensitivities.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo/article71817543.ece",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "META",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "ABEA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T10:10:09.000000Z",
-     "title": "Michael Burry steps up buying in Hong Kong stocks",
-     "description": "Michael Burry buys Hong Kong-listed Samsonite and JD Logistics, adds to JD.com and Haidilao, citing JD.com's price-to-sales ratio below 0.20.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4682427-michael-burry-steps-up-buying-in-hong-kong-stocks",
-     "entities": [
-      {
-       "symbol": "JDLGF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T10:00:41.000000Z",
-     "title": "Civista Bancshares, Inc. (CIVB) First Farmers Financial Corporation - M&A Call - Slideshow",
-     "description": "2026-12-15. The following slide deck was published by Civista Bancshares, Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977880-civista-bancshares-inc-civb-first-farmers-financial-corporation-m-and-a-call-slideshow",
-     "entities": [
-      {
-       "symbol": "CIVB",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:53:18.000000Z",
-     "title": "Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion",
-     "description": "The bull case for Broadcom: AI revenue rose 245% YoY, and management sees $125 billion in FY2027 AI semiconductor revenue if customer spending holds.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977870-broadcom-up-2-5-percent-yoy-while-ai-revenue-surges-245-percent-a-clear-path-beyond-2-trillion",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.61865
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.61865
-      },
-      {
-       "symbol": "1YD.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.61865
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:48:06.000000Z",
-     "title": "Chipotle: Falling Operating Leverage, Low Same-Store Sales, And Low Traffic Don't Convince; Sell",
-     "description": "Chipotle (CMG) stock is rated sell, as Q3 operating income fell, and valuation prices in earnings and sales are unlikely to materialize soon.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977868-chipotle-falling-operating-leverage-low-same-store-sales-and-low-traffic-dont-convince-sell",
-     "entities": [
-      {
-       "symbol": "CMG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25
-      },
-      {
-       "symbol": "C9F.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.25
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:47:50.000000Z",
-     "title": "SpiceJet extends scheduled flight cancellations till December 31 amid financial crisis: Report",
-     "description": "The airline had initially cancelled scheduled services from December 5 to 10, before extending the cancellations until December 17. It has now decided to extend the suspension of scheduled flights for the remainder of the month.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/news/india/spicejet-extends-scheduled-flight-cancellations-till-december-31-amid-financial-crisis-11797327798288.html",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.218264
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:47:05.000000Z",
-     "title": "Indian Bank raises one-year FD rate by 30 bps to 6.4%",
-     "description": "Indian Bank raises 1-year FD to 6.40% and launches 444-day at 7% and 333-day at 6.5%, with senior citizens extra 50 bps.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-raises-one-year-fd-rate-by-30-bps-to-64/article71817511.ece",
-     "entities": [
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.473933
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.473933
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:44:17.000000Z",
-     "title": "Genuine Parts Company (GPC) Analyst/Investor Day Transcript",
-     "description": "Genuine Parts Company (GPC) Analyst/Investor Day December 9, 2026 8:30 AM ESTCompany ParticipantsWilliam Stengel - CEO & ChairmanLisa SolomonJames Howe...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977879-genuine-parts-company-gpc-analyst-investor-day-transcript",
-     "entities": [
-      {
-       "symbol": "GPC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:36:33.000000Z",
-     "title": "Refex Industries bags ₹244 crore ash handling order from state power generation utility",
-     "description": "Refex Industries wins ₹244 crore three-year ash handling and disposal contract from a state power utility.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/refex-industries-bags-244-crore-ash-handling-order-from-state-power-generation-utility/article71817416.ece",
-     "entities": [
-      {
-       "symbol": "REFEX.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2893
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:34:16.000000Z",
-     "title": "Hazer Group Limited (HZRGF) Shareholder/Analyst Call Transcript",
-     "description": "Hazer Group Limited (HZRGF) Shareholder/Analyst Call December 14, 2026 7:00 PM ESTCompany ParticipantsGlenn Corrie - MD, CEO & Executive DirectorTom...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4977855-hazer-group-limited-hzrgf-shareholder-analyst-call-transcript",
-     "entities": [
-      {
-       "symbol": "HZR.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.364633
-      },
-      {
-       "symbol": "HZRGF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.364633
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:33:16.000000Z",
-     "title": "Nvidia offers Amazon extended payment window of up to a year for AI chips, Meta gets 90 days; here's why",
-     "description": "Nvidia is reportedly giving Amazon up to 364 days and Meta 90 days to pay for AI chips, marking a shift in its usual payment terms as major customers ramp up AI spending and develop their own processors.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/nvidia-offers-amazon-extended-payment-window-of-up-to-a-year-for-ai-chips-meta-gets-90-days-heres-why-11797326320892.html",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8442
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "GOOGL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "ABEA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.434333
-      },
-      {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.434333
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-15T09:25:23.000000Z",
-     "title": "Laurus Labs Share Price: Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
-     "description": "Laurus Labs Share Price: In the past month, the stock price of the company engaged in Contract Development and Manufacturing Organization business surged 27% on healthy outlook.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/laurus-labs-market-cap-tops-1-5-trn-stock-zooms-200-in-9-months-126121500675_1.html",
-     "entities": [
-      {
-       "symbol": "BHEL.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0
-      },
-      {
-       "symbol": "BHEL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TATAMTRDVR.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.2263
-      },
-      {
-       "symbol": "TATAMOTORS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.2263
-      },
-      {
-       "symbol": "LAURUSLABS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.31746
       }
      ]
     }
@@ -3316,17 +3005,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T09:21:27.000000Z",
-     "title": "Autins Group PLC (LSE:AUTG) (Q2 2027) Earnings Call Highlights: Revenue Growth and Record Neptune Output Offset by Delayed UK Contract and Margin Pressure",
-     "description": "Release Date: December 15, 2026For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Autins…",
+     "published_at": "2026-12-15T23:58:09.000000Z",
+     "title": "The Trade Desk Inc (TTD) Stock Down 3.1% -- Now Undervalued? GF Score: 84/100",
+     "description": "The Trade Desk Inc (TTD) shares fell 3.1% to $14.15, extending a 1-week decline of 7.8% and a 1-month decline of 9.8%. The stock is down 6",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256609/autins-group-plc-lseautg-q2-2027-earnings-call-highlights-revenue-growth-and-record-neptune-output-offset-by-delayed-uk-contract-and-margin-pressure",
+     "url": "https://www.gurufocus.com/news/9258254/the-trade-desk-inc-ttd-stock-down-31-now-undervalued-gf-score-84100",
      "entities": [
       {
-       "symbol": "AUTG.L",
+       "symbol": "0LF5.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": -0.05083
+       "sentiment_score": 0.274067
       }
      ]
     }
@@ -3334,41 +3023,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T09:11:11.000000Z",
-     "title": "Shidai Global Sells 13,000 Tesla (TSLA) Shares Worth $4.7 Million",
-     "description": "Shidai Global (00487.HK) disclosed that its indirect wholly owned subsidiary, BTL, sold 13,000 shares of Tesla Inc (TSLA) on the open mark",
+     "published_at": "2026-12-15T23:56:05.000000Z",
+     "title": "CarMax Inc (KMX) Shares Fall 5.0% -- What GF Score of 76 Tells Investors",
+     "description": "CarMax Inc (KMX) shares fell 5.0% to $48.05, extending a 1-week decline of 5.5% and a 1-month drop of 9.7%. The stock still sits well abov",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9256608/shidai-global-sells-13000-tesla-tsla-shares-worth-47-million",
+     "url": "https://www.gurufocus.com/news/9258252/carmax-inc-kmx-shares-fall-50-what-gf-score-of-76-tells-investors",
      "entities": [
       {
-       "symbol": "TSLA",
+       "symbol": "0HTQ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.318067
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:50:30.000000Z",
+     "title": "TSMC (TSM) Selects Texas Brazos County for $22.6B Chip Campus",
+     "description": "Taiwan Semiconductor Manufacturing Company (TSM) was reported to have selected Brazos County, Texas, as the site for a new semiconductor m",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258240/tsmc-tsm-selects-texas-brazos-county-for-226b-chip-campus",
+     "entities": [
+      {
+       "symbol": "TSM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.50878
-      },
-      {
-       "symbol": "TSLA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.50878
-      },
-      {
-       "symbol": "TSLAD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.50878
-      },
-      {
-       "symbol": "TSLAC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.50878
-      },
-      {
-       "symbol": "TL0.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.50878
+       "sentiment_score": 0.2294
       }
      ]
     }
@@ -3376,23 +3059,275 @@
    [
     "discover",
     {
-     "published_at": "2026-12-15T09:09:43.000000Z",
-     "title": "UnitedHealth wins dismissal of DOJ’s $2.1B Medicare fraud case",
-     "description": "A judge dismisses UnitedHealth's decade-long Medicare Advantage case, finding DOJ lacked evidence for claims of at least $2.1 billion in overbilling.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4682419-unitedhealth-wins-dismissal-of-dojs-21b-medicare-fraud-case",
+     "published_at": "2026-12-15T23:49:13.000000Z",
+     "title": "Is HubSpot Inc (HUBS) a Bargain After 5.0% Drop? GF Value Says Undervalued",
+     "description": "HubSpot Inc (HUBS) shares fell 5.0% to $162.92, extending a steep decline that has pushed the stock down 13.9% over the past week and 25.0",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258238/is-hubspot-inc-hubs-a-bargain-after-50-drop-gf-value-says-undervalued",
      "entities": [
       {
-       "symbol": "UNHD.BA",
+       "symbol": "0TZZ.L",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3696
+       "country": "gb",
+       "sentiment_score": 0.360129
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:36:01.000000Z",
+     "title": "Lululemon Athletica Inc (LULU) Shares Fall 3.3% -- What GF Score of 73 Tells Investors",
+     "description": "Lululemon Athletica Inc (LULU) shares fell 3.3% to $90.46, extending a 5.9% decline over the past week and a 14.4% drop over the past mont",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258225/lululemon-athletica-inc-lulu-shares-fall-33-what-gf-score-of-73-tells-investors",
+     "entities": [
+      {
+       "symbol": "0JVT.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.1961
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:34:16.000000Z",
+     "title": "BP p.l.c. (BP) Strategy Update: Building a Simpler, Stronger and More Valuable Business Transcript",
+     "description": "BP p.l.c. (BP) Strategy Update: Building a Simpler, Stronger and More Valuable Business December 15, 2026 9:00 AM ESTCompany ParticipantsCraig Marshall -...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978089-bp-p-l-c-bp-strategy-update-building-a-simpler-stronger-and-more-valuable-business-transcript",
+     "entities": [
+      {
+       "symbol": "BP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7152
+      },
+      {
+       "symbol": "BP-B.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.7152
+      },
+      {
+       "symbol": "BP-A.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.7152
+      },
+      {
+       "symbol": "BPAQF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7152
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:28:57.000000Z",
+     "title": "A Look at Pentair PLC (PNR) After 3.3% Decline -- GF Value $89.32 vs Price $65.32",
+     "description": "Pentair PLC (PNR) shares fell 3.3% to $65.32, extending a weak stretch that included a 5.8% decline over the past week and a 4.4% drop ove",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258216/a-look-at-pentair-plc-pnr-after-33-decline-gf-value-8932-vs-price-6532",
+     "entities": [
+      {
+       "symbol": "PNR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3402
+      },
+      {
+       "symbol": "0Y5X.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3402
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:25:02.000000Z",
+     "title": "Gartner Inc (IT) Shares Fall 4.0% -- What GF Score of 87 Tells Investors",
+     "description": "Gartner Inc (IT) shares fell 4.0% to $168.97, extending a sharp slide that has taken the stock down 11.6% over the past week and 12.1% ove",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258208/gartner-inc-it-shares-fall-40-what-gf-score-of-87-tells-investors",
+     "entities": [
+      {
+       "symbol": "0ITV.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.392225
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:23:58.000000Z",
+     "title": "Is SentinelOne Inc (S) Overvalued After 5.0% Rally? GF Value Says Overvalued",
+     "description": "SentinelOne Inc (S) shares rose 5.0% to $31.83, extending a powerful run over the past year. The stock is up 43.4% over one month, 112.2%",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258207/is-sentinelone-inc-s-overvalued-after-50-rally-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "S",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4003
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:16:39.000000Z",
+     "title": "Flutter Entertainment PLC (FLUT) Stock Up 5.1% and Still Undervalued -- GF Score: 74/100",
+     "description": "Flutter Entertainment PLC (FLUT) shares rose 5.1% to $70.58, but the stock remains deeply below its prior levels. The shares are down 13.0",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258199/flutter-entertainment-plc-flut-stock-up-51-and-still-undervalued-gf-score-74100",
+     "entities": [
+      {
+       "symbol": "PDYPY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.302833
+      },
+      {
+       "symbol": "PDYPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.302833
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:11:31.000000Z",
+     "title": "Nvidia: Once-In-A-Decade Opportunity",
+     "description": "Nvidia is a Strong Buy, as shares trade at 12.5x forward earnings after an almost 50% sell-off, and AWS plans 2 million additional GPUs in 2027–2028.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity",
+     "entities": [
+      {
+       "symbol": "NVDA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.33835
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.33835
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:10:41.000000Z",
+     "title": "Is Crown Holdings Inc (CCK) a Bargain After 3.2% Drop? GF Value Says Undervalued",
+     "description": "Crown Holdings Inc (CCK) shares fell 3.2% to $118.54, extending a 1-week decline of 5.1%. The stock still sits 6.2% below its 52-week high",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258193/is-crown-holdings-inc-cck-a-bargain-after-32-drop-gf-value-says-undervalued",
+     "entities": [
+      {
+       "symbol": "0I4X.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.315867
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:02:52.000000Z",
+     "title": "Zentek (ZEN) Expands Private Placement to C$8.13 Million, Plans C$7 Million Albany Drilling Financing",
+     "description": "Editor's note: The financial data supplied with this request belongs to Zendesk Inc. (NYSE: ZEN), a software company taken private in 2022. The news brief…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9258181/zentek-zen-expands-private-placement-to-c813-million-plans-c7-million-albany-drilling-financing",
+     "entities": [
+      {
+       "symbol": "0M3F.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:02:32.000000Z",
+     "title": "Agios Pharmaceuticals, Inc. (AGIO) Presents at American Society of Hematology (ASH) Conference Coverage - Slideshow",
+     "description": "2026-12-15. The following slide deck was published by Agios Pharmaceuticals, Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978114-agios-pharmaceuticals-inc-agio-presents-at-american-society-of-hematology-ash-conference",
+     "entities": [
+      {
+       "symbol": "0HB0.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-15T23:01:51.000000Z",
+     "title": "Intuit and Chime Partner to Bring TurboTax-power Into the Chime App",
+     "description": "Intuit and Chime partner to bring TurboTax filing into the Chime app, offering eligible Prime and Plus members free federal and state tax filing, refund tracking and direct deposit.",
+     "source": "intuitiveaccountant.com",
+     "url": "https://insightfulaccountant.com/accounting-tech/general-ledger/intuit-and-chime-partner-to-bring-turbotax-power-into-the-chime-app/",
+     "entities": [
+      {
+       "symbol": "ITU.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.1909
+      },
+      {
+       "symbol": "INTU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1909
+      },
+      {
+       "symbol": "INTU.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.1909
+      },
+      {
+       "symbol": "0JCT.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.1909
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-15",
-  "n": 16
+  "day": "2026-12-16",
+  "n": 8
  }
 }
