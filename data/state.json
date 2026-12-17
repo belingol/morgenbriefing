@@ -1,153 +1,143 @@
 {
- "updated": "2026-12-17T10:58:44+00:00",
+ "updated": "2026-12-17T17:18:01+00:00",
  "scores": {
-  "ANT": 13.82,
-  "GOOG": 10.024,
-  "SPCX": 7.341,
-  "CRTO": 7.0,
-  "COIN": 6.553,
-  "EC": 6.5,
-  "CBRS": 4.812,
-  "TTC": 3.899,
-  "ADEA": 3.375,
-  "KMX": 3.308,
-  "LDOS": 3.25,
-  "CCL": 3.21,
-  "ULS": 2.875,
-  "LNG": 2.746,
-  "GM": 2.726,
-  "JBL": 2.672,
-  "BAESY": 2.49,
-  "LDGYY": 2.28,
-  "NJDCY": 2.24,
-  "IMBBY": 2.135,
-  "JAPAF": 2.026,
-  "CMG": 1.993,
-  "IQ": 1.938,
-  "AMKR": 1.938,
-  "DASH": 1.938,
-  "PNR": 1.878,
-  "IP": 1.875,
-  "LAES": 1.875,
-  "DXCM": 1.875,
-  "MMED": 1.875,
-  "ADT": 1.875,
-  "STLA": 1.875,
-  "DC": 1.875,
-  "HSY": 1.875,
-  "FISV": 1.75,
-  "WOR": 1.75,
-  "GD": 1.75,
-  "OMDA": 1.75,
-  "FLO": 1.75,
-  "SMR": 1.75,
-  "REGN": 1.75,
-  "HONA": 1.75,
-  "EPC": 1.75,
-  "SPHR": 1.75,
-  "KMI": 1.75,
-  "WOLF": 1.75,
-  "NOC": 1.75,
-  "NVT": 1.75,
-  "RMNI": 1.75,
-  "SPOT": 1.75,
-  "SKHY": 1.632,
-  "ABSI": 1.54,
-  "RYAAY": 1.5,
-  "TCRT": 1.5,
-  "ASTS": 1.5,
-  "HAPN": 1.5,
-  "CALC": 1.5,
-  "HGTY": 1.5,
-  "ARW": 1.5,
-  "MTA": 1.5,
-  "AMAL": 1.5,
-  "INFQ": 1.5,
-  "DKS": 1.5,
-  "RGTI": 1.5,
-  "BBNX": 1.5,
-  "JKHY": 1.5,
-  "MCK": 1.5,
-  "GPI": 1.5,
-  "CHTR": 1.5,
-  "AN": 1.5,
-  "AVRX": 1.5,
-  "SBKFF": 1.44,
-  "FORM": 1.316,
-  "LGYRF": 1.296,
-  "RZLT": 1.191,
-  "MSGE": 1.185,
-  "XMTR": 1.157,
-  "RCUS": 1.121,
-  "JAPAY": 1.026,
-  "GMAB": 1.0,
-  "APO": 1.0,
-  "SNDK": 1.0,
-  "IMBBF": 1.0,
-  "TROX": 1.0,
-  "PLAY": 1.0,
-  "BL": 1.0,
-  "GL": 1.0,
-  "KOD": 0.985,
-  "SG": 0.985,
-  "SIBN": 0.985,
-  "RACE": 0.985,
-  "ESAB": 0.985,
-  "SYM": 0.985,
-  "NFJ": 0.951,
-  "WD": 0.938,
-  "NKE": 0.925,
-  "LEN": 0.875,
-  "ACI": 0.844,
-  "JOF": 0.766,
-  "CNH": 0.735,
-  "NPK": 0.659,
-  "PRAA": 0.659,
-  "WK": 0.659,
-  "GSCCF": 0.61,
-  "TRC": 0.601,
-  "TARS": 0.601,
-  "GASS": 0.601,
-  "BMY": 0.597,
-  "GHM": 0.596,
-  "GYRO": 0.5,
-  "SIF": 0.5,
-  "IONR": 0.5,
-  "OGI": 0.5,
-  "KRYS": 0.5,
-  "ASMB": 0.5,
-  "EDESY": 0.5,
-  "GNMSF": 0.5,
-  "SLTE": 0.5,
-  "APLD": 0.499,
-  "EYE": 0.494,
-  "MSTR": 0.492,
-  "MSI": 0.492,
-  "CRSP": 0.492,
-  "ATI": 0.492,
-  "BBW": 0.492,
-  "RDDT": 0.492,
-  "ACHR": 0.492,
-  "LHX": 0.492,
-  "MITSY": 0.492,
-  "SLB": 0.492,
-  "AVPT": 0.492,
-  "RLNDF": 0.492,
-  "ARCT": 0.492,
-  "JEF": 0.492,
-  "GDRX": 0.492,
-  "PFS": 0.484,
-  "RICK": 0.474,
-  "TPVG": 0.461,
-  "PATH": 0.461,
-  "CSTM": 0.454,
-  "GWRS": 0.438,
-  "RAND": 0.43,
-  "MANH": 0.41,
-  "GIS": 0.403,
-  "PRI": 0.363,
-  "SA": 0.303,
-  "SDA": 0.303
+  "ANT": 15.91,
+  "GOOG": 9.012,
+  "SPCX": 8.671,
+  "CRTO": 7.5,
+  "COIN": 7.277,
+  "EC": 7.25,
+  "MRNA": 5.0,
+  "CBRS": 4.406,
+  "ADEA": 3.688,
+  "LDOS": 3.625,
+  "ULS": 3.438,
+  "GM": 3.363,
+  "KMX": 3.281,
+  "CCL": 3.216,
+  "TTC": 2.95,
+  "WOLF": 2.875,
+  "SNDK": 2.5,
+  "LNG": 2.373,
+  "JBL": 2.336,
+  "CMG": 1.997,
+  "PNR": 1.939,
+  "STLA": 1.938,
+  "DXCM": 1.938,
+  "ADT": 1.938,
+  "MMED": 1.938,
+  "IP": 1.938,
+  "HSY": 1.938,
+  "SPOT": 1.875,
+  "FISV": 1.875,
+  "GD": 1.875,
+  "REGN": 1.875,
+  "SPHR": 1.875,
+  "SMR": 1.875,
+  "KMI": 1.875,
+  "EPC": 1.875,
+  "WOR": 1.875,
+  "OMDA": 1.875,
+  "RMNI": 1.875,
+  "HONA": 1.875,
+  "NOC": 1.875,
+  "FLO": 1.875,
+  "NVT": 1.875,
+  "SKHY": 1.816,
+  "JKHY": 1.75,
+  "ARW": 1.75,
+  "BBNX": 1.75,
+  "DKS": 1.75,
+  "GPI": 1.75,
+  "ASTS": 1.75,
+  "CHTR": 1.75,
+  "MTA": 1.75,
+  "AN": 1.75,
+  "HGTY": 1.75,
+  "INFQ": 1.75,
+  "HAPN": 1.75,
+  "AMAL": 1.75,
+  "CALC": 1.75,
+  "RYAAY": 1.75,
+  "MCK": 1.75,
+  "TCRT": 1.75,
+  "AVRX": 1.75,
+  "WMB": 1.718,
+  "PLAY": 1.5,
+  "TROX": 1.5,
+  "GL": 1.5,
+  "BL": 1.5,
+  "APO": 1.5,
+  "BAESY": 1.245,
+  "LDGYY": 1.14,
+  "NJDCY": 1.12,
+  "IMBBY": 1.067,
+  "JAPAF": 1.013,
+  "WULF": 1.0,
+  "INUV": 1.0,
+  "SCFR": 1.0,
+  "R": 1.0,
+  "IREN": 1.0,
+  "SON": 1.0,
+  "EW": 1.0,
+  "FDS": 1.0,
+  "TRNR": 1.0,
+  "DOGZ": 1.0,
+  "P": 1.0,
+  "VTRS": 1.0,
+  "IAM": 1.0,
+  "AD": 1.0,
+  "CIFR": 1.0,
+  "SRPT": 1.0,
+  "BGSI": 1.0,
+  "PTCT": 1.0,
+  "PALI": 1.0,
+  "QTEX": 1.0,
+  "RPC": 1.0,
+  "CMI": 1.0,
+  "CCEP": 1.0,
+  "CIHHF": 1.0,
+  "TWST": 1.0,
+  "BMO": 1.0,
+  "SHEL": 1.0,
+  "AEIS": 1.0,
+  "IQ": 0.969,
+  "AMKR": 0.969,
+  "DASH": 0.969,
+  "LAES": 0.938,
+  "DC": 0.938,
+  "ABSI": 0.77,
+  "RGTI": 0.75,
+  "SBKFF": 0.72,
+  "FORM": 0.658,
+  "LGYRF": 0.648,
+  "RZLT": 0.596,
+  "MSGE": 0.593,
+  "XMTR": 0.579,
+  "RCUS": 0.56,
+  "JAPAY": 0.513,
+  "IMBBF": 0.5,
+  "GMAB": 0.5,
+  "SG": 0.492,
+  "RACE": 0.492,
+  "KOD": 0.492,
+  "ESAB": 0.492,
+  "SIBN": 0.492,
+  "SYM": 0.492,
+  "NFJ": 0.475,
+  "WD": 0.469,
+  "NKE": 0.463,
+  "LEN": 0.438,
+  "ACI": 0.422,
+  "JOF": 0.383,
+  "CNH": 0.367,
+  "PRAA": 0.33,
+  "WK": 0.33,
+  "NPK": 0.33,
+  "GSCCF": 0.305,
+  "GASS": 0.3,
+  "TRC": 0.3,
+  "TARS": 0.3
  },
  "adaptive": [
   "ANT",
@@ -156,38 +146,32 @@
   "CRTO",
   "COIN",
   "EC",
+  "MRNA",
   "CBRS",
-  "TTC",
   "ADEA",
-  "KMX",
   "LDOS",
-  "CCL",
   "ULS",
-  "LNG",
   "GM",
+  "KMX",
+  "CCL",
+  "TTC",
+  "WOLF",
+  "SNDK",
+  "LNG",
   "JBL",
-  "BAESY",
-  "LDGYY",
-  "NJDCY",
-  "IMBBY",
-  "JAPAF",
   "CMG",
-  "IQ",
-  "AMKR",
-  "DASH",
   "PNR",
-  "IP",
-  "LAES",
+  "STLA",
   "DXCM",
-  "MMED"
+  "ADT",
+  "MMED",
+  "IP",
+  "HSY",
+  "SPOT",
+  "FISV",
+  "GD"
  ],
  "names": {
-  "GLW": "Corning Incorporated",
-  "SMMT": "Summit Therapeutics Inc.",
-  "NXPI": "NXP Semiconductors NV",
-  "FRVO": "Fervo Energy Co",
-  "INFQ": "Infleqtion Inc",
-  "NVO": "Novo Nordisk A/S",
   "AFRM": "Affirm Holdings, Inc.",
   "SKHY": "SK Hynix Inc",
   "DOX": "Amdocs Limited",
@@ -781,9 +765,102 @@
   "AMKR": "Amkor Technology, Inc.",
   "IP": "International Paper Co",
   "DXCM": "Dexcom Inc",
-  "MMED": "MiniMed Group Inc"
+  "MMED": "MiniMed Group Inc",
+  "WOLF": "Wolfspeed Inc",
+  "SNDK": "SanDisk Corporation",
+  "STLA": "Stellantis NV",
+  "ADT": "ADT Inc",
+  "SPOT": "Spotify Technology S.A.",
+  "GD": "General Dynamics Corp"
  },
  "earn": {
+  "ACN": {
+   "t": 1797527881,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 2.93,
+     "e": 2.869,
+     "s": 2.13
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.8,
+     "e": 3.7466,
+     "s": 1.43
+    },
+    {
+     "p": "2026-09-30",
+     "a": 3.29,
+     "e": 3.2141,
+     "s": 2.36
+    },
+    {
+     "p": "2027-03-31",
+     "a": 4.06,
+     "e": 3.9838,
+     "s": 1.91
+    }
+   ]
+  },
+  "KMX": {
+   "t": 1797527881,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.34,
+     "e": 0.2316,
+     "s": 46.8
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.31,
+     "e": 0.9898,
+     "s": 32.35
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.16,
+     "e": 0.7429,
+     "s": 56.14
+    },
+    {
+     "p": "2027-09-30",
+     "a": 0.76,
+     "e": 0.4592,
+     "s": 65.51
+    }
+   ]
+  },
+  "CTAS": {
+   "t": 1797527881,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 1.24,
+     "e": 1.2622,
+     "s": -1.76
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.3,
+     "e": 1.2631,
+     "s": 2.92
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.39,
+     "e": 1.3817,
+     "s": 0.6
+    },
+    {
+     "p": "2027-06-30",
+     "a": 1.41,
+     "e": 1.3942,
+     "s": 1.13
+    }
+   ]
+  },
   "LEN": {
    "t": 1797480981,
    "h": [
@@ -1013,93 +1090,6 @@
      "a": 33.42,
      "e": 32.5625,
      "s": 2.63
-    }
-   ]
-  },
-  "ACN": {
-   "t": 1797397770,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 3.94,
-     "e": 3.7767,
-     "s": 4.32
-    },
-    {
-     "p": "2026-03-31",
-     "a": 2.93,
-     "e": 2.869,
-     "s": 2.13
-    },
-    {
-     "p": "2026-06-30",
-     "a": 3.8,
-     "e": 3.7466,
-     "s": 1.43
-    },
-    {
-     "p": "2026-09-30",
-     "a": 3.29,
-     "e": 3.2141,
-     "s": 2.36
-    }
-   ]
-  },
-  "KMX": {
-   "t": 1797397770,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.51,
-     "e": 0.3791,
-     "s": 34.53
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.34,
-     "e": 0.2316,
-     "s": 46.8
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.31,
-     "e": 0.9898,
-     "s": 32.35
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.16,
-     "e": 0.7429,
-     "s": 56.14
-    }
-   ]
-  },
-  "CTAS": {
-   "t": 1797397770,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.21,
-     "e": 1.2211,
-     "s": -0.91
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.24,
-     "e": 1.2622,
-     "s": -1.76
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.3,
-     "e": 1.2631,
-     "s": 2.92
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.39,
-     "e": 1.3817,
-     "s": 0.6
     }
    ]
   },
@@ -2920,22 +2910,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-17T10:58:44+00:00",
+  "t": "2026-12-17T17:18:01+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-16T11:01:18.000000Z",
-     "title": "ALC Price Target Raised to $80 by BTIG",
-     "description": "BTIG analyst Ryan Zimmerman raised his price target on Alcon Inc. (NYSE: ALC) to $80.00 from $74.00, an 8.11% increase, and maintained a B",
+     "published_at": "2026-12-17T10:00:37.000000Z",
+     "title": "China Merchants Bank Co Ltd's Dividend Analysis",
+     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Chinese Banking Leader China Merchants Bank Co Ltd (CIHHF) recently…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9259009/alc-price-target-raised-to-80-by-btig",
+     "url": "https://www.gurufocus.com/news/9261169/china-merchants-bank-co-ltds-dividend-analysis",
      "entities": [
       {
-       "symbol": "ALC.SW",
+       "symbol": "600036.SS",
        "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.521467
+       "country": "cn",
+       "sentiment_score": 0.485057
       }
      ]
     }
@@ -2979,35 +2969,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-16T12:10:55.000000Z",
-     "title": "NTES DCF Analysis: Intrinsic Value $179 vs Price $109",
-     "description": "We ran a discounted cash flow (DCF) analysis on NetEase Inc (NTES), which closed at $108.61 with a market capitalization of $69,375M. The",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9259177/ntes-dcf-analysis-intrinsic-value-179-vs-price-109",
-     "entities": [
-      {
-       "symbol": "9999.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": -0.4854
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-17T09:30:09.000000Z",
-     "title": "Why PSB shares plunged after Maharashtra farm relief and Supreme Court pension ruling",
-     "description": "Shares of public-sector banks tumbled following the Maharashtra government's Rs 57,557 crore farm relief package and additional pension liabilities from a Supreme Court ruling, raising asset quality concerns.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/psb-shares-fall-maharashtra-farm-relief-and-supreme-court-pension-ruling-impact/20261217.htm",
+     "published_at": "2026-12-17T15:26:01.000000Z",
+     "title": "Banking Corporate Governance Bill, 5 new Bills to be introduced during winter session",
+     "description": "Winter session to see Banking Corporate Governance Bill, 5 GST-related amendments, Corporate Laws reforms, and CSR threshold changes.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/banking-corporate-governance-bill-5-new-bills-to-be-introduced-during-winter-session/article71827968.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.4404
+       "sentiment_score": 0
       }
      ]
     }
@@ -3015,17 +2987,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-17T08:05:12.000000Z",
-     "title": "Sensex, Nifty recover most early losses as Bank stocks rise",
-     "description": "Sensex, Nifty claw back early losses with bank stocks leading gains amid mixed signals and global headwinds.",
+     "published_at": "2026-12-17T14:40:29.000000Z",
+     "title": "Tata Power takes village-level rooftop solar initiative to 100 villages",
+     "description": "Tata Power expands village-level rooftop solar to 100+ villages, enabling collective adoption with financing and community participation.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-most-early-losses-as-bank-stocks-rise/article71826268.ece",
+     "url": "https://www.thehindubusinessline.com/companies/tata-power-takes-village-level-rooftop-solar-initiative-to-100-villages/article71827441.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.296
+       "sentiment_score": 0
       }
      ]
     }
@@ -3033,17 +3005,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-17T07:33:18.000000Z",
-     "title": "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874",
-     "description": "The bank said NSE Sustainability has assigned it an ESG rating of “73”, which the rating agency had intimated to the exchanges on December 15.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-slips-as-esg-rating-disclosed-stock-hovers-near-874/article71826164.ece",
+     "published_at": "2026-12-17T14:09:25.000000Z",
+     "title": "SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due",
+     "description": "The Supreme Court has also restrained banks from liquidating assets involved in a dispute over United Breweries shares pledged by Vijay Mallya and his son, Siddhartha Mallya",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html",
      "entities": [
       {
-       "symbol": "HDFCBANK.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.1866
+       "sentiment_score": 0.8225
       }
      ]
     }
@@ -3051,17 +3023,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-17T10:23:24.000000Z",
-     "title": "FormFactor: A 52% Pullback Has Created A More Attractive Entry Point",
-     "description": "The bull case for FormFactor: Q3 revenue rose 38.4% to $280.5 million, and a new factory targets $400 million in annual probe-card capacity by end-2027.",
+     "published_at": "2026-12-17T16:25:27.000000Z",
+     "title": "The Williams Companies: Strong Capital Projects, 2.4x Coverage, 3% Yield (Rating Upgrade)",
+     "description": "The bull case for Williams Companies: a $5.5 billion deal supports an $8.4 billion adjusted EBITDA guidance midpoint; funds from operations rose 10%.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978561-formfactor-a-52-percent-pullback-has-created-a-more-attractive-entry-point",
+     "url": "https://seekingalpha.com/article/4978697-the-williams-companies-strong-capital-projects-2-4x-coverage-3-percent-yield",
      "entities": [
       {
-       "symbol": "FORM",
+       "symbol": "WMB",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3163
+       "sentiment_score": 0.7176
       }
      ]
     }
@@ -3069,371 +3041,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-17T10:02:41.000000Z",
-     "title": "ACME Group and Japan-based Mitsubishi Gas ink pact for green methanol project",
-     "description": "ACME and MGC partner to build Odisha’s first RFNBO-compliant green methanol facility using renewable hydrogen and biogenic CO₂.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/acme-group-and-japan-based-mitsubishi-gas-ink-pact-for-green-methanol-project/article71826570.ece",
+     "published_at": "2026-12-17T16:20:35.000000Z",
+     "title": "Alphabet: Negative Free Cash Flow Is A Gift",
+     "description": "The bull case for Alphabet: $561 billion cloud backlog supports $200 billion in AI CapEx, with over half expected to be recognized within two years.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
      "entities": [
-      {
-       "symbol": "4182.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:38:14.000000Z",
-     "title": "Burnham Unveils 10-Year “Plan for Britain” as Norges Bank Signals Potential Rate Hike",
-     "description": "In a major address in East London, UK Prime Minister Andy Burnham unveiled his government's 10-year roadmap, titled",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/burnham-unveils-10-year-plan-for-britain-as-norges-bank-signals-potential-rate-hike/76391/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.34
-      },
-      {
-       "symbol": "MU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:36:57.000000Z",
-     "title": "Zydus Keytruda biosimilar FYB206 gets Health Canada review, decision due in 2027",
-     "description": "Health Canada accepts FYB206, a Keytruda biosimilar from Zydus/Formycon, for review, with US timing also set for 2027.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/health-canada-accepts-zydus-formycons-keytruda-biosimilar-for-review/article71826548.ece",
-     "entities": [
-      {
-       "symbol": "0W4N.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2864
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:30:09.000000Z",
-     "title": "Why PSB shares plunged after Maharashtra farm relief and Supreme Court pension ruling",
-     "description": "Shares of public-sector banks tumbled following the Maharashtra government's Rs 57,557 crore farm relief package and additional pension liabilities from a Supreme Court ruling, raising asset quality concerns.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/psb-shares-fall-maharashtra-farm-relief-and-supreme-court-pension-ruling-impact/20261217.htm",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.4404
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4404
-      },
-      {
-       "symbol": "UNIONBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4404
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:17:13.000000Z",
-     "title": "Music labels Sony, Warner and Universal, T-Series fear losses as they challenge OpenAI's India court win",
-     "description": "Sony, Warner, Universal and T-Series are challenging an Indian court ruling on OpenAI's training use. They say commercial training falls outside private-use exceptions and could reduce musicians' income and licensing revenue. A Delhi judge earlier ruled that OpenAI's use of ANI articles for training",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/media/entertainment/music-labels-sony-warner-and-universal-t-series-fear-losses-as-they-challenge-openais-india-court-win/articleshow/136815709.cms",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0159
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:08:15.000000Z",
-     "title": "Global Markets Update: Central Banks Shift Gears as German Sentiment Stabilizes",
-     "description": "Monetary policy took center stage on Thursday as central banks across different regions responded to unique economic pressures. Taiwan's Central Bank",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-update-central-banks-shift-gears-as-german-sentiment-stabilizes/76390/",
-     "entities": [
-      {
-       "symbol": "SANC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.79745
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:03:37.000000Z",
-     "title": "Citi names Kaustubh Kulkarni Head of Asia South",
-     "description": "Citigroup appoints Kaustubh Kulkarni Head of Asia South and Co-Head of Asia Banking to unify and expand cross-border banking in Asia.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/citi-names-kaustubh-kulkarni-head-of-asia-south/article71826395.ece",
-     "entities": [
-      {
-       "symbol": "TRVC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8893
-      },
-      {
-       "symbol": "C",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8893
-      },
-      {
-       "symbol": "C.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.8893
-      },
-      {
-       "symbol": "C.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.8893
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T09:02:37.000000Z",
-     "title": "Axis Bank sees India growing 7.2% in FY28, expects another 50-bps rate hike",
-     "description": "Axis Bank projects India’s FY28 growth at 7.2%, inflation 5%, and another 50-bps RBI rate hike, amid mixed macro signals.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/axis-bank-sees-india-growing-72-in-fy28-expects-another-50-bps-rate-hike/article71826384.ece",
-     "entities": [
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2467
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:57:59.000000Z",
-     "title": "Nidec (NJDCY) Shares Fall 18% on Impairment and CEO Removal Reports",
-     "description": "Nidec (NJDCY) shares fell sharply after reports of a ¥1 trillion impairment and the removal of its chief executive, even though first-hal",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261152/nidec-njdcy-shares-fall-18-on-impairment-and-ceo-removal-reports",
-     "entities": [
-      {
-       "symbol": "NJDCY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.239764
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:57:07.000000Z",
-     "title": "Imperial Brands Rejects Third £38 Altria-JT Bid; Is IMBBY's Dividend Safe?",
-     "description": "Imperial Brands (IMBBY) rejected a third cash offer of £38.00 per share from Altria Group (MO) and Japan Tobacco (JAPAF), a proposal valu",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261150/imperial-brands-rejects-third-38-altriajt-bid-is-imbbys-dividend-safe",
-     "entities": [
-      {
-       "symbol": "IMBBY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.134829
-      },
-      {
-       "symbol": "IMBBF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "JAPAY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.025733
-      },
-      {
-       "symbol": "JAPAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.025733
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:56:41.000000Z",
-     "title": "Landis+Gyr (LDGYY) Plans Up to $300M Buyback, Cancels 8.49% of Share Capital",
-     "description": "Landis+Gyr Group AG (LDGYY) announced a multiyear share repurchase program of up to $300 million, running as long as three years and subje",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261149/landisgyr-ldgyy-plans-up-to-300m-buyback-cancels-849-of-share-capital",
-     "entities": [
-      {
-       "symbol": "LGYRF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "0RTL.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "LAND.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "LDGYY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.279967
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:55:54.000000Z",
-     "title": "Toro (TTC) Q4 Results and FY2027 Outlook Land Slightly Below Consensus",
-     "description": "Toro Co (NYSE: TTC) reported fourth-quarter results and issued its fiscal 2027 outlook, with adjusted EPS guidance that sits slightly unde",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261147/toro-ttc-q4-results-and-fy2027-outlook-land-slightly-below-consensus",
-     "entities": [
-      {
-       "symbol": "TTC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:55:28.000000Z",
-     "title": "BAE Systems (BAESY) Backs Fortaegis Secure Chips for Defense Drones",
-     "description": "BAE Systems (BAESY) announced a partnership with Dutch startup Fortaegis Technologies to trial secure semiconductors across several defens",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261146/bae-systems-baesy-backs-fortaegis-secure-chips-for-defense-drones",
-     "entities": [
-      {
-       "symbol": "BAESY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.489522
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-17T08:41:24.000000Z",
-     "title": "Google To Pay $1 Bln To Settle FTC Children's Privacy Charges; Agrees For AI-free Search",
-     "description": "The U.S. Federal Trade Commission or FTC announced that search engine major Google, affiliated to Alphabet Inc., has agreed to pay $1 billion to settle charges for making its super intelligence-powered Gemini service available by default for children, thus violating Children's Privacy Law.",
-     "source": "rttnews.com",
-     "url": "https://www.rttnews.com/story.aspx?Id=3723945",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
       {
        "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4063
-      },
+       "sentiment_score": 0.49305
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T16:04:41.000000Z",
+     "title": "What CEOs talked about in Q4 2026: Interest rates, cybersecurity, and superintelligence",
+     "description": "4 themes stood out in CEOs' minds in Q4 2026: 1) rate hikes, 2) AI agents and physical AI, 3) cybersecurity, and 4) superintelligence.",
+     "source": "iot-analytics.com",
+     "url": "https://iot-analytics.com/what-ceos-talked-about-in-q4-2026-interest-rates-cybersecurity-and-superintelligence/",
+     "entities": [
       {
-       "symbol": "GOOGL.BA",
+       "symbol": "WFC",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4063
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4063
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4063
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4063
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4063
+       "country": "us",
+       "sentiment_score": 0.3898
       }
      ]
     }
    ]
   ],
   "day": "2026-12-17",
-  "n": 16
+  "n": 20
  }
 }
