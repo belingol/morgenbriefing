@@ -1,177 +1,193 @@
 {
- "updated": "2026-12-16T20:24:02+00:00",
+ "updated": "2026-12-17T04:16:21+00:00",
  "scores": {
-  "ANT": 9.281,
-  "GOOG": 6.098,
-  "GM": 4.906,
-  "JBL": 4.687,
-  "COIN": 4.215,
-  "CRTO": 4.0,
-  "EC": 4.0,
-  "CMG": 3.973,
-  "SG": 3.938,
-  "KOD": 3.938,
-  "NKE": 3.701,
-  "LEN": 3.501,
-  "KMX": 3.467,
-  "CBRS": 3.25,
-  "CCL": 3.172,
-  "CNH": 2.938,
-  "BMY": 2.389,
-  "GHM": 2.382,
-  "KRYS": 2.0,
-  "APLD": 1.997,
-  "EYE": 1.978,
-  "AVPT": 1.969,
-  "MSTR": 1.969,
-  "JEF": 1.969,
-  "RDDT": 1.969,
-  "GDRX": 1.969,
-  "SLB": 1.969,
-  "MSI": 1.969,
-  "LHX": 1.969,
-  "BBW": 1.969,
-  "ATI": 1.969,
-  "ACHR": 1.969,
-  "MITSY": 1.969,
-  "RLNDF": 1.969,
-  "ARCT": 1.969,
-  "CRSP": 1.969,
-  "PFS": 1.938,
-  "SYM": 1.938,
-  "RACE": 1.938,
-  "SIBN": 1.938,
-  "ESAB": 1.938,
-  "RICK": 1.897,
-  "PATH": 1.845,
-  "TPVG": 1.843,
-  "CSTM": 1.816,
-  "GWRS": 1.752,
-  "IQ": 1.75,
-  "AMKR": 1.75,
-  "DASH": 1.75,
-  "WD": 1.75,
-  "RAND": 1.722,
-  "MANH": 1.639,
-  "GIS": 1.611,
-  "PNR": 1.512,
-  "ULS": 1.5,
-  "ADT": 1.5,
-  "LAES": 1.5,
-  "STLA": 1.5,
-  "DC": 1.5,
-  "HSY": 1.5,
-  "ADEA": 1.5,
-  "MMED": 1.5,
-  "DXCM": 1.5,
-  "IP": 1.5,
-  "PRI": 1.453,
-  "SPCX": 1.366,
-  "SA": 1.214,
-  "SDA": 1.214,
-  "PGZ": 1.064,
-  "DMB": 1.026,
-  "EPC": 1.0,
-  "NOC": 1.0,
-  "SMR": 1.0,
-  "RMNI": 1.0,
-  "OMDA": 1.0,
-  "WOLF": 1.0,
-  "REGN": 1.0,
-  "SPHR": 1.0,
-  "NVT": 1.0,
-  "KMI": 1.0,
-  "GRAL": 1.0,
-  "LDOS": 1.0,
-  "GD": 1.0,
-  "WOR": 1.0,
-  "FISV": 1.0,
-  "SPOT": 1.0,
-  "FLO": 1.0,
-  "HONA": 1.0,
-  "TTC": 1.0,
-  "LNG": 0.984,
-  "EXFY": 0.969,
-  "RVTY": 0.969,
-  "OI": 0.969,
-  "OXY": 0.969,
-  "NVAX": 0.969,
-  "IQMX": 0.969,
-  "DNZOY": 0.969,
-  "ACI": 0.969,
-  "VG": 0.969,
-  "TNGX": 0.969,
-  "BRUN": 0.969,
-  "PINS": 0.969,
-  "GKOS": 0.969,
-  "DGX": 0.969,
-  "MBX": 0.969,
-  "YTRA": 0.925,
-  "NEN": 0.919,
-  "ABSI": 0.769,
-  "MMYT": 0.75,
-  "CUVL": 0.75,
-  "BCS": 0.75,
-  "BP": 0.594,
-  "SKHY": 0.527,
-  "S": 0.525,
-  "HWM": 0.5,
-  "IREN": 0.5,
-  "STT": 0.484,
-  "DAVA": 0.469,
-  "SNDK": 0.397,
-  "BPAQF": 0.375
+  "ANT": 11.64,
+  "GOOG": 8.049,
+  "CRTO": 6.0,
+  "COIN": 5.107,
+  "EC": 5.0,
+  "SPCX": 4.683,
+  "CBRS": 3.625,
+  "GM": 3.453,
+  "KMX": 3.361,
+  "JBL": 3.344,
+  "CCL": 3.197,
+  "ABSI": 3.079,
+  "ADEA": 2.75,
+  "LDOS": 2.5,
+  "RZLT": 2.382,
+  "MSGE": 2.369,
+  "XMTR": 2.315,
+  "RCUS": 2.243,
+  "GMAB": 2.0,
+  "CMG": 1.986,
+  "ESAB": 1.969,
+  "KOD": 1.969,
+  "SIBN": 1.969,
+  "RACE": 1.969,
+  "SYM": 1.969,
+  "SG": 1.969,
+  "NFJ": 1.902,
+  "DASH": 1.875,
+  "WD": 1.875,
+  "IQ": 1.875,
+  "AMKR": 1.875,
+  "NKE": 1.851,
+  "PNR": 1.756,
+  "IP": 1.75,
+  "LEN": 1.75,
+  "DXCM": 1.75,
+  "ADT": 1.75,
+  "LAES": 1.75,
+  "HSY": 1.75,
+  "DC": 1.75,
+  "ULS": 1.75,
+  "MMED": 1.75,
+  "STLA": 1.75,
+  "ACI": 1.687,
+  "JOF": 1.533,
+  "OMDA": 1.5,
+  "EPC": 1.5,
+  "SMR": 1.5,
+  "SPHR": 1.5,
+  "FLO": 1.5,
+  "WOR": 1.5,
+  "WOLF": 1.5,
+  "SPOT": 1.5,
+  "RMNI": 1.5,
+  "NOC": 1.5,
+  "REGN": 1.5,
+  "HONA": 1.5,
+  "KMI": 1.5,
+  "GD": 1.5,
+  "FISV": 1.5,
+  "NVT": 1.5,
+  "LNG": 1.492,
+  "CNH": 1.469,
+  "NPK": 1.318,
+  "PRAA": 1.318,
+  "WK": 1.318,
+  "SKHY": 1.264,
+  "GSCCF": 1.22,
+  "GASS": 1.202,
+  "TARS": 1.202,
+  "TRC": 1.202,
+  "BMY": 1.194,
+  "GHM": 1.191,
+  "AVRX": 1.0,
+  "RGTI": 1.0,
+  "ARW": 1.0,
+  "CALC": 1.0,
+  "DKS": 1.0,
+  "TCRT": 1.0,
+  "JKHY": 1.0,
+  "ASTS": 1.0,
+  "GPI": 1.0,
+  "SLTE": 1.0,
+  "BBNX": 1.0,
+  "AMAL": 1.0,
+  "EDESY": 1.0,
+  "AN": 1.0,
+  "SIF": 1.0,
+  "RYAAY": 1.0,
+  "ASMB": 1.0,
+  "CHTR": 1.0,
+  "INFQ": 1.0,
+  "OGI": 1.0,
+  "GYRO": 1.0,
+  "GNMSF": 1.0,
+  "MTA": 1.0,
+  "KRYS": 1.0,
+  "HAPN": 1.0,
+  "IONR": 1.0,
+  "HGTY": 1.0,
+  "MCK": 1.0,
+  "APLD": 0.999,
+  "EYE": 0.989,
+  "ACHR": 0.985,
+  "AVPT": 0.985,
+  "ATI": 0.985,
+  "JEF": 0.985,
+  "LHX": 0.985,
+  "RDDT": 0.985,
+  "GDRX": 0.985,
+  "BBW": 0.985,
+  "CRSP": 0.985,
+  "ARCT": 0.985,
+  "RLNDF": 0.985,
+  "MSTR": 0.985,
+  "MITSY": 0.985,
+  "MSI": 0.985,
+  "SLB": 0.985,
+  "PFS": 0.969,
+  "RICK": 0.949,
+  "PATH": 0.922,
+  "TPVG": 0.921,
+  "CSTM": 0.908,
+  "GWRS": 0.876,
+  "RAND": 0.861,
+  "MANH": 0.82,
+  "GIS": 0.805,
+  "PRI": 0.727,
+  "SDA": 0.607,
+  "SA": 0.607,
+  "PGZ": 0.532,
+  "DMB": 0.513,
+  "TTC": 0.5,
+  "GRAL": 0.5,
+  "DGX": 0.484,
+  "OI": 0.484,
+  "VG": 0.484,
+  "TNGX": 0.484,
+  "RVTY": 0.484,
+  "BRUN": 0.484,
+  "GKOS": 0.484,
+  "OXY": 0.484,
+  "DNZOY": 0.484,
+  "EXFY": 0.484,
+  "NVAX": 0.484,
+  "PINS": 0.484,
+  "IQMX": 0.484,
+  "MBX": 0.484,
+  "YTRA": 0.463,
+  "NEN": 0.46,
+  "CUVL": 0.375,
+  "BCS": 0.375,
+  "MMYT": 0.375
  },
  "adaptive": [
   "ANT",
   "GOOG",
-  "GM",
-  "JBL",
-  "COIN",
   "CRTO",
+  "COIN",
   "EC",
-  "CMG",
-  "SG",
-  "KOD",
-  "NKE",
-  "LEN",
-  "KMX",
+  "SPCX",
   "CBRS",
+  "GM",
+  "KMX",
+  "JBL",
   "CCL",
-  "CNH",
-  "BMY",
-  "GHM",
-  "KRYS",
-  "APLD",
-  "EYE",
-  "AVPT",
-  "MSTR",
-  "JEF",
-  "RDDT",
-  "GDRX",
-  "SLB",
-  "MSI",
-  "LHX",
-  "BBW"
+  "ABSI",
+  "ADEA",
+  "LDOS",
+  "RZLT",
+  "MSGE",
+  "XMTR",
+  "RCUS",
+  "GMAB",
+  "CMG",
+  "ESAB",
+  "KOD",
+  "SIBN",
+  "RACE",
+  "SYM",
+  "SG",
+  "NFJ",
+  "DASH",
+  "WD",
+  "IQ"
  ],
  "names": {
-  "CRDO": "CREDO TECHNOLOGY GROUP HOLDI",
-  "SY": "SO-YOUNG INTERNATIONAL-ADR",
-  "IOT": "SAMSARA INC-CL A",
-  "AVAV": "AEROVIRONMENT INC",
-  "PLAY": "DAVE & BUSTER'S ENTERTAINMEN",
-  "WLY": "WILEY (JOHN) & SONS-CLASS A",
-  "PATH": "UIPATH INC - CLASS A",
-  "GWRE": "GUIDEWIRE SOFTWARE INC",
-  "AGX": "ARGAN INC",
-  "SPWH": "SPORTSMAN'S WAREHOUSE HOLDIN",
-  "SAIL": "SAILPOINT INC",
-  "IDT": "IDT CORP-CLASS B",
-  "LE": "LANDS' END INC",
-  "S": "SENTINELONE INC -CLASS A",
-  "FIZZ": "NATIONAL BEVERAGE CORP",
-  "OXM": "OXFORD INDUSTRIES INC",
-  "TTAN": "SERVICETITAN INC-A",
   "MEI": "METHODE ELECTRONICS INC",
   "NAVN": "NAVAN INC-CL A",
   "CRWD": "CrowdStrike Holdings, Inc.",
@@ -754,9 +770,171 @@
   "KRYS": "Krystal Biotech, Inc.",
   "AVPT": "AvePoint, Inc.",
   "JEF": "Jefferies Financial Group Inc",
-  "MSI": "Motorola Solutions Inc"
+  "MSI": "Motorola Solutions Inc",
+  "ABSI": "Absci Corp",
+  "ADEA": "Adeia Inc.",
+  "LDOS": "Leidos Holdings, Inc.",
+  "RZLT": "Rezolute, Inc.",
+  "MSGE": "Madison Square Garden Entertainment Corp",
+  "XMTR": "Xometry, Inc.",
+  "RCUS": "Arcus Biosciences, Inc.",
+  "ESAB": "ESAB Corp",
+  "SIBN": "SI-BONE, Inc.",
+  "RACE": "Ferrari NV",
+  "SYM": "Symbotic Inc.",
+  "WD": "Walker & Dunlop Inc",
+  "IQ": "iQIYI Inc",
+  "WS": "Worthington Steel Inc",
+  "MLEC": "Moolec Science SA",
+  "TRCK": "Track Group Inc",
+  "VPLM": "Voip-Pal.Com Inc"
  },
  "earn": {
+  "LEN": {
+   "t": 1797480981,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.93,
+     "e": 0.9682,
+     "s": -3.95
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.24,
+     "e": 1.254,
+     "s": -1.12
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.19,
+     "e": 1.3108,
+     "s": -9.22
+    },
+    {
+     "p": "2026-12-31",
+     "a": 0.79,
+     "e": 1.4935,
+     "s": -47.1
+    }
+   ]
+  },
+  "MLKN": {
+   "t": 1797480981,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.43,
+     "e": 0.459,
+     "s": -6.32
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.55,
+     "e": 0.5253,
+     "s": 4.7
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.42,
+     "e": 0.3621,
+     "s": 15.99
+    },
+    {
+     "p": "2026-12-31",
+     "a": 0.43,
+     "e": 0.4641,
+     "s": -7.35
+    }
+   ]
+  },
+  "CCL": {
+   "t": 1797480981,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.34,
+     "e": 0.2478,
+     "s": 37.21
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.2,
+     "e": 0.1864,
+     "s": 7.3
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.41,
+     "e": 0.3496,
+     "s": 17.28
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.43,
+     "e": 1.3694,
+     "s": 4.43
+    }
+   ]
+  },
+  "DRI": {
+   "t": 1797480981,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 2.08,
+     "e": 2.1235,
+     "s": -2.05
+    },
+    {
+     "p": "2026-03-31",
+     "a": 2.95,
+     "e": 2.9738,
+     "s": -0.8
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.66,
+     "e": 3.6697,
+     "s": -0.26
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.05,
+     "e": 2.0756,
+     "s": -1.23
+    }
+   ]
+  },
+  "WS": {
+   "t": 1797480981,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.38,
+     "e": 0.4017,
+     "s": -5.4
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.27,
+     "e": 0.4429,
+     "s": -39.04
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.74,
+     "e": 0.7725,
+     "s": -4.21
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.57,
+     "e": 0.7004,
+     "s": -18.62
+    }
+   ]
+  },
   "JBL": {
    "t": 1797434705,
    "h": [
@@ -1076,64 +1254,6 @@
     }
    ]
   },
-  "LEN": {
-   "t": 1797308174,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.93,
-     "e": 2.2371,
-     "s": -13.73
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.93,
-     "e": 0.9682,
-     "s": -3.95
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.24,
-     "e": 1.254,
-     "s": -1.12
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.19,
-     "e": 1.3108,
-     "s": -9.22
-    }
-   ]
-  },
-  "MLKN": {
-   "t": 1797308174,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.43,
-     "e": 0.4148,
-     "s": 3.66
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.43,
-     "e": 0.459,
-     "s": -6.32
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.55,
-     "e": 0.5253,
-     "s": 4.7
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.42,
-     "e": 0.3621,
-     "s": 15.99
-    }
-   ]
-  },
   "ZDGE": {
    "t": 1797281699,
    "h": [
@@ -1218,64 +1338,6 @@
      "a": 1.33,
      "e": 1.3215,
      "s": 0.64
-    }
-   ]
-  },
-  "CCL": {
-   "t": 1797048963,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.34,
-     "e": 0.2478,
-     "s": 37.21
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.2,
-     "e": 0.1864,
-     "s": 7.3
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.41,
-     "e": 0.3496,
-     "s": 17.28
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.43,
-     "e": 1.3694,
-     "s": 4.43
-    }
-   ]
-  },
-  "DRI": {
-   "t": 1797048963,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 2.08,
-     "e": 2.1235,
-     "s": -2.05
-    },
-    {
-     "p": "2026-03-31",
-     "a": 2.95,
-     "e": 2.9738,
-     "s": -0.8
-    },
-    {
-     "p": "2026-06-30",
-     "a": 3.66,
-     "e": 3.6697,
-     "s": -0.26
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.05,
-     "e": 2.0756,
-     "s": -1.23
     }
    ]
   },
@@ -2864,7 +2926,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-16T20:24:02+00:00",
+  "t": "2026-12-17T04:16:21+00:00",
   "a": [
    [
     "watch",
@@ -2880,6 +2942,24 @@
        "type": "equity",
        "country": "ch",
        "sentiment_score": 0.521467
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-16T22:38:14.000000Z",
+     "title": "SK hynix (SKHY)'s True Worth: A Complete Analysis of Its Market Value",
+     "description": "SK hynix Inc (SKHY) has experienced a notable daily gain of 9.27%, yet the stock has declined 25.68% over the past three months. With an Earnings Per…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260387/sk-hynix-skhys-true-worth-a-complete-analysis-of-its-market-value",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.715255
       }
      ]
     }
@@ -2923,17 +3003,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-16T00:46:57.000000Z",
-     "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-     "description": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&P 500 neared erasing gains, while Nasdaq stayed below its October peak. Treasury yields hovered ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
+     "published_at": "2026-12-16T22:39:36.000000Z",
+     "title": "ASE Technology Holding Co (ASX)'s True Worth: A Complete Analysis of Its Market Value",
+     "description": "ASE Technology Holding Co Ltd (ASX) has captured investor attention with a striking daily gain of 8.02%, yet the stock has declined 18% over the past…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260390/ase-technology-holding-co-asxs-true-worth-a-complete-analysis-of-its-market-value",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "3711.TW",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.5574
+       "country": "tw",
+       "sentiment_score": 0.33525
       }
      ]
     }
@@ -2975,64 +3055,28 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-16T17:11:35.000000Z",
-     "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
-     "description": "Sensex drops 1.09%; weakness in microfinance segment adds to concerns",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
-     "entities": [
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7506
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4939
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-16T19:31:50.000000Z",
-     "title": "Graham Corporation (GHM) Presents at Northland Growth Conference - Slideshow",
-     "description": "2026-12-16. The following slide deck was published by Graham Corporation in conjunction with this event.",
+     "published_at": "2026-12-17T03:03:33.000000Z",
+     "title": "Genmab A/S (GMAB) R&D Update: Epcoritamab Data and Late-Stage Program Execution - Slideshow",
+     "description": "2026-12-16. The following slide deck was published by Genmab A/S in conjunction with this event.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978407-graham-corporation-ghm-presents-at-northland-growth-conference-slideshow",
+     "url": "https://seekingalpha.com/article/4978481-genmab-a-s-gmab-r-and-d-update-epcoritamab-data-and-late-stage-program-execution-slideshow",
      "entities": [
       {
-       "symbol": "GHM",
+       "symbol": "GMAB",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-16T19:30:47.000000Z",
-     "title": "The Toro Company 2026 Q4 - Results - Earnings Call Presentation",
-     "description": "2026-12-16. The following slide deck was published by The Toro Company in conjunction with their 2026 Q4 earnings call.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978405-the-toro-company-2026-q4-results-earnings-call-presentation",
-     "entities": [
+       "sentiment_score": 0
+      },
       {
-       "symbol": "TTC",
+       "symbol": "GMABN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GNMSF",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
@@ -3043,23 +3087,305 @@
    [
     "discover",
     {
-     "published_at": "2026-12-16T19:29:55.000000Z",
-     "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease Transcript",
-     "description": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease December 16, 2026 8:30 AM ESTCompany...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978341-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
+     "published_at": "2026-12-17T02:56:03.000000Z",
+     "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
+     "description": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but bookings and forecast changes will matte",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
      "entities": [
       {
-       "symbol": "KRYS",
+       "symbol": "C",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:49:53.000000Z",
+     "title": "Elders Limited (EDESY) Shareholder/Analyst Call Transcript",
+     "description": "Elders Limited (EDESY) Shareholder/Analyst Call December 16, 2026 5:30 PM ESTCompany ParticipantsGlenn DavisRené Dedoncker - Group Chief Executive...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978457-elders-limited-edesy-shareholder-analyst-call-transcript",
+     "entities": [
+      {
+       "symbol": "ELD.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.495025
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:33:03.000000Z",
+     "title": "TOWERVVIEW LLC Adds 1,000 Shares of Gyrodyne LLC (GYRO) at $4.35 per Share",
+     "description": "TOWERVIEW LLC (Trades, Portfolio) executed a modest addition to its existing stake in Gyrodyne LLC (GYRO), purchasing 1,000 shares at $4.35 pe",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260764/towervview-llc-adds-1000-shares-of-gyrodyne-llc-gyro-at-435-per-share",
+     "entities": [
+      {
+       "symbol": "GASS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "ACI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "TRC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:32:35.000000Z",
+     "title": "Topline Capital Management, LLC Buys SIFCO Industries Inc (SIF) -- Shares Look 189% Overvalued on GF Value",
+     "description": "Topline Capital Management, LLC (Trades, Portfolio) has increased its position in SIFCO Industries Inc (SIF), according to a recent 13DG filing. On…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260763/topline-capital-management-llc-buys-sifco-industries-inc-sif-shares-look-189-overvalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "PRAA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "WK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "NPK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:32:07.000000Z",
+     "title": "Saba Capital Management, L.P. Adds 23,309 Shares of Japan Smaller Capitalization Fund Inc (JOF)",
+     "description": "A Closer Look at the Latest 13DG Filing Saba Capital Management, L.P. (Trades, Portfolio) has reported an increase in its position in Japan Smaller…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260762/saba-capital-management-lp-adds-23309-shares-of-japan-smaller-capitalization-fund-inc-jof",
+     "entities": [
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "JOF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.533067
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:31:42.000000Z",
+     "title": "GILEAD SCIENCES, INC. Trims Arcus Biosciences Inc (RCUS) Stake -- Shares Look 226% Overvalued on GF Value",
+     "description": "GILEAD SCIENCES, INC. (Trades, Portfolio) reduced its position in Arcus Biosciences Inc (RCUS) on Dec. 14, 2026, selling 5,896,226 shares at $16.96 per…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260761/gilead-sciences-inc-trims-arcus-biosciences-inc-rcus-stake-shares-look-226-overvalued-on-gf-value",
+     "entities": [
+      {
+       "symbol": "ASMB",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "GILD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.334983
+      },
+      {
+       "symbol": "RCUS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2429
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:30:31.000000Z",
+     "title": "TANG CAPITAL MANAGEMENT LLC Trims Slate Medicines Inc (SLTE) Stake -- Shares Trade 99% Below GF Value",
+     "description": "TANG CAPITAL MANAGEMENT LLC (Trades, Portfolio) reduced its position in Slate Medicines Inc (SLTE) on 2026-12-14, a transaction disclosed in the current…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260759/tang-capital-management-llc-trims-slate-medicines-inc-slte-stake-shares-trade-99-below-gf-value",
+     "entities": [
+      {
+       "symbol": "TARS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:30:22.000000Z",
+     "title": "Rezolute, Inc. (RZLT) Discusses Phase 3 upLIFT Results for Ersodetug in Tumor Hyperinsulinism - Slideshow",
+     "description": "2026-12-16. The following slide deck was published by Rezolute, Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978477-rezolute-inc-rzlt-discusses-phase-3-uplift-results-for-ersodetug-in-tumor-hyperinsulinism",
+     "entities": [
+      {
+       "symbol": "RZLT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:24:37.000000Z",
+     "title": "8th Pay Commission: JPMorgan sees 23.55% pay hike, Morgan Stanley projects 10-20%; what employees can expect in arrears",
+     "description": "JPMorgan and Morgan Stanley differ on the 8th Pay Commission's salary hike estimates, projecting a 23.55% and 10-20% increase, respectively. Both expect substantial arrears, with payouts potentially spread across FY28 and FY29.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-jpmorgan-sees-23-55-pay-hike-morgan-stanley-projects-10-20-what-employees-can-expect-in-arrears-11797470305080.html",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.15142
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:22:39.000000Z",
+     "title": "Chalice Mining Upgrades Potential Scale of Kestrel Copper-Gold Discovery with Gravity Survey",
+     "description": "Chalice Mining upgrades Kestrel copper-gold potential after gravity survey reveals a 1.5km magnetic anomaly and multiple new targets.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/chalice-mining-upgrades-potential-scale-of-kestrel-copper-gold-discovery-with-gravity-survey",
+     "entities": [
+      {
+       "symbol": "CHN.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.148
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:19:53.000000Z",
+     "title": "ioneer Ltd (IONR) Shareholder/Analyst Call Transcript",
+     "description": "ioneer Ltd (IONR) Shareholder/Analyst Call December 16, 2026 5:00 PM ESTCompany ParticipantsBernard Rowe - MD, CEO & Executive...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978450-ioneer-ltd-ionr-shareholder-analyst-call-transcript",
+     "entities": [
+      {
+       "symbol": "GSCCF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2202
+      },
+      {
+       "symbol": "INR.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.2202
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:11:29.000000Z",
+     "title": "Director Quentin Dolan Sells 13,077 Shares of Madison Square Garden Entertainment Corp (MSGE)",
+     "description": "Quentin Dolan, a Director at Madison Square Garden Entertainment Corp (MSGE), sold 13,077 shares of the company on 2026-12-14, according to a recent SEC…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260751/director-quentin-dolan-sells-13077-shares-of-madison-square-garden-entertainment-corp-msge",
+     "entities": [
+      {
+       "symbol": "MSGE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.369373
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:10:16.000000Z",
+     "title": "Director Houten Van Buys 50,000 Shares of Absci Corp (ABSI)",
+     "description": "In a recent regulatory filing, Houten Van, a Director at Absci Corp (ABSI), reported the purchase of 50,000 shares of the company. The transaction…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260747/director-houten-van-buys-50000-shares-of-absci-corp-absi",
+     "entities": [
+      {
+       "symbol": "ABSI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6946
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-17T02:09:42.000000Z",
+     "title": "Xometry Inc (XMTR) CEO Sanjeev Sahni Sells 1,500 Shares",
+     "description": "Sanjeev Sahni, Chief Executive Officer of Xometry Inc (XMTR), sold 1,500 shares of the company on 2026-12-14, according to a recent SEC Filing. Following…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9260745/xometry-inc-xmtr-ceo-sanjeev-sahni-sells-1500-shares",
+     "entities": [
+      {
+       "symbol": "XMTR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.314509
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-16",
-  "n": 20
+  "day": "2026-12-17",
+  "n": 8
  }
 }
