@@ -1,197 +1,165 @@
 {
- "updated": "2026-12-18T10:34:50+00:00",
+ "updated": "2026-12-18T16:52:58+00:00",
  "scores": {
-  "MRNA": 9.75,
-  "ANT": 8.477,
-  "SPCX": 6.168,
-  "GOOG": 5.753,
-  "WOLF": 5.219,
-  "SNDK": 5.125,
-  "CRTO": 4.875,
-  "CBRS": 4.601,
-  "COIN": 3.82,
-  "SKHY": 3.454,
-  "EC": 3.312,
-  "IAM": 3.25,
-  "CCL": 3.221,
-  "ABSI": 2.883,
-  "KTOS": 2.811,
-  "VSEC": 2.52,
-  "HAS": 2.5,
-  "GM": 2.341,
-  "TTC": 2.237,
-  "LNG": 2.093,
-  "JBL": 2.084,
-  "CMG": 1.999,
-  "REGN": 1.969,
-  "ASTS": 1.938,
-  "DLO": 1.875,
-  "PLAY": 1.875,
-  "BEPC": 1.875,
-  "OUST": 1.875,
-  "APO": 1.875,
-  "R": 1.75,
-  "BMO": 1.75,
-  "CIHHF": 1.75,
-  "SON": 1.75,
-  "PTCT": 1.75,
-  "AD": 1.75,
-  "AEIS": 1.75,
-  "VTRS": 1.75,
-  "CCEP": 1.75,
-  "SCFR": 1.75,
-  "PALI": 1.75,
-  "SRPT": 1.75,
-  "BGSI": 1.75,
-  "CMI": 1.75,
-  "DOGZ": 1.75,
-  "TWST": 1.75,
-  "EW": 1.75,
-  "IREN": 1.75,
-  "SHEL": 1.75,
-  "QTEX": 1.75,
-  "RPC": 1.75,
-  "INUV": 1.75,
-  "P": 1.75,
-  "FDS": 1.75,
-  "MCQEF": 1.681,
-  "MQBKY": 1.681,
-  "LEN": 1.61,
-  "BHP": 1.557,
-  "BHPBF": 1.557,
-  "BBL": 1.557,
-  "BHPLF": 1.557,
-  "CBAUF": 1.557,
-  "CMWAY": 1.557,
-  "RHI": 1.5,
-  "GEHC": 1.5,
-  "APLD": 1.5,
-  "CVV": 1.5,
-  "MSTR": 1.5,
-  "EMBC": 1.5,
-  "CART": 1.5,
-  "CPK": 1.5,
-  "CGC": 1.5,
-  "GILT": 1.5,
-  "DSP": 1.5,
-  "CTKB": 1.5,
-  "GRAL": 1.5,
-  "CBOE": 1.5,
-  "RDDT": 1.5,
-  "AFRM": 1.5,
-  "OWL": 1.463,
-  "ADEA": 1.422,
-  "ELVUF": 1.408,
-  "LDOS": 1.406,
-  "DOLE": 1.382,
-  "ULS": 1.359,
-  "XPEL": 1.251,
-  "RLAY": 1.236,
-  "SNANF": 1.204,
-  "SBKFF": 1.18,
-  "IMVT": 1.157,
-  "LFST": 1.14,
-  "ABNB": 1.133,
-  "XRX": 1.0,
-  "CMPX": 1.0,
-  "PAYX": 1.0,
-  "RPD": 1.0,
-  "EYPT": 1.0,
-  "TTD": 1.0,
-  "GMAB": 1.0,
-  "NDAQ": 1.0,
-  "CATL": 1.0,
-  "RNA": 1.0,
-  "UPB": 1.0,
-  "FCEL": 1.0,
-  "VEDL": 0.903,
-  "TROX": 0.875,
-  "BL": 0.875,
-  "GL": 0.875,
-  "KMX": 0.821,
-  "GBL": 0.67,
-  "IVZ": 0.613,
-  "CMPS": 0.5,
-  "LIF": 0.5,
-  "PNR": 0.485,
-  "ADT": 0.484,
-  "IP": 0.484,
-  "HSY": 0.484,
-  "MMED": 0.484,
-  "DXCM": 0.484,
-  "STLA": 0.484,
-  "HONA": 0.469,
-  "NVT": 0.469,
-  "SMR": 0.469,
-  "GD": 0.469,
-  "NOC": 0.469,
-  "KMI": 0.469,
-  "RMNI": 0.469,
-  "FISV": 0.469,
-  "EPC": 0.469,
-  "SPHR": 0.469,
-  "OMDA": 0.469,
-  "WOR": 0.469,
-  "FLO": 0.469,
-  "SPOT": 0.469,
-  "AMAL": 0.438,
-  "INFQ": 0.438,
-  "MCK": 0.438,
-  "GPI": 0.438,
-  "HAPN": 0.438,
-  "MTA": 0.438,
-  "DKS": 0.438,
-  "CALC": 0.438,
-  "BBNX": 0.438,
-  "TCRT": 0.438,
-  "HGTY": 0.438,
-  "AVRX": 0.438,
-  "AN": 0.438,
-  "JKHY": 0.438,
-  "ARW": 0.438,
-  "CHTR": 0.438,
-  "RYAAY": 0.438,
-  "WMB": 0.429,
-  "BAESY": 0.311
+  "MRNA": 10.875,
+  "WOLF": 6.61,
+  "ANT": 6.239,
+  "SKHY": 5.727,
+  "SNDK": 5.562,
+  "GOOG": 4.877,
+  "CRTO": 4.438,
+  "CBRS": 4.3,
+  "SPCX": 4.084,
+  "IAM": 3.625,
+  "CCL": 3.222,
+  "COIN": 2.91,
+  "APLD": 2.75,
+  "FCEL": 2.5,
+  "ABSI": 2.442,
+  "HAS": 2.25,
+  "STLA": 2.242,
+  "GM": 2.171,
+  "JBL": 2.042,
+  "NBTX": 2.0,
+  "REGN": 1.985,
+  "ASTS": 1.969,
+  "PTCT": 1.875,
+  "SCFR": 1.875,
+  "BMO": 1.875,
+  "TWST": 1.875,
+  "CMI": 1.875,
+  "AD": 1.875,
+  "R": 1.875,
+  "FDS": 1.875,
+  "PALI": 1.875,
+  "EW": 1.875,
+  "SHEL": 1.875,
+  "INUV": 1.875,
+  "BGSI": 1.875,
+  "DOGZ": 1.875,
+  "P": 1.875,
+  "AEIS": 1.875,
+  "SRPT": 1.875,
+  "RPC": 1.875,
+  "VTRS": 1.875,
+  "SON": 1.875,
+  "LEN": 1.805,
+  "AFRM": 1.75,
+  "GEHC": 1.75,
+  "CTKB": 1.75,
+  "DSP": 1.75,
+  "GILT": 1.75,
+  "EMBC": 1.75,
+  "RDDT": 1.75,
+  "CBOE": 1.75,
+  "GRAL": 1.75,
+  "CVV": 1.75,
+  "CGC": 1.75,
+  "RHI": 1.75,
+  "CART": 1.75,
+  "CPK": 1.75,
+  "EC": 1.656,
+  "TTD": 1.5,
+  "EYPT": 1.5,
+  "UPB": 1.5,
+  "CATL": 1.5,
+  "RNA": 1.5,
+  "XRX": 1.5,
+  "CMPX": 1.5,
+  "RPD": 1.5,
+  "GMAB": 1.5,
+  "PAYX": 1.5,
+  "KTOS": 1.405,
+  "VSEC": 1.26,
+  "SPOT": 1.234,
+  "TTC": 1.119,
+  "LNG": 1.046,
+  "FSLY": 1.0,
+  "LVCC": 1.0,
+  "DGXX": 1.0,
+  "ACHR": 1.0,
+  "DETX": 1.0,
+  "HHH": 1.0,
+  "NKE": 1.0,
+  "SHAZ": 1.0,
+  "CAN": 1.0,
+  "CMG": 1.0,
+  "DRI": 1.0,
+  "PCG": 1.0,
+  "MKTX": 1.0,
+  "BEPC": 0.938,
+  "PLAY": 0.938,
+  "OUST": 0.938,
+  "APO": 0.938,
+  "DLO": 0.938,
+  "CCEP": 0.875,
+  "IREN": 0.875,
+  "QTEX": 0.875,
+  "CIHHF": 0.875,
+  "MCQEF": 0.841,
+  "MQBKY": 0.841,
+  "CMWAY": 0.778,
+  "BHP": 0.778,
+  "BBL": 0.778,
+  "CBAUF": 0.778,
+  "BHPBF": 0.778,
+  "BHPLF": 0.778,
+  "MSTR": 0.75,
+  "OWL": 0.732,
+  "ADEA": 0.711,
+  "ELVUF": 0.704,
+  "LDOS": 0.703,
+  "DOLE": 0.691,
+  "ULS": 0.679,
+  "XPEL": 0.625,
+  "RLAY": 0.618,
+  "SNANF": 0.602,
+  "SBKFF": 0.59,
+  "IMVT": 0.579,
+  "LFST": 0.57,
+  "ABNB": 0.567,
+  "NDAQ": 0.5,
+  "VEDL": 0.452,
+  "BL": 0.438,
+  "GL": 0.438,
+  "TROX": 0.438,
+  "KMX": 0.41,
+  "GBL": 0.335,
+  "IVZ": 0.306
  },
  "adaptive": [
   "MRNA",
-  "ANT",
-  "SPCX",
-  "GOOG",
   "WOLF",
+  "ANT",
+  "SKHY",
   "SNDK",
+  "GOOG",
   "CRTO",
   "CBRS",
-  "COIN",
-  "SKHY",
-  "EC",
+  "SPCX",
   "IAM",
   "CCL",
+  "COIN",
+  "APLD",
+  "FCEL",
   "ABSI",
-  "KTOS",
-  "VSEC",
   "HAS",
+  "STLA",
   "GM",
-  "TTC",
-  "LNG",
   "JBL",
-  "CMG",
+  "NBTX",
   "REGN",
   "ASTS",
-  "DLO",
-  "PLAY",
-  "BEPC",
-  "OUST",
-  "APO",
-  "R"
+  "PTCT",
+  "SCFR",
+  "BMO",
+  "TWST",
+  "CMI",
+  "AD",
+  "R",
+  "FDS"
  ],
  "names": {
-  "IVZ": "Invesco Ltd",
-  "TPG": "TPG Inc",
-  "CHKP": "Check Point Software Technologies Ltd.",
-  "RBRK": "Rubrik, Inc.",
-  "SRE": "Sempra",
   "NIO": "NIO Inc.",
   "MRVL": "Marvell Technology, Inc.",
   "PVH": "PVH Corp.",
@@ -786,9 +754,101 @@
   "VSEC": "VSE Corp",
   "HAS": "Hasbro, Inc.",
   "PLAY": "Dave & Buster's Entertainment, Inc.",
-  "R": "Ryder System, Inc."
+  "R": "Ryder System, Inc.",
+  "NBTX": "Nanobiotix SA",
+  "PTCT": "PTC Therapeutics, Inc.",
+  "SCFR": "Security First International Holdings Inc",
+  "BMO": "Bank of Montreal",
+  "TWST": "Twist Bioscience Corporation"
  },
  "earn": {
+  "CCL": {
+   "t": 1797612778,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 0.2,
+     "e": 0.1864,
+     "s": 7.3
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.41,
+     "e": 0.3496,
+     "s": 17.28
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.43,
+     "e": 1.3694,
+     "s": 4.43
+    },
+    {
+     "p": "2026-12-31",
+     "a": 0.24,
+     "e": 0.224,
+     "s": 7.14
+    }
+   ]
+  },
+  "DRI": {
+   "t": 1797612778,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 2.95,
+     "e": 2.9738,
+     "s": -0.8
+    },
+    {
+     "p": "2026-06-30",
+     "a": 3.66,
+     "e": 3.6697,
+     "s": -0.26
+    },
+    {
+     "p": "2026-09-30",
+     "a": 2.05,
+     "e": 2.0756,
+     "s": -1.23
+    },
+    {
+     "p": "2027-06-30",
+     "a": 2.21,
+     "e": 2.283,
+     "s": -3.2
+    }
+   ]
+  },
+  "FDS": {
+   "t": 1797612778,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 4.46,
+     "e": 4.4193,
+     "s": 0.92
+    },
+    {
+     "p": "2026-06-30",
+     "a": 4.53,
+     "e": 4.5014,
+     "s": 0.64
+    },
+    {
+     "p": "2026-09-30",
+     "a": 4.52,
+     "e": 4.3779,
+     "s": 3.25
+    },
+    {
+     "p": "2026-12-31",
+     "a": 5.25,
+     "e": 5.0447,
+     "s": 4.07
+    }
+   ]
+  },
   "MU": {
    "t": 1797567360,
    "h": [
@@ -960,64 +1020,6 @@
      "a": 0.43,
      "e": 0.4641,
      "s": -7.35
-    }
-   ]
-  },
-  "CCL": {
-   "t": 1797480981,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.34,
-     "e": 0.2478,
-     "s": 37.21
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.2,
-     "e": 0.1864,
-     "s": 7.3
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.41,
-     "e": 0.3496,
-     "s": 17.28
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.43,
-     "e": 1.3694,
-     "s": 4.43
-    }
-   ]
-  },
-  "DRI": {
-   "t": 1797480981,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 2.08,
-     "e": 2.1235,
-     "s": -2.05
-    },
-    {
-     "p": "2026-03-31",
-     "a": 2.95,
-     "e": 2.9738,
-     "s": -0.8
-    },
-    {
-     "p": "2026-06-30",
-     "a": 3.66,
-     "e": 3.6697,
-     "s": -0.26
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.05,
-     "e": 2.0756,
-     "s": -1.23
     }
    ]
   },
@@ -1366,35 +1368,6 @@
      "a": -0.93,
      "e": -0.6895,
      "s": -34.88
-    }
-   ]
-  },
-  "FDS": {
-   "t": 1797022529,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 4.51,
-     "e": 4.4122,
-     "s": 2.22
-    },
-    {
-     "p": "2026-03-31",
-     "a": 4.46,
-     "e": 4.4193,
-     "s": 0.92
-    },
-    {
-     "p": "2026-06-30",
-     "a": 4.53,
-     "e": 4.5014,
-     "s": 0.64
-    },
-    {
-     "p": "2026-09-30",
-     "a": 4.52,
-     "e": 4.3779,
-     "s": 3.25
     }
    ]
   },
@@ -2925,8 +2898,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-18T10:34:50+00:00",
+  "t": "2026-12-18T16:52:58+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-18T11:07:15.000000Z",
+     "title": "Tech Sector Slump and Semiconductor Weakness Weigh on Markets Ahead of the Weekend",
+     "description": "U.S. stock futures and premarket activity indicate a cautious start to the final trading session of the week, Friday, December 18th, 2026. Investors are",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-slump-and-semiconductor-weakness-weigh-on-markets-ahead-of-the-weekend/76455/",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2948,17 +2939,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-17T10:00:37.000000Z",
-     "title": "China Merchants Bank Co Ltd's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Chinese Banking Leader China Merchants Bank Co Ltd (CIHHF) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9261169/china-merchants-bank-co-ltds-dividend-analysis",
+     "published_at": "2026-12-18T13:19:03.000000Z",
+     "title": "Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors",
+     "description": "India to raise public sector banks' foreign investment cap to 49% and mandating at least one woman director via Banking Corporate Governance Reforms Bill.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/govt-plans-to-raise-foreign-investment-cap-in-sbi-11-psbs-to-49-mandate-woman-directors/article71831170.ece",
      "entities": [
       {
-       "symbol": "600036.SS",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "cn",
-       "sentiment_score": 0.485057
+       "country": "in",
+       "sentiment_score": 0.075433
       }
      ]
     }
@@ -2966,17 +2957,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-17T05:08:13.000000Z",
-     "title": "Global Markets Rally as SpaceX Eases Share Lock-Up; Trump Vetoes Epstein Bill",
-     "description": "SpaceX (SPCX) announced that Goldman Sachs & Co. LLC has waived lock-up restrictions on Elon Musk’s Class A common stock. This waiver, effective December",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-rally-as-spacex-eases-share-lock-up-trump-vetoes-epstein-bill/76384/",
+     "published_at": "2026-12-18T12:21:01.000000Z",
+     "title": "Energy Edits Newsletter for December 18, 2026",
+     "description": "Energy Edits December 18, 2026: India's trade wins, EU-US deals, clean tech boosts, energy policy shifts, and climate/industry highlights.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/newsletter/bl-energy/energy-edits-newsletter-for-december-18-2026/article71831195.ece",
      "entities": [
       {
-       "symbol": "2454.TW",
+       "symbol": "RELIANCE.NS",
        "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.7906
+       "country": "in",
+       "sentiment_score": -0.5859
       }
      ]
     }
@@ -2984,59 +2975,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-18T07:30:10.000000Z",
-     "title": "Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL",
-     "description": "Sun Pharma Share Price: At 12:28 PM on Friday, Sun Pharma's market cap stood at ₹5.2 trillion, while HUL's market cap was at ₹5.06 trillion, the BSE data shows.",
+     "published_at": "2026-12-18T11:24:10.000000Z",
+     "title": "Centre lists six Bills for Winter Session; Congress opposes banking reforms",
+     "description": "Parliament's Winter Session will have seven sittings until December 30, with the Congress opposing a proposed hike in the foreign investment ceiling for public sector banks",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/sun-pharma-surges-5-hits-new-high-market-cap-crosses-5-trn-beats-hul-126121800389_1.html",
-     "entities": [
-      {
-       "symbol": "HINDUNILVR.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "SUNPHARMA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-18T06:04:28.000000Z",
-     "title": "'What Was The Need For The High Court To Make Observations About Mallya?'",
-     "description": "The Supreme Court stayed a Karnataka high court order asking banks to consider closing loan-recovery proceedings against Vijay Mallya.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/what-was-the-need-for-the-high-court-to-make-observations-about-mallya/20261218.htm",
+     "url": "https://www.business-standard.com/politics/centre-lists-six-bills-for-winter-session-including-banking-law-reforms-126121800782_1.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5574
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-18T05:30:00.000000Z",
-     "title": "FD interest rates rise: Have Rs 10 lakh to invest? How much interest can you earn at 8% rate in 5-year FD?",
-     "description": "With banks revising fixed deposit rates, investors are weighing the potential returns on Rs 10 lakh. Quarterly compounding can build interest more substantially over five years than over one year, with rates of 6.50% to 8% producing roughly Rs 3.80 lakh to Rs 4.86 lakh in interest.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/wealth/invest/fd-interest-rates-rise-have-rs-10-lakh-to-invest-how-much-interest-can-you-earn-at-8-rate-in-5-year-fd/articleshow/136787204.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7465
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -3044,23 +2993,53 @@
    [
     "discover",
     {
-     "published_at": "2026-12-18T09:38:17.000000Z",
-     "title": "Tech Stocks and Global Markets Retreat as Central Banks Signal Persistence",
-     "description": "The semiconductor industry saw a sharp reversal in early premarket trading on Friday, December 18, following the release of Micron Technology's (MU)",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-stocks-and-global-markets-retreat-as-central-banks-signal-persistence/76452/",
+     "published_at": "2026-12-18T16:12:43.000000Z",
+     "title": "AMD: A $300 Billion AI Reckoning Is Coming",
+     "description": "The bear case on AMD: AI spending durability and financing concerns threaten demand; Oracle and Micron commentary points to a $300 billion reckoning.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979023-amd-a-300-billion-ai-reckoning-is-coming",
      "entities": [
+      {
+       "symbol": "AMD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T16:08:15.000000Z",
+     "title": "US Markets Rally as Senate Passes Landmark 2026 Farm Bill",
+     "description": "US stocks continued their upward trajectory on Friday, December 18, 2026, as the S&P 500 (SPY) and Nasdaq 100 (QQQ) built on momentum from the best",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
+     "entities": [
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0516
+      },
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5719
+       "sentiment_score": -0.4854
+      },
+      {
+       "symbol": "MSFT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0516
       },
       {
        "symbol": "MU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.2263
+       "sentiment_score": -0.0516
       }
      ]
     }
@@ -3068,551 +3047,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-18T09:11:53.000000Z",
-     "title": "Kratos: The Growth Opportunity Is Real, But Execution Matters",
-     "description": "The bull case for Kratos (KTOS) stock: targeting $700 million in 2027 hypersonics revenue; bookings hit $1.037 billion amid negative free cash flow.",
+     "published_at": "2026-12-18T15:59:02.000000Z",
+     "title": "Micron: First Disappointment Of Many (Rating Downgrade)",
+     "description": "Micron faces flat 87% gross margins, rising fab start-up costs, slower pricing gains and a softer NAND tightness outlook. MU stock trades at 4.91x forward earnings.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978913-kratos-growth-opportunity-is-real-but-execution-matters",
+     "url": "https://seekingalpha.com/article/4979018-micron-first-disappointment-of-many-rating-downgrade",
      "entities": [
       {
-       "symbol": "0JS0.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8107
-      },
-      {
-       "symbol": "KTOS",
+       "symbol": "MU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8107
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T09:04:51.000000Z",
-     "title": "Parliament winter session begins on December 21: What to expect? List of bills likely to be tabled",
-     "description": "The Rajya Sabha is likely to take up six new Bills during its 272nd Winter Session, according to the Parliamentary Bulletin on Government Legislative and Other Business. Here's full list of the bills, and what to expect from the Opposition's side.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/news/india/parliaments-winter-session-begins-on-december-21-what-to-expect-list-of-bills-likely-to-be-tabled-11797583399938.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T09:00:54.000000Z",
-     "title": "Zee inducts 12 senior leaders, expands ‘GameChangers’ cohort",
-     "description": "Zee expands its GameChangers with 12 senior leaders to accelerate a tech-driven, attention-led strategy across Movies, Zee5, and Studios.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/zee-inducts-12-senior-leaders-expands-gamechangers-cohort/article71830383.ece",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T08:42:07.000000Z",
-     "title": "Lam Research: Strong Fundamentals And Sinking Share Price Converge To A Buy (Rating Upgrade)",
-     "description": "The bull case for Lam Research (LRCX): shares below $200 trade at roughly 19x estimated fiscal 2027 earnings, and expects WFE to exceed $200 billion in 2027.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978906-lam-research-corp-strong-fundamentals-and-sinking-share-price-converge-to-buy",
-     "entities": [
-      {
-       "symbol": "LRCX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7211
-      },
-      {
-       "symbol": "LAR.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7211
-      },
-      {
-       "symbol": "LRCX.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.7211
-      },
-      {
-       "symbol": "0JT5.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.7211
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T08:28:46.000000Z",
-     "title": "Dole plc: The Setup For A Stronger 2027 Is Taking Shape",
-     "description": "The bull case for Dole stock: 2026 adjusted EBITDA guidance is $380 million-$390 million, and European repricing could support 2027 margin recovery.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978902-dole-the-setup-for-a-stronger-2027-is-taking-shape",
-     "entities": [
-      {
-       "symbol": "DOLE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T08:15:00.000000Z",
-     "title": "Investors Are Benefiting From Added Transparency With Exchanges' Entry To 23/5 Trading",
-     "description": "Value traded increased 26% with 27% on exchange; on Monday, December 7, value traded increased to $9.4bn.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978912-investors-benefiting-from-added-transparency-with-exchanges-entry-to-23-5-trading",
-     "entities": [
-      {
-       "symbol": "NDAQ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T08:05:15.000000Z",
-     "title": "Blue Owl: New Money Into The Flagship Fund Is Down 94%",
-     "description": "The bear case on Blue Owl: Q3 distributable earnings covered its dividend by just $0.01, and new money into its flagship fund fell 94%.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978897-blue-owl-new-money-into-flagship-fund-down-94-percent",
-     "entities": [
-      {
-       "symbol": "OWL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4626
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T08:03:53.000000Z",
-     "title": "XPEL, Inc.: 2027 Is A Milestone Year",
-     "description": "The bull case for XPEL stock: 2027 in-house production could support mid-20s operating margins by year-end 2028, from 14% in the first nine months of 2026.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978896-xpel-2027-is-a-milestone-year",
-     "entities": [
-      {
-       "symbol": "XPEL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.25115
-      },
-      {
-       "symbol": "DLO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      },
-      {
-       "symbol": "BEPC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      },
-      {
-       "symbol": "OUST",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.875
-      },
-      {
-       "symbol": "BEPC.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.875
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:57:59.000000Z",
-     "title": "Why are BSE shares up 7.6%? Brokerages raise price targets",
-     "description": "Shares of BSE Limited were trading at ₹4,255 on the NSE at 1.02 pm on Friday, up ₹302, or 7.64%, from the previous close of ₹3,953.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece",
-     "entities": [
-      {
-       "symbol": "BSE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5719
-      },
-      {
-       "symbol": "MPSLTD.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
-      },
-      {
-       "symbol": "MPSLTD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:57:43.000000Z",
-     "title": "VSEC Wins $11.2M Air Force Fuel Pump Housing Contract",
-     "description": "VSE Aviation, a subsidiary of VSE Corporation (VSEC), received a one-time buy contract valued at an estimated $11.20 million from the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9263742/vsec-wins-112m-air-force-fuel-pump-housing-contract",
-     "entities": [
-      {
-       "symbol": "VSEC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5202
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:57:06.000000Z",
-     "title": "Weekly Wrap: Bank Selling Leaves ASX 200 Down 0.97% For Week As Small Caps Rise",
-     "description": "The S&P/ASX 200 fell 0.97% over the week as selling in heavyweight banks weighed on the benchmark. The Small Ordinaries climbed 2.40%.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/weekly-wrap-bank-selling-leaves-asx-200-down-0-97-for-week-as-small-caps-rise",
-     "entities": [
-      {
-       "symbol": "B1BL34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "ELVUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.40775
-      },
-      {
-       "symbol": "BHP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BBL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHP.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHP.JO",
-       "type": "equity",
-       "country": "za",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BIL.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "CMWAY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "CBAUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHPLF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHPBF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHPN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHP.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "0HN3.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "CBA.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BHP.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "BC8.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.2983
-      },
-      {
-       "symbol": "CUV.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.4714
-      },
-      {
-       "symbol": "ORG.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.2732
-      },
-      {
-       "symbol": "WBC.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "MQG.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.37495
-      },
-      {
-       "symbol": "MP1.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "SVL.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.2523
-      },
-      {
-       "symbol": "TTM.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "MQGPD.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.37495
-      },
-      {
-       "symbol": "MQGPC.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.37495
-      },
-      {
-       "symbol": "MQGPE.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.37495
-      },
-      {
-       "symbol": "CBAPJ.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.5574
-      },
-      {
-       "symbol": "EL8.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.40775
-      },
-      {
-       "symbol": "CU6.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": -0.1909
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:47:00.000000Z",
-     "title": "Billion-dollar gifts used to be rare—here are the donors who made 8 of them in 2026",
-     "description": "The year's 10 biggest charitable gifts topped $12 billion, after just one billion-dollar donation in all of 2025 and none in 2023.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/18/billion-dollar-donations-2026-ken-griffin-warren-buffett-phil-knight-and-mackenzie-scott/",
-     "entities": [
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.65915
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.65915
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:44:00.000000Z",
-     "title": "Nomura Mid Cap Income Opportunities Fund Q3 2026 Commentary",
-     "description": "In 3Q26, Nomura Mid Cap Income Opportunities Fund Institutional Class shares declined but slightly outperformed the Fund's benchmark, the Russell Midcap Index.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978893-nomura-mid-cap-income-opportunities-fund-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "MQBKY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.680875
-      },
-      {
-       "symbol": "MCQEF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.680875
-      },
-      {
-       "symbol": "MQG.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.680875
-      },
-      {
-       "symbol": "MQGPD.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.680875
-      },
-      {
-       "symbol": "MQGPC.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.680875
-      },
-      {
-       "symbol": "MQGPE.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.680875
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-18T07:38:30.000000Z",
-     "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
-     "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
-     "entities": [
-      {
-       "symbol": "BHARTIARTL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8176
-      },
-      {
-       "symbol": "CIPLA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6369
-      },
-      {
-       "symbol": "RELIANCE.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.9325
-      },
-      {
-       "symbol": "ITC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8176
-      },
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.9325
+       "sentiment_score": 0.0679
       }
      ]
     }
    ]
   ],
   "day": "2026-12-18",
-  "n": 16
+  "n": 20
  }
 }
