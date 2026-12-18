@@ -1,185 +1,178 @@
 {
- "updated": "2026-12-17T17:18:01+00:00",
+ "updated": "2026-12-18T04:16:00+00:00",
  "scores": {
-  "ANT": 15.91,
-  "GOOG": 9.012,
-  "SPCX": 8.671,
-  "CRTO": 7.5,
-  "COIN": 7.277,
-  "EC": 7.25,
-  "MRNA": 5.0,
-  "CBRS": 4.406,
-  "ADEA": 3.688,
-  "LDOS": 3.625,
-  "ULS": 3.438,
-  "GM": 3.363,
-  "KMX": 3.281,
-  "CCL": 3.216,
-  "TTC": 2.95,
-  "WOLF": 2.875,
-  "SNDK": 2.5,
-  "LNG": 2.373,
-  "JBL": 2.336,
-  "CMG": 1.997,
-  "PNR": 1.939,
-  "STLA": 1.938,
-  "DXCM": 1.938,
-  "ADT": 1.938,
-  "MMED": 1.938,
-  "IP": 1.938,
-  "HSY": 1.938,
-  "SPOT": 1.875,
-  "FISV": 1.875,
-  "GD": 1.875,
-  "REGN": 1.875,
-  "SPHR": 1.875,
-  "SMR": 1.875,
-  "KMI": 1.875,
-  "EPC": 1.875,
-  "WOR": 1.875,
-  "OMDA": 1.875,
-  "RMNI": 1.875,
-  "HONA": 1.875,
-  "NOC": 1.875,
-  "FLO": 1.875,
-  "NVT": 1.875,
-  "SKHY": 1.816,
-  "JKHY": 1.75,
-  "ARW": 1.75,
-  "BBNX": 1.75,
-  "DKS": 1.75,
-  "GPI": 1.75,
-  "ASTS": 1.75,
-  "CHTR": 1.75,
-  "MTA": 1.75,
-  "AN": 1.75,
-  "HGTY": 1.75,
-  "INFQ": 1.75,
-  "HAPN": 1.75,
-  "AMAL": 1.75,
-  "CALC": 1.75,
-  "RYAAY": 1.75,
-  "MCK": 1.75,
-  "TCRT": 1.75,
-  "AVRX": 1.75,
-  "WMB": 1.718,
-  "PLAY": 1.5,
-  "TROX": 1.5,
-  "GL": 1.5,
-  "BL": 1.5,
-  "APO": 1.5,
-  "BAESY": 1.245,
-  "LDGYY": 1.14,
-  "NJDCY": 1.12,
-  "IMBBY": 1.067,
-  "JAPAF": 1.013,
-  "WULF": 1.0,
-  "INUV": 1.0,
-  "SCFR": 1.0,
-  "R": 1.0,
-  "IREN": 1.0,
-  "SON": 1.0,
-  "EW": 1.0,
-  "FDS": 1.0,
-  "TRNR": 1.0,
-  "DOGZ": 1.0,
-  "P": 1.0,
-  "VTRS": 1.0,
-  "IAM": 1.0,
-  "AD": 1.0,
-  "CIFR": 1.0,
-  "SRPT": 1.0,
-  "BGSI": 1.0,
-  "PTCT": 1.0,
-  "PALI": 1.0,
-  "QTEX": 1.0,
-  "RPC": 1.0,
-  "CMI": 1.0,
-  "CCEP": 1.0,
-  "CIHHF": 1.0,
-  "TWST": 1.0,
-  "BMO": 1.0,
-  "SHEL": 1.0,
-  "AEIS": 1.0,
-  "IQ": 0.969,
-  "AMKR": 0.969,
-  "DASH": 0.969,
-  "LAES": 0.938,
-  "DC": 0.938,
-  "ABSI": 0.77,
-  "RGTI": 0.75,
-  "SBKFF": 0.72,
-  "FORM": 0.658,
-  "LGYRF": 0.648,
-  "RZLT": 0.596,
-  "MSGE": 0.593,
-  "XMTR": 0.579,
-  "RCUS": 0.56,
-  "JAPAY": 0.513,
-  "IMBBF": 0.5,
-  "GMAB": 0.5,
-  "SG": 0.492,
-  "RACE": 0.492,
-  "KOD": 0.492,
-  "ESAB": 0.492,
-  "SIBN": 0.492,
-  "SYM": 0.492,
-  "NFJ": 0.475,
-  "WD": 0.469,
-  "NKE": 0.463,
-  "LEN": 0.438,
-  "ACI": 0.422,
-  "JOF": 0.383,
-  "CNH": 0.367,
-  "PRAA": 0.33,
-  "WK": 0.33,
-  "NPK": 0.33,
-  "GSCCF": 0.305,
-  "GASS": 0.3,
-  "TRC": 0.3,
-  "TARS": 0.3
+  "ANT": 10.955,
+  "SPCX": 8.335,
+  "GOOG": 7.506,
+  "MRNA": 7.5,
+  "CRTO": 5.75,
+  "COIN": 5.639,
+  "CBRS": 5.203,
+  "EC": 4.625,
+  "WOLF": 4.438,
+  "SNDK": 4.25,
+  "ABSI": 3.767,
+  "CCL": 3.219,
+  "SKHY": 2.908,
+  "ADEA": 2.844,
+  "LDOS": 2.812,
+  "ULS": 2.719,
+  "GM": 2.681,
+  "IAM": 2.5,
+  "TTC": 2.475,
+  "RLAY": 2.471,
+  "SNANF": 2.409,
+  "IMVT": 2.315,
+  "LFST": 2.28,
+  "ABNB": 2.267,
+  "LNG": 2.187,
+  "JBL": 2.168,
+  "CMG": 1.998,
+  "REGN": 1.938,
+  "ASTS": 1.875,
+  "VEDL": 1.807,
+  "PLAY": 1.75,
+  "APO": 1.75,
+  "TROX": 1.75,
+  "GL": 1.75,
+  "BL": 1.75,
+  "KMX": 1.641,
+  "VTRS": 1.5,
+  "CCEP": 1.5,
+  "SCFR": 1.5,
+  "TWST": 1.5,
+  "FDS": 1.5,
+  "BGSI": 1.5,
+  "SRPT": 1.5,
+  "BMO": 1.5,
+  "PTCT": 1.5,
+  "RPC": 1.5,
+  "R": 1.5,
+  "SHEL": 1.5,
+  "AD": 1.5,
+  "AEIS": 1.5,
+  "SON": 1.5,
+  "P": 1.5,
+  "PALI": 1.5,
+  "IREN": 1.5,
+  "INUV": 1.5,
+  "QTEX": 1.5,
+  "CMI": 1.5,
+  "DOGZ": 1.5,
+  "CIHHF": 1.5,
+  "EW": 1.5,
+  "GBL": 1.34,
+  "IVZ": 1.225,
+  "LEN": 1.219,
+  "DSP": 1.0,
+  "AFRM": 1.0,
+  "CTKB": 1.0,
+  "CART": 1.0,
+  "CPK": 1.0,
+  "HAS": 1.0,
+  "CMPS": 1.0,
+  "GRAL": 1.0,
+  "EMBC": 1.0,
+  "RHI": 1.0,
+  "CGC": 1.0,
+  "MSTR": 1.0,
+  "GILT": 1.0,
+  "CVV": 1.0,
+  "CBOE": 1.0,
+  "RDDT": 1.0,
+  "LIF": 1.0,
+  "APLD": 1.0,
+  "GEHC": 1.0,
+  "PNR": 0.97,
+  "MMED": 0.969,
+  "DXCM": 0.969,
+  "HSY": 0.969,
+  "STLA": 0.969,
+  "IP": 0.969,
+  "ADT": 0.969,
+  "SMR": 0.938,
+  "GD": 0.938,
+  "FLO": 0.938,
+  "HONA": 0.938,
+  "WOR": 0.938,
+  "EPC": 0.938,
+  "RMNI": 0.938,
+  "FISV": 0.938,
+  "NOC": 0.938,
+  "KMI": 0.938,
+  "OMDA": 0.938,
+  "NVT": 0.938,
+  "SPHR": 0.938,
+  "SPOT": 0.938,
+  "ARW": 0.875,
+  "BBNX": 0.875,
+  "GPI": 0.875,
+  "MTA": 0.875,
+  "AN": 0.875,
+  "MCK": 0.875,
+  "DKS": 0.875,
+  "CHTR": 0.875,
+  "HGTY": 0.875,
+  "AVRX": 0.875,
+  "JKHY": 0.875,
+  "AMAL": 0.875,
+  "INFQ": 0.875,
+  "TCRT": 0.875,
+  "HAPN": 0.875,
+  "RYAAY": 0.875,
+  "CALC": 0.875,
+  "WMB": 0.859,
+  "BAESY": 0.623,
+  "LDGYY": 0.57,
+  "NJDCY": 0.56,
+  "IMBBY": 0.533,
+  "JAPAF": 0.506,
+  "CIFR": 0.5,
+  "WULF": 0.5,
+  "TRNR": 0.5,
+  "DASH": 0.484,
+  "IQ": 0.484,
+  "AMKR": 0.484,
+  "LAES": 0.469,
+  "DC": 0.469,
+  "RGTI": 0.375,
+  "SBKFF": 0.36,
+  "FORM": 0.329,
+  "LGYRF": 0.324
  },
  "adaptive": [
   "ANT",
-  "GOOG",
   "SPCX",
+  "GOOG",
+  "MRNA",
   "CRTO",
   "COIN",
-  "EC",
-  "MRNA",
   "CBRS",
+  "EC",
+  "WOLF",
+  "SNDK",
+  "ABSI",
+  "CCL",
+  "SKHY",
   "ADEA",
   "LDOS",
   "ULS",
   "GM",
-  "KMX",
-  "CCL",
+  "IAM",
   "TTC",
-  "WOLF",
-  "SNDK",
+  "RLAY",
+  "SNANF",
+  "IMVT",
+  "LFST",
+  "ABNB",
   "LNG",
   "JBL",
   "CMG",
-  "PNR",
-  "STLA",
-  "DXCM",
-  "ADT",
-  "MMED",
-  "IP",
-  "HSY",
-  "SPOT",
-  "FISV",
-  "GD"
+  "REGN",
+  "ASTS",
+  "VEDL"
  ],
  "names": {
-  "AFRM": "Affirm Holdings, Inc.",
-  "SKHY": "SK Hynix Inc",
-  "DOX": "Amdocs Limited",
-  "PTC": "PTC Inc.",
-  "ON": "ON Semiconductor Corp",
-  "SRTM": "Stratum Holdings Corp.",
-  "VAC": "Marriott Vacations Worldwide Corporation",
-  "KD": "Kyndryl Holdings, Inc.",
   "CARR": "Carrier Global Corporation",
   "PBH": "Prestige Consumer Healthcare Inc.",
   "WLFC": "Willis Lease Finance Corporation",
@@ -771,9 +764,46 @@
   "STLA": "Stellantis NV",
   "ADT": "ADT Inc",
   "SPOT": "Spotify Technology S.A.",
-  "GD": "General Dynamics Corp"
+  "GD": "General Dynamics Corp",
+  "RLAY": "Relay Therapeutics, Inc.",
+  "SNANF": "Sona Nanotech Inc",
+  "IMVT": "Immunovant, Inc.",
+  "LFST": "LifeStance Health Group, Inc.",
+  "ABNB": "Airbnb, Inc.",
+  "REGN": "Regeneron Pharmaceuticals, Inc.",
+  "VEDL": "VEDL",
+  "AFB": "Alliancebernstein National Municipal Income Fund Inc"
  },
  "earn": {
+  "MU": {
+   "t": 1797567360,
+   "h": [
+    {
+     "p": "2026-03-31",
+     "a": 12.2,
+     "e": 9.5849,
+     "s": 27.28
+    },
+    {
+     "p": "2026-06-30",
+     "a": 25.11,
+     "e": 21.4019,
+     "s": 17.33
+    },
+    {
+     "p": "2026-09-30",
+     "a": 33.42,
+     "e": 32.5625,
+     "s": 2.63
+    },
+    {
+     "p": "2026-12-31",
+     "a": 39.93,
+     "e": 39.3884,
+     "s": 1.38
+    }
+   ]
+  },
   "ACN": {
    "t": 1797527881,
    "h": [
@@ -1061,35 +1091,6 @@
      "a": 1.34,
      "e": 1.2575,
      "s": 6.56
-    }
-   ]
-  },
-  "MU": {
-   "t": 1797397770,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 4.78,
-     "e": 4.072,
-     "s": 17.39
-    },
-    {
-     "p": "2026-03-31",
-     "a": 12.2,
-     "e": 9.5849,
-     "s": 27.28
-    },
-    {
-     "p": "2026-06-30",
-     "a": 25.11,
-     "e": 21.4019,
-     "s": 17.33
-    },
-    {
-     "p": "2026-09-30",
-     "a": 33.42,
-     "e": 32.5625,
-     "s": 2.63
     }
    ]
   },
@@ -2910,8 +2911,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-17T17:18:01+00:00",
+  "t": "2026-12-18T04:16:00+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-17T22:11:27.000000Z",
+     "title": "SK hynix (SKHY) Up 6.6% and Still Undervalued",
+     "description": "SK hynix Inc (SKHY) shares rose 6.6% to $136.82, extending a 9.8% gain over the past week and a 13.0% gain over the past month. The stock…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9262653/sk-hynix-skhy-up-66-and-still-undervalued",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.46226
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2951,71 +2970,179 @@
    [
     "watch",
     {
-     "published_at": "2026-12-16T22:38:14.000000Z",
-     "title": "SK hynix (SKHY)'s True Worth: A Complete Analysis of Its Market Value",
-     "description": "SK hynix Inc (SKHY) has experienced a notable daily gain of 9.27%, yet the stock has declined 25.68% over the past three months. With an Earnings Per…",
+     "published_at": "2026-12-18T01:48:42.000000Z",
+     "title": "Stocks to Watch: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International",
+     "description": "Buzzing stocks: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International, Brigade, Paytm, Latent View",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-bse-e2e-networks-icici-bank-shalimar-paints-kec-international/article71829646.ece",
+     "entities": [
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1909
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-18T00:22:39.000000Z",
+     "title": "TCS share in Tata Group's market cap hits 19-year low",
+     "description": "TCS represents 35% of Tata Group's market value, down from roughly 70% in 2020. TCS shares have fallen 20% in 2026, following a decline exceeding 21% during 2025. Group market value has dropped nearly 8% this year, after falling 6.2% in 2025. Most Tata companies declined, while consumer businesses s",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-share-in-tata-groups-market-cap-hits-19-year-low/articleshow/136835654.cms",
+     "entities": [
+      {
+       "symbol": "TCS.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.356125
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-17T23:02:51.000000Z",
+     "title": "Is ASE Technology Holding (ASX) Overvalued After 8.7% Rally?",
+     "description": "ASE Technology Holding Co Ltd (ASX) shares rose 8.7% to $33.84, extending a 1-week gain of 8.4% and a 1-month gain of 6.3%. The stock is…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9260387/sk-hynix-skhys-true-worth-a-complete-analysis-of-its-market-value",
+     "url": "https://www.gurufocus.com/news/9262784/is-ase-technology-holding-asx-overvalued-after-87-rally",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "3711.TW",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.715255
+       "country": "tw",
+       "sentiment_score": 0.33455
       }
      ]
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-17T15:26:01.000000Z",
-     "title": "Banking Corporate Governance Bill, 5 new Bills to be introduced during winter session",
-     "description": "Winter session to see Banking Corporate Governance Bill, 5 GST-related amendments, Corporate Laws reforms, and CSR threshold changes.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/banking-corporate-governance-bill-5-new-bills-to-be-introduced-during-winter-session/article71827968.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-17T14:40:29.000000Z",
-     "title": "Tata Power takes village-level rooftop solar initiative to 100 villages",
-     "description": "Tata Power expands village-level rooftop solar to 100+ villages, enabling collective adoption with financing and community participation.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/tata-power-takes-village-level-rooftop-solar-initiative-to-100-villages/article71827441.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-17T14:09:25.000000Z",
-     "title": "SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due",
-     "description": "The Supreme Court has also restrained banks from liquidating assets involved in a dispute over United Breweries shares pledged by Vijay Mallya and his son, Siddhartha Mallya",
+     "published_at": "2026-12-18T02:57:21.000000Z",
+     "title": "Nvidia faces big fines if vetting fell short, says US Commerce secy",
+     "description": "Lutnick told Senate Banking Committee that Nvidia will be scrutinized over how well the company policed its supply chain to spot possible diversion by affiliates of the customers buying its AI chips",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html",
+     "url": "https://www.business-standard.com/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "AMD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:55:00.000000Z",
+     "title": "The Gabelli Equity Trust Q3 2026 Commentary",
+     "description": "The Gabelli Equity Trust (GAB) returned -5.43% NAV in Q3 2026, led by Mastercard and Deere. Read the full portfolio update.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978852-the-gabelli-equity-trust-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "GBL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3397
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:46:30.000000Z",
+     "title": "Anax Metals Secures $73m Debt Facility as it Acquires Full Whim Creek Ownership",
+     "description": "Anax Metals targets up to A$73m in project debt as it secures full Whim Creek ownership, lifting attributable project value by 17%.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/anax-metals-secures-dollar73m-debt-facility-as-it-acquires-full-whim-creek-ownership",
+     "entities": [
+      {
+       "symbol": "ANX.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.22115
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:38:39.000000Z",
+     "title": "For Tata, a year to forget. Ambani and Adani emerge as winners",
+     "description": "India’s biggest business groups faced major turning points in 2026. Tata Group battled a boardroom dispute over its proposed listing, while Mukesh Ambani’s Reliance prepared for Jio’s blockbuster IPO and expanded into AI. Gautam Adani moved past key US legal challenges and stepped up investments, wh",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms",
+     "entities": [
+      {
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.4588
+      },
+      {
+       "symbol": "AAPL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.4588
+      },
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:35:00.000000Z",
+     "title": "Invesco Corporate Bond Fund Q3 2026 Commentary",
+     "description": "Invesco Corporate Bond Fund underperformed its benchmark in Q3 2026 amid Fed rate hikes. Read the full Q3 2026 commentary and portfolio outlook.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4978847-invesco-corporate-bond-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "IVZ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2247
+      },
+      {
+       "symbol": "0UAN.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.2247
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:33:33.000000Z",
+     "title": "NDR InvIT Trust garners ₹337.5 cr from anchor investors ahead of public issue",
+     "description": "The Trust has allotted 2.33 crore units to anchor investors at ₹145 apiece, according to a disclosure made to the stock exchanges.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/ndr-invit-trust-garners-3375-cr-from-anchor-investors-ahead-of-public-issue/article71828510.ece",
+     "entities": [
+      {
+       "symbol": "DACE2RDP.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.8225
+       "sentiment_score": 0
       }
      ]
     }
@@ -3023,17 +3150,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-17T16:25:27.000000Z",
-     "title": "The Williams Companies: Strong Capital Projects, 2.4x Coverage, 3% Yield (Rating Upgrade)",
-     "description": "The bull case for Williams Companies: a $5.5 billion deal supports an $8.4 billion adjusted EBITDA guidance midpoint; funds from operations rose 10%.",
+     "published_at": "2026-12-18T02:29:53.000000Z",
+     "title": "Sona Nanotech Inc. (SNANF) Discusses Targeted Hyperthermia Therapy Study to Enhance Immunotherapy in Melanoma Transcript",
+     "description": "Sona Nanotech Inc. (SNANF) Discusses Targeted Hyperthermia Therapy Study to Enhance Immunotherapy in Melanoma December 17, 2026 11:30 AM ESTCompany...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978697-the-williams-companies-strong-capital-projects-2-4x-coverage-3-percent-yield",
+     "url": "https://seekingalpha.com/article/4978748-sona-nanotech-inc-snanf-discusses-targeted-hyperthermia-therapy-study-to-enhance",
      "entities": [
       {
-       "symbol": "WMB",
+       "symbol": "SNANF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.7176
+       "sentiment_score": 0.4088
       }
      ]
     }
@@ -3041,17 +3168,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-17T16:20:35.000000Z",
-     "title": "Alphabet: Negative Free Cash Flow Is A Gift",
-     "description": "The bull case for Alphabet: $561 billion cloud backlog supports $200 billion in AI CapEx, with over half expected to be recognized within two years.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
+     "published_at": "2026-12-18T02:28:16.000000Z",
+     "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+     "description": "Stocks to watch today: BSE announced upward revisions to transaction charges on its Sensex and Bankex options contracts, bringing them in line with the charges by the National Stock Exchange (NSE).",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
      "entities": [
       {
-       "symbol": "GOOGL",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.49305
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "VEDL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8074
+      },
+      {
+       "symbol": "0A7W.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.8074
+      },
+      {
+       "symbol": "AWC.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.7506
       }
      ]
     }
@@ -3059,23 +3204,149 @@
    [
     "discover",
     {
-     "published_at": "2026-12-17T16:04:41.000000Z",
-     "title": "What CEOs talked about in Q4 2026: Interest rates, cybersecurity, and superintelligence",
-     "description": "4 themes stood out in CEOs' minds in Q4 2026: 1) rate hikes, 2) AI agents and physical AI, 3) cybersecurity, and 4) superintelligence.",
-     "source": "iot-analytics.com",
-     "url": "https://iot-analytics.com/what-ceos-talked-about-in-q4-2026-interest-rates-cybersecurity-and-superintelligence/",
+     "published_at": "2026-12-18T02:17:14.000000Z",
+     "title": "Life360 (LIF) CEO Lauren Antonoff Buys 15000 Shares",
+     "description": "Lauren Antonoff, Chief Executive Officer of Life360 Inc (LIF), purchased 15,000 shares of the company on December 16, 2026, according to a SEC Filing.…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263036/life360-lif-ceo-lauren-antonoff-buys-15000-shares",
      "entities": [
       {
-       "symbol": "WFC",
+       "symbol": "360.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.377118
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:14:09.000000Z",
+     "title": "Absci (ABSI) Director Menelas Pangalos Buys 20,949 Shares",
+     "description": "Menelas Pangalos, a Director at Absci Corp (ABSI), purchased 20,949 shares of the company on 2026-12-16, according to a SEC Filing. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263026/absci-absi-director-menelas-pangalos-buys-20949-shares",
+     "entities": [
+      {
+       "symbol": "ABSI",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3898
+       "sentiment_score": 0.381743
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:13:37.000000Z",
+     "title": "LifeStance Health Group (LFST) Chief People Officer Ann Varanakis",
+     "description": "Ann Varanakis, Chief People Officer of LifeStance Health Group Inc (LFST), sold 211,142 shares of the company on 2026-12-15, according to a SEC Filing.…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263024/lifestance-health-group-lfst-chief-people-officer-ann-varanakis",
+     "entities": [
+      {
+       "symbol": "LFST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.279538
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:13:22.000000Z",
+     "title": "Airbnb (ABNB) Chief Accounting Officer David Bernstein Sells",
+     "description": "David Bernstein, Chief Accounting Officer of Airbnb Inc (ABNB), sold 1,851 shares of the company on 2026-12-15, according to a SEC Filing. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263023/airbnb-abnb-chief-accounting-officer-david-bernstein-sells",
+     "entities": [
+      {
+       "symbol": "ABNB.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.267388
+      },
+      {
+       "symbol": "ABNB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.267388
+      },
+      {
+       "symbol": "0A8C.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.267388
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:12:49.000000Z",
+     "title": "Palantir Technologies (PLTR) Director Alexander Moore Sells",
+     "description": "Alexander Moore, a Director at Palantir Technologies Inc (PLTR), sold 16,000 shares of the company on 2026-12-15, according to a recent SEC Filing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263021/palantir-technologies-pltr-director-alexander-moore-sells",
+     "entities": [
+      {
+       "symbol": "PLTR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2994
+      },
+      {
+       "symbol": "0A7R.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.2994
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:12:20.000000Z",
+     "title": "Relay Therapeutics (RLAY) Director Peter Rahmer Sells 9,983",
+     "description": "Peter Rahmer, a Director at Relay Therapeutics Inc (RLAY), sold 9,983 shares of the company on 2026-12-17, according to a recent SEC Filing. Following…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263019/relay-therapeutics-rlay-director-peter-rahmer-sells-9983",
+     "entities": [
+      {
+       "symbol": "RLAY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.471013
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-18T02:12:06.000000Z",
+     "title": "Immunovant (IMVT) Chief Legal Officer Tuyl Van Sells 16,676",
+     "description": "Tuyl Van, Chief Legal Officer of Immunovant Inc (IMVT), sold 16,676 shares of the company on 2026-12-17, according to a SEC Filing. Following the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9263018/immunovant-imvt-chief-legal-officer-tuyl-van-sells-16676",
+     "entities": [
+      {
+       "symbol": "IMVT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.31499
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-17",
-  "n": 20
+  "day": "2026-12-18",
+  "n": 8
  }
 }
