@@ -1,174 +1,187 @@
 {
- "updated": "2026-12-18T16:52:58+00:00",
+ "updated": "2026-12-19T04:16:31+00:00",
  "scores": {
-  "MRNA": 10.875,
-  "WOLF": 6.61,
-  "ANT": 6.239,
-  "SKHY": 5.727,
-  "SNDK": 5.562,
-  "GOOG": 4.877,
-  "CRTO": 4.438,
-  "CBRS": 4.3,
-  "SPCX": 4.084,
-  "IAM": 3.625,
-  "CCL": 3.222,
-  "COIN": 2.91,
-  "APLD": 2.75,
-  "FCEL": 2.5,
-  "ABSI": 2.442,
-  "HAS": 2.25,
-  "STLA": 2.242,
-  "GM": 2.171,
-  "JBL": 2.042,
-  "NBTX": 2.0,
-  "REGN": 1.985,
-  "ASTS": 1.969,
-  "PTCT": 1.875,
-  "SCFR": 1.875,
-  "BMO": 1.875,
-  "TWST": 1.875,
-  "CMI": 1.875,
-  "AD": 1.875,
-  "R": 1.875,
-  "FDS": 1.875,
-  "PALI": 1.875,
-  "EW": 1.875,
-  "SHEL": 1.875,
-  "INUV": 1.875,
-  "BGSI": 1.875,
-  "DOGZ": 1.875,
-  "P": 1.875,
-  "AEIS": 1.875,
-  "SRPT": 1.875,
-  "RPC": 1.875,
-  "VTRS": 1.875,
-  "SON": 1.875,
-  "LEN": 1.805,
-  "AFRM": 1.75,
-  "GEHC": 1.75,
-  "CTKB": 1.75,
-  "DSP": 1.75,
-  "GILT": 1.75,
-  "EMBC": 1.75,
-  "RDDT": 1.75,
-  "CBOE": 1.75,
-  "GRAL": 1.75,
-  "CVV": 1.75,
-  "CGC": 1.75,
-  "RHI": 1.75,
-  "CART": 1.75,
-  "CPK": 1.75,
-  "EC": 1.656,
-  "TTD": 1.5,
-  "EYPT": 1.5,
-  "UPB": 1.5,
-  "CATL": 1.5,
-  "RNA": 1.5,
-  "XRX": 1.5,
-  "CMPX": 1.5,
-  "RPD": 1.5,
-  "GMAB": 1.5,
-  "PAYX": 1.5,
-  "KTOS": 1.405,
-  "VSEC": 1.26,
-  "SPOT": 1.234,
-  "TTC": 1.119,
-  "LNG": 1.046,
-  "FSLY": 1.0,
-  "LVCC": 1.0,
-  "DGXX": 1.0,
-  "ACHR": 1.0,
-  "DETX": 1.0,
-  "HHH": 1.0,
-  "NKE": 1.0,
-  "SHAZ": 1.0,
-  "CAN": 1.0,
-  "CMG": 1.0,
-  "DRI": 1.0,
-  "PCG": 1.0,
-  "MKTX": 1.0,
-  "BEPC": 0.938,
-  "PLAY": 0.938,
-  "OUST": 0.938,
-  "APO": 0.938,
-  "DLO": 0.938,
-  "CCEP": 0.875,
-  "IREN": 0.875,
-  "QTEX": 0.875,
-  "CIHHF": 0.875,
-  "MCQEF": 0.841,
-  "MQBKY": 0.841,
-  "CMWAY": 0.778,
-  "BHP": 0.778,
-  "BBL": 0.778,
-  "CBAUF": 0.778,
-  "BHPBF": 0.778,
-  "BHPLF": 0.778,
-  "MSTR": 0.75,
-  "OWL": 0.732,
-  "ADEA": 0.711,
-  "ELVUF": 0.704,
-  "LDOS": 0.703,
-  "DOLE": 0.691,
-  "ULS": 0.679,
-  "XPEL": 0.625,
-  "RLAY": 0.618,
-  "SNANF": 0.602,
-  "SBKFF": 0.59,
-  "IMVT": 0.579,
-  "LFST": 0.57,
-  "ABNB": 0.567,
-  "NDAQ": 0.5,
-  "VEDL": 0.452,
-  "BL": 0.438,
-  "GL": 0.438,
-  "TROX": 0.438,
-  "KMX": 0.41,
-  "GBL": 0.335,
-  "IVZ": 0.306
+  "ANT": 8.12,
+  "MRNA": 6.438,
+  "WOLF": 5.305,
+  "SKHY": 4.864,
+  "NKE": 4.5,
+  "STLA": 4.121,
+  "SNDK": 3.781,
+  "GOOG": 3.438,
+  "CBRS": 3.15,
+  "SPCX": 3.042,
+  "NBTX": 3.0,
+  "RDDT": 2.875,
+  "CCL": 2.611,
+  "FIVN": 2.531,
+  "DRI": 2.5,
+  "RDWR": 2.478,
+  "PRG": 2.474,
+  "AMR": 2.457,
+  "IREN": 2.438,
+  "APLD": 2.375,
+  "LILAK": 2.305,
+  "UPST": 2.294,
+  "AEHR": 2.284,
+  "FCEL": 2.25,
+  "CRTO": 2.219,
+  "GM": 2.085,
+  "ESTA": 2.035,
+  "VG": 2.0,
+  "NFJ": 1.902,
+  "ASA": 1.886,
+  "CGC": 1.875,
+  "BEN": 1.859,
+  "IAM": 1.812,
+  "GMAB": 1.75,
+  "CMPX": 1.75,
+  "RPD": 1.75,
+  "RNA": 1.75,
+  "EYPT": 1.75,
+  "UPB": 1.75,
+  "PAYX": 1.75,
+  "XRX": 1.75,
+  "TTD": 1.75,
+  "CATL": 1.75,
+  "SBKFF": 1.677,
+  "SPOT": 1.617,
+  "LILA": 1.562,
+  "ACHR": 1.5,
+  "DGXX": 1.5,
+  "LVCC": 1.5,
+  "MKTX": 1.5,
+  "SHAZ": 1.5,
+  "CMG": 1.5,
+  "HHH": 1.5,
+  "FSLY": 1.5,
+  "PCG": 1.5,
+  "CTRA": 1.457,
+  "COIN": 1.455,
+  "IVZ": 1.306,
+  "DSM": 1.263,
+  "ABSI": 1.221,
+  "KMX": 1.205,
+  "HAS": 1.125,
+  "JBL": 1.021,
+  "KR": 1.0,
+  "LOVE": 1.0,
+  "PYPL": 1.0,
+  "NVAX": 1.0,
+  "CSBB": 1.0,
+  "UAL": 1.0,
+  "WULF": 1.0,
+  "VASO": 1.0,
+  "ALGT": 1.0,
+  "INFQ": 1.0,
+  "PRAX": 1.0,
+  "FTNT": 1.0,
+  "AZN": 1.0,
+  "DAL": 1.0,
+  "GVAI": 1.0,
+  "LAES": 1.0,
+  "REGN": 0.993,
+  "ASTS": 0.985,
+  "EW": 0.938,
+  "PALI": 0.938,
+  "FDS": 0.938,
+  "SHEL": 0.938,
+  "BMO": 0.938,
+  "PTCT": 0.938,
+  "DOGZ": 0.938,
+  "P": 0.938,
+  "AEIS": 0.938,
+  "AD": 0.938,
+  "TWST": 0.938,
+  "VTRS": 0.938,
+  "SCFR": 0.938,
+  "CMI": 0.938,
+  "SON": 0.938,
+  "SRPT": 0.938,
+  "INUV": 0.938,
+  "R": 0.938,
+  "RPC": 0.938,
+  "BGSI": 0.938,
+  "LEN": 0.902,
+  "CVV": 0.875,
+  "AFRM": 0.875,
+  "RHI": 0.875,
+  "GILT": 0.875,
+  "EMBC": 0.875,
+  "CART": 0.875,
+  "CPK": 0.875,
+  "DSP": 0.875,
+  "GEHC": 0.875,
+  "GRAL": 0.875,
+  "CTKB": 0.875,
+  "CBOE": 0.875,
+  "EC": 0.828,
+  "KTOS": 0.703,
+  "VSEC": 0.63,
+  "TTC": 0.559,
+  "LNG": 0.523,
+  "CAN": 0.5,
+  "DETX": 0.5,
+  "BEPC": 0.469,
+  "PLAY": 0.469,
+  "DLO": 0.469,
+  "APO": 0.469,
+  "OUST": 0.469,
+  "CCEP": 0.438,
+  "CIHHF": 0.438,
+  "QTEX": 0.438,
+  "MQBKY": 0.42,
+  "MCQEF": 0.42,
+  "BHP": 0.389,
+  "BHPBF": 0.389,
+  "BHPLF": 0.389,
+  "BBL": 0.389,
+  "CBAUF": 0.389,
+  "CMWAY": 0.389,
+  "MSTR": 0.375,
+  "OWL": 0.366,
+  "ADEA": 0.355,
+  "ELVUF": 0.352,
+  "LDOS": 0.351,
+  "DOLE": 0.345,
+  "ULS": 0.34,
+  "XPEL": 0.312,
+  "RLAY": 0.309,
+  "SNANF": 0.301
  },
  "adaptive": [
+  "ANT",
   "MRNA",
   "WOLF",
-  "ANT",
   "SKHY",
+  "NKE",
+  "STLA",
   "SNDK",
   "GOOG",
-  "CRTO",
   "CBRS",
   "SPCX",
-  "IAM",
-  "CCL",
-  "COIN",
-  "APLD",
-  "FCEL",
-  "ABSI",
-  "HAS",
-  "STLA",
-  "GM",
-  "JBL",
   "NBTX",
-  "REGN",
-  "ASTS",
-  "PTCT",
-  "SCFR",
-  "BMO",
-  "TWST",
-  "CMI",
-  "AD",
-  "R",
-  "FDS"
+  "RDDT",
+  "CCL",
+  "FIVN",
+  "DRI",
+  "RDWR",
+  "PRG",
+  "AMR",
+  "IREN",
+  "APLD",
+  "LILAK",
+  "UPST",
+  "AEHR",
+  "FCEL",
+  "CRTO",
+  "GM",
+  "ESTA",
+  "VG",
+  "NFJ",
+  "ASA"
  ],
  "names": {
-  "NIO": "NIO Inc.",
-  "MRVL": "Marvell Technology, Inc.",
-  "PVH": "PVH Corp.",
-  "NTAP": "NetApp Inc",
-  "CPRT": "Copart Inc",
-  "DOYU": "Douyu International Holdings Ltd",
-  "OKTA": "Okta, Inc.",
-  "MDB": "MongoDB, Inc.",
-  "VSTS": "Vestis Corporation",
   "DRVN": "Driven Brands Holdings Inc.",
   "ADV": "Advantage Solutions Inc.",
   "RDDT": "Reddit, Inc.",
@@ -759,7 +772,16 @@
   "PTCT": "PTC Therapeutics, Inc.",
   "SCFR": "Security First International Holdings Inc",
   "BMO": "Bank of Montreal",
-  "TWST": "Twist Bioscience Corporation"
+  "TWST": "Twist Bioscience Corporation",
+  "FIVN": "Five9, Inc.",
+  "RDWR": "Radware Ltd.",
+  "PRG": "PROG Holdings Inc",
+  "AMR": "Alpha Metallurgical Resources, Inc.",
+  "LILAK": "Liberty Latin America Ltd.",
+  "UPST": "Upstart Holdings, Inc.",
+  "AEHR": "Aehr Test Systems",
+  "ESTA": "Establishment Labs Holdings Inc.",
+  "VG": "Venture Global, Inc."
  },
  "earn": {
   "CCL": {
@@ -2898,8 +2920,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-18T16:52:58+00:00",
+  "t": "2026-12-19T04:16:31+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-18T16:30:58.000000Z",
+     "title": "Samsung's $133B Texas Plan: 3 New Taylor Fabs for $75B",
+     "description": "Samsung lifts its Texas chip plan to up to $133 billion, with about $75 billion for three new Taylor fabs making 2nm logic chips and HBM base dies.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/samsung-stock-and-the-133-billion-texas-plan-three-more-fabs-in-taylor/",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.3657
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2921,17 +2961,35 @@
    [
     "watch",
     {
-     "published_at": "2026-12-17T22:11:27.000000Z",
-     "title": "SK hynix (SKHY) Up 6.6% and Still Undervalued",
-     "description": "SK hynix Inc (SKHY) shares rose 6.6% to $136.82, extending a 9.8% gain over the past week and a 13.0% gain over the past month. The stock…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9262653/sk-hynix-skhy-up-66-and-still-undervalued",
+     "published_at": "2026-12-18T19:08:44.000000Z",
+     "title": "PSB foreign investment ceiling may rise to 49%",
+     "description": "NEW DELHI: The govt is preparing sweeping reforms of public sector banks, with a bill set to be introduced in Parliament aimed at attracting more foreign",
+     "source": "timesofindia.indiatimes.com",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.46226
+       "country": "in",
+       "sentiment_score": 0.1531
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-18T17:47:10.000000Z",
+     "title": "Public sector banks may see FPI boost, but voting right cap to stay",
+     "description": "The Nifty PSU Bank index, a gauge of state-owned banking stocks, closed 3.1 per cent higher on Friday, outperforming the broader market. It has risen over 12 per cent so far this year",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/news/public-sector-banks-may-see-fpi-boost-but-voting-right-cap-to-stay-126121801256_1.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7506
       }
      ]
     }
@@ -2955,36 +3013,72 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-18T12:21:01.000000Z",
-     "title": "Energy Edits Newsletter for December 18, 2026",
-     "description": "Energy Edits December 18, 2026: India's trade wins, EU-US deals, clean tech boosts, energy policy shifts, and climate/industry highlights.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/newsletter/bl-energy/energy-edits-newsletter-for-december-18-2026/article71831195.ece",
+     "published_at": "2026-12-19T03:25:00.000000Z",
+     "title": "Franklin International Growth Equity ADR SMA Composite Q3 2026 Commentary",
+     "description": "Franklin International Growth Equity ADR SMA Q3 2026 commentary highlights market divergence and AI-driven outlook. Read the full performance review.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979132-franklin-international-growth-equity-adr-sma-composite-q3-2026-commentary",
      "entities": [
       {
-       "symbol": "RELIANCE.NS",
+       "symbol": "BEN",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5859
+       "country": "us",
+       "sentiment_score": 0.8591
       }
      ]
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-18T11:24:10.000000Z",
-     "title": "Centre lists six Bills for Winter Session; Congress opposes banking reforms",
-     "description": "Parliament's Winter Session will have seven sittings until December 30, with the Congress opposing a proposed hike in the foreign investment ceiling for public sector banks",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/politics/centre-lists-six-bills-for-winter-session-including-banking-law-reforms-126121800782_1.html",
+     "published_at": "2026-12-19T02:30:45.000000Z",
+     "title": "Saba Capital Management Buys BNY Mellon Strategic Municipal (DSM)",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has added to its position in BNY Mellon Strategic Municipal Bond Fund, Inc. (DSM), according to…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265137/saba-capital-management-buys-bny-mellon-strategic-municipal-dsm",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "ASA",
        "type": "equity",
-       "country": "in",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      },
+      {
+       "symbol": "DSM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.26335
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T02:21:43.000000Z",
+     "title": "IIF's Conditional Tender Offer",
+     "description": "Morgan Stanley India Investment Fund approved a performance-related conditional tender offer for up to 25% of its shares at 98.5% of NAV, less offering costs.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979120-iifs-conditional-tender-offer",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
        "sentiment_score": 0.296
       }
      ]
@@ -2993,17 +3087,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-18T16:12:43.000000Z",
-     "title": "AMD: A $300 Billion AI Reckoning Is Coming",
-     "description": "The bear case on AMD: AI spending durability and financing concerns threaten demand; Oracle and Micron commentary points to a $300 billion reckoning.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979023-amd-a-300-billion-ai-reckoning-is-coming",
+     "published_at": "2026-12-19T02:09:52.000000Z",
+     "title": "8th Pay Commission ripple effect: Which sectoral mutual funds could benefit from higher salaries and pension payouts?",
+     "description": "The 8th Pay Commission could support demand for automobiles and consumer durables as higher salaries and arrears boost household purchasing power. Morgan Stanley explains how previous Pay Commission payouts benefited these sectors.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-ripple-effect-which-sectoral-mutual-funds-could-benefit-from-higher-salaries-and-pension-payouts-11797641080734.html",
      "entities": [
       {
-       "symbol": "AMD",
+       "symbol": "MSCL.SN",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.128
+       "country": "cl",
+       "sentiment_score": 0.47995
       }
      ]
     }
@@ -3011,35 +3105,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-18T16:08:15.000000Z",
-     "title": "US Markets Rally as Senate Passes Landmark 2026 Farm Bill",
-     "description": "US stocks continued their upward trajectory on Friday, December 18, 2026, as the S&P 500 (SPY) and Nasdaq 100 (QQQ) built on momentum from the best",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
+     "published_at": "2026-12-19T02:06:39.000000Z",
+     "title": "Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar",
+     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-four-days-21-27-december-check-rbi-calendar-christmas-sunday-11797645279909.html",
      "entities": [
       {
-       "symbol": "AAPL",
+       "symbol": "AXISBANK-BL.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0516
+       "country": "in",
+       "sentiment_score": 0.4019
       },
       {
-       "symbol": "NVDA",
+       "symbol": "HDB.BA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.4854
+       "country": "ar",
+       "sentiment_score": 0.39185
       },
       {
-       "symbol": "MSFT",
+       "symbol": "SBIN.BO",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0516
+       "country": "in",
+       "sentiment_score": 0.3818
       },
       {
-       "symbol": "MU",
+       "symbol": "PNB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0516
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -3047,23 +3147,323 @@
    [
     "discover",
     {
-     "published_at": "2026-12-18T15:59:02.000000Z",
-     "title": "Micron: First Disappointment Of Many (Rating Downgrade)",
-     "description": "Micron faces flat 87% gross margins, rising fab start-up costs, slower pricing gains and a softer NAND tightness outlook. MU stock trades at 4.91x forward earnings.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979018-micron-first-disappointment-of-many-rating-downgrade",
+     "published_at": "2026-12-19T01:50:41.000000Z",
+     "title": "(TSLA) Used Tesla Prices Surge as Model S, X Values Climb",
+     "description": "Elon Musk said prices for used Tesla vehicles are rising quickly, suggesting that Model S and Model X cars equipped with AI4 hardware…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265131/tsla-used-tesla-prices-surge-as-model-s-x-values-climb",
      "entities": [
       {
-       "symbol": "MU",
+       "symbol": "TSLA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.0679
+       "sentiment_score": 0.51365
+      },
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.51365
+      },
+      {
+       "symbol": "TSLA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.51365
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:23:23.000000Z",
+     "title": "Too Late to Buy Upstart Holdings (UPST) After 3.2% Rally?",
+     "description": "Upstart Holdings Inc (UPST) shares rose 3.2% to $17.97, extending a one-week gain of 9.0%. The stock remains down 58.9% year to date and…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265130/too-late-to-buy-upstart-holdings-upst-after-32-rally",
+     "entities": [
+      {
+       "symbol": "UPST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2941
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:22:24.000000Z",
+     "title": "Alpha Metallurgical Resources (AMR) Jumps 6.5%, GF Score 88/100",
+     "description": "Alpha Metallurgical Resources Inc (AMR) shares rose 6.5% to $140.52, extending a 1-week gain of 7.6%. The stock remains well off its…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265129/alpha-metallurgical-resources-amr-jumps-65-gf-score-88100",
+     "entities": [
+      {
+       "symbol": "CTRA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4572
+      },
+      {
+       "symbol": "AMR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4572
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:20:22.000000Z",
+     "title": "PROG Holdings (PRG) Up 5.3%, GF Value Says Overvalued",
+     "description": "PROG Holdings Inc (PRG) shares rose 5.3% to $45.88, extending a strong run that has seen the stock climb 12.6% over the past month and…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265127/prog-holdings-prg-up-53-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "PRG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.474333
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:16:23.000000Z",
+     "title": "Aehr Test Systems (AEHR) Jumps 3.7%, GF Score 70/100",
+     "description": "Aehr Test Systems (AEHR) shares rose 3.7% to $57.04, extending a rally that has lifted the stock 27.4% over one week and 182.5% year to…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265123/aehr-test-systems-aehr-jumps-37-gf-score-70100",
+     "entities": [
+      {
+       "symbol": "AEHR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.283533
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:14:10.000000Z",
+     "title": "Foreign investors ditch old favourites for a very different 'new India' bet",
+     "description": "Foreign investors are shifting their bets in India, moving beyond traditional favourites such as IT, banking and consumer staples to explore emerging opportunities in precision engineering, quick commerce, auto components and aerospace. As the Indian stock market faces pressure, global investors are",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet/articleshow/136866485.cms",
+     "entities": [
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IVZ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "I1VZ34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "ARVIND.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5106
+      },
+      {
+       "symbol": "ICRA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.34
+      },
+      {
+       "symbol": "CRAFTSMAN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "BACL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "ICRA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.34
+      },
+      {
+       "symbol": "ARVIND.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5106
+      },
+      {
+       "symbol": "CRAFTSMAN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "BLQA.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "BLK.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "AIRN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "0UAN.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "0QZZ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:13:21.000000Z",
+     "title": "Liberty Latin America (LILAK) Jumps 3.7%, GF Score 50/100",
+     "description": "Liberty Latin America Ltd (LILAK) shares rose 3.7% to $10.45, extending a 1-week gain of 3.2% and a 1-month gain of 6.4%. The stock is up…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265120/liberty-latin-america-lilak-jumps-37-gf-score-50100",
+     "entities": [
+      {
+       "symbol": "LILAK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.30452
+      },
+      {
+       "symbol": "LILA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.56225
+      },
+      {
+       "symbol": "0MDR.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.56225
+      },
+      {
+       "symbol": "0MDS.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.56225
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:11:21.000000Z",
+     "title": "Establishment Labs Holdings (ESTA) Jumps 4.5%, GF Score 76/100",
+     "description": "Establishment Labs Holdings Inc (ESTA) shares rose 4.5% to $66.63, but the stock remains under pressure over longer windows. It is down…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265118/establishment-labs-holdings-esta-jumps-45-gf-score-76100",
+     "entities": [
+      {
+       "symbol": "ESTA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0353
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:09:22.000000Z",
+     "title": "Five9 (FIVN) Up 4.5%: GF Value $35.78 vs $26.45",
+     "description": "Five9 Inc (FIVN) shares rose 4.5% to $26.45, extending a run that has lifted the stock 7.4% over the past week and 8.4% over the past…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265116/five9-fivn-up-45-gf-value-3578-vs-2645",
+     "entities": [
+      {
+       "symbol": "FIVN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5312
+      },
+      {
+       "symbol": "1F9.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.5312
+      },
+      {
+       "symbol": "FIVN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.5312
+      },
+      {
+       "symbol": "0TMV.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5312
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T01:08:22.000000Z",
+     "title": "Radware (RDWR) Up 6.0%, GF Value Says Overvalued",
+     "description": "Radware Ltd (RDWR) shares rose 6.0% to $47.50, extending a rally that has carried the stock up 16.3% over the past week and 43.5% over…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265115/radware-rdwr-up-60-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "RDWR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.477667
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-18",
-  "n": 20
+  "day": "2026-12-19",
+  "n": 8
  }
 }
