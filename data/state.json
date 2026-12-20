@@ -1,111 +1,79 @@
 {
- "updated": "2026-12-20T10:10:08+00:00",
+ "updated": "2026-12-20T11:16:29+00:00",
  "scores": {
-  "WOLF": 5.604,
-  "GOOG": 4.896,
-  "SBKFF": 3.266,
-  "IAM": 3.0,
-  "ARWR": 3.0,
-  "KRYS": 3.0,
-  "BEN": 2.963,
-  "ANT": 2.942,
-  "NBTX": 2.719,
-  "CSHX": 2.28,
-  "VG": 2.188,
-  "RPD": 1.993,
-  "LAES": 1.969,
-  "NKE": 1.891,
-  "BSP": 1.875,
-  "CBRS": 1.599,
-  "ROIV": 1.5,
-  "FLNC": 1.5,
-  "IQMX": 1.5,
-  "MTTWF": 1.5,
-  "DRI": 1.453,
-  "STLA": 1.441,
-  "IVZ": 1.031,
-  "SKHY": 1.027,
-  "DNUT": 1.0,
-  "LIS": 1.0,
-  "NRIX": 1.0,
-  "ENSC": 1.0,
-  "AMRN": 1.0,
-  "NVAX": 0.969,
-  "IREN": 0.951,
-  "OCC": 0.818,
-  "SNDK": 0.555,
-  "SPCX": 0.532,
-  "TLRY": 0.53,
-  "RDDT": 0.527,
-  "CCL": 0.519,
-  "GM": 0.502,
-  "APHA": 0.501,
-  "SPOT": 0.488,
-  "LVCC": 0.484,
-  "ACHR": 0.484,
-  "SHAZ": 0.484,
-  "MKTX": 0.484,
-  "CMG": 0.484,
-  "DGXX": 0.484,
-  "FSLY": 0.484,
-  "PCG": 0.484,
-  "KMX": 0.475,
-  "INFQ": 0.469,
-  "CSBB": 0.469,
-  "FTNT": 0.469,
-  "LOVE": 0.469,
-  "UAL": 0.469,
-  "DAL": 0.469,
-  "PYPL": 0.469,
-  "PRAX": 0.469,
-  "AZN": 0.469,
-  "ALGT": 0.469,
-  "VASO": 0.469,
-  "KR": 0.469,
-  "WULF": 0.469,
-  "MRNA": 0.389,
-  "ODFL": 0.385,
-  "DXCM": 0.385,
-  "ALNY": 0.375
+  "WOLF": 5.802,
+  "GOOG": 4.448,
+  "IAM": 3.5,
+  "NBTX": 2.359,
+  "LAES": 1.985,
+  "BSP": 1.938,
+  "CBRS": 1.8,
+  "ROIV": 1.75,
+  "FLNC": 1.75,
+  "IQMX": 1.75,
+  "SBKFF": 1.633,
+  "TSCDD": 1.542,
+  "JSAIY": 1.542,
+  "TSCDY": 1.542,
+  "TSCDF": 1.542,
+  "JSNSF": 1.542,
+  "NRIX": 1.5,
+  "KRYS": 1.5,
+  "DNUT": 1.5,
+  "LIS": 1.5,
+  "ENSC": 1.5,
+  "AMRN": 1.5,
+  "ARWR": 1.5,
+  "BEN": 1.482,
+  "ANT": 1.471,
+  "FRBA": 1.402,
+  "CSHX": 1.14,
+  "VG": 1.094,
+  "CTAS": 1.0,
+  "RPD": 0.997,
+  "NKE": 0.946,
+  "MTTWF": 0.75,
+  "DRI": 0.727,
+  "STLA": 0.721,
+  "IVZ": 0.515,
+  "SKHY": 0.513,
+  "NVAX": 0.484,
+  "IREN": 0.475,
+  "OCC": 0.409
  },
  "adaptive": [
   "WOLF",
   "GOOG",
-  "SBKFF",
   "IAM",
-  "ARWR",
-  "KRYS",
-  "BEN",
-  "ANT",
   "NBTX",
-  "CSHX",
-  "VG",
-  "RPD",
   "LAES",
-  "NKE",
   "BSP",
   "CBRS",
   "ROIV",
   "FLNC",
   "IQMX",
-  "MTTWF",
-  "DRI",
-  "STLA",
-  "IVZ",
-  "SKHY",
+  "SBKFF",
+  "TSCDD",
+  "JSAIY",
+  "TSCDY",
+  "TSCDF",
+  "JSNSF",
+  "NRIX",
+  "KRYS",
   "DNUT",
   "LIS",
-  "NRIX",
   "ENSC",
   "AMRN",
-  "NVAX"
+  "ARWR",
+  "BEN",
+  "ANT",
+  "FRBA",
+  "CSHX",
+  "VG",
+  "CTAS",
+  "RPD"
  ],
  "names": {
-  "DLO": "DLocal Limited",
-  "BEPC": "Brhc Holdings Ltd",
-  "OUST": "Ouster, Inc.",
-  "LEXX": "Lexaria Bioscience Corp",
-  "DAL": "Delta Air Lines, Inc.",
   "APO": "Apollo Global Management, Inc.",
   "IQV": "IQVIA Holdings Inc",
   "BESS": "Bimergen Energy Corp",
@@ -700,7 +668,12 @@
   "DNUT": "Krispy Kreme, Inc.",
   "LIS": "LIS",
   "ENSC": "Ensysce Biosciences Inc",
-  "AMRN": "Amarin Corporation PLC"
+  "AMRN": "Amarin Corporation PLC",
+  "TSCDD": "TSCDD",
+  "JSAIY": "J Sainsbury PLC",
+  "TSCDY": "Tesco PLC",
+  "TSCDF": "Tesco PLC",
+  "JSNSF": "J Sainsbury PLC"
  },
  "earn": {
   "OCC": {
@@ -2856,22 +2829,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-20T04:16:26+00:00",
+  "t": "2026-12-20T11:16:29+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-19T03:39:47.000000Z",
-     "title": "Jensen Huang's daughter Madison turns on charm to rebuild father's status",
-     "description": "Madison, who joined Nvidia 6 years ago, oversees aspects of its public communications and is described by employees as a key conduit to the CEO, despite holding a role in event planning and marketing",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/jensen-huang-s-daughter-madison-turns-on-charm-to-rebuild-father-s-status-126121900105_1.html",
+     "published_at": "2026-12-20T04:15:40.000000Z",
+     "title": "Maharashtra Bank Cyber Attack: ₹92 crore defrauded from two major accounts, one linked to govt scheme — What we know",
+     "description": "A team of 200 police personnel, including cyber experts, has been deployed to investigate the fraud incident at Bank of Maharashtra. Here's all you need to know about the cyberfraud case",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-s-rs-92-crore-fraud-two-major-accounts-one-linked-to-govt-scheme-targeted-what-we-know-so-far-11797738241128.html",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.6249
+       "country": "in",
+       "sentiment_score": 0.1027
       }
      ]
     }
@@ -2913,55 +2886,19 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-19T15:18:32.000000Z",
-     "title": "FD Calculator 2026: Fixed Deposit Maturity & Monthly Interest (Hindi)",
-     "description": "FD की maturity, कुल ब्याज और monthly या quarterly ब्याज, वरिष्ठ नागरिक दर के साथ।",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/fd-calculator-2026-fixed-deposit.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-20T03:40:00.000000Z",
-     "title": "BrandywineGLOBAL - Global Income Opportunities Fund Inc. Q3 2026 Commentary",
-     "description": "BrandywineGLOBAL Global Income Opportunities Fund (BWG) reviews Q3 2026 performance and outlook. Read the full commentary for key drivers and risks.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979248-brandywineglobal-global-income-opportunities-fund-inc-q3-2026-commentary",
+     "published_at": "2026-12-20T09:50:51.000000Z",
+     "title": "MDJ's 2026 Prediction Report Card",
+     "description": "Kyle goes back and rates his market predictions from the previous year - how did they hold up?",
+     "source": "milliondollarjourney.com",
+     "url": "https://milliondollarjourney.com/2026-stock-market-predictions-revisited.htm",
      "entities": [
       {
-       "symbol": "BEN",
+       "symbol": "TSLA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8591
+       "sentiment_score": 0.44454
       }
      ]
     }
@@ -2969,17 +2906,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-20T02:46:41.000000Z",
-     "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
-     "description": "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+     "published_at": "2026-12-20T09:30:34.000000Z",
+     "title": "Harbour tips NZ over Australia in 2027 equities test",
+     "description": "NZ shares are well-placed to emerge out of a long period of gloom in 2027 as conditions across the ditch keep Australian equities under a cloud, according to the latest end-of-year crystal ball-gazing from Harbour Asset Management. The traditional Harbour annual ‘Top 10 risks and opportunities’ outl",
+     "source": "investmentnews.co.nz",
+     "url": "https://investmentnews.co.nz/investment-news/harbour-tips-nz-over-australia-in-2027-equities-test/",
      "entities": [
       {
-       "symbol": "SUNPHARMA-BL.NS",
+       "symbol": "NZX.NZ",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2023
+       "country": "nz",
+       "sentiment_score": 0.51145
       }
      ]
     }
@@ -2987,17 +2924,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-20T02:35:28.000000Z",
-     "title": "Bank of Baroda Golden Goal FD rates rise: What ₹5 lakh, ₹10 lakh and ₹20 lakh deposits can earn over 555 days right now",
-     "description": "Bank of Baroda has revised interest rates on its 555-day Golden Goal FD, offering up to 7.55% to eligible super senior citizens. Check the latest FD rates, estimated maturity amounts on  ₹5 lakh,  ₹10 lakh and  ₹20 lakh, and deposit conditions.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/bank-of-baroda-golden-goal-fd-rates-rise-what-5-lakh-10-lakh-and-20-lakh-deposits-can-earn-over-555-days-right-now-11797731738786.html",
+     "published_at": "2026-12-20T09:15:09.000000Z",
+     "title": "NZX platform adds Select; Marloo hires go-to guy",
+     "description": "Select Wealth Management has completed the adviser-focused platform set after inking a deal with the NZX-owned Wealth Technologies. The Select discretionary investment management service (DIMS) is already available via the Apex and FNZ platforms, allowing advisers to offer clients a range of pre-bui",
+     "source": "investmentnews.co.nz",
+     "url": "https://investmentnews.co.nz/investment-news/nzx-platform-adds-select-marloo-hires-go-to-guy/",
      "entities": [
       {
-       "symbol": "BANKBARODA.NS",
+       "symbol": "NZX.NZ",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5369
+       "country": "nz",
+       "sentiment_score": 0.4925
       }
      ]
     }
@@ -3005,200 +2942,14 @@
    [
     "discover",
     {
-     "published_at": "2026-12-20T02:13:21.000000Z",
-     "title": "Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar",
-     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html",
+     "published_at": "2026-12-20T09:04:06.000000Z",
+     "title": "Robinhood Seeks US Bank Charter to Hold Customers’ Crypto",
+     "description": "Robinhood has applied to the OCC for a national trust bank charter to hold customer crypto, but the filing does not change custody while review is pending.",
+     "source": "investitin.com",
+     "url": "https://investitin.com/robinhood-seeks-us-bank-charter-to-hold-customers-crypto/",
      "entities": [
       {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6597
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6597
-      },
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6908
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5406
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6597
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T02:08:20.000000Z",
-     "title": "Global Risk Alert: Cyberattacks Hit Australia, Houthi Threats Escalate, and MAGA Tensions Rise",
-     "description": "Australia’s Department of Home Affairs confirmed on December 20, 2026, that it is responding to a cyber incident targeting limited online services. This",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-risk-alert-cyberattacks-hit-australia-houthi-threats-escalate-and-maga-tensions-rise/76520/",
-     "entities": [
-      {
-       "symbol": "WOW.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": -0.7096
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T01:38:26.000000Z",
-     "title": "Marvel’s Driving Force Charts Future Plans Beyond ‘Avengers: Doomsday’",
-     "description": "Marvel Studios, a subsidiary of Walt Disney Co. (DIS), is preparing for a fundamental shift in its creative and distribution strategy as it looks past the",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/marvels-driving-force-charts-future-plans-beyond-avengers-doomsday/76519/",
-     "entities": [
-      {
-       "symbol": "DISND.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2263
-      },
-      {
-       "symbol": "DISNC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2263
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T01:35:49.000000Z",
-     "title": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027",
-     "description": "PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027, in New Delhi. The event will bring together investors for an in-person interaction, reviving a tradition once associated with Reliance founder Dhirubhai Ambani.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html",
-     "entities": [
-      {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RELIANCE.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T01:35:07.000000Z",
-     "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
-     "description": "Cow Group reportedly sought an equity investment of  ₹3,000 crore from the Union government, over and above its proposed €3 billion ($3.20 billion or  ₹29,565.52 crore) acquisition and revival plan for financially distressed airline SpiceJet.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
-     "entities": [
-      {
-       "symbol": "SPICEJET.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.089625
-      },
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.089625
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T01:32:46.000000Z",
-     "title": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
-     "description": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14–17, targeting accounts linked to BCCI and Maharashtra’s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI and nearly Rs 88 crore from the scheme a",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
-     "entities": [
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.425567
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-20T01:32:39.000000Z",
-     "title": "Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal",
-     "description": "Foothills Ranch, Calif-based fusion developer becomes a wholly owned unit of the Trump media firm, with the transaction described as a “merger” intended to provide it access to public capital markets to scale its technologies.",
-     "source": "enr.com",
-     "url": "https://www.enr.com/articles/64576-trump-media-and-us-fusion-energy-firm-tae-close-merger-deal",
-     "entities": [
-      {
-       "symbol": "GOOGL",
+       "symbol": "FRBA",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0.4019
@@ -3209,119 +2960,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T23:15:58.000000Z",
-     "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
-     "description": "2026-12-19. The following slide deck was published by Krystal Biotech, Inc.",
+     "published_at": "2026-12-20T09:01:51.000000Z",
+     "title": "Oracle: Risk-Reward Dynamic Still Favors The Buyers",
+     "description": "The bull case for Oracle: OCI grew 146%, GPU utilization reached 98%, and 13x forward earnings may underprice growth amid lease risks.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
+     "url": "https://seekingalpha.com/article/4979262-oracle-risk-reward-dynamic-still-favors-the-buyers",
      "entities": [
       {
-       "symbol": "KRYS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T23:13:31.000000Z",
-     "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
-     "description": "2026-12-19. The following slide deck was published by Metro AG in conjunction with their 2026 Q4 earnings call.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation",
-     "entities": [
-      {
-       "symbol": "MTTWF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "B4B.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "B4B3.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T23:10:35.000000Z",
-     "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
-     "description": "2026-12-19. The following slide deck was published by Arrowhead Pharmaceuticals, Inc.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity",
-     "entities": [
-      {
-       "symbol": "ARWR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0HI3.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T23:10:14.000000Z",
-     "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
-     "description": "2026-12-19. The following slide deck was published by Eli Lilly and Company in conjunction with this event.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979214-eli-lilly-and-company-lly-innovation-day-incretin-pipeline-manufacturing-expansion-and-growth",
-     "entities": [
-      {
-       "symbol": "LLY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6369
-      },
-      {
-       "symbol": "LLY.BA",
+       "symbol": "ORCL.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.6369
+       "sentiment_score": 0.0772
       },
       {
-       "symbol": "LLY.DE",
+       "symbol": "ORCL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3173
+      },
+      {
+       "symbol": "ORC.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.6369
+       "sentiment_score": 0.0772
       },
       {
-       "symbol": "LLY.MX",
+       "symbol": "ORCL.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.6369
-      },
-      {
-       "symbol": "0Q1G.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.6369
-      },
-      {
-       "symbol": "LILY34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.6369
+       "sentiment_score": 0.0772
       }
      ]
     }
@@ -3329,23 +2996,245 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T22:00:22.000000Z",
-     "title": "[WA, In Branch Only] Cashmere Valley Bank $400 Checking Bonus",
-     "description": "Cashmere Valley Bank is offering a $400 bonus when you open a new checking account and complete the following requirements",
-     "source": "doctorofcredit.com",
-     "url": "https://www.doctorofcredit.com/wa-in-branch-only-cashmere-valley-bank-400-checking-bonus/",
+     "published_at": "2026-12-20T09:00:00.000000Z",
+     "title": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals",
+     "description": "Nate Herk grew a 490,000 community of AI builders and is now charging $6,000 for a course that can certify inspiring AI consultants.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
      "entities": [
       {
-       "symbol": "CSHX",
+       "symbol": "CIT.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "CTAS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5198
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0HYJ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T08:51:07.000000Z",
+     "title": "AC makers to hike prices from January 1 due to sustained elevated cost pressures",
+     "description": "AC makers to raise prices by 3-5% from January 1 amid raw material and freight cost pressures, with LED TVs, refrigerators and washing machines also facing hikes.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/companies/ac-makers-to-hike-prices-from-january-1-due-to-sustained-elevated-cost-pressures/article71837677.ece",
+     "entities": [
+      {
+       "symbol": "VOLTAS.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7269
+      },
+      {
+       "symbol": "VOLTAS.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7269
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T08:38:11.000000Z",
+     "title": "Global Experts Urge Governments to “Game-Plan” for AI-Driven Tax Revenue Collapse",
+     "description": "Global experts and economists are sounding the alarm on a potential \"fiscal cliff\" as the AI revolution threatens to permanently displace human",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-experts-urge-governments-to-game-plan-for-ai-driven-tax-revenue-collapse/76531/",
+     "entities": [
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6597
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T08:26:57.000000Z",
+     "title": "Weight-Loss Drugs Are Shrinking Britain’s Christmas Feast",
+     "description": "There will always be turkey, stuffing and pigs in blankets on Ashley Williams’ Christmas table. Perhaps a few roast potatoes, festive nibbles and a pudding to finish. But where the season once meant plates piled high, endless snacking and a generous helping of Baileys, this year she’s preparing for ",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/weightloss-drugs-are-shrinking-britain-s-christmas-feast-11797755218452.html",
+     "entities": [
+      {
+       "symbol": "SBRY.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TSCO.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "JSAIY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "JSNSF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TSCDY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TSCDF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TSCDD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TCO.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.5423
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T08:13:23.000000Z",
+     "title": "BCCI says no financial loss after Bank of Maharashtra reverses Rs 3.92 crore debited in cyber-attack",
+     "description": "BCCI said it suffered no loss after Bank of Maharashtra reversed Rs 3.92 crore debit. The debit followed a cyber-attack on bank systems, which the bank said it was investigating. BCCI said the attack involved bank systems, with no lapse in controls or payment authorisation. Its procedure requires of",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bcci-says-no-financial-loss-after-bank-of-maharashtra-reverses-rs-3-92-crore-debited-in-cyber-attack/articleshow/136892119.cms",
+     "entities": [
+      {
+       "symbol": "MAHABANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.45865
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T07:48:45.000000Z",
+     "title": "PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story",
+     "description": "PM Modi has invoked the Marvel superhero universe in a 12-slide Instagram post to highlight India's progress on Naxalism, poverty, technology and national security. The post follows his recent use of video games and Spotify-inspired formats to showcase India's growth story.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/india/pm-modi-taps-into-avengers-doomsday-buzz-invokes-marvel-superheroes-to-highlight-india-s-growth-story-11797752282730.html",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.6872
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T07:40:56.000000Z",
+     "title": "Mouwasat’s Jubail complex ready to open in January 2027",
+     "description": "Mouwasat Medical Services Company has completed all technical preparations and obtained necessary operational licenses for its new primary healthcare complex…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21593782/Mouwasat-s-Jubail-complex-ready-to-open-in-January-2027",
+     "entities": [
+      {
+       "symbol": "4002.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T07:33:53.000000Z",
+     "title": "PSBs' profit set to top ₹2 lakh crore in FY27 on record earnings, cleaner balance sheets",
+     "description": "Public sector banks are on track to surpass ₹2 lakh crore in FY27 profits amid improving asset quality, double-digit credit growth, and regulatory shifts.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/psbs-profit-set-to-top-2-lakh-crore-in-fy27-on-record-earnings-cleaner-balance-sheets/article71837635.ece",
+     "entities": [
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T07:28:10.000000Z",
+     "title": "Alandalus Property secures SAR 134m financing from SAB",
+     "description": "Alandalus Property Company has secured a SAR 134 million Sharia-compliant Tawarruq financing facility from Saudi Awwal Bank to acquire residential land plots…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21593777/Alandalus-Property-secures-SAR-134m-financing-from-SAB",
+     "entities": [
+      {
+       "symbol": "4320.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.5283
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T07:21:41.000000Z",
+     "title": "Bupa Arabia receives final regulatory nod for Visit Visa product",
+     "description": "Bupa Arabia for Cooperative Insurance Company received final approval from Saudi Arabia's Insurance Authority on December 16 to launch its",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21593775/Bupa-Arabia-receives-final-regulatory-nod-for-Visit-Visa-product",
+     "entities": [
+      {
+       "symbol": "8210.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.5267
       }
      ]
     }
    ]
   ],
   "day": "2026-12-20",
-  "n": 8
+  "n": 16
  }
 }
