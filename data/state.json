@@ -1,117 +1,118 @@
 {
- "updated": "2026-12-19T16:00:07+00:00",
+ "updated": "2026-12-20T04:16:26+00:00",
  "scores": {
-  "ANT": 11.765,
-  "GOOG": 7.583,
-  "NKE": 7.562,
-  "STLA": 5.765,
-  "NBTX": 4.875,
-  "VG": 4.75,
-  "WOLF": 4.413,
-  "IVZ": 4.125,
-  "SKHY": 4.108,
-  "DRI": 3.812,
-  "IREN": 3.804,
-  "OCC": 3.271,
-  "SBKFF": 3.105,
-  "SNDK": 2.223,
-  "SPCX": 2.13,
-  "TLRY": 2.121,
-  "RDDT": 2.109,
-  "CCL": 2.077,
-  "GM": 2.01,
-  "APHA": 2.004,
-  "RPD": 1.969,
-  "SPOT": 1.952,
-  "LVCC": 1.938,
-  "DGXX": 1.938,
-  "ACHR": 1.938,
-  "PCG": 1.938,
-  "MKTX": 1.938,
-  "SHAZ": 1.938,
-  "FSLY": 1.938,
-  "CMG": 1.938,
-  "KMX": 1.901,
-  "DAL": 1.875,
-  "VASO": 1.875,
-  "FTNT": 1.875,
-  "LOVE": 1.875,
-  "WULF": 1.875,
-  "AZN": 1.875,
-  "CSBB": 1.875,
-  "PYPL": 1.875,
-  "PRAX": 1.875,
-  "ALGT": 1.875,
-  "UAL": 1.875,
-  "INFQ": 1.875,
-  "NVAX": 1.875,
-  "LAES": 1.875,
-  "KR": 1.875,
-  "MRNA": 1.555,
-  "DXCM": 1.539,
-  "ODFL": 1.539,
-  "ALNY": 1.5,
-  "BSP": 1.5,
-  "XNDU": 1.0,
-  "S": 1.0,
-  "CATL": 0.969,
-  "TTD": 0.969,
-  "GMAB": 0.969,
-  "FIVN": 0.95,
-  "HHH": 0.938,
-  "RDWR": 0.929,
-  "PRG": 0.927,
-  "AMR": 0.921,
-  "GVAI": 0.875,
-  "LILAK": 0.864,
-  "UPST": 0.86,
-  "AEHR": 0.857,
-  "ESTA": 0.763,
-  "NFJ": 0.714,
-  "ASA": 0.708,
-  "BEN": 0.698,
-  "LILA": 0.586,
-  "CTRA": 0.546,
-  "DSM": 0.474,
-  "PAYX": 0.469,
-  "CBRS": 0.394
+  "ANT": 5.883,
+  "GOOG": 5.792,
+  "WOLF": 5.207,
+  "VG": 4.375,
+  "NKE": 3.781,
+  "NBTX": 3.438,
+  "SBKFF": 3.212,
+  "DRI": 2.906,
+  "STLA": 2.882,
+  "BEN": 2.208,
+  "IVZ": 2.062,
+  "SKHY": 2.054,
+  "IAM": 2.0,
+  "ARWR": 2.0,
+  "KRYS": 2.0,
+  "RPD": 1.985,
+  "LAES": 1.938,
+  "NVAX": 1.938,
+  "IREN": 1.902,
+  "BSP": 1.75,
+  "OCC": 1.635,
+  "CSHX": 1.52,
+  "CBRS": 1.197,
+  "SNDK": 1.111,
+  "SPCX": 1.065,
+  "TLRY": 1.06,
+  "RDDT": 1.054,
+  "CCL": 1.038,
+  "GM": 1.005,
+  "APHA": 1.002,
+  "IQMX": 1.0,
+  "MTTWF": 1.0,
+  "FLNC": 1.0,
+  "ROIV": 1.0,
+  "SPOT": 0.976,
+  "FSLY": 0.969,
+  "PCG": 0.969,
+  "CMG": 0.969,
+  "DGXX": 0.969,
+  "ACHR": 0.969,
+  "MKTX": 0.969,
+  "SHAZ": 0.969,
+  "LVCC": 0.969,
+  "KMX": 0.951,
+  "ALGT": 0.938,
+  "LOVE": 0.938,
+  "FTNT": 0.938,
+  "PYPL": 0.938,
+  "INFQ": 0.938,
+  "WULF": 0.938,
+  "UAL": 0.938,
+  "PRAX": 0.938,
+  "DAL": 0.938,
+  "CSBB": 0.938,
+  "AZN": 0.938,
+  "VASO": 0.938,
+  "KR": 0.938,
+  "MRNA": 0.777,
+  "DXCM": 0.769,
+  "ODFL": 0.769,
+  "ALNY": 0.75,
+  "XNDU": 0.5,
+  "S": 0.5,
+  "GMAB": 0.484,
+  "TTD": 0.484,
+  "CATL": 0.484,
+  "FIVN": 0.475,
+  "HHH": 0.469,
+  "RDWR": 0.465,
+  "PRG": 0.464,
+  "AMR": 0.461,
+  "GVAI": 0.438,
+  "LILAK": 0.432,
+  "UPST": 0.43,
+  "AEHR": 0.428,
+  "ESTA": 0.382,
+  "NFJ": 0.357,
+  "ASA": 0.354
  },
  "adaptive": [
   "ANT",
   "GOOG",
-  "NKE",
-  "STLA",
-  "NBTX",
-  "VG",
   "WOLF",
+  "VG",
+  "NKE",
+  "NBTX",
+  "SBKFF",
+  "DRI",
+  "STLA",
+  "BEN",
   "IVZ",
   "SKHY",
-  "DRI",
+  "IAM",
+  "ARWR",
+  "KRYS",
+  "RPD",
+  "LAES",
+  "NVAX",
   "IREN",
+  "BSP",
   "OCC",
-  "SBKFF",
+  "CSHX",
+  "CBRS",
   "SNDK",
   "SPCX",
   "TLRY",
   "RDDT",
   "CCL",
   "GM",
-  "APHA",
-  "RPD",
-  "SPOT",
-  "LVCC",
-  "DGXX",
-  "ACHR",
-  "PCG",
-  "MKTX",
-  "SHAZ",
-  "FSLY",
-  "CMG"
+  "APHA"
  ],
  "names": {
-  "CPB": "Campbell's Co",
-  "THO": "THOR Industries, Inc.",
-  "RH": "RH",
   "NTRB": "Nutriband Inc",
   "FDX": "FedEx Corp",
   "DSGX": "Descartes Systems Group Inc",
@@ -708,7 +709,10 @@
   "TLRY": "Tilray Brands Inc",
   "RDDT": "Reddit, Inc.",
   "APHA": "APHA",
-  "SHAZ": "SharonAI Holdings Inc"
+  "SHAZ": "SharonAI Holdings Inc",
+  "NVAX": "Novavax, Inc.",
+  "BSP": "Bending Spoons SpA",
+  "CSHX": "Cashmere Valley Bank"
  },
  "earn": {
   "OCC": {
@@ -2864,7 +2868,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-19T11:16:42+00:00",
+  "t": "2026-12-20T04:16:26+00:00",
   "a": [
    [
     "watch",
@@ -2887,17 +2891,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-18T16:30:58.000000Z",
-     "title": "Samsung's $133B Texas Plan: 3 New Taylor Fabs for $75B",
-     "description": "Samsung lifts its Texas chip plan to up to $133 billion, with about $75 billion for three new Taylor fabs making 2nm logic chips and HBM base dies.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/samsung-stock-and-the-133-billion-texas-plan-three-more-fabs-in-taylor/",
+     "published_at": "2026-12-20T02:13:21.000000Z",
+     "title": "Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar",
+     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.3657
+       "country": "in",
+       "sentiment_score": 0.6597
       }
      ]
     }
@@ -2905,16 +2909,16 @@
    [
     "watch",
     {
-     "published_at": "2026-12-18T11:07:15.000000Z",
-     "title": "Tech Sector Slump and Semiconductor Weakness Weigh on Markets Ahead of the Weekend",
-     "description": "U.S. stock futures and premarket activity indicate a cautious start to the final trading session of the week, Friday, December 18th, 2026. Investors are",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-slump-and-semiconductor-weakness-weigh-on-markets-ahead-of-the-weekend/76455/",
+     "published_at": "2026-12-20T01:35:49.000000Z",
+     "title": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027",
+     "description": "PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027, in New Delhi. The event will bring together investors for an in-person interaction, reviving a tradition once associated with Reliance founder Dhirubhai Ambani.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "RELIANCE.NS",
        "type": "equity",
-       "country": "kr",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -2923,29 +2927,11 @@
    [
     "watch",
     {
-     "published_at": "2026-12-19T08:27:03.000000Z",
-     "title": "SBI warns customers against fake reward points messages carrying malicious APK links: What you should know",
-     "description": "SBI has warned customers about fake reward points messages carrying malicious APK links that could expose sensitive banking information. Know how reward points scams work, identify fraudulent messages, protect your SBI account and report suspected cyber fraud.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7003
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-19T04:45:54.000000Z",
-     "title": "Bank Pension Updation Calculator 2026: नई Pension और Arrears (1 March 2019 से) कैसे निकालें, RBI Formula के साथ",
-     "description": "Income tax rates, Service Tax, Pan verification, HRA, EPF, 80C,80D, Tax Tips, ITR, TDS rates ,challan, Tax calculator ETDS return, India, capital gain",
+     "published_at": "2026-12-19T15:18:32.000000Z",
+     "title": "FD Calculator 2026: Fixed Deposit Maturity & Monthly Interest (Hindi)",
+     "description": "FD की maturity, कुल ब्याज और monthly या quarterly ब्याज, वरिष्ठ नागरिक दर के साथ।",
      "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/bank-pension-updation-calculator-2026.html",
+     "url": "https://www.simpletaxindia.net/2026/12/fd-calculator-2026-fixed-deposit.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
@@ -2975,73 +2961,187 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-19T02:06:39.000000Z",
-     "title": "Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar",
-     "description": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-four-days-21-27-december-check-rbi-calendar-christmas-sunday-11797645279909.html",
+     "published_at": "2026-12-20T03:40:00.000000Z",
+     "title": "BrandywineGLOBAL - Global Income Opportunities Fund Inc. Q3 2026 Commentary",
+     "description": "BrandywineGLOBAL Global Income Opportunities Fund (BWG) reviews Q3 2026 performance and outlook. Read the full commentary for key drivers and risks.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979248-brandywineglobal-global-income-opportunities-fund-inc-q3-2026-commentary",
      "entities": [
+      {
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T02:46:41.000000Z",
+     "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+     "description": "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+     "entities": [
+      {
+       "symbol": "SUNPHARMA-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T02:35:28.000000Z",
+     "title": "Bank of Baroda Golden Goal FD rates rise: What ₹5 lakh, ₹10 lakh and ₹20 lakh deposits can earn over 555 days right now",
+     "description": "Bank of Baroda has revised interest rates on its 555-day Golden Goal FD, offering up to 7.55% to eligible super senior citizens. Check the latest FD rates, estimated maturity amounts on  ₹5 lakh,  ₹10 lakh and  ₹20 lakh, and deposit conditions.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/bank-of-baroda-golden-goal-fd-rates-rise-what-5-lakh-10-lakh-and-20-lakh-deposits-can-earn-over-555-days-right-now-11797731738786.html",
+     "entities": [
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5369
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T02:13:21.000000Z",
+     "title": "Bank holiday today: Are SBI, HDFC branches closed for weekend on 20 December? Check week ahead, RBI calendar",
+     "description": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holiday-today-sbi-hdfc-icici-axis-branches-closed-weekend-sunday-20-december-check-week-ahead-christmas-rbi-calenda-11797732055491.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6597
+      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T10:18:01.000000Z",
-     "title": "BrewDog owner Tilray Brands to acquire Carlsberg’s Canadian business",
-     "description": "The approximately 174,408-square-foot Ontario facility has annual brewing capacity of 680,128 hectolitres and annual packaging capacity of approximately 1.27",
-     "source": "retailtimes.co.uk",
-     "url": "https://retailtimes.co.uk/brewdog-owner-tilray-brands-to-acquire-carlsbergs-canadian-business/",
-     "entities": [
-      {
-       "symbol": "APHA.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.3361
+       "sentiment_score": 0.6597
       },
       {
-       "symbol": "APHA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3361
-      },
-      {
-       "symbol": "TLRY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.413545
-      },
-      {
-       "symbol": "TLRY.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.413545
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T10:02:52.000000Z",
-     "title": "ONGC sets up US subsidiary to pursue energy value chain biz",
-     "description": "ONGC via OVL Overseas IFSC forms OVL USA Inc in Texas to expand its energy exploration and production footprint in the United States.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/ongcs-overseas-arm-incorporates-us-subsidiary-in-texas-to-pursue-energy-biz/article71834613.ece",
-     "entities": [
-      {
-       "symbol": "ONGC.BO",
+       "symbol": "PNB.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.743
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "CANBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "MAHABANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6908
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5406
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6597
+      },
+      {
+       "symbol": "PNB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4215
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T02:08:20.000000Z",
+     "title": "Global Risk Alert: Cyberattacks Hit Australia, Houthi Threats Escalate, and MAGA Tensions Rise",
+     "description": "Australia’s Department of Home Affairs confirmed on December 20, 2026, that it is responding to a cyber incident targeting limited online services. This",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-risk-alert-cyberattacks-hit-australia-houthi-threats-escalate-and-maga-tensions-rise/76520/",
+     "entities": [
+      {
+       "symbol": "WOW.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": -0.7096
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T01:38:26.000000Z",
+     "title": "Marvel’s Driving Force Charts Future Plans Beyond ‘Avengers: Doomsday’",
+     "description": "Marvel Studios, a subsidiary of Walt Disney Co. (DIS), is preparing for a fundamental shift in its creative and distribution strategy as it looks past the",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/marvels-driving-force-charts-future-plans-beyond-avengers-doomsday/76519/",
+     "entities": [
+      {
+       "symbol": "DISND.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2263
+      },
+      {
+       "symbol": "DISNC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2263
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T01:35:49.000000Z",
+     "title": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027",
+     "description": "PRISM founder Ritesh Agarwal has announced the company's first Shareholders' Day on May 21, 2027, in New Delhi. The event will bring together investors for an in-person interaction, reviving a tradition once associated with Reliance founder Dhirubhai Ambani.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html",
+     "entities": [
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
       },
       {
        "symbol": "RELIANCE.BO",
@@ -3061,23 +3161,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T09:59:32.000000Z",
-     "title": "Titan, Malabar quote ₹1,000-plus per coin; GRT bids 1 paisa for ‘Annan seer’ gold tender",
-     "description": "GRT Jewellers bids 1 paisa per coin for 60,000 Annan Seer gold coins, beating Titan and Malabar in Tamil Nadu tender.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/titan-malabar-quote-1000-plus-per-coin-grt-bids-1-paisa-for-annan-seer-gold-tender/article71834606.ece",
+     "published_at": "2026-12-20T01:35:07.000000Z",
+     "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
+     "description": "Cow Group reportedly sought an equity investment of  ₹3,000 crore from the Union government, over and above its proposed €3 billion ($3.20 billion or  ₹29,565.52 crore) acquisition and revival plan for financially distressed airline SpiceJet.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html",
      "entities": [
       {
-       "symbol": "TITAN.NS",
+       "symbol": "SPICEJET.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.2732
+       "sentiment_score": -0.089625
       },
       {
-       "symbol": "TITAN.BO",
+       "symbol": "SPICEJET.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.2732
+       "sentiment_score": -0.089625
       }
      ]
     }
@@ -3085,209 +3185,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T09:46:41.000000Z",
-     "title": "Reliance Industries dissolves China-based subsidiary Radisys Shanghai",
-     "description": "Reliance Industries dissolves its China subsidiary Radisys Shanghai, a non-operating unit with negligible impact on RIL’s finances.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/reliance-industries-dissolves-china-based-subsidiary-radisys-shanghai/article71834617.ece",
-     "entities": [
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T09:27:05.000000Z",
-     "title": "Inside Charlie Munger’s Reading List: The 21 Books He Credited for How He Thought",
-     "description": "The late Charlie Munger read across biology, physics, history, psychology, and business for most of his 99 years. He believed the big ideas from each field",
-     "source": "newtraderu.com",
-     "url": "https://www.newtraderu.com/2026/12/19/inside-charlie-mungers-reading-list-the-21-books-he-credited-for-how-he-thought/",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.8107
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.8107
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.8107
-      },
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T09:25:00.000000Z",
-     "title": "QQQM: Innovation For The Long Term",
-     "description": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979166-qqqm-innovation-for-long-term",
-     "entities": [
-      {
-       "symbol": "I1VZ34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.2247
-      },
-      {
-       "symbol": "IVZ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2247
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T09:00:05.000000Z",
-     "title": "Wall Street’s value trade faces shakeup in best year since 2000",
-     "description": "Value investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment strategies amid the artificial intelligence boom and evolving c",
+     "published_at": "2026-12-20T01:32:46.000000Z",
+     "title": "Bank of Maharashtra hit by Rs 92 crore cyber fraud; BCCI, Maharashtra govt accounts targeted",
+     "description": "Pune Police formed a 200-member team to investigate an alleged Rs 92-crore bank fraud case. The breach allegedly occurred December 14–17, targeting accounts linked to BCCI and Maharashtra’s roads scheme. Fraudsters allegedly transferred Rs 3.5 crore from BCCI and nearly Rs 88 crore from the scheme a",
      "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms",
      "entities": [
       {
-       "symbol": "GOOG",
+       "symbol": "MAHABANK.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.836
-      },
+       "country": "in",
+       "sentiment_score": -0.425567
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-20T01:32:39.000000Z",
+     "title": "Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal",
+     "description": "Foothills Ranch, Calif-based fusion developer becomes a wholly owned unit of the Trump media firm, with the transaction described as a “merger” intended to provide it access to public capital markets to scale its technologies.",
+     "source": "enr.com",
+     "url": "https://www.enr.com/articles/64576-trump-media-and-us-fusion-energy-firm-tae-close-merger-deal",
+     "entities": [
       {
        "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "META",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3753
-      },
-      {
-       "symbol": "MU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7351
-      },
-      {
-       "symbol": "BLK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MUTC34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.7351
-      },
-      {
-       "symbol": "MSFT.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.418
-      },
-      {
-       "symbol": "GOOGL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "MSFTD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.418
-      },
-      {
-       "symbol": "MSFTB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.418
-      },
-      {
-       "symbol": "MSFTC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.418
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "MSFTCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.418
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "ABEA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "MTE.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7351
-      },
-      {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "BLQA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -3295,34 +3221,16 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T08:46:06.000000Z",
-     "title": "Optical Cable Corporation FY 2026: Stellar End To The Fiscal Year; I'm More Bullish Than Before",
-     "description": "The bull case for Optical Cable Corporation (OCC): FY26 sales grew 23.3% to $90.1 million; operating margin rose to 7.3%, with $12.7 million in backlog.",
+     "published_at": "2026-12-19T23:15:58.000000Z",
+     "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
+     "description": "2026-12-19. The following slide deck was published by Krystal Biotech, Inc.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979161-optical-cable-corporation-fy26-stellar-end-to-the-fiscal-year-i-m-more-bullish-than-before",
+     "url": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
      "entities": [
       {
-       "symbol": "OCC",
+       "symbol": "KRYS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.1806
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T08:38:59.000000Z",
-     "title": "Reliance Industries shuts down China-based subsidiary Radisys Shanghai",
-     "description": "Reliance Industries Ltd (RIL) has dissolved its China-based step-down subsidiary, Radisys Systems Equipment Trading (Shanghai) Co Ltd, following its voluntary dissolution, the company said in a regulatory filing.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/reliance-industries-dissolves-china-based-subsidiary-radisys-shanghai-126121900341_1.html",
-     "entities": [
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -3331,107 +3239,101 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T08:34:46.000000Z",
-     "title": "Bessent spoke to Nvidia board on security, company tells Senator",
-     "description": "Nvidia board discussions with Bessent touched national security amid leadership signals and ongoing probes into Huang and Megaspeed.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/bessent-spoke-to-nvidia-board-on-security-company-tells-senator/article71834139.ece",
-     "entities": [
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.085143
-      },
-      {
-       "symbol": "NVDAD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.085143
-      },
-      {
-       "symbol": "NVDAC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.085143
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T08:27:03.000000Z",
-     "title": "SBI warns customers against fake reward points messages carrying malicious APK links: What you should know",
-     "description": "SBI has warned customers about fake reward points messages carrying malicious APK links that could expose sensitive banking information. Know how reward points scams work, identify fraudulent messages, protect your SBI account and report suspected cyber fraud.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7003
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T08:16:57.000000Z",
-     "title": "Central Noida set for realty boost; Birla Estates unveils ₹5,300 cr housing project with 3, 4 BHK flats — Details here",
-     "description": "In a regulatory filing on Friday, Aditya Birla Real Estate said its subsidiary Birla Estates will develop a new residential project in Sector 43, Noida, through a joint development agreement with Shipra Group.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/real-estate/central-noida-set-for-realty-boost-birla-estates-unveils-rs-5-300-cr-premium-housing-project-with-3-4-bhk-flats-11797666443187.html",
-     "entities": [
-      {
-       "symbol": "CENTURYTEX.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T08:15:00.000000Z",
-     "title": "Understanding QQQ's Performance Through Market Cycles",
-     "description": "Since its 1999 inception through September 30, 2026, Invesco QQQ ETF has outpaced both the S&P 500 Index and the Russell 1000 Growth Index.",
+     "published_at": "2026-12-19T23:13:31.000000Z",
+     "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
+     "description": "2026-12-19. The following slide deck was published by Metro AG in conjunction with their 2026 Q4 earnings call.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979164-understanding-qqq-performance-through-market-cycles",
+     "url": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation",
      "entities": [
       {
-       "symbol": "IVZ",
+       "symbol": "MTTWF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2247
+       "sentiment_score": 0
       },
       {
-       "symbol": "0UAN.L",
+       "symbol": "B4B.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "B4B3.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T23:10:35.000000Z",
+     "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
+     "description": "2026-12-19. The following slide deck was published by Arrowhead Pharmaceuticals, Inc.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity",
+     "entities": [
+      {
+       "symbol": "ARWR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0HI3.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": 0.2247
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-19T23:10:14.000000Z",
+     "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+     "description": "2026-12-19. The following slide deck was published by Eli Lilly and Company in conjunction with this event.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979214-eli-lilly-and-company-lly-innovation-day-incretin-pipeline-manufacturing-expansion-and-growth",
+     "entities": [
+      {
+       "symbol": "LLY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6369
       },
       {
-       "symbol": "I1VZ34.SA",
+       "symbol": "LLY.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.6369
+      },
+      {
+       "symbol": "LLY.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.6369
+      },
+      {
+       "symbol": "LLY.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.6369
+      },
+      {
+       "symbol": "0Q1G.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.6369
+      },
+      {
+       "symbol": "LILY34.SA",
        "type": "equity",
        "country": "br",
-       "sentiment_score": 0.2247
+       "sentiment_score": 0.6369
       }
      ]
     }
@@ -3439,65 +3341,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-19T08:01:27.000000Z",
-     "title": "Nasdaq 100 at 27,827: Annual Reshuffle Takes Effect Monday",
-     "description": "The Nasdaq 100 closed at 27,826.76, up 7.1% from its post-Fed low. Anthropic, GM, Hilton, Kimberly-Clark and Medline join Monday. Bull 28,600, bear 27,406.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/nasdaq-100-27827-saturday-week-ahead-annual-reconstitution-monday-bull-28600-bear-27406/",
+     "published_at": "2026-12-19T22:00:22.000000Z",
+     "title": "[WA, In Branch Only] Cashmere Valley Bank $400 Checking Bonus",
+     "description": "Cashmere Valley Bank is offering a $400 bonus when you open a new checking account and complete the following requirements",
+     "source": "doctorofcredit.com",
+     "url": "https://www.doctorofcredit.com/wa-in-branch-only-cashmere-valley-bank-400-checking-bonus/",
      "entities": [
       {
-       "symbol": "ALNY",
+       "symbol": "CSHX",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "DXCM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0258
-      },
-      {
-       "symbol": "ODFL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-19T08:01:08.000000Z",
-     "title": "GOOG Stock $278.61: 9% Off Its Low Into Christmas Week",
-     "description": "GOOG closed at $278.61, 8.9% above its 52-week low, after a 5% weekly gain. Christmas week: Nasdaq-100 changes Monday, PCE Wednesday. Bull $300, bear $262.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/alphabet-goog-stock-278-saturday-week-ahead-after-rebound-from-52-week-low-bull-300-bear-262/",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5994
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.04965
+       "sentiment_score": 0.5198
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-19",
-  "n": 16
+  "day": "2026-12-20",
+  "n": 8
  }
 }
