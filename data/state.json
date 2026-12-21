@@ -1,85 +1,98 @@
 {
- "updated": "2026-12-21T11:56:25+00:00",
+ "updated": "2026-12-21T20:23:25+00:00",
  "scores": {
-  "GNSS": 3.869,
-  "IMBBY": 3.593,
-  "SBKFF": 3.447,
-  "QTWO": 3.375,
-  "BNPQY": 3.261,
-  "JAPAF": 3.024,
-  "BEN": 2.881,
-  "MNGPF": 2.473,
-  "AMRN": 1.969,
-  "NRIX": 1.969,
-  "DNUT": 1.969,
-  "AEM": 1.962,
-  "SGTSY": 1.912,
-  "CRCL": 1.875,
-  "RUN": 1.875,
-  "GTBP": 1.75,
-  "SNDK": 1.75,
-  "TECK": 1.705,
-  "HL": 1.635,
-  "ANT": 1.592,
-  "MC": 1.5,
-  "ITP": 1.5,
-  "CATL": 1.5,
-  "XE": 1.5,
-  "VMD": 1.5,
-  "CAIXY": 1.5,
-  "SPCX": 1.5,
-  "DEC": 1.5,
-  "CPRT": 1.5,
-  "CE": 1.5,
-  "WOLF": 0.738,
-  "CKX": 0.628,
-  "GOOG": 0.528,
-  "CBRS": 0.487,
-  "FLNC": 0.484,
-  "IAM": 0.469,
-  "ENSC": 0.469,
-  "FRGAP": 0.423
+  "ANT": 4.796,
+  "XE": 3.75,
+  "GOOG": 3.264,
+  "CE": 2.75,
+  "VKTX": 2.0,
+  "CRCL": 1.938,
+  "RUN": 1.938,
+  "GNSS": 1.935,
+  "GTBP": 1.875,
+  "SNDK": 1.875,
+  "IMBBY": 1.796,
+  "SPCX": 1.75,
+  "DEC": 1.75,
+  "MC": 1.75,
+  "CATL": 1.75,
+  "VMD": 1.75,
+  "SBKFF": 1.724,
+  "QTWO": 1.688,
+  "BNPQY": 1.631,
+  "JAPAF": 1.512,
+  "FCNCA": 1.44,
+  "BEN": 1.44,
+  "TFC": 1.361,
+  "MNGPF": 1.236,
+  "CTSH": 1.0,
+  "NVMI": 1.0,
+  "KR": 1.0,
+  "D": 1.0,
+  "IDCC": 1.0,
+  "CARS": 1.0,
+  "CRNC": 1.0,
+  "DRI": 1.0,
+  "TT": 1.0,
+  "VRXA": 1.0,
+  "IR": 1.0,
+  "KRMN": 1.0,
+  "OKLO": 1.0,
+  "XLAB": 1.0,
+  "EVAX": 1.0,
+  "COIN": 1.0,
+  "PSMT": 1.0,
+  "BMY": 1.0,
+  "SAIL": 1.0,
+  "BE": 1.0,
+  "ASTS": 1.0,
+  "CCU": 1.0,
+  "DNUT": 0.985,
+  "AMRN": 0.985,
+  "NRIX": 0.985,
+  "AEM": 0.981,
+  "SGTSY": 0.956,
+  "TECK": 0.853,
+  "HL": 0.818,
+  "ITP": 0.75,
+  "CPRT": 0.75,
+  "CAIXY": 0.75,
+  "WOLF": 0.369,
+  "CKX": 0.314
  },
  "adaptive": [
+  "ANT",
+  "XE",
+  "GOOG",
+  "CE",
+  "VKTX",
+  "CRCL",
+  "RUN",
   "GNSS",
+  "GTBP",
+  "SNDK",
   "IMBBY",
+  "SPCX",
+  "DEC",
+  "MC",
+  "CATL",
+  "VMD",
   "SBKFF",
   "QTWO",
   "BNPQY",
   "JAPAF",
+  "FCNCA",
   "BEN",
+  "TFC",
   "MNGPF",
-  "AMRN",
-  "NRIX",
-  "DNUT",
-  "AEM",
-  "SGTSY",
-  "CRCL",
-  "RUN",
-  "GTBP",
-  "SNDK",
-  "TECK",
-  "HL",
-  "ANT",
-  "MC",
-  "ITP",
-  "CATL",
-  "XE",
-  "VMD",
-  "CAIXY",
-  "SPCX",
-  "DEC",
-  "CPRT",
-  "CE"
+  "CTSH",
+  "NVMI",
+  "KR",
+  "D",
+  "IDCC",
+  "CARS"
  ],
  "names": {
-  "MTCH": "Match Group, Inc.",
-  "JAZZ": "Jazz Pharmaceuticals PLC",
-  "WTW": "Willis Towers Watson Public Limited Company",
-  "HPK": "Highpeak Energy Inc",
-  "CRSP": "CRISPR Therapeutics AG",
-  "FLNG": "FLEX LNG Ltd.",
-  "MRNA": "Moderna, Inc.",
   "COIN": "Coinbase Global, Inc.",
   "QXL": "Quantum X Labs Inc",
   "LYFT": "Lyft, Inc.",
@@ -672,7 +685,14 @@
   "ITP": "IT Tech Packaging Inc",
   "XE": "X-Energy Inc",
   "VMD": "Viemed Healthcare Inc",
-  "CE": "Celanese Corp"
+  "CE": "Celanese Corp",
+  "FCNCA": "First Citizens BancShares, Inc.",
+  "TFC": "Truist Financial Corporation",
+  "CTSH": "Cognizant Technology Solutions Corporation",
+  "NVMI": "Nova Ltd.",
+  "KR": "Kroger Co",
+  "IDCC": "InterDigital Inc",
+  "CARS": "Cars.com Inc"
  },
  "earn": {
   "OCC": {
@@ -2828,8 +2848,44 @@
   }
  },
  "mx": {
-  "t": "2026-12-21T11:16:25+00:00",
+  "t": "2026-12-21T20:23:25+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-21T13:03:46.000000Z",
+     "title": "Asiana Airlines Shuts Down: Your Tickets, Miles and Stock",
+     "description": "Asiana Airlines flew its last flight Dec 16 and is now Korean Air. What happens to your tickets, Asiana Club miles, Star Alliance status and Asiana stock.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/asiana-airlines-shuts-down-korean-air-merger-tickets-miles-stock/",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-21T12:18:55.000000Z",
+     "title": "Is MUFG Undervalued? DCF Says Worth $33",
+     "description": "GuruFocus ran a discounted cash flow (DCF) analysis on Mitsubishi UFJ Financial Group Inc (MUFG), which closed at $18.71. The stock has…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265648/is-mufg-undervalued-dcf-says-worth-33",
+     "entities": [
+      {
+       "symbol": "8306.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.0258
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2857,29 +2913,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-21T08:28:21.000000Z",
-     "title": "Sensex down 384 points as PSU Banks drag markets",
-     "description": "Sensex slides as PSU banks drag markets; Nifty, Sensex drop amid mixed sector performance, with major gainers and losers listed.",
+     "published_at": "2026-12-21T16:36:19.000000Z",
+     "title": "GQG Partners sells 2.27% stake in Adani Enterprises for Rs 6,702 crore",
+     "description": "GQG Partners sells 2.27% stake in Adani Enterprises for Rs 6,702 crore, continuing a string of major Indian equity monetisations.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-down-384-points-as-psu-banks-drag-markets/article71840440.ece",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "ITC.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.1531
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1531
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -2887,17 +2931,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-21T06:59:56.000000Z",
-     "title": "Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack",
-     "description": "Pune Police say hackers breached Bank of Maharashtra’s OTP system and stole nearly Rs 92.5 crore over four days.",
-     "source": "medianama.com",
-     "url": "https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/",
+     "published_at": "2026-12-21T15:19:18.000000Z",
+     "title": "Loan write-offs by public banks fall 39% in four years",
+     "description": "Public banks’ loan write-offs fall 39% in four years while private banks rise; board vacancies in PSBs also exceed 40%.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/loan-write-offs-by-public-banks-fall-39-in-four-years/article71841766.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.4721
+       "sentiment_score": 0.5106
       }
      ]
     }
@@ -2905,17 +2949,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-21T06:02:45.000000Z",
-     "title": "Private equity's zombie crisis now threatens cybersecurity industry",
-     "description": "Adarma's collapse last year shocked the British cyber security community, which had seen the company as proof that local firms could compete with rivals from the US and Europe",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/private-equity-s-zombie-crisis-now-threatens-cybersecurity-industry-126122100243_1.html",
+     "published_at": "2026-12-21T14:48:43.000000Z",
+     "title": "Govt plans to raise FDI limit in public sector banks to 49%, retain voting rights cap",
+     "description": "Government plans a 49 per cent foreign investment ceiling for public banks, retaining state ownership and control. A bill due before Parliament would amend banking laws and enable state lenders to access global capital. SBI’s foreign investment cap would reach 49 per cent, while shareholdings or vot",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/government-plans-to-raise-fdi-limit-in-public-sector-banks-to-49-retain-voting-rights-cap/articleshow/136926139.cms",
      "entities": [
       {
-       "symbol": "0005.HK",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.5719
+       "country": "in",
+       "sentiment_score": 0
       }
      ]
     }
@@ -2923,341 +2967,65 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T10:54:50.000000Z",
-     "title": "What’s in your digital go bag?",
-     "description": "Plus: Canada launches a free AI training course.",
-     "source": "betakit.com",
-     "url": "https://betakit.com/whats-in-your-digital-go-bag/",
-     "entities": [
-      {
-       "symbol": "AEM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3075
-      },
-      {
-       "symbol": "HL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0904
-      },
-      {
-       "symbol": "HL-PB",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0904
-      },
-      {
-       "symbol": "TECK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T10:28:15.000000Z",
-     "title": "Intel appoints Balajee Sowrirajan as president of Intel India",
-     "description": "Balajee Sowrirajan named President of Intel India, bringing 30+ years in semiconductors to lead Intel India’s engineering, design, and ecosystem efforts.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/balajee-sowrirajan-appointed-president-of-intel-india/article71840695.ece",
-     "entities": [
-      {
-       "symbol": "INCO.BR",
-       "type": "equity",
-       "country": "be",
-       "sentiment_score": 0.25125
-      },
-      {
-       "symbol": "INTC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1531
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T10:15:01.000000Z",
-     "title": "4 investments to defend against looming rate hikes",
-     "description": "Sanctuary Wealth warns the S&P 500 could fall to its March 2026 lows, implying downside of more than 11%.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/stock-market-investing-strategy-fed-rate-hikes-dividends-gold-2026-12",
-     "entities": [
-      {
-       "symbol": "BIAU39.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": -0.1372
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T10:00:29.000000Z",
-     "title": "GNSS Maintained at Buy by Ascendiant, PT Raised to $5.25",
-     "description": "Ascendiant Capital analyst Edward Woo maintained a Buy rating on Genasys Inc. (GNSS) and raised the price target to $5.25 from $5.00, a…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265464/gnss-maintained-at-buy-by-ascendiant-pt-raised-to-525",
-     "entities": [
-      {
-       "symbol": "GNSS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.579
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:56:55.000000Z",
-     "title": "Q2 Holdings, Inc. (QTWO) Discusses Post-Quantum Cryptography Readiness for Digital Banking Transcript",
-     "description": "Q2 Holdings, Inc. (QTWO) Discusses Post-Quantum Cryptography Readiness for Digital Banking December 18, 2026 9:00 AM ESTCompany ParticipantsJosh Yankovich -...",
+     "published_at": "2026-12-21T19:30:06.000000Z",
+     "title": "SouthState Bank gets Outperform rating; First Citizens rated In Line at Evercore ISI",
+     "description": "Evercore ISI initiates SouthState coverage at Outperform after acquisitions, and rates First Citizens In Line amid high-cost funding.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979372-q2-holdings-inc-qtwo-discusses-post-quantum-cryptography-readiness-for-digital-banking",
+     "url": "https://seekingalpha.com/news/4685410-southstate-bank-gets-outperform-rating-first-citizens-rated-in-line-at-evercore-isi",
      "entities": [
       {
-       "symbol": "QTWO",
+       "symbol": "FCNCA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.25
-      },
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T19:29:01.000000Z",
+     "title": "The Fintech News Network",
+     "description": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets.",
+     "source": "fintechf.com",
+     "url": "https://ffnews.com/news/truist-announces-fourth-quarter-2026-earnings-call-details-03adc82c",
+     "entities": [
       {
-       "symbol": "QTWO.MX",
+       "symbol": "TFC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3612
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T19:22:59.000000Z",
+     "title": "Micron Is Priced For Disaster",
+     "description": "The bull case for Micron Technology, Inc.: fiscal Q1 revenue rose 345% to $8.8 billion, and shares trade at 5.0x forward earnings amid HBM demand and filled order books.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979490-micron-is-priced-for-disaster",
+     "entities": [
+      {
+       "symbol": "MU.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.25
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:56:55.000000Z",
-     "title": "CPRT Secures $2.25B in New Committed Financing",
-     "description": "Copart Inc. (CPRT) announced $2.25 billion in fresh committed financing, combining a $500 million expansion of its existing senior…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265457/cprt-secures-225b-in-new-committed-financing",
-     "entities": [
-      {
-       "symbol": "C1PR34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.0459
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:55:00.000000Z",
-     "title": "Putnam Core Equity Fund Q3 2026 Commentary",
-     "description": "Putnam Core Equity Fund (PMYYX) outperformed the Russell 3000 Index in Q3 2026. Read the full commentary for top holdings and market outlook.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979375-putnam-core-equity-fund-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "FRK.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
+       "sentiment_score": 0.2263
       },
       {
-       "symbol": "BEN",
+       "symbol": "MU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:49:41.000000Z",
-     "title": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
-     "description": "PSU Bank Stocks: In the past six trading days, the Nifty PSU Bank index plunged 7% against a 1.4% fall in the Nifty 50.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:43:16.000000Z",
-     "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
-     "description": "The Sensex rebalancing took effect from Monday, December 21. Shriram Finance replaced Trent in the index as part of the reconstitution announced by BSE in November.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:14:59.000000Z",
-     "title": "Musk’s plan for data centres in space fuels 3,000% rally in German solar stock",
-     "description": "Elon Musk’s SpaceX loan and a €60m solar production line lift Singulus Technologies as his solar-enabled space-data center ambitions drive explosive stock gains.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/world/musks-plan-for-data-centres-in-space-fuels-3000-rally-in-german-solar-stock/article71840436.ece",
-     "entities": [
-      {
-       "symbol": "SNG.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.2748
-      },
-      {
-       "symbol": "SGTSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2748
-      },
-      {
-       "symbol": "0RH3.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2748
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T09:08:42.000000Z",
-     "title": "Fresenius Medical Care: Valuing The Company As A Medical Utility",
-     "description": "Fresenius Medical Care remains a Buy, but structural dialysis pressures warrant a lower $23 ADR target versus $29 fair value.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979357-fresenius-medical-care-stock-valuing-the-company-as-a-medical-utility",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T08:58:46.000000Z",
-     "title": "value and opportunity",
-     "description": "You might like him or not, but the “60 Minutes” full interview with the man of the moment, Dario Amadei is interesting through out German language post on Swiss Mountain Cable Car companies (including some OTC names) Heavy Moat Investing with an intro into Finish Sauna maker Harvia The Dutch Investo",
-     "source": "valueandopportunity.com",
-     "url": "https://valueandopportunity.com/2026/12/21/some-links-35-2026/",
-     "entities": [
-      {
-       "symbol": "MNGPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T08:55:58.000000Z",
-     "title": "CaixaBank (CAIXY) Buys BNP Paribas Portugal Consumer Unit",
-     "description": "CaixaBank (CAIXY) agreed to acquire the Portuguese consumer finance arm of BNP Paribas (BNPQY) for €620 million ($661 million) in cash.…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265445/caixabank-caixy-buys-bnp-paribas-portugal-consumer-unit",
-     "entities": [
-      {
-       "symbol": "BNPQY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.17405
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T08:55:32.000000Z",
-     "title": "IMBBY Rejects Altria, Japan Tobacco Bid at £38.50/Share",
-     "description": "Imperial Brands (IMBBY) rejected a fourth non-binding takeover proposal from Altria (MO) and Japan Tobacco (JAPAF), a £38.50 per-share…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265444/imbby-rejects-altria-japan-tobacco-bid-at-3850share",
-     "entities": [
-      {
-       "symbol": "IMBBY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.39548
-      },
-      {
-       "symbol": "JAPAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.015633
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T08:52:09.000000Z",
-     "title": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
-     "description": "Capri Global Capital Share Price: Till 01:42 PM on Monday, a combined 16.98 million shares representing 1.5% of Capri Global Capital's total equity changed hands on the NSE and BSE.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.802
+       "sentiment_score": 0.2263
       }
      ]
     }
    ]
   ],
   "day": "2026-12-21",
-  "n": 16
+  "n": 20
  }
 }
