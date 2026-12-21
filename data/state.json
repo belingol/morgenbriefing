@@ -1,86 +1,88 @@
 {
- "updated": "2026-12-21T04:16:28+00:00",
+ "updated": "2026-12-21T11:16:25+00:00",
  "scores": {
-  "WOLF": 2.95,
-  "CKX": 2.511,
-  "GOOG": 2.112,
-  "CBRS": 1.95,
-  "FLNC": 1.938,
-  "NRIX": 1.875,
-  "ENSC": 1.875,
-  "AMRN": 1.875,
-  "DNUT": 1.875,
-  "IAM": 1.875,
-  "SBKFF": 1.79,
-  "FRGAP": 1.691,
-  "CRCL": 1.5,
-  "RUN": 1.5,
-  "TSCDY": 1.157,
-  "JSAIY": 1.157,
-  "JSNSF": 1.157,
-  "TSCDD": 1.157,
-  "TSCDF": 1.157,
-  "FRBA": 1.052,
-  "DXLG": 1.0,
-  "SNDK": 1.0,
-  "GTBP": 1.0,
-  "LAES": 0.997,
-  "IQMX": 0.938,
-  "CTAS": 0.75,
-  "NBTX": 0.59,
-  "BSP": 0.484,
-  "ROIV": 0.438,
-  "ARWR": 0.375,
-  "LIS": 0.375,
-  "KRYS": 0.375,
-  "BEN": 0.37,
-  "ANT": 0.368
+  "SBKFF": 2.895,
+  "GNSS": 2.579,
+  "IMBBY": 2.395,
+  "QTWO": 2.25,
+  "BNPQY": 2.174,
+  "BEN": 2.044,
+  "JAPAF": 2.016,
+  "AMRN": 1.938,
+  "DNUT": 1.938,
+  "NRIX": 1.938,
+  "RUN": 1.75,
+  "CRCL": 1.75,
+  "MNGPF": 1.649,
+  "SNDK": 1.5,
+  "GTBP": 1.5,
+  "WOLF": 1.475,
+  "AEM": 1.308,
+  "SGTSY": 1.275,
+  "CKX": 1.256,
+  "ANT": 1.184,
+  "TECK": 1.137,
+  "HL": 1.09,
+  "GOOG": 1.056,
+  "DEC": 1.0,
+  "CPRT": 1.0,
+  "MC": 1.0,
+  "CAIXY": 1.0,
+  "CATL": 1.0,
+  "ITP": 1.0,
+  "XE": 1.0,
+  "CE": 1.0,
+  "VMD": 1.0,
+  "SPCX": 1.0,
+  "CBRS": 0.975,
+  "FLNC": 0.969,
+  "IAM": 0.938,
+  "ENSC": 0.938,
+  "FRGAP": 0.846,
+  "TSCDF": 0.579,
+  "TSCDD": 0.579,
+  "JSNSF": 0.579,
+  "JSAIY": 0.579,
+  "TSCDY": 0.579,
+  "FRBA": 0.526,
+  "DXLG": 0.5,
+  "LAES": 0.498,
+  "IQMX": 0.469,
+  "CTAS": 0.375
  },
  "adaptive": [
-  "WOLF",
-  "CKX",
-  "GOOG",
-  "CBRS",
-  "FLNC",
-  "NRIX",
-  "ENSC",
+  "SBKFF",
+  "GNSS",
+  "IMBBY",
+  "QTWO",
+  "BNPQY",
+  "BEN",
+  "JAPAF",
   "AMRN",
   "DNUT",
-  "IAM",
-  "SBKFF",
-  "FRGAP",
-  "CRCL",
+  "NRIX",
   "RUN",
-  "TSCDY",
-  "JSAIY",
-  "JSNSF",
-  "TSCDD",
-  "TSCDF",
-  "FRBA",
-  "DXLG",
+  "CRCL",
+  "MNGPF",
   "SNDK",
   "GTBP",
-  "LAES",
-  "IQMX",
-  "CTAS",
-  "NBTX",
-  "BSP",
-  "ROIV",
-  "ARWR"
+  "WOLF",
+  "AEM",
+  "SGTSY",
+  "CKX",
+  "ANT",
+  "TECK",
+  "HL",
+  "GOOG",
+  "DEC",
+  "CPRT",
+  "MC",
+  "CAIXY",
+  "CATL",
+  "ITP",
+  "XE"
  ],
  "names": {
-  "HSY": "The Hershey Company",
-  "DOOO": "BRP Inc",
-  "STGW": "Stagwell Inc.",
-  "ZBRA": "Zebra Technologies Corp",
-  "PH": "Parker-Hannifin Corporation",
-  "DOGZ": "Dogness International Corp",
-  "NTIP": "Network-1 Technologies Inc",
-  "BGC": "Bgc Group Inc",
-  "SER": "Serina Therapeutics, Inc.",
-  "HTGC": "Hercules Capital, Inc.",
-  "SI": "Shoulder Innovations, Inc.",
-  "ACHR": "Archer Aviation Inc.",
   "LW": "Lamb Weston Holdings, Inc.",
   "MTA": "Metalla Royalty & Streaming Ltd",
   "MTCH": "Match Group, Inc.",
@@ -668,7 +670,19 @@
   "CKX": "CKX Lands Inc",
   "FRGAP": "FRGAP",
   "DXLG": "Destination XL Group Inc",
-  "GTBP": "GT Biopharma Inc"
+  "GTBP": "GT Biopharma Inc",
+  "QTWO": "Q2 Holdings Inc",
+  "BNPQY": "BNP Paribas SA",
+  "MNGPF": "Man Group PLC",
+  "AEM": "Agnico Eagle Mines Ltd",
+  "SGTSY": "Singulus Technologies AG",
+  "TECK": "Teck Resources Ltd",
+  "HL": "Hecla Mining Co",
+  "DEC": "Diversified Energy Co",
+  "CPRT": "Copart Inc",
+  "CAIXY": "CaixaBank SA",
+  "ITP": "IT Tech Packaging Inc",
+  "XE": "X-Energy Inc"
  },
  "earn": {
   "OCC": {
@@ -2824,64 +2838,10 @@
   }
  },
  "mx": {
-  "t": "2026-12-21T04:16:28+00:00",
+  "t": "2026-12-21T11:16:25+00:00",
   "a": [
    [
     "watch",
-    {
-     "published_at": "2026-12-21T02:11:45.000000Z",
-     "title": "Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar",
-     "description": "Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-20T15:03:04.000000Z",
-     "title": "SBI Chief Setty tells public to be vigilant on increasing cyber fraud",
-     "description": "C Sreenivasulu Setty advises timely Re-KYC and enrolment in social security schemes",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cyber-fraud/article71838029.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3404
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-20T12:44:53.000000Z",
-     "title": "Banks step up CD borrowings despite rising costs as liquidity tightens",
-     "description": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY, as borrowing costs rose and liquidity tightened",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
     {
      "published_at": "2026-12-21T03:21:13.000000Z",
      "title": "Metrobank and ICBC Manila Deepen Banking Cooperation Between the Philippines and China",
@@ -2890,34 +2850,118 @@
      "url": "https://www.chinamoneynetwork.com/2026/12/21/metrobank-and-icbc-manila-deepen-banking-cooperation-between-the-philippines-and-china",
      "entities": [
       {
-       "symbol": "601398.SS",
+       "symbol": "3988.HK",
        "type": "equity",
-       "country": "cn",
+       "country": "hk",
        "sentiment_score": 0.2732
       },
       {
-       "symbol": "601988.SS",
+       "symbol": "1398.HK",
        "type": "equity",
-       "country": "cn",
+       "country": "hk",
        "sentiment_score": 0.2732
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-21T02:57:39.000000Z",
-     "title": "21 December 2026 – Thailand Business News",
-     "description": "SEC Thailand turns to AI screening as analysis of 41,973 filings finds rising disclosure complexity Thailand’s Securities and Exchange Commission is expanding i",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/346824-thailand-business-news-morning-briefing-21-december-2026",
+     "published_at": "2026-12-21T08:28:21.000000Z",
+     "title": "Sensex down 384 points as PSU Banks drag markets",
+     "description": "Sensex slides as PSU banks drag markets; Nifty, Sensex drop amid mixed sector performance, with major gainers and losers listed.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-down-384-points-as-psu-banks-drag-markets/article71840440.ece",
      "entities": [
       {
-       "symbol": "NVDA",
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.34
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-21T06:59:56.000000Z",
+     "title": "Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack",
+     "description": "Pune Police say hackers breached Bank of Maharashtra’s OTP system and stole nearly Rs 92.5 crore over four days.",
+     "source": "medianama.com",
+     "url": "https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4721
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-21T06:02:45.000000Z",
+     "title": "Private equity's zombie crisis now threatens cybersecurity industry",
+     "description": "Adarma's collapse last year shocked the British cyber security community, which had seen the company as proof that local firms could compete with rivals from the US and Europe",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/private-equity-s-zombie-crisis-now-threatens-cybersecurity-industry-126122100243_1.html",
+     "entities": [
+      {
+       "symbol": "0005.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.5719
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T10:54:50.000000Z",
+     "title": "What’s in your digital go bag?",
+     "description": "Plus: Canada launches a free AI training course.",
+     "source": "betakit.com",
+     "url": "https://betakit.com/whats-in-your-digital-go-bag/",
+     "entities": [
+      {
+       "symbol": "AEM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.172
+       "sentiment_score": 0.3075
+      },
+      {
+       "symbol": "HL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0904
+      },
+      {
+       "symbol": "HL-PB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.0904
+      },
+      {
+       "symbol": "TECK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1366
       }
      ]
     }
@@ -2925,17 +2969,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T02:35:19.000000Z",
-     "title": "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin",
-     "description": "Domestic markets are likely to open higher, tracking global gains, with GIFT Nifty edging up. Multiple stocks are in focus on regulatory developments, order wins, acquisitions and stake sales.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+     "published_at": "2026-12-21T10:28:15.000000Z",
+     "title": "Intel appoints Balajee Sowrirajan as president of Intel India",
+     "description": "Balajee Sowrirajan named President of Intel India, bringing 30+ years in semiconductors to lead Intel India’s engineering, design, and ecosystem efforts.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/balajee-sowrirajan-appointed-president-of-intel-india/article71840695.ece",
      "entities": [
       {
-       "symbol": "MSCL.SN",
+       "symbol": "INCO.BR",
        "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.5423
+       "country": "be",
+       "sentiment_score": 0.25125
+      },
+      {
+       "symbol": "INTC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1531
       }
      ]
     }
@@ -2943,100 +2993,130 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T02:11:45.000000Z",
-     "title": "Bank holidays this week: SBI, HDFC branches to be shut on THESE four days from 21-27 December. Check RBI calendar",
-     "description": "Bank holidays this week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-branches-to-be-shut-on-these-four-days-from-21-27-december-check-rbi-calendar-11797818409878.html",
+     "published_at": "2026-12-21T10:15:01.000000Z",
+     "title": "4 investments to defend against looming rate hikes",
+     "description": "Sanctuary Wealth warns the S&P 500 could fall to its March 2026 lows, implying downside of more than 11%.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/stock-market-investing-strategy-fed-rate-hikes-dividends-gold-2026-12",
+     "entities": [
+      {
+       "symbol": "BIAU39.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": -0.1372
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T10:00:29.000000Z",
+     "title": "GNSS Maintained at Buy by Ascendiant, PT Raised to $5.25",
+     "description": "Ascendiant Capital analyst Edward Woo maintained a Buy rating on Genasys Inc. (GNSS) and raised the price target to $5.25 from $5.00, a…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265464/gnss-maintained-at-buy-by-ascendiant-pt-raised-to-525",
+     "entities": [
+      {
+       "symbol": "GNSS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.579
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T09:56:55.000000Z",
+     "title": "Q2 Holdings, Inc. (QTWO) Discusses Post-Quantum Cryptography Readiness for Digital Banking Transcript",
+     "description": "Q2 Holdings, Inc. (QTWO) Discusses Post-Quantum Cryptography Readiness for Digital Banking December 18, 2026 9:00 AM ESTCompany ParticipantsJosh Yankovich -...",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979372-q2-holdings-inc-qtwo-discusses-post-quantum-cryptography-readiness-for-digital-banking",
+     "entities": [
+      {
+       "symbol": "QTWO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      },
+      {
+       "symbol": "QTWO.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T09:56:55.000000Z",
+     "title": "CPRT Secures $2.25B in New Committed Financing",
+     "description": "Copart Inc. (CPRT) announced $2.25 billion in fresh committed financing, combining a $500 million expansion of its existing senior…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265457/cprt-secures-225b-in-new-committed-financing",
+     "entities": [
+      {
+       "symbol": "C1PR34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.0459
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T09:55:00.000000Z",
+     "title": "Putnam Core Equity Fund Q3 2026 Commentary",
+     "description": "Putnam Core Equity Fund (PMYYX) outperformed the Russell 3000 Index in Q3 2026. Read the full commentary for top holdings and market outlook.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979375-putnam-core-equity-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "FRK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "0RT6.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "F1RA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.8591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T09:49:41.000000Z",
+     "title": "Nifty PSU Bank index tanks 4%; BOI, PNB, UBI, Indian Bank slip up to 6%",
+     "description": "PSU Bank Stocks: In the past six trading days, the Nifty PSU Bank index plunged 7% against a 1.4% fall in the Nifty 50.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tanks-4-boi-pnb-ubi-indian-bank-slip-up-to-6-126122100557_1.html",
      "entities": [
       {
        "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.40165
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T02:09:54.000000Z",
-     "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk",
-     "description": "Concerns over AI boom are also unlikely to go away as the US House is set to consider new export-control legislation aimed at cracking down on Chinese access to sensitive American technology",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.30105
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T01:40:17.000000Z",
-     "title": "Stock Market Today Live, December 21: Bank of Maharashtra, Kotak Bank, Aurobindo Phama, Dr Reddy’s, Tech Mahindra, Bondada, Zen Tech, Refex Ind, Lupin stocks to be in focus today",
-     "description": "Sensex Today, Nifty 50 | Stock Market Live Updates: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 21st December 2026.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
-     "entities": [
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -3045,71 +3125,47 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T01:38:34.000000Z",
-     "title": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy’s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
-     "description": "Key developments across banking, pharma, and infra push near-term earnings and regulatory moves, from RBI-backed Kotak-IndusInd stake to USFDA updates and new project wins across multiple sectors.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece",
+     "published_at": "2026-12-21T09:43:16.000000Z",
+     "title": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+     "description": "The Sensex rebalancing took effect from Monday, December 21. Shriram Finance replaced Trent in the index as part of the reconstitution announced by BSE in November.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html",
      "entities": [
       {
-       "symbol": "AMBUJACEM.NS",
+       "symbol": "SBKFF",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4767
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T09:14:59.000000Z",
+     "title": "Musk’s plan for data centres in space fuels 3,000% rally in German solar stock",
+     "description": "Elon Musk’s SpaceX loan and a €60m solar production line lift Singulus Technologies as his solar-enabled space-data center ambitions drive explosive stock gains.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/musks-plan-for-data-centres-in-space-fuels-3000-rally-in-german-solar-stock/article71840436.ece",
+     "entities": [
+      {
+       "symbol": "SNG.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.2748
       },
       {
-       "symbol": "KARURVYSYA.NS",
+       "symbol": "SGTSY",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.128
+       "country": "us",
+       "sentiment_score": 0.2748
       },
       {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.17
-      },
-      {
-       "symbol": "KARURVYSYA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.128
-      },
-      {
-       "symbol": "AMBUJACEM.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "OTCO.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.796
-      },
-      {
-       "symbol": "MINOLTAF.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4767
-      },
-      {
-       "symbol": "DCMSRMIND.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7184
-      },
-      {
-       "symbol": "0FNI.L",
+       "symbol": "0RH3.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "PINF.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0
+       "sentiment_score": 0.2748
       }
      ]
     }
@@ -3117,47 +3173,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T01:10:33.000000Z",
-     "title": "ADBE Launches AI Agent Tools to Boost Online Shopping",
-     "description": "Adobe Inc. (NASDAQ: ADBE) drew attention after an analysis of more than one trillion visits to U.S. retail websites showed that AI…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265385/adbe-launches-ai-agent-tools-to-boost-online-shopping",
-     "entities": [
-      {
-       "symbol": "ADBE34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.504213
-      },
-      {
-       "symbol": "ADBE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3182
-      },
-      {
-       "symbol": "FRGAP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6908
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T01:00:38.000000Z",
-     "title": "First Financial Holding Co., Ltd. (FFHMY) Presents at KGI Securities Investor Conference - Slideshow",
-     "description": "2026-12-20. The following slide deck was published by First Financial Holding Co., Ltd.",
+     "published_at": "2026-12-21T09:08:42.000000Z",
+     "title": "Fresenius Medical Care: Valuing The Company As A Medical Utility",
+     "description": "Fresenius Medical Care remains a Buy, but structural dialysis pressures warrant a lower $23 ADR target versus $29 fair value.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979309-first-financial-holding-co-ltd-ffhmy-presents-at-kgi-securities-investor-conference-slideshow",
+     "url": "https://seekingalpha.com/article/4979357-fresenius-medical-care-stock-valuing-the-company-as-a-medical-utility",
      "entities": [
       {
-       "symbol": "2892.TW",
+       "symbol": "CAPD.L",
        "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.296
+       "country": "gb",
+       "sentiment_score": -0.4767
       }
      ]
     }
@@ -3165,35 +3191,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T00:56:22.000000Z",
-     "title": "Digital Year in Review 2026",
-     "description": "It is time for the digital year in review! As always, this review is an awards ceremony for the most notable events in digital spaces. And what a year it has been! The awards in this post will cover hacks, sex and chips, and novel data about inaccurate baseball umpiring. If AI takes over soon,…",
-     "source": "digitopoly.org",
-     "url": "https://digitopoly.org/2026/12/20/digital-year-in-review-2026/",
+     "published_at": "2026-12-21T08:58:46.000000Z",
+     "title": "value and opportunity",
+     "description": "You might like him or not, but the “60 Minutes” full interview with the man of the moment, Dario Amadei is interesting through out German language post on Swiss Mountain Cable Car companies (including some OTC names) Heavy Moat Investing with an intro into Finish Sauna maker Harvia The Dutch Investo",
+     "source": "valueandopportunity.com",
+     "url": "https://valueandopportunity.com/2026/12/21/some-links-35-2026/",
      "entities": [
       {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.72045
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T00:50:27.000000Z",
-     "title": "CKX Nears $1.5B Outside Investment Round",
-     "description": "CKX Lands Inc. (NYSE American: CKX) was reported to be nearing an agreement to raise roughly $1.5 billion from outside investors. The…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265383/ckx-nears-15b-outside-investment-round",
-     "entities": [
-      {
-       "symbol": "CKX",
+       "symbol": "MNGPF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.51085
+       "sentiment_score": 0.6486
       }
      ]
     }
@@ -3201,71 +3209,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T00:49:50.000000Z",
-     "title": "Electro Optic Systems (ASX:EOS) share price jumps 13% on Autonomous Teaming Solutions",
-     "description": "The Electro Optic Systems Holdings Ltd (ASX:EOS) share price is up 13% after announcing a German acquisition called Autonomous Teaming Solutions.",
-     "source": "raskmedia.com.au",
-     "url": "https://www.raskmedia.com.au/2026/12/21/electro-optic-systems-asxeos-share-price-jumps-13-on-autonomous-teaming-solutions/",
-     "entities": [
-      {
-       "symbol": "EOS.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.53865
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T00:30:29.000000Z",
-     "title": "Lending Tech Startups Tap Public Markets, But Will Investors Buy In?",
-     "description": "InCred, Kissht, Fibe and Moneyview’s IPOs mark a new phase for lending tech, as digital platforms build larger loan books",
-     "source": "inc42.com",
-     "url": "https://inc42.com/features/lending-tech-startups-tap-public-markets-but-will-investors-buy-in/",
-     "entities": [
-      {
-       "symbol": "CRISIL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.65005
-      },
-      {
-       "symbol": "CRISIL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.65005
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T00:26:55.000000Z",
-     "title": "NVDA Shares in Focus as Senate Passes AI Chip Export Bill",
-     "description": "The U.S. Senate approved legislation that would tighten export controls on advanced artificial intelligence chips, sending the measure to…",
+     "published_at": "2026-12-21T08:55:58.000000Z",
+     "title": "CaixaBank (CAIXY) Buys BNP Paribas Portugal Consumer Unit",
+     "description": "CaixaBank (CAIXY) agreed to acquire the Portuguese consumer finance arm of BNP Paribas (BNPQY) for €620 million ($661 million) in cash.…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265382/nvda-shares-in-focus-as-senate-passes-ai-chip-export-bill",
+     "url": "https://www.gurufocus.com/news/9265445/caixabank-caixy-buys-bnp-paribas-portugal-consumer-unit",
      "entities": [
       {
-       "symbol": "NVDAD.BA",
+       "symbol": "BNPQY",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.245633
-      },
-      {
-       "symbol": "NVDAC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.245633
-      },
-      {
-       "symbol": "NVDA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.245633
+       "country": "us",
+       "sentiment_score": 0.17405
       }
      ]
     }
@@ -3273,29 +3227,47 @@
    [
     "discover",
     {
-     "published_at": "2026-12-21T00:22:14.000000Z",
-     "title": "Peter Warren Gains Chinese Car Orders But Forecasts Loss",
-     "description": "New car brands are winning customers from established rivals. For listed dealers, the price of a sale and the cost of holding a car matter as much as the order.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/peter-warren-gains-chinese-car-orders-but-forecasts-loss-99656e90",
+     "published_at": "2026-12-21T08:55:32.000000Z",
+     "title": "IMBBY Rejects Altria, Japan Tobacco Bid at £38.50/Share",
+     "description": "Imperial Brands (IMBBY) rejected a fourth non-binding takeover proposal from Altria (MO) and Japan Tobacco (JAPAF), a £38.50 per-share…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9265444/imbby-rejects-altria-japan-tobacco-bid-at-3850share",
      "entities": [
       {
-       "symbol": "ASG.AX",
+       "symbol": "IMBBY",
        "type": "equity",
-       "country": "au",
-       "sentiment_score": -0.2787
+       "country": "us",
+       "sentiment_score": 0.39548
       },
       {
-       "symbol": "PWR.AX",
+       "symbol": "JAPAF",
        "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.0534
+       "country": "us",
+       "sentiment_score": -0.015633
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-21T08:52:09.000000Z",
+     "title": "Volume shocker: Capri Global Capital plunges 10% post QIB issue",
+     "description": "Capri Global Capital Share Price: Till 01:42 PM on Monday, a combined 16.98 million shares representing 1.5% of Capri Global Capital's total equity changed hands on the NSE and BSE.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/volume-shocker-capri-global-capital-plunges-10-post-qib-issue-126122100446_1.html",
+     "entities": [
+      {
+       "symbol": "CAPD.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.802
       }
      ]
     }
    ]
   ],
   "day": "2026-12-21",
-  "n": 8
+  "n": 16
  }
 }
