@@ -1,122 +1,130 @@
 {
- "updated": "2026-12-22T11:59:11+00:00",
+ "updated": "2026-12-22T18:08:35+00:00",
  "scores": {
-  "ANT": 10.099,
-  "VKTX": 7.25,
-  "XE": 7.219,
-  "SPCX": 7.219,
-  "GOOG": 5.658,
-  "QSR": 5.58,
-  "CE": 3.844,
-  "GSM": 3.715,
-  "D": 3.625,
-  "BSVN": 3.557,
-  "DAL": 3.5,
-  "CTSH": 3.375,
-  "ASTS": 3.375,
-  "SITC": 2.521,
-  "FFA": 2.421,
-  "PCF": 2.398,
-  "OLP": 2.289,
-  "AIN": 2.166,
-  "BRT": 2.086,
-  "SPE": 2.07,
-  "MC": 1.969,
-  "VMD": 1.969,
-  "RCII": 1.95,
-  "EVAX": 1.875,
-  "KRMN": 1.875,
-  "NVMI": 1.875,
-  "VRXA": 1.875,
-  "SAIL": 1.875,
-  "CCU": 1.875,
-  "DRI": 1.875,
-  "KR": 1.875,
-  "XLAB": 1.875,
-  "BE": 1.875,
-  "TT": 1.875,
-  "IR": 1.875,
-  "BMY": 1.875,
-  "IDCC": 1.875,
-  "COIN": 1.875,
-  "PSMT": 1.875,
-  "OKLO": 1.875,
-  "CRNC": 1.875,
-  "CARS": 1.875,
-  "ITP": 1.844,
-  "IMAX": 1.75,
-  "GMRS": 1.75,
-  "BKD": 1.75,
-  "SKYD": 1.75,
-  "PRIM": 1.75,
-  "AMC": 1.75,
-  "JAZZ": 1.75,
-  "CNK": 1.75,
-  "IP": 1.5,
-  "AGLT": 1.5,
-  "UPBD": 1.5,
-  "EADSF": 1.5,
-  "NFJ": 1.427,
-  "ASA": 1.415,
-  "CFRHF": 1.0,
-  "CATL": 0.969,
-  "LNG": 0.75,
-  "RARE": 0.604,
-  "GTBP": 0.484,
-  "DEC": 0.469,
-  "GBL": 0.427,
-  "CRH": 0.418,
-  "CRHCF": 0.418,
-  "PNR": 0.418,
-  "GF": 0.389,
-  "DSM": 0.345,
-  "LEO": 0.343,
-  "AYTU": 0.335,
-  "BVS": 0.3,
-  "ETON": 0.3,
-  "TBBK": 0.3,
-  "PTON": 0.3,
-  "EOLS": 0.3
+  "ANT": 10.05,
+  "VKTX": 7.625,
+  "SPCX": 7.61,
+  "GOOG": 6.829,
+  "XE": 6.61,
+  "CTSH": 4.688,
+  "DAL": 3.75,
+  "ASTS": 3.688,
+  "CE": 2.922,
+  "D": 2.812,
+  "QSR": 2.79,
+  "AEHR": 2.671,
+  "CLNN": 2.142,
+  "MRNA": 2.0,
+  "SRFM": 2.0,
+  "HIG": 2.0,
+  "NVMI": 1.938,
+  "COIN": 1.938,
+  "VRXA": 1.938,
+  "TT": 1.938,
+  "CCU": 1.938,
+  "CARS": 1.938,
+  "XLAB": 1.938,
+  "SAIL": 1.938,
+  "BE": 1.938,
+  "OKLO": 1.938,
+  "KRMN": 1.938,
+  "KR": 1.938,
+  "PSMT": 1.938,
+  "DRI": 1.938,
+  "IR": 1.938,
+  "BMY": 1.938,
+  "CRNC": 1.938,
+  "CNK": 1.875,
+  "GMRS": 1.875,
+  "JAZZ": 1.875,
+  "SKYD": 1.875,
+  "IMAX": 1.875,
+  "PRIM": 1.875,
+  "BKD": 1.875,
+  "AMC": 1.875,
+  "GSM": 1.857,
+  "BSVN": 1.778,
+  "AGLT": 1.75,
+  "IP": 1.75,
+  "EADSF": 1.75,
+  "CFRHF": 1.5,
+  "SITC": 1.26,
+  "FFA": 1.21,
+  "PCF": 1.199,
+  "OLP": 1.145,
+  "CLNNW": 1.142,
+  "AIN": 1.083,
+  "BRT": 1.043,
+  "SPE": 1.035,
+  "BRO": 1.0,
+  "AMRZ": 1.0,
+  "BLND": 1.0,
+  "SPOT": 1.0,
+  "NYT": 1.0,
+  "LUCY": 1.0,
+  "MP": 1.0,
+  "GPN": 1.0,
+  "SLSN": 1.0,
+  "APTV": 1.0,
+  "TPC": 1.0,
+  "MCY": 1.0,
+  "BLLN": 1.0,
+  "GDS": 1.0,
+  "KMPR": 1.0,
+  "ITT": 1.0,
+  "SHOP": 1.0,
+  "NXH": 1.0,
+  "OPRA": 1.0,
+  "CMI": 1.0,
+  "SNDK": 1.0,
+  "XRX": 1.0,
+  "AXIL": 1.0,
+  "VMD": 0.985,
+  "MC": 0.985,
+  "RCII": 0.975,
+  "IDCC": 0.938,
+  "EVAX": 0.938,
+  "ITP": 0.922,
+  "UPBD": 0.75,
+  "NFJ": 0.714,
+  "ASA": 0.708,
+  "CATL": 0.484,
+  "LNG": 0.375,
+  "RARE": 0.302
  },
  "adaptive": [
   "ANT",
   "VKTX",
   "SPCX",
-  "XE",
   "GOOG",
-  "QSR",
-  "CE",
-  "GSM",
-  "D",
-  "BSVN",
-  "DAL",
+  "XE",
   "CTSH",
+  "DAL",
   "ASTS",
-  "SITC",
-  "FFA",
-  "PCF",
-  "OLP",
-  "AIN",
-  "BRT",
-  "SPE",
-  "MC",
-  "VMD",
-  "RCII",
-  "EVAX",
-  "KRMN",
+  "CE",
+  "D",
+  "QSR",
+  "AEHR",
+  "CLNN",
+  "MRNA",
+  "SRFM",
+  "HIG",
   "NVMI",
+  "COIN",
   "VRXA",
-  "SAIL",
+  "TT",
   "CCU",
+  "CARS",
+  "XLAB",
+  "SAIL",
+  "BE",
+  "OKLO",
+  "KRMN",
+  "KR",
+  "PSMT",
   "DRI"
  ],
  "names": {
-  "YQ": "17 Education and Technology Group Inc",
-  "PL": "Planet Labs PBC",
-  "SKIL": "Skillsoft Corp.",
-  "VNCE": "Vince Holding Corp",
-  "KNOP": "KNOT Offshore Partners LP",
-  "HOFT": "Hooker Furnishings Corp",
   "CMTL": "Comtech Telecommunications Corp",
   "PPIH": "Perma-Pipe International Holdings Inc",
   "VRA": "Vera Bradley Inc",
@@ -710,7 +718,13 @@
   "BRT": "BRT Apartments Corp",
   "SPE": "Special Opportunities Fund Inc",
   "RCII": "RCII",
-  "KRMN": "Karman Holdings Inc"
+  "KRMN": "Karman Holdings Inc",
+  "CLNN": "Clene Inc",
+  "MRNA": "Moderna, Inc.",
+  "SRFM": "Surf Air Mobility Inc.",
+  "HIG": "The Hartford Insurance Group, Inc.",
+  "COIN": "Coinbase Global, Inc.",
+  "TT": "Trane Technologies PLC"
  },
  "earn": {
   "OCC": {
@@ -2866,7 +2880,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-22T11:16:22+00:00",
+  "t": "2026-12-22T18:08:35+00:00",
   "a": [
    [
     "watch",
@@ -2907,17 +2921,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-22T07:40:27.000000Z",
-     "title": "SBI eyes ₹10,000-crore infrastructure bond issue after 2-year hiatus",
-     "description": "The proposed 10-year bond sale could pave the way for other lenders to tap the infrastructure bond market, following recent issuances by Union Bank of India and Indian Bank.",
+     "published_at": "2026-12-22T15:14:06.000000Z",
+     "title": "PSB Reform Bill: Higher FDI, unchanged voting rights dampen investor interest",
+     "description": "FSI increase for PSBs touted, but unchanged 10% voting rights may deter foreign investors amid governance concerns and potential consolidation/disinvestment.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-eyes-10000-crore-infrastructure-bond-issue-after-2-year-hiatus/article71844209.ece",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/psb-reform-bill-higher-fdi-unchanged-voting-rights-dampen-investor-interest/article71845441.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.1806
+       "sentiment_score": 0.2732
       }
      ]
     }
@@ -2925,65 +2939,77 @@
    [
     "watch",
     {
-     "published_at": "2026-12-22T06:11:59.000000Z",
-     "title": "SBI to tap infrastructure bonds after 2-year hiatus, eyes $1.1 billion",
-     "description": "SBI is likely to raise up to ₹10,000 crore ($1.1 billion) and may complete the sale by month-end",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/sbi-to-tap-infrastructure-bonds-after-2-year-hiatus-eyes-1-1-billion-126122200239_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3612
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-22T05:14:20.000000Z",
-     "title": "India's corporate year in review: The big deals, battles and controversies",
-     "description": "Jio Platforms and the NSE made landmark market debuts, while Tata Sons faced a renewed listing battle. Regulatory action, boardroom disputes and operational crises also shaped India Inc's year",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/india-s-corporate-year-in-review-the-big-deals-battles-and-controversies-126122200240_1.html",
+     "published_at": "2026-12-22T13:22:04.000000Z",
+     "title": "RBI tightens oversight of banks’ risk, compliance and audit functions",
+     "description": "The regulator said that banks will have to set up risk management, compliance and internal audit functions, headed by a chief risk officer, chief compliance officer, and head of internal audit.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/rbi-tightens-oversight-of-banks-risk-compliance-and-audit-functions-11797941683351.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": -0.0772
-      },
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-22T13:16:11.000000Z",
+     "title": "Bharat Connect expands forex services to six currencies, adds euro, pound, dirham",
+     "description": "NBBL expanded Bharat Connect foreign exchange services from one currency to six currencies on Monday. Customers can buy currencies, remit money overseas, and load or reload forex cards through applications. Clearcorp's FX-Retail platform provides pricing and lets customers choose their relationship ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/economy/finance/bharat-connect-expands-forex-services-to-six-currencies-adding-euro-pound-dirham-canadian-dollar-and-swiss-franc/articleshow/136952786.cms",
+     "entities": [
       {
-       "symbol": "HDFCBANK.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.01585
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T17:08:00.000000Z",
+     "title": "Amazon finds an outside shopping bot it can live with",
+     "description": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
+     "source": "retaildive.com",
+     "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T17:00:30.000000Z",
+     "title": "CLNN Maintains Buy at HC Wainwright, PT Cut to $23",
+     "description": "HC Wainwright & Co. analyst Joseph Pantginis maintained a Buy rating on Clene Inc. (CLNN) and cut the price target to $23.00 from $31.00…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9267921/clnn-maintains-buy-at-hc-wainwright-pt-cut-to-23",
+     "entities": [
+      {
+       "symbol": "CLNN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.14196
       },
       {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:27:01.000000Z",
-     "title": "Microsoft CEO Satya Nadella warns of AI cybersecurity risks—and omits his company’s role in them",
-     "description": "Also: All the news and watercooler chat from Fortune.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/22/microsoft-satya-nadella-ai-cybersecurity-permanent-tax-openai/",
-     "entities": [
-      {
-       "symbol": "SONY",
+       "symbol": "CLNNW",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.0644
+       "sentiment_score": -0.14196
       }
      ]
     }
@@ -2991,293 +3017,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-22T10:14:43.000000Z",
-     "title": "Sea Limited: Victim Of Quick Commerce - Shopee Remains E-Commerce King",
-     "description": "The bull case for Sea Limited: Shopee holds 55% of Southeast Asian e-commerce share; Sea trades at a 10.68x EV/EBITDA multiple.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979604-sea-limited-victim-of-quick-commerce-shopee-remains-e-commerce-king",
-     "entities": [
-      {
-       "symbol": "SE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1237
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:09:08.000000Z",
-     "title": "High Income Securities Fund's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Closed-End Fund High Income Securities Fund (PCF) recently announced a…",
+     "published_at": "2026-12-22T16:56:18.000000Z",
+     "title": "AEHR Stock Slides 10% as Semiconductor Rally Fades",
+     "description": "Aehr Test Systems (AEHR) shares fell 10% to $51.93 as semiconductor stocks pulled back after a strong run. Against GuruFocus' proprietary…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267226/high-income-securities-funds-dividend-analysis",
+     "url": "https://www.gurufocus.com/news/9267897/aehr-stock-slides-10-as-semiconductor-rally-fades",
      "entities": [
       {
-       "symbol": "PCF",
+       "symbol": "AEHR",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.59876
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:08:43.000000Z",
-     "title": "Special Opportunities Fund Inc's Dividend Analysis",
-     "description": "Evaluating the Sustainability of SPE's Upcoming $0.11 Monthly Payout Special Opportunities Fund Inc (SPE) recently announced a total dividend of $0.11 per…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267225/special-opportunities-fund-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "SPE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3801
-      },
-      {
-       "symbol": "SPE-PB",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3801
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:07:49.000000Z",
-     "title": "Costco: A Richly Priced 'Safety Trade'",
-     "description": "The bear case on Costco: its 45.8x forward earnings multiple faces price cuts and a special dividend that will pressure earnings and interest income.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979603-costco-a-richly-priced-safety-trade",
-     "entities": [
-      {
-       "symbol": "0I47.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8115
-      },
-      {
-       "symbol": "COST",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8115
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:07:43.000000Z",
-     "title": "BRT Apartments Corp's Dividend Analysis",
-     "description": "Evaluating the Multifamily REIT's Upcoming Payout, Yield, and Long-Term Sustainability BRT Apartments Corp (BRT) recently announced a total dividend of…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267224/brt-apartments-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "BRT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.390518
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:07:16.000000Z",
-     "title": "First Trust Enhanced Equity Income Fund's Dividend Analysis",
-     "description": "FFA's Upcoming Payout, Yield Profile, and Dividend Sustainability in Focus First Trust Enhanced Equity Income Fund (FFA) recently announced a total…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267223/first-trust-enhanced-equity-income-funds-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "FFA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.614117
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:06:52.000000Z",
-     "title": "One Liberty Properties Inc's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout and Long-Term Dividend Sustainability of This Real Estate Investment Trust One Liberty Properties Inc (OLP) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267222/one-liberty-properties-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "OLP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.525791
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:06:28.000000Z",
-     "title": "Ferroglobe PLC's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout and Long-Term Sustainability of Ferroglobe PLC (GSM) Ferroglobe PLC (GSM) recently announced a total dividend of $0.02 per…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267221/ferroglobe-plcs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "GSM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.476973
-      },
-      {
-       "symbol": "GSMN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.476973
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:05:40.000000Z",
-     "title": "Bank7 Corp's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield, and Long-Term Sustainability of Bank7 Corp (BSVN) Bank7 Corp (BSVN) recently announced a total dividend of $0.30…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267219/bank7-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "BSVN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.371445
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:04:13.000000Z",
-     "title": "Albany International Corp's Dividend Analysis",
-     "description": "An In-Depth Look at the Upcoming Payout, Dividend History, and Sustainability Metrics of This Industrial Dividend Aristocrat Albany International Corp…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267216/albany-international-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "AIN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.443718
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:03:50.000000Z",
-     "title": "Upbound Group Inc's Dividend Analysis",
-     "description": "An In-Depth Look at the Upcoming Payout, Historical Yield, and Sustainability Metrics of Upbound Group Inc (UPBD) Upbound Group Inc (UPBD) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267215/upbound-group-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "RCII",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2997
-      },
-      {
-       "symbol": "RCII.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2997
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:03:01.000000Z",
-     "title": "Curbline Properties Corp's Dividend Analysis",
-     "description": "What Investors Need to Know About Curbline Properties Corp's Upcoming Dividend and Its Long-Term Sustainability Curbline Properties Corp (CURB) recently…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267213/curbline-properties-corps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "SITC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6808
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:00:56.000000Z",
-     "title": "Restaurant Brands International Inc's Dividend Analysis",
-     "description": "Evaluating the Fast-Food Giant's Upcoming Payout and Long-Term Dividend Sustainability Restaurant Brands International Inc (QSR) recently announced a…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267208/restaurant-brands-international-incs-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "QSR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.371155
-      },
-      {
-       "symbol": "QSRN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.371155
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-22T10:00:32.000000Z",
-     "title": "Restaurant Brands International LP's Dividend Analysis",
-     "description": "Evaluating the Upcoming Payout, Yield, and Long-Term Sustainability of RSTRF Restaurant Brands International LP (RSTRF) recently announced a total…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267207/restaurant-brands-international-lps-dividend-analysis",
-     "entities": [
-      {
-       "symbol": "QSR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.348709
-      },
-      {
-       "symbol": "QSRN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.348709
+       "sentiment_score": 0.6705
       }
      ]
     }
    ]
   ],
   "day": "2026-12-22",
-  "n": 16
+  "n": 20
  }
 }
