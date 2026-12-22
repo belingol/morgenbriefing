@@ -1,154 +1,124 @@
 {
- "updated": "2026-12-21T20:23:25+00:00",
+ "updated": "2026-12-22T04:16:18+00:00",
  "scores": {
-  "ANT": 4.796,
-  "XE": 3.75,
-  "GOOG": 3.264,
-  "CE": 2.75,
-  "VKTX": 2.0,
-  "CRCL": 1.938,
-  "RUN": 1.938,
-  "GNSS": 1.935,
-  "GTBP": 1.875,
-  "SNDK": 1.875,
-  "IMBBY": 1.796,
-  "SPCX": 1.75,
-  "DEC": 1.75,
-  "MC": 1.75,
-  "CATL": 1.75,
-  "VMD": 1.75,
-  "SBKFF": 1.724,
-  "QTWO": 1.688,
-  "BNPQY": 1.631,
-  "JAPAF": 1.512,
-  "FCNCA": 1.44,
-  "BEN": 1.44,
-  "TFC": 1.361,
-  "MNGPF": 1.236,
-  "CTSH": 1.0,
-  "NVMI": 1.0,
-  "KR": 1.0,
-  "D": 1.0,
-  "IDCC": 1.0,
-  "CARS": 1.0,
-  "CRNC": 1.0,
-  "DRI": 1.0,
-  "TT": 1.0,
-  "VRXA": 1.0,
-  "IR": 1.0,
-  "KRMN": 1.0,
-  "OKLO": 1.0,
-  "XLAB": 1.0,
-  "EVAX": 1.0,
-  "COIN": 1.0,
-  "PSMT": 1.0,
-  "BMY": 1.0,
-  "SAIL": 1.0,
-  "BE": 1.0,
-  "ASTS": 1.0,
-  "CCU": 1.0,
-  "DNUT": 0.985,
-  "AMRN": 0.985,
-  "NRIX": 0.985,
-  "AEM": 0.981,
-  "SGTSY": 0.956,
-  "TECK": 0.853,
-  "HL": 0.818,
-  "ITP": 0.75,
-  "CPRT": 0.75,
-  "CAIXY": 0.75,
-  "WOLF": 0.369,
-  "CKX": 0.314
+  "ANT": 8.398,
+  "NFJ": 5.707,
+  "ASA": 5.658,
+  "VKTX": 5.0,
+  "XE": 4.875,
+  "SPCX": 4.875,
+  "GOOG": 4.632,
+  "CE": 3.375,
+  "D": 2.5,
+  "RARE": 2.415,
+  "DAL": 2.0,
+  "GTBP": 1.938,
+  "CATL": 1.875,
+  "DEC": 1.875,
+  "MC": 1.875,
+  "VMD": 1.875,
+  "GBL": 1.71,
+  "CRH": 1.671,
+  "CRHCF": 1.671,
+  "PNR": 1.671,
+  "GF": 1.556,
+  "BE": 1.5,
+  "SAIL": 1.5,
+  "BMY": 1.5,
+  "VRXA": 1.5,
+  "OKLO": 1.5,
+  "EVAX": 1.5,
+  "XLAB": 1.5,
+  "CRNC": 1.5,
+  "COIN": 1.5,
+  "ASTS": 1.5,
+  "TT": 1.5,
+  "CARS": 1.5,
+  "KR": 1.5,
+  "DRI": 1.5,
+  "CTSH": 1.5,
+  "PSMT": 1.5,
+  "IR": 1.5,
+  "KRMN": 1.5,
+  "CCU": 1.5,
+  "NVMI": 1.5,
+  "IDCC": 1.5,
+  "DSM": 1.381,
+  "ITP": 1.375,
+  "LEO": 1.371,
+  "AYTU": 1.341,
+  "TBBK": 1.202,
+  "PTON": 1.202,
+  "EOLS": 1.202,
+  "ETON": 1.202,
+  "BVS": 1.202,
+  "CELH": 1.167,
+  "SKYD": 1.0,
+  "BKD": 1.0,
+  "CNK": 1.0,
+  "PRIM": 1.0,
+  "GMRS": 1.0,
+  "XBP": 1.0,
+  "AMC": 1.0,
+  "LNG": 1.0,
+  "IMAX": 1.0,
+  "JAZZ": 1.0,
+  "CRCL": 0.969,
+  "RUN": 0.969,
+  "GNSS": 0.968,
+  "SNDK": 0.938,
+  "IMBBY": 0.898,
+  "SBKFF": 0.862,
+  "QTWO": 0.844,
+  "BNPQY": 0.816,
+  "JAPAF": 0.756,
+  "FCNCA": 0.72,
+  "BEN": 0.72,
+  "TFC": 0.68,
+  "MNGPF": 0.618,
+  "DNUT": 0.492,
+  "NRIX": 0.492,
+  "AMRN": 0.492,
+  "AEM": 0.49,
+  "SGTSY": 0.478,
+  "TECK": 0.426,
+  "HL": 0.409,
+  "CPRT": 0.375,
+  "CAIXY": 0.375
  },
  "adaptive": [
   "ANT",
+  "NFJ",
+  "ASA",
+  "VKTX",
   "XE",
+  "SPCX",
   "GOOG",
   "CE",
-  "VKTX",
-  "CRCL",
-  "RUN",
-  "GNSS",
+  "D",
+  "RARE",
+  "DAL",
   "GTBP",
-  "SNDK",
-  "IMBBY",
-  "SPCX",
+  "CATL",
   "DEC",
   "MC",
-  "CATL",
   "VMD",
-  "SBKFF",
-  "QTWO",
-  "BNPQY",
-  "JAPAF",
-  "FCNCA",
-  "BEN",
-  "TFC",
-  "MNGPF",
-  "CTSH",
-  "NVMI",
-  "KR",
-  "D",
-  "IDCC",
-  "CARS"
+  "GBL",
+  "CRH",
+  "CRHCF",
+  "PNR",
+  "GF",
+  "BE",
+  "SAIL",
+  "BMY",
+  "VRXA",
+  "OKLO",
+  "EVAX",
+  "XLAB",
+  "CRNC",
+  "COIN"
  ],
  "names": {
-  "COIN": "Coinbase Global, Inc.",
-  "QXL": "Quantum X Labs Inc",
-  "LYFT": "Lyft, Inc.",
-  "GDYN": "Grid Dynamics Holdings, Inc.",
-  "WTF": "Waton Financial Ltd",
-  "DASH": "Doordash, Inc.",
-  "AON": "Aon PLC",
-  "TW": "Tradeweb Markets Inc",
-  "SAP": "SAP SE",
-  "ASA": "ASA Gold and Precious Metals Ltd",
-  "SQNS": "Sequans Communications SA",
-  "AEP": "American Electric Power Company Inc",
-  "QNT": "Quantinuum Inc",
-  "COST": "Costco Wholesale Corp",
-  "CIEN": "Ciena Corporation",
-  "BIRK": "Birkenstock Holding PLC",
-  "SCHL": "Scholastic Corporation",
-  "NX": "Quanex Building Products Corp",
-  "SFIX": "Stitch Fix, Inc.",
-  "MTN": "Vail Resorts, Inc.",
-  "GDYNW": "GDYNW",
-  "ROK": "Rockwell Automation Inc",
-  "AFG": "American Financial Group, Inc.",
-  "BEN": "Franklin Templeton, Inc.",
-  "NWPX": "NWPX Infrastructure, Inc.",
-  "AMG": "Affiliated Managers Group, Inc.",
-  "XYZ": "Block, Inc.",
-  "TD": "Toronto-Dominion Bank",
-  "FRMI": "Fermi Inc",
-  "CMG": "Chipotle Mexican Grill, Inc.",
-  "EVRL": "EVRL",
-  "BFLY": "Butterfly Network, Inc.",
-  "XTND": "Xtend AI Robotics, Inc",
-  "PMI": "Picard Medical Inc",
-  "TNGX": "Tango Therapeutics, Inc.",
-  "NVCR": "NovoCure Limited",
-  "MMM": "3M Company",
-  "RNG": "RingCentral, Inc.",
-  "NTRA": "Natera, Inc.",
-  "VTEX": "VTEX",
-  "BDRBF": "Bombardier Inc",
-  "ARWR": "Arrowhead Pharmaceuticals, Inc.",
-  "BCG": "Binah Capital Group Inc",
-  "FRHC": "Freedom Holding Corp",
-  "QSR": "Restaurant Brands International Inc.",
-  "HTZGQ": "HTZGQ",
-  "HTZZ": "HTZZ",
-  "HTZ": "Hertz Global Holdings Inc",
-  "VSCO": "VSCO",
-  "SQ": "SQ",
-  "RMNI": "Rimini Street Inc",
-  "AVGOP": "AVGOP",
-  "MSTR": "Strategy Inc",
-  "URGN": "UroGen Pharma Ltd.",
-  "WM": "Waste Management Inc",
-  "AKAM": "Akamai Technologies Inc",
   "TCPC": "BlackRock TCP Capital Corp",
   "POR": "Portland General Electric Co",
   "TS": "Tenaris SA",
@@ -692,7 +662,63 @@
   "NVMI": "Nova Ltd.",
   "KR": "Kroger Co",
   "IDCC": "InterDigital Inc",
-  "CARS": "Cars.com Inc"
+  "CARS": "Cars.com Inc",
+  "NFJ": "Virtus Dividend Interest & Premium Strategy Fund",
+  "RARE": "Ultragenyx Pharmaceutical Inc.",
+  "DAL": "Delta Air Lines, Inc.",
+  "GBL": "GBL",
+  "CRH": "CRH PLC",
+  "CRHCF": "CRHCF",
+  "GF": "New Germany Fund Inc",
+  "BE": "Bloom Energy Corporation",
+  "SAIL": "SailPoint, Inc.",
+  "VRXA": "Veraxa Biotech AG",
+  "OKLO": "Oklo Inc.",
+  "EVAX": "Evaxion A/S",
+  "XLAB": "Exascale Labs Holdings Inc.",
+  "CRNC": "Cerence Inc.",
+  "MODV": "ModivCare Inc",
+  "DRVN": "Driven Brands Holdings Inc.",
+  "DAVA": "Endava PLC",
+  "WALD": "Waldencast PLC",
+  "ZENA": "Zenatech, Inc.",
+  "SNYR": "Synergy CHC Corp",
+  "BRTX": "BioRestorative Therapies Inc",
+  "ZIVO": "Zivo Bioscience Inc",
+  "BTAI": "BX Liquidation, Inc.",
+  "GWH": "ESS Tech Inc",
+  "AGSS": "AmeriGuard Security Services Inc",
+  "AVK": "Advent Convertible and Income Fund",
+  "CCD": "Calamos Dynamic Convertible and Income Fund",
+  "CHW": "Calamos Global Dynamic Income Fund",
+  "CLRI": "Cleartronic Inc",
+  "CLWT": "Euro Tech Holdings Company Ltd",
+  "CMPD": "CompuMed Inc",
+  "CVM": "CEL-SCI Corp",
+  "DJCO": "Daily Journal Corp",
+  "ETG": "Eaton Vance Tax-Advantaged Global Dividend Income Fund",
+  "ETO": "Eaton Vance Tax-Advantaged Global Dividend Opportunities Fund",
+  "EVT": "Eaton Vance Tax-Advantaged Dividend Income Fund",
+  "EZGO": "EZGO Technologies Ltd",
+  "FUST": "Fuse Group Holding Inc",
+  "GTLL": "Global Technologies Ltd",
+  "HFUS": "Hartford Creative Group Inc",
+  "HIX": "Western Asset High Income Fund II Inc",
+  "MFM": "Aberdeen Municipal Income Fund",
+  "MFON": "Mobivity Holdings Corp",
+  "MIN": "Aberdeen Intermediate Income Fund",
+  "MKDW": "MKDWELL Tech Inc",
+  "NROM": "NOBLE ROMANS INC",
+  "NWGL": "CL WORKSHOP GROUP LTD",
+  "RGBP": "REGEN BIOPHARMA INC",
+  "CYBL": "CYBERLUX CORP",
+  "CYCA": "CYTTA CORP",
+  "AHRO": "AUTHENTIC HOLDINGS INC",
+  "BZYR": "BURZYNSKI RESEARCH INSTITUTE",
+  "CBIH": "CANNABIS BIOSCIENCE INTERNAT",
+  "EESE": "ENERGY & ENVIRONMENTAL SERVI",
+  "JF": "J AND FRIENDS HOLDINGS LTD",
+  "LVVV": "LIVEWIRE ERGOGENICS INC"
  },
  "earn": {
   "OCC": {
@@ -2848,7 +2874,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-21T20:23:25+00:00",
+  "t": "2026-12-22T04:16:18+00:00",
   "a": [
    [
     "watch",
@@ -2913,6 +2939,42 @@
    [
     "watch",
     {
+     "published_at": "2026-12-21T22:16:28.000000Z",
+     "title": "Honda Motor (HMC) Up 4.5% and Still Undervalued",
+     "description": "Honda Motor Co Ltd (HMC) shares rose 4.5% to $34.96, extending a 1-week gain of 3.0% and a 1-month gain of 7.3%. The stock is up 24.4%…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266429/honda-motor-hmc-up-45-and-still-undervalued",
+     "entities": [
+      {
+       "symbol": "7267.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.62105
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-21T17:24:30.000000Z",
+     "title": "FMCG sector loses its defensive edge as volumes, valuations slide",
+     "description": "The Nifty FMCG index has trailed the Nifty 50 on 10-year rolling returns for 416 straight trading days",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/fmcg-sector-loses-its-defensive-edge-as-volumes-valuations-slide-126122101424_1.html",
+     "entities": [
+      {
+       "symbol": "ITC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1591
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-21T16:36:19.000000Z",
      "title": "GQG Partners sells 2.27% stake in Adani Enterprises for Rs 6,702 crore",
      "description": "GQG Partners sells 2.27% stake in Adani Enterprises for Rs 6,702 crore, continuing a string of major Indian equity monetisations.",
@@ -2929,103 +2991,445 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-21T15:19:18.000000Z",
-     "title": "Loan write-offs by public banks fall 39% in four years",
-     "description": "Public banks’ loan write-offs fall 39% in four years while private banks rise; board vacancies in PSBs also exceed 40%.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/loan-write-offs-by-public-banks-fall-39-in-four-years/article71841766.ece",
+     "published_at": "2026-12-22T03:37:16.000000Z",
+     "title": "Wealth Within: Are Australian AI Stocks Ready for a 2027 Comeback?",
+     "description": "Just months ago, investors couldn’t sell AI stocks fast enough. Now, with…",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/wealth-within-are-australian-ai-stocks-ready-for-a-2027-comeback-2026-12-22/",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.6908
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T03:08:07.000000Z",
+     "title": "JSW Steel shareholders approve ESOP plan amendments to increase options from 80,00,000 to 1,50,00,000 equity shares",
+     "description": "JSW Steel shareholders approved amendments to the Samruddhi Plan 2021, increasing the options pool from 80 lakh to 1.5 crore shares and extending the plan to August 2034. The changes also introduce performance-based vesting and allow options for employees of Indian subsidiaries.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/jsw-steel-shareholders-approve-esop-plan-amendments-to-increase-options-from-80-00-000-to-1-50-00-000-equity-shares-11797908146761.html",
+     "entities": [
+      {
+       "symbol": "JSWSTEEL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-21T14:48:43.000000Z",
-     "title": "Govt plans to raise FDI limit in public sector banks to 49%, retain voting rights cap",
-     "description": "Government plans a 49 per cent foreign investment ceiling for public banks, retaining state ownership and control. A bill due before Parliament would amend banking laws and enable state lenders to access global capital. SBI’s foreign investment cap would reach 49 per cent, while shareholdings or vot",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/government-plans-to-raise-fdi-limit-in-public-sector-banks-to-49-retain-voting-rights-cap/articleshow/136926139.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T19:30:06.000000Z",
-     "title": "SouthState Bank gets Outperform rating; First Citizens rated In Line at Evercore ISI",
-     "description": "Evercore ISI initiates SouthState coverage at Outperform after acquisitions, and rates First Citizens In Line amid high-cost funding.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4685410-southstate-bank-gets-outperform-rating-first-citizens-rated-in-line-at-evercore-isi",
-     "entities": [
-      {
-       "symbol": "FCNCA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T19:29:01.000000Z",
-     "title": "The Fintech News Network",
-     "description": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets.",
-     "source": "fintechf.com",
-     "url": "https://ffnews.com/news/truist-announces-fourth-quarter-2026-earnings-call-details-03adc82c",
-     "entities": [
-      {
-       "symbol": "TFC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3612
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-21T19:22:59.000000Z",
-     "title": "Micron Is Priced For Disaster",
-     "description": "The bull case for Micron Technology, Inc.: fiscal Q1 revenue rose 345% to $8.8 billion, and shares trade at 5.0x forward earnings amid HBM demand and filled order books.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979490-micron-is-priced-for-disaster",
-     "entities": [
-      {
-       "symbol": "MU.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.2263
+       "sentiment_score": 0.63095
       },
       {
-       "symbol": "MU",
+       "symbol": "JSWSTEEL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.63095
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T03:07:12.000000Z",
+     "title": "Celsius Holdings Looks Bullish Despite Poor Valuation Grade (Technical Analysis)",
+     "description": "The bull case for Celsius Holdings: shares clear consolidation and the 30-week EMA; earnings and revenue beat expectations, with six insider purchases.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979562-celsius-holdings-stock-looks-bullish-despite-poor-valuation-grade-technical-analysis",
+     "entities": [
+      {
+       "symbol": "CELH",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2263
+       "sentiment_score": 0.1674
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T03:02:52.000000Z",
+     "title": "acko: Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
+     "description": "Aiming to join India’s busy IPO market, Acko has submitted draft papers for a planned early 2027 listing on the BSE and NSE. The offering would raise 12.5 billion rupees through new shares and include sales of up to 19 million shares by investors. Acko says proceeds will support insurer capital and ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
+     "entities": [
+      {
+       "symbol": "ACCEL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.42645
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:53:42.000000Z",
+     "title": "Supreet Chemicals IPO opens today: Should you apply for the Rs 400 cr issue? Check valuations, growth prospects and brokerage views",
+     "description": "Supreet Chemicals’ IPO opens December 22, seeking Rs 400 crore through a fresh issue, with no offer for sale. The minimum retail application is Rs 14,910, and shares are reserved across institutional, non-institutional and retail categories. Proceeds will fund a Gujarat facility and repay debt. Allo",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-ipo-opens-today-should-you-apply-for-the-rs-400-cr-issue-check-valuations-growth-prospects-and-brokerage-views/articleshow/136937030.cms",
+     "entities": [
+      {
+       "symbol": "IPCALAB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1591
+      },
+      {
+       "symbol": "IIFLSEC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0258
+      },
+      {
+       "symbol": "AMIORG.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "IPCALAB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1591
+      },
+      {
+       "symbol": "IIFLSEC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0258
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:52:11.000000Z",
+     "title": "TSLA Cybertruck Tops Used Pickup Sales Ahead of Halt",
+     "description": "Tesla Inc. (TSLA) drew attention after reports that it will end production of its Cybertruck electric pickup, even as the model is…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266832/tsla-cybertruck-tops-used-pickup-sales-ahead-of-halt",
+     "entities": [
+      {
+       "symbol": "TSLA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.231433
+      },
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.231433
+      },
+      {
+       "symbol": "TSLAD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.231433
+      },
+      {
+       "symbol": "TSLAC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.231433
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:43:38.000000Z",
+     "title": "Akasa Air eyes IPO by 2030, new jet order within two years",
+     "description": "Akasa Air plans to order more aircraft within the next two years and is targeting an initial public offering by 2030, as India’s youngest airline seeks to challenge the dominance of IndiGo and Air India Ltd. in domestic skies.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/akasa-air-eyes-ipo-by-2030-new-jet-order-within-two-years/article71843663.ece",
+     "entities": [
+      {
+       "symbol": "BACL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.390233
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:34:32.000000Z",
+     "title": "AI risks for insurers: AI poses harder-to-predict risks for insurers in 2027",
+     "description": "Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder to assess, setting up a bigger test for the industry in 2027.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-poses-harder-to-predict-risks-for-insurers-in-2027/articleshow/136936983.cms",
+     "entities": [
+      {
+       "symbol": "MSFT.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": -0.3508
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:31:49.000000Z",
+     "title": "Saba Capital Management Adds to BNY Mellon Strategic (LEO)",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its position in BNY Mellon Strategic Municipals, Inc. (NYSE: LEO), according to a…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266831/saba-capital-management-adds-to-bny-mellon-strategic-leo",
+     "entities": [
+      {
+       "symbol": "ASA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      },
+      {
+       "symbol": "LEO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.371063
+      },
+      {
+       "symbol": "LQD.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.9337
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:31:30.000000Z",
+     "title": "Saba Capital Management Adds NEW GERMANY FUND (GF) Shares",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has disclosed a modest increase in its stake in The New Germany Fund Inc. (NYSE: GF), according to…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266830/saba-capital-management-adds-new-germany-fund-gf-shares",
+     "entities": [
+      {
+       "symbol": "ASA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      },
+      {
+       "symbol": "GF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.55615
+      },
+      {
+       "symbol": "GBL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7096
+      },
+      {
+       "symbol": "LQD.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.9337
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:31:11.000000Z",
+     "title": "Saba Capital Management Adds BNY Mellon Strategic Municipal (DSM)",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its position in BNY Mellon Strategic Municipal Bond Fund, Inc. (DSM), according to a…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266829/saba-capital-management-adds-bny-mellon-strategic-municipal-dsm",
+     "entities": [
+      {
+       "symbol": "ASA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.886
+      },
+      {
+       "symbol": "NFJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9022
+      },
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.9337
+      },
+      {
+       "symbol": "DSM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.381183
+      },
+      {
+       "symbol": "LQD.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.9337
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:30:47.000000Z",
+     "title": "Nantahala Capital Management Sells Aytu BioPharma (AYTU)",
+     "description": "A Complete Exit from Aytu BioPharma Nantahala Capital Management, LLC (Trades, Portfolio) has fully liquidated its position in Aytu BioPharma Inc (AYTU)…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266827/nantahala-capital-management-sells-aytu-biopharma-aytu",
+     "entities": [
+      {
+       "symbol": "AYTU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.340675
+      },
+      {
+       "symbol": "EOLS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "ETON",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "BVS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "TBBK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      },
+      {
+       "symbol": "PTON",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:30:25.000000Z",
+     "title": "Gates Capital Management Adds XBP Global Holdings (XBP) Shares",
+     "description": "Gates Capital Management, Inc. (Trades, Portfolio) has increased its stake in XBP Global Holdings Inc (XBP), according to a recent regulatory filing. On…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266826/gates-capital-management-adds-xbp-global-holdings-xbp-shares",
+     "entities": [
+      {
+       "symbol": "CRH",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "PNR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "CRHCF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6705
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:16:14.000000Z",
+     "title": "From Pimco to BlackRock, top EM trades for 2027",
+     "description": "Investors will turn selective as stronger dollars and US rates pressure emerging-market returns in 2027. Managers will favour dollar-denominated bonds, limiting currency losses and protecting against political and economic shocks. Other investors will target markets with attractive yields or reforms",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+     "entities": [
+      {
+       "symbol": "BLK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.02385
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-22T02:00:33.000000Z",
+     "title": "Ultragenyx Pharmaceutical (RARE) CFO Howard Horn Sells 4,352",
+     "description": "Howard Horn, Interim Chief Executive Officer and Chief Financial Officer of Ultragenyx Pharmaceutical Inc (RARE), sold 4,352 shares of the company on…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9266822/ultragenyx-pharmaceutical-rare-cfo-howard-horn-sells-4352",
+     "entities": [
+      {
+       "symbol": "RARE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4147
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-21",
-  "n": 20
+  "day": "2026-12-22",
+  "n": 8
  }
 }
