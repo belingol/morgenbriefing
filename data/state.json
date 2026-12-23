@@ -1,153 +1,163 @@
 {
- "updated": "2026-12-22T18:08:35+00:00",
+ "updated": "2026-12-23T04:16:59+00:00",
  "scores": {
-  "ANT": 10.05,
-  "VKTX": 7.625,
-  "SPCX": 7.61,
-  "GOOG": 6.829,
-  "XE": 6.61,
-  "CTSH": 4.688,
-  "DAL": 3.75,
-  "ASTS": 3.688,
-  "CE": 2.922,
-  "D": 2.812,
-  "QSR": 2.79,
-  "AEHR": 2.671,
-  "CLNN": 2.142,
-  "MRNA": 2.0,
-  "SRFM": 2.0,
-  "HIG": 2.0,
-  "NVMI": 1.938,
-  "COIN": 1.938,
-  "VRXA": 1.938,
-  "TT": 1.938,
-  "CCU": 1.938,
-  "CARS": 1.938,
-  "XLAB": 1.938,
-  "SAIL": 1.938,
-  "BE": 1.938,
-  "OKLO": 1.938,
-  "KRMN": 1.938,
-  "KR": 1.938,
-  "PSMT": 1.938,
-  "DRI": 1.938,
-  "IR": 1.938,
-  "BMY": 1.938,
-  "CRNC": 1.938,
-  "CNK": 1.875,
-  "GMRS": 1.875,
-  "JAZZ": 1.875,
-  "SKYD": 1.875,
-  "IMAX": 1.875,
-  "PRIM": 1.875,
-  "BKD": 1.875,
-  "AMC": 1.875,
-  "GSM": 1.857,
-  "BSVN": 1.778,
-  "AGLT": 1.75,
-  "IP": 1.75,
-  "EADSF": 1.75,
-  "CFRHF": 1.5,
-  "SITC": 1.26,
-  "FFA": 1.21,
-  "PCF": 1.199,
-  "OLP": 1.145,
-  "CLNNW": 1.142,
-  "AIN": 1.083,
-  "BRT": 1.043,
-  "SPE": 1.035,
-  "BRO": 1.0,
-  "AMRZ": 1.0,
-  "BLND": 1.0,
-  "SPOT": 1.0,
-  "NYT": 1.0,
-  "LUCY": 1.0,
-  "MP": 1.0,
-  "GPN": 1.0,
-  "SLSN": 1.0,
-  "APTV": 1.0,
-  "TPC": 1.0,
-  "MCY": 1.0,
-  "BLLN": 1.0,
-  "GDS": 1.0,
-  "KMPR": 1.0,
-  "ITT": 1.0,
-  "SHOP": 1.0,
-  "NXH": 1.0,
-  "OPRA": 1.0,
-  "CMI": 1.0,
-  "SNDK": 1.0,
-  "XRX": 1.0,
-  "AXIL": 1.0,
-  "VMD": 0.985,
-  "MC": 0.985,
-  "RCII": 0.975,
-  "IDCC": 0.938,
-  "EVAX": 0.938,
-  "ITP": 0.922,
-  "UPBD": 0.75,
-  "NFJ": 0.714,
-  "ASA": 0.708,
-  "CATL": 0.484,
-  "LNG": 0.375,
-  "RARE": 0.302
+  "ANT": 7.025,
+  "GOOG": 6.755,
+  "XE": 6.305,
+  "SPCX": 5.805,
+  "VKTX": 4.812,
+  "CTSH": 4.344,
+  "ASTS": 4.003,
+  "MRNA": 3.0,
+  "HIG": 3.0,
+  "SRFM": 3.0,
+  "DAL": 2.875,
+  "MP": 2.5,
+  "SNDK": 2.5,
+  "TCPC": 2.447,
+  "D": 2.406,
+  "BL": 2.39,
+  "VSNT": 2.0,
+  "PRIM": 1.938,
+  "EADSF": 1.875,
+  "AGLT": 1.875,
+  "IP": 1.875,
+  "CFRHF": 1.75,
+  "TIF": 1.511,
+  "MCY": 1.5,
+  "SLSN": 1.5,
+  "AXIL": 1.5,
+  "ITT": 1.5,
+  "NXH": 1.5,
+  "BRO": 1.5,
+  "XRX": 1.5,
+  "SHOP": 1.5,
+  "GPN": 1.5,
+  "BLND": 1.5,
+  "GDS": 1.5,
+  "LUCY": 1.5,
+  "OPRA": 1.5,
+  "BLLN": 1.5,
+  "APTV": 1.5,
+  "KMPR": 1.5,
+  "TPC": 1.5,
+  "SPOT": 1.5,
+  "NYT": 1.5,
+  "AMRZ": 1.5,
+  "CMI": 1.5,
+  "ILMN": 1.477,
+  "NCNO": 1.477,
+  "CE": 1.461,
+  "QSR": 1.395,
+  "AEHR": 1.335,
+  "BLL": 1.329,
+  "DTEGY": 1.25,
+  "GSL": 1.233,
+  "ASTSW": 1.159,
+  "FRBA": 1.158,
+  "OUST": 1.093,
+  "CLNN": 1.071,
+  "DVN": 1.0,
+  "BCS": 1.0,
+  "LEN": 1.0,
+  "CRH": 1.0,
+  "BAM": 1.0,
+  "TRAX": 1.0,
+  "BTDR": 1.0,
+  "CFG": 1.0,
+  "BRUN": 1.0,
+  "LBRX": 1.0,
+  "MARA": 1.0,
+  "SO": 1.0,
+  "LULU": 1.0,
+  "CAH": 1.0,
+  "WYFI": 1.0,
+  "UAL": 1.0,
+  "SKHY": 1.0,
+  "DXLG": 1.0,
+  "VOYG": 1.0,
+  "ACAD": 1.0,
+  "SW": 1.0,
+  "VLO": 1.0,
+  "AZTA": 1.0,
+  "BIRK": 1.0,
+  "PSMT": 0.969,
+  "CRNC": 0.969,
+  "IR": 0.969,
+  "NVMI": 0.969,
+  "CARS": 0.969,
+  "DRI": 0.969,
+  "KRMN": 0.969,
+  "VRXA": 0.969,
+  "OKLO": 0.969,
+  "CCU": 0.969,
+  "KR": 0.969,
+  "TT": 0.969,
+  "XLAB": 0.969,
+  "COIN": 0.969,
+  "SAIL": 0.969,
+  "BMY": 0.969,
+  "BE": 0.969,
+  "SKYD": 0.938,
+  "GMRS": 0.938,
+  "IMAX": 0.938,
+  "CNK": 0.938,
+  "BKD": 0.938,
+  "AMC": 0.938,
+  "JAZZ": 0.938,
+  "GSM": 0.928,
+  "BSVN": 0.889,
+  "SITC": 0.63,
+  "FFA": 0.605,
+  "PCF": 0.6,
+  "OLP": 0.573,
+  "CLNNW": 0.571,
+  "AIN": 0.541,
+  "BRT": 0.521,
+  "SPE": 0.517,
+  "VMD": 0.492,
+  "MC": 0.492,
+  "RCII": 0.487,
+  "IDCC": 0.469,
+  "EVAX": 0.469,
+  "ITP": 0.461,
+  "UPBD": 0.375,
+  "NFJ": 0.357,
+  "ASA": 0.354
  },
  "adaptive": [
   "ANT",
-  "VKTX",
-  "SPCX",
   "GOOG",
   "XE",
+  "SPCX",
+  "VKTX",
   "CTSH",
-  "DAL",
   "ASTS",
-  "CE",
-  "D",
-  "QSR",
-  "AEHR",
-  "CLNN",
   "MRNA",
-  "SRFM",
   "HIG",
-  "NVMI",
-  "COIN",
-  "VRXA",
-  "TT",
-  "CCU",
-  "CARS",
-  "XLAB",
-  "SAIL",
-  "BE",
-  "OKLO",
-  "KRMN",
-  "KR",
-  "PSMT",
-  "DRI"
+  "SRFM",
+  "DAL",
+  "MP",
+  "SNDK",
+  "TCPC",
+  "D",
+  "BL",
+  "VSNT",
+  "PRIM",
+  "EADSF",
+  "AGLT",
+  "IP",
+  "CFRHF",
+  "TIF",
+  "MCY",
+  "SLSN",
+  "AXIL",
+  "ITT",
+  "NXH",
+  "BRO",
+  "XRX"
  ],
  "names": {
-  "CMTL": "Comtech Telecommunications Corp",
-  "PPIH": "Perma-Pipe International Holdings Inc",
-  "VRA": "Vera Bradley Inc",
-  "TTD": "The Trade Desk, Inc.",
-  "HIMS": "Hims & Hers Health, Inc.",
-  "CVLT": "Commvault Systems, Inc.",
-  "PLSE": "Pulse Biosciences Inc",
-  "BV": "BrightView Holdings, Inc.",
-  "TRWD": "Tradewinds Universal",
-  "IPGP": "IPG Photonics Corp",
-  "WULF": "TeraWulf Inc.",
-  "BAM": "BROOKFIELD ASSET MANAGEMENT LTD",
-  "IAM": "Iambic Therapeutics, Inc.",
-  "ASUR": "Asure Software Inc",
-  "NAT": "Nordic American Tankers Limited",
-  "RNA": "Atrium Therapeutics Inc",
-  "KRT": "Karat Packaging Inc",
-  "B": "Barrick Mining Corp",
-  "CAAS": "China Automotive Systems Inc",
-  "CWD": "CaliberCos Inc",
-  "AGEN": "Agenus Inc",
-  "JOBY": "Joby Aviation, Inc.",
-  "WU": "The Western Union Company",
   "HPQ": "HP Inc",
   "STE": "STERIS plc",
   "FTNT": "Fortinet, Inc.",
@@ -724,7 +734,30 @@
   "SRFM": "Surf Air Mobility Inc.",
   "HIG": "The Hartford Insurance Group, Inc.",
   "COIN": "Coinbase Global, Inc.",
-  "TT": "Trane Technologies PLC"
+  "TT": "Trane Technologies PLC",
+  "MP": "MP Materials Corp.",
+  "TCPC": "BlackRock TCP Capital Corp",
+  "VSNT": "Versant Media Group Inc",
+  "PRIM": "Primoris Services Corporation",
+  "EADSF": "Airbus SE",
+  "AGLT": "Agility Robotics, Inc.",
+  "CFRHF": "Compagnie Financiere Richemont SA",
+  "TIF": "TIF",
+  "MCY": "Mercury General Corporation",
+  "SLSN": "Solesence Inc",
+  "AXIL": "AXIL Brands Inc",
+  "ITT": "ITT Inc",
+  "NXH": "Neighborhood Intelligence, Inc.",
+  "BRO": "Brown & Brown Inc",
+  "XRX": "Xerox Holdings Corp",
+  "TAYD": "Taylor Devices, Inc",
+  "AIXI": "Xiao-I Corp",
+  "CHNR": "China Natural Resources Inc",
+  "NRT": "North European Oil Royalty Trust",
+  "SRL": "Scully Royalty Ltd",
+  "VWAV": "VisionWave Holdings Inc",
+  "WFF": "WF Holding Ltd",
+  "PPYA": "Papaya Growth Opportunity Corp I"
  },
  "earn": {
   "OCC": {
@@ -2880,22 +2913,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-22T18:08:35+00:00",
+  "t": "2026-12-23T04:16:59+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-21T13:03:46.000000Z",
-     "title": "Asiana Airlines Shuts Down: Your Tickets, Miles and Stock",
-     "description": "Asiana Airlines flew its last flight Dec 16 and is now Korean Air. What happens to your tickets, Asiana Club miles, Star Alliance status and Asiana stock.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/asiana-airlines-shuts-down-korean-air-merger-tickets-miles-stock/",
+     "published_at": "2026-12-22T22:04:33.000000Z",
+     "title": "SK hynix (SKHY) Down 4.6%, Now Undervalued?",
+     "description": "SK hynix Inc (SKHY) shares fell 4.6% to $125.34, though the stock remains up 6.7% over one week and 22.6% over one month. The shares…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268171/sk-hynix-skhy-down-46-now-undervalued",
      "entities": [
       {
        "symbol": "000660.KS",
        "type": "equity",
        "country": "kr",
-       "sentiment_score": 0.4019
+       "sentiment_score": 0.240033
       }
      ]
     }
@@ -2903,89 +2936,53 @@
    [
     "watch",
     {
-     "published_at": "2026-12-21T12:18:55.000000Z",
-     "title": "Is MUFG Undervalued? DCF Says Worth $33",
-     "description": "GuruFocus ran a discounted cash flow (DCF) analysis on Mitsubishi UFJ Financial Group Inc (MUFG), which closed at $18.71. The stock has…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9265648/is-mufg-undervalued-dcf-says-worth-33",
-     "entities": [
-      {
-       "symbol": "8306.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-22T15:14:06.000000Z",
-     "title": "PSB Reform Bill: Higher FDI, unchanged voting rights dampen investor interest",
-     "description": "FSI increase for PSBs touted, but unchanged 10% voting rights may deter foreign investors amid governance concerns and potential consolidation/disinvestment.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/psb-reform-bill-higher-fdi-unchanged-voting-rights-dampen-investor-interest/article71845441.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2732
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-22T13:22:04.000000Z",
-     "title": "RBI tightens oversight of banks’ risk, compliance and audit functions",
-     "description": "The regulator said that banks will have to set up risk management, compliance and internal audit functions, headed by a chief risk officer, chief compliance officer, and head of internal audit.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/rbi-tightens-oversight-of-banks-risk-compliance-and-audit-functions-11797941683351.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-22T13:16:11.000000Z",
-     "title": "Bharat Connect expands forex services to six currencies, adds euro, pound, dirham",
-     "description": "NBBL expanded Bharat Connect foreign exchange services from one currency to six currencies on Monday. Customers can buy currencies, remit money overseas, and load or reload forex cards through applications. Clearcorp's FX-Retail platform provides pricing and lets customers choose their relationship ",
+     "published_at": "2026-12-23T01:30:22.000000Z",
+     "title": "SBI to lead PSU banks’ infra bond push with Rs 10,000 crore issue",
+     "description": "State Bank of India is preparing a ₹10,000-crore, 10-year infrastructure bond issue as lenders seek funds amid tight liquidity. Indian Bank may raise ₹5,000 crore, and Punjab National Bank has approved a ₹10,000-crore plan. SBI may offer yields of 7.80%–7.85%, with strong demand opening the door to ",
      "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/finance/bharat-connect-expands-forex-services-to-six-currencies-adding-euro-pound-dirham-canadian-dollar-and-swiss-franc/articleshow/136952786.cms",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/sbi-to-lead-psu-banks-infra-bond-push-with-rs-10000-crore-issue/articleshow/136966356.cms",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": 0.0772
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-22T17:08:00.000000Z",
-     "title": "Amazon finds an outside shopping bot it can live with",
-     "description": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
-     "source": "retaildive.com",
-     "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+     "published_at": "2026-12-23T01:04:32.000000Z",
+     "title": "Where did ₹1 lakh invested at the start of 2026 stand at 2026-end? A look at equity, gold, silver and fixed deposits",
+     "description": "Where did  ₹1 lakh invested in 2026 stand by 23 December? Compare Sensex, 24-carat gold, 999-purity silver and SBI fixed deposit returns to understand which investment performed best and how market-linked assets compared with fixed-income investments.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/where-did-1-lakh-invested-at-the-start-of-2026-stand-at-2026-end-a-look-at-equity-gold-silver-and-fixed-deposits-11797953893399.html",
      "entities": [
       {
-       "symbol": "MSCL.SN",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0
+       "country": "in",
+       "sentiment_score": 0.3592
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T00:49:17.000000Z",
+     "title": "RBI bars lenders from linking key officers’ pay to profitability",
+     "description": "Starting in April 2027, RBI rules will separate control-function staff pay from lenders’ overall financial performance. Systemically important banks must obtain RBI clearance before appointing risk, compliance, and internal audit chiefs. CROs may advise on credit approvals but cannot vote; decisions",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-bars-lenders-from-linking-key-officers-pay-to-profitability/articleshow/136965900.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.329
       }
      ]
     }
@@ -2993,23 +2990,119 @@
    [
     "discover",
     {
-     "published_at": "2026-12-22T17:00:30.000000Z",
-     "title": "CLNN Maintains Buy at HC Wainwright, PT Cut to $23",
-     "description": "HC Wainwright & Co. analyst Joseph Pantginis maintained a Buy rating on Clene Inc. (CLNN) and cut the price target to $23.00 from $31.00…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267921/clnn-maintains-buy-at-hc-wainwright-pt-cut-to-23",
+     "published_at": "2026-12-23T03:58:18.000000Z",
+     "title": "HotCopper Wrapped 2026: 65.8 million visits and counting",
+     "description": "HotCopper Wrapped 2026 reveals the most visited and discussed ASX stocks, investor sentiment and breakout company forums across 1,838 forums.",
+     "source": "themarketherald.com.au",
+     "url": "https://themarketonline.com.au/hotcopper-wrapped-2026-65-8-million-visits-and-counting-2026-12-23/",
      "entities": [
       {
-       "symbol": "CLNN",
+       "symbol": "0HN3.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.67925
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T03:50:58.000000Z",
+     "title": "Kroger: Early Signs Of A Turnaround Are Encouraging",
+     "description": "Kroger's FY27–FY29 plan targets $4 billion in annualized cost savings, approximately 3% comparable sales growth in 2029, and 7%–11% adjusted EPS CAGR.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979847-kroger-stock-early-signs-of-a-turnaround-are-encouraging",
+     "entities": [
+      {
+       "symbol": "0JS2.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.7845
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T03:28:36.000000Z",
+     "title": "Court Limits Texas Lawsuit Over Tylenol’s Alleged Autism Risk",
+     "description": "Johnson & Johnson JNJ.N and Kenvue Inc won dismissal of some claims on Tuesday in a lawsuit by the state of Texas accusing them of deceptively",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/22/896941.htm",
+     "entities": [
+      {
+       "symbol": "JNJ",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.14196
+       "sentiment_score": 0.06005
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T03:20:28.000000Z",
+     "title": "Trump says no immediate plan for new military action against Iran after talks with Eisenkot",
+     "description": "Eisenkot stressed Monday that Israel will do “everything in our power” to prevent Iran from obtaining nuclear weapons",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
+     "entities": [
+      {
+       "symbol": "OUST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0925
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T03:04:38.000000Z",
+     "title": "Christmas And The Pursuit Of Brand Immortality",
+     "description": "One brand is the envy of them all: Christmas. Fueled by emotion, sustained by tradition and renewed each year through the participation of millions of Christmas offers business leaders enduring lessons in emotional connection, distinctive brand assets, customer rituals, cultural relevance and the cr",
+     "source": "brandingstrategyinsider.com",
+     "url": "https://brandingstrategyinsider.com/2026/12/christmas-and-the-pursuit-of-brand-immortality/",
+     "entities": [
+      {
+       "symbol": "TIF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5106
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:51:09.000000Z",
+     "title": "TSLA: Tilson Shifts View on Tesla After Robotaxi Ride",
+     "description": "Former hedge fund manager Whitney Tilson (Trades, Portfolio) said his view on Tesla Inc. (TSLA) has started to shift after he personally…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268579/tsla-tilson-shifts-view-on-tesla-after-robotaxi-ride",
+     "entities": [
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.34
       },
       {
-       "symbol": "CLNNW",
+       "symbol": "GOOGL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.14196
+       "sentiment_score": -0.34
+      },
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.04338
       }
      ]
     }
@@ -3017,23 +3110,287 @@
    [
     "discover",
     {
-     "published_at": "2026-12-22T16:56:18.000000Z",
-     "title": "AEHR Stock Slides 10% as Semiconductor Rally Fades",
-     "description": "Aehr Test Systems (AEHR) shares fell 10% to $51.93 as semiconductor stocks pulled back after a strong run. Against GuruFocus' proprietary…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9267897/aehr-stock-slides-10-as-semiconductor-rally-fades",
+     "published_at": "2026-12-23T02:45:00.000000Z",
+     "title": "Crossroads Capital Q3 2026 Investor Letter",
+     "description": "Crossroads Capital declined 10.6% net in Q3 2026 and details its high-conviction theses on Nebius Group and AST SpaceMobile. Read the full letter.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979846-crossroads-capital-q3-2026-investor-letter",
      "entities": [
       {
-       "symbol": "AEHR",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6705
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BRK-B",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.27264
+      },
+      {
+       "symbol": "BRK-A",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.27264
+      },
+      {
+       "symbol": "ASTS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.15927
+      },
+      {
+       "symbol": "ASTSW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.15927
+      },
+      {
+       "symbol": "BRYN.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.27264
+      },
+      {
+       "symbol": "BRH.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.27264
+      },
+      {
+       "symbol": "DTEGY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      },
+      {
+       "symbol": "NTDOY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "BRKB.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.27264
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:35:08.000000Z",
+     "title": "Personal loan EMI comparison: Borrowing ₹5 lakh for 5 years? Check interest rates and processing fees of 22 lenders",
+     "description": "Compare December 2026 personal loan interest rates, five-year EMIs and processing fees of 22 lenders, including SBI, HDFC Bank and Axis Bank, to understand the total borrowing cost of  ₹5 lakh and  ₹1 lakh loans.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/personal-loan-emi-comparison-borrowing-5-lakh-for-5-years-check-interest-rates-and-processing-fees-of-22-lenders-11797989890824.html",
+     "entities": [
+      {
+       "symbol": "UNIONBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4588
+      },
+      {
+       "symbol": "CENTRALBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4203
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.314433
+      },
+      {
+       "symbol": "FRBA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.1578
+      },
+      {
+       "symbol": "CENTRALBK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4203
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:32:46.000000Z",
+     "title": "Saba Capital Management Buys BlackRock TCP Capital (TCPC)",
+     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its stake in BlackRock TCP Capital Corp (TCPC), according to a current report disclosing a…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268576/saba-capital-management-buys-blackrock-tcp-capital-tcpc",
+     "entities": [
+      {
+       "symbol": "TCPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.447
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:30:43.000000Z",
+     "title": "Fivespan Partners Buys BlackLine (BL); Stock 57% Undervalued",
+     "description": "Fivespan Partners, LP (Trades, Portfolio) disclosed an addition to its position in BlackLine Inc (BL) on Dec. 18, 2026, purchasing 709,179 shares at…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268570/fivespan-partners-buys-blackline-bl-stock-57-undervalued",
+     "entities": [
+      {
+       "symbol": "BL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.389613
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:30:33.000000Z",
+     "title": "TSLA: Tesla Sued Over Fatal Autopilot Crash in Illinois",
+     "description": "The family of an Illinois physician killed in a 2025 crash filed a wrongful death lawsuit against Tesla Inc. (TSLA), alleging that the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268569/tsla-tesla-sued-over-fatal-autopilot-crash-in-illinois",
+     "entities": [
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.35925
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:30:23.000000Z",
+     "title": "Senvest Management Adds Voyager Technologies (VOYG) Shares",
+     "description": "Senvest Management, LLC (Trades, Portfolio) disclosed an additional purchase of Voyager Technologies Inc (VOYG) shares, according to GuruFocus 13F data…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268568/senvest-management-adds-voyager-technologies-voyg-shares",
+     "entities": [
+      {
+       "symbol": "0J8Z.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.4767
+      },
+      {
+       "symbol": "ILMN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4767
+      },
+      {
+       "symbol": "NCNO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4767
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:27:50.000000Z",
+     "title": "Ball Corporation: Reasonably Priced Until You Look At The Competition",
+     "description": "Ball Corporation's 23.9% Q3 revenue growth is set against 10.8% comparable operating margins and weaker profitability than Crown.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979837-ball-corporation-reasonably-priced-until-you-look-at-the-competition",
+     "entities": [
+      {
+       "symbol": "BLL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3293
+      },
+      {
+       "symbol": "0HL5.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3293
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:25:04.000000Z",
+     "title": "Global Ship Lease: A 7% Yield Backed By Years Of Locked-In Revenue",
+     "description": "Global Ship Lease's $3.4 billion backlog covers 98% of 2027 days and supports a nearly 7% yield; a Suez Canal return could threaten charter rates.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979836-global-ship-lease-a-7-percent-yield-backed-by-years-of-locked-in-revenue",
+     "entities": [
+      {
+       "symbol": "GSL-PB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2331
+      },
+      {
+       "symbol": "GSL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2331
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T02:04:41.000000Z",
+     "title": "Coal mine safety spending rose 35% over five years, says Coal Ministry",
+     "description": "Amid ongoing rescue operations at West Bengal's Chinakuri coal mine, the Coal Ministry clarified that only ₹20 crore of the ₹92.5 crore annual scheme outlay was for conservation and safety",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/industry/news/coal-ministry-mine-safety-expenditure-rise-35-per-cent-chinakuri-coal-mine-126122300082_1.html",
+     "entities": [
+      {
+       "symbol": "COALINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.049067
+      },
+      {
+       "symbol": "NLCINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "COALINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.049067
+      },
+      {
+       "symbol": "NLCINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1027
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-22",
-  "n": 20
+  "day": "2026-12-23",
+  "n": 8
  }
 }
