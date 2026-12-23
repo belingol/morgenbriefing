@@ -1,171 +1,161 @@
 {
- "updated": "2026-12-23T04:16:59+00:00",
+ "updated": "2026-12-23T11:16:33+00:00",
  "scores": {
-  "ANT": 7.025,
-  "GOOG": 6.755,
-  "XE": 6.305,
-  "SPCX": 5.805,
-  "VKTX": 4.812,
-  "CTSH": 4.344,
-  "ASTS": 4.003,
-  "MRNA": 3.0,
-  "HIG": 3.0,
-  "SRFM": 3.0,
-  "DAL": 2.875,
-  "MP": 2.5,
-  "SNDK": 2.5,
-  "TCPC": 2.447,
-  "D": 2.406,
-  "BL": 2.39,
-  "VSNT": 2.0,
-  "PRIM": 1.938,
-  "EADSF": 1.875,
-  "AGLT": 1.875,
-  "IP": 1.875,
-  "CFRHF": 1.75,
-  "TIF": 1.511,
-  "MCY": 1.5,
-  "SLSN": 1.5,
-  "AXIL": 1.5,
-  "ITT": 1.5,
-  "NXH": 1.5,
-  "BRO": 1.5,
-  "XRX": 1.5,
-  "SHOP": 1.5,
-  "GPN": 1.5,
-  "BLND": 1.5,
-  "GDS": 1.5,
-  "LUCY": 1.5,
-  "OPRA": 1.5,
-  "BLLN": 1.5,
-  "APTV": 1.5,
-  "KMPR": 1.5,
-  "TPC": 1.5,
-  "SPOT": 1.5,
-  "NYT": 1.5,
-  "AMRZ": 1.5,
-  "CMI": 1.5,
-  "ILMN": 1.477,
-  "NCNO": 1.477,
-  "CE": 1.461,
-  "QSR": 1.395,
-  "AEHR": 1.335,
-  "BLL": 1.329,
-  "DTEGY": 1.25,
-  "GSL": 1.233,
-  "ASTSW": 1.159,
-  "FRBA": 1.158,
-  "OUST": 1.093,
-  "CLNN": 1.071,
-  "DVN": 1.0,
-  "BCS": 1.0,
-  "LEN": 1.0,
-  "CRH": 1.0,
-  "BAM": 1.0,
-  "TRAX": 1.0,
-  "BTDR": 1.0,
-  "CFG": 1.0,
-  "BRUN": 1.0,
-  "LBRX": 1.0,
-  "MARA": 1.0,
-  "SO": 1.0,
-  "LULU": 1.0,
-  "CAH": 1.0,
-  "WYFI": 1.0,
-  "UAL": 1.0,
-  "SKHY": 1.0,
-  "DXLG": 1.0,
-  "VOYG": 1.0,
-  "ACAD": 1.0,
-  "SW": 1.0,
-  "VLO": 1.0,
-  "AZTA": 1.0,
-  "BIRK": 1.0,
-  "PSMT": 0.969,
-  "CRNC": 0.969,
-  "IR": 0.969,
-  "NVMI": 0.969,
-  "CARS": 0.969,
-  "DRI": 0.969,
-  "KRMN": 0.969,
-  "VRXA": 0.969,
-  "OKLO": 0.969,
-  "CCU": 0.969,
-  "KR": 0.969,
-  "TT": 0.969,
-  "XLAB": 0.969,
-  "COIN": 0.969,
-  "SAIL": 0.969,
-  "BMY": 0.969,
-  "BE": 0.969,
-  "SKYD": 0.938,
-  "GMRS": 0.938,
-  "IMAX": 0.938,
-  "CNK": 0.938,
-  "BKD": 0.938,
-  "AMC": 0.938,
-  "JAZZ": 0.938,
-  "GSM": 0.928,
-  "BSVN": 0.889,
-  "SITC": 0.63,
-  "FFA": 0.605,
-  "PCF": 0.6,
-  "OLP": 0.573,
-  "CLNNW": 0.571,
-  "AIN": 0.541,
-  "BRT": 0.521,
-  "SPE": 0.517,
-  "VMD": 0.492,
-  "MC": 0.492,
-  "RCII": 0.487,
-  "IDCC": 0.469,
-  "EVAX": 0.469,
-  "ITP": 0.461,
-  "UPBD": 0.375,
-  "NFJ": 0.357,
-  "ASA": 0.354
+  "XE": 7.152,
+  "GOOG": 6.759,
+  "ANT": 5.513,
+  "SPCX": 4.902,
+  "MRNA": 4.5,
+  "UXIN": 4.163,
+  "SRFM": 3.5,
+  "HIG": 3.5,
+  "MP": 3.25,
+  "SNDK": 3.25,
+  "CTSH": 3.172,
+  "VSNT": 3.0,
+  "BFC": 2.474,
+  "FINMY": 2.472,
+  "VKTX": 2.406,
+  "ASTS": 2.002,
+  "AGLT": 1.938,
+  "CFRHF": 1.875,
+  "AMRZ": 1.75,
+  "SHOP": 1.75,
+  "NXH": 1.75,
+  "GDS": 1.75,
+  "BLLN": 1.75,
+  "XRX": 1.75,
+  "BLND": 1.75,
+  "LUCY": 1.75,
+  "MCY": 1.75,
+  "CMI": 1.75,
+  "APTV": 1.75,
+  "SLSN": 1.75,
+  "SPOT": 1.75,
+  "NYT": 1.75,
+  "OPRA": 1.75,
+  "ITT": 1.75,
+  "KMPR": 1.75,
+  "BRO": 1.75,
+  "TPC": 1.75,
+  "AXIL": 1.75,
+  "GPN": 1.75,
+  "VLO": 1.5,
+  "MARA": 1.5,
+  "SO": 1.5,
+  "BTDR": 1.5,
+  "CAH": 1.5,
+  "SKHY": 1.5,
+  "LULU": 1.5,
+  "AZTA": 1.5,
+  "BIRK": 1.5,
+  "TRAX": 1.5,
+  "BRUN": 1.5,
+  "LEN": 1.5,
+  "BAM": 1.5,
+  "ACAD": 1.5,
+  "WYFI": 1.5,
+  "BCS": 1.5,
+  "DAL": 1.438,
+  "IVZ": 1.225,
+  "TCPC": 1.224,
+  "D": 1.203,
+  "BL": 1.195,
+  "HBRID": 1.174,
+  "HBRIY": 1.174,
+  "PMOID": 1.174,
+  "FINMF": 1.0,
+  "PONY": 1.0,
+  "PMOIF": 1.0,
+  "ARCO": 1.0,
+  "BIIB": 1.0,
+  "PRIM": 0.969,
+  "EADSF": 0.938,
+  "IP": 0.938,
+  "TIF": 0.755,
+  "ILMN": 0.739,
+  "NCNO": 0.739,
+  "CE": 0.731,
+  "QSR": 0.698,
+  "AEHR": 0.667,
+  "BLL": 0.664,
+  "DTEGY": 0.625,
+  "GSL": 0.617,
+  "ASTSW": 0.58,
+  "FRBA": 0.579,
+  "OUST": 0.546,
+  "CLNN": 0.535,
+  "CFG": 0.5,
+  "VOYG": 0.5,
+  "DVN": 0.5,
+  "UAL": 0.5,
+  "CRH": 0.5,
+  "DXLG": 0.5,
+  "SW": 0.5,
+  "LBRX": 0.5,
+  "SAIL": 0.484,
+  "CCU": 0.484,
+  "TT": 0.484,
+  "KR": 0.484,
+  "NVMI": 0.484,
+  "BE": 0.484,
+  "CRNC": 0.484,
+  "KRMN": 0.484,
+  "IR": 0.484,
+  "DRI": 0.484,
+  "XLAB": 0.484,
+  "PSMT": 0.484,
+  "VRXA": 0.484,
+  "BMY": 0.484,
+  "COIN": 0.484,
+  "CARS": 0.484,
+  "OKLO": 0.484,
+  "SKYD": 0.469,
+  "AMC": 0.469,
+  "IMAX": 0.469,
+  "BKD": 0.469,
+  "JAZZ": 0.469,
+  "GMRS": 0.469,
+  "CNK": 0.469,
+  "GSM": 0.464,
+  "BSVN": 0.445,
+  "SITC": 0.315,
+  "FFA": 0.302,
+  "PCF": 0.3
  },
  "adaptive": [
-  "ANT",
-  "GOOG",
   "XE",
+  "GOOG",
+  "ANT",
   "SPCX",
-  "VKTX",
-  "CTSH",
-  "ASTS",
   "MRNA",
-  "HIG",
+  "UXIN",
   "SRFM",
-  "DAL",
+  "HIG",
   "MP",
   "SNDK",
-  "TCPC",
-  "D",
-  "BL",
+  "CTSH",
   "VSNT",
-  "PRIM",
-  "EADSF",
+  "BFC",
+  "FINMY",
+  "VKTX",
+  "ASTS",
   "AGLT",
-  "IP",
   "CFRHF",
-  "TIF",
-  "MCY",
-  "SLSN",
-  "AXIL",
-  "ITT",
+  "AMRZ",
+  "SHOP",
   "NXH",
-  "BRO",
-  "XRX"
+  "GDS",
+  "BLLN",
+  "XRX",
+  "BLND",
+  "LUCY",
+  "MCY",
+  "CMI",
+  "APTV",
+  "SLSN"
  ],
  "names": {
-  "HPQ": "HP Inc",
-  "STE": "STERIS plc",
-  "FTNT": "Fortinet, Inc.",
-  "QLYS": "Qualys, Inc.",
-  "PNC": "The PNC Financial Services Group, Inc.",
-  "ORA": "Ormat Technologies Inc",
-  "EMR": "Emerson Electric Co",
-  "SO": "Southern Co",
   "MDWD": "Mediwound Ltd",
   "XEL": "Xcel Energy Inc",
   "NRG": "NRG Energy Inc",
@@ -757,7 +747,15 @@
   "SRL": "Scully Royalty Ltd",
   "VWAV": "VisionWave Holdings Inc",
   "WFF": "WF Holding Ltd",
-  "PPYA": "Papaya Growth Opportunity Corp I"
+  "PPYA": "Papaya Growth Opportunity Corp I",
+  "BFC": "Bank First Corp",
+  "FINMY": "Leonardo S.p.A.",
+  "AMRZ": "Amrize AG",
+  "GDS": "GDS Holdings Limited",
+  "BLLN": "Billiontoone, Inc",
+  "BLND": "Blend Labs, Inc.",
+  "LUCY": "Innovative Eyewear, Inc.",
+  "APTV": "APTIV PLC"
  },
  "earn": {
   "OCC": {
@@ -2913,8 +2911,44 @@
   }
  },
  "mx": {
-  "t": "2026-12-23T04:16:59+00:00",
+  "t": "2026-12-23T11:16:33+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T05:33:49.000000Z",
+     "title": "Madras HC restrains Foxconn over alleged Tata Sierra design copy: What the court said about striking similarities",
+     "description": "Madras High Court has restrained Foxconn and its group companies from making or selling cars bearing a design similar to the Tata Sierra. The court found a prima facie striking similarity and said Tata Motors risked damage to its goodwill and reputation.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/madras-hc-restrains-foxconn-over-alleged-tata-sierra-design-copy-what-the-court-said-about-striking-similarities-11798002811497.html",
+     "entities": [
+      {
+       "symbol": "2317.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": -0.2263
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T03:38:15.000000Z",
+     "title": "Toyota to Renovate Motomachi Plant; SOUTHCOM Reports Caribbean Strike",
+     "description": "Toyota Motor Corporation (TM) has officially announced a massive renovation project for its historic Motomachi Plant in Toyota City, Japan. The project, which",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/toyota-to-renovate-motomachi-plant-southcom-reports-caribbean-strike/76679/",
+     "entities": [
+      {
+       "symbol": "7203.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.05135
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2936,125 +2970,53 @@
    [
     "watch",
     {
-     "published_at": "2026-12-23T01:30:22.000000Z",
-     "title": "SBI to lead PSU banks’ infra bond push with Rs 10,000 crore issue",
-     "description": "State Bank of India is preparing a ₹10,000-crore, 10-year infrastructure bond issue as lenders seek funds amid tight liquidity. Indian Bank may raise ₹5,000 crore, and Punjab National Bank has approved a ₹10,000-crore plan. SBI may offer yields of 7.80%–7.85%, with strong demand opening the door to ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/sbi-to-lead-psu-banks-infra-bond-push-with-rs-10000-crore-issue/articleshow/136966356.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-23T01:04:32.000000Z",
-     "title": "Where did ₹1 lakh invested at the start of 2026 stand at 2026-end? A look at equity, gold, silver and fixed deposits",
-     "description": "Where did  ₹1 lakh invested in 2026 stand by 23 December? Compare Sensex, 24-carat gold, 999-purity silver and SBI fixed deposit returns to understand which investment performed best and how market-linked assets compared with fixed-income investments.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/where-did-1-lakh-invested-at-the-start-of-2026-stand-at-2026-end-a-look-at-equity-gold-silver-and-fixed-deposits-11797953893399.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3592
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-23T00:49:17.000000Z",
-     "title": "RBI bars lenders from linking key officers’ pay to profitability",
-     "description": "Starting in April 2027, RBI rules will separate control-function staff pay from lenders’ overall financial performance. Systemically important banks must obtain RBI clearance before appointing risk, compliance, and internal audit chiefs. CROs may advise on credit approvals but cannot vote; decisions",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-bars-lenders-from-linking-key-officers-pay-to-profitability/articleshow/136965900.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.329
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T03:58:18.000000Z",
-     "title": "HotCopper Wrapped 2026: 65.8 million visits and counting",
-     "description": "HotCopper Wrapped 2026 reveals the most visited and discussed ASX stocks, investor sentiment and breakout company forums across 1,838 forums.",
-     "source": "themarketherald.com.au",
-     "url": "https://themarketonline.com.au/hotcopper-wrapped-2026-65-8-million-visits-and-counting-2026-12-23/",
-     "entities": [
-      {
-       "symbol": "0HN3.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.67925
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T03:50:58.000000Z",
-     "title": "Kroger: Early Signs Of A Turnaround Are Encouraging",
-     "description": "Kroger's FY27–FY29 plan targets $4 billion in annualized cost savings, approximately 3% comparable sales growth in 2029, and 7%–11% adjusted EPS CAGR.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979847-kroger-stock-early-signs-of-a-turnaround-are-encouraging",
-     "entities": [
-      {
-       "symbol": "0JS2.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.7845
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T03:28:36.000000Z",
-     "title": "Court Limits Texas Lawsuit Over Tylenol’s Alleged Autism Risk",
-     "description": "Johnson & Johnson JNJ.N and Kenvue Inc won dismissal of some claims on Tuesday in a lawsuit by the state of Texas accusing them of deceptively",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/22/896941.htm",
-     "entities": [
-      {
-       "symbol": "JNJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.06005
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T03:20:28.000000Z",
-     "title": "Trump says no immediate plan for new military action against Iran after talks with Eisenkot",
-     "description": "Eisenkot stressed Monday that Israel will do “everything in our power” to prevent Iran from obtaining nuclear weapons",
+     "published_at": "2026-12-23T07:44:26.000000Z",
+     "title": "Rijiju says Banking Reforms Bill to be referred to Standing Committee after opposition's demand",
+     "description": "Among the significant proposed changes is an increase in the foreign direct investment (FDI) ceiling in public sector banks from the existing 20% to 49%",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
+     "url": "https://www.thehindubusinessline.com/news/rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847942.ece",
      "entities": [
       {
-       "symbol": "OUST",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0925
+       "country": "in",
+       "sentiment_score": 0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T07:18:56.000000Z",
+     "title": "Voda Idea down 4th month; Airtel tests 100-day EMA; what changed on charts?",
+     "description": "Telecom Stocks: Sudeep Shah of SBI Securities says Bharti Airtel has slipped below its 20- and 50-day EMAs; meanwhile, Tushar Mesta of Indiabulls Securities flags formation of 'Death Cross' on Voda Idea stock chart.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/voda-idea-down-4th-straight-month-bharti-airtel-tests-100-day-ema-what-changed-on-charts-126122300446_1.html",
+     "entities": [
+      {
+       "symbol": "BHARTIARTL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T06:55:16.000000Z",
+     "title": "SBI returns to infra bond mkt with Rs 10K cr issuance plans",
+     "description": "State Bank of India is returning to the infrastructure bond market to raise up to Rs 10,000 crore, spearheading a combined Rs 19,000 crore fundraising drive by public sector lenders amid tightening liquidity.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/sbi-returns-to-infra-bond-mkt-with-rs-10k-cr-issuance-plans/20261223.htm",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4246
       }
      ]
     }
@@ -3062,47 +3024,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T03:04:38.000000Z",
-     "title": "Christmas And The Pursuit Of Brand Immortality",
-     "description": "One brand is the envy of them all: Christmas. Fueled by emotion, sustained by tradition and renewed each year through the participation of millions of Christmas offers business leaders enduring lessons in emotional connection, distinctive brand assets, customer rituals, cultural relevance and the cr",
-     "source": "brandingstrategyinsider.com",
-     "url": "https://brandingstrategyinsider.com/2026/12/christmas-and-the-pursuit-of-brand-immortality/",
-     "entities": [
-      {
-       "symbol": "TIF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T02:51:09.000000Z",
-     "title": "TSLA: Tilson Shifts View on Tesla After Robotaxi Ride",
-     "description": "Former hedge fund manager Whitney Tilson (Trades, Portfolio) said his view on Tesla Inc. (TSLA) has started to shift after he personally…",
+     "published_at": "2026-12-23T10:04:12.000000Z",
+     "title": "Arcos Dorados Holdings Inc's Dividend Analysis",
+     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of the McDonald's Latin America Franchisee Arcos Dorados Holdings Inc (ARCO)…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268579/tsla-tilson-shifts-view-on-tesla-after-robotaxi-ride",
+     "url": "https://www.gurufocus.com/news/9268808/arcos-dorados-holdings-incs-dividend-analysis",
      "entities": [
       {
-       "symbol": "GOOG",
+       "symbol": "MCDC34.SA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.04338
+       "country": "br",
+       "sentiment_score": 0.5103
       }
      ]
     }
@@ -3110,71 +3042,149 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:45:00.000000Z",
-     "title": "Crossroads Capital Q3 2026 Investor Letter",
-     "description": "Crossroads Capital declined 10.6% net in Q3 2026 and details its high-conviction theses on Nebius Group and AST SpaceMobile. Read the full letter.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979846-crossroads-capital-q3-2026-investor-letter",
+     "published_at": "2026-12-23T10:03:46.000000Z",
+     "title": "Bank First Corp's Dividend Analysis",
+     "description": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Wisconsin Community Bank Bank First Corp (BFC) recently announced a…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268807/bank-first-corps-dividend-analysis",
+     "entities": [
+      {
+       "symbol": "BFC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.473664
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T09:55:29.000000Z",
+     "title": "Harbour Energy (PMOIF) Sells Indonesia Licences for $120M",
+     "description": "Harbour Energy PLC (PMOIF) agreed to sell three Andaman Sea licences in Indonesia to South Korea's POSCO INTERNATIONAL for $120 million…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268796/harbour-energy-pmoif-sells-indonesia-licences-for-120m",
+     "entities": [
+      {
+       "symbol": "HBRIY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1744
+      },
+      {
+       "symbol": "HBRID",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1744
+      },
+      {
+       "symbol": "PMOID",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1744
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T09:38:15.000000Z",
+     "title": "Trump Warns of Trade War Over Chip Bill; EVA Air Inks $6.7B Boeing Deal",
+     "description": "President Donald Trump has expressed significant reservations regarding a new bill aimed at tightening exports of advanced artificial intelligence (AI) chips",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-warns-of-trade-war-over-chip-bill-eva-air-inks-6-7b-boeing-deal/76690/",
      "entities": [
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
+       "sentiment_score": 0.7579
+      },
+      {
+       "symbol": "2618.TW",
+       "type": "equity",
+       "country": "tw",
+       "sentiment_score": 0.55615
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T09:18:12.000000Z",
+     "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
+     "description": "The bull case for Alphabet (GOOGL) stock: Q3 revenue rose 25% and Cloud grew about 100%, while Search deceleration and heavy CapEx obscure its economic moats.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979879-alphabet-with-stock-down-fair-value-up-im-back-on-board-with-this-strategy-upgrade",
+     "entities": [
+      {
+       "symbol": "ABEA.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.47685
+      },
+      {
+       "symbol": "ABEC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.47685
+      },
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5262
+      },
+      {
+       "symbol": "GOOGL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.47685
+      },
+      {
+       "symbol": "GOOG.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.47685
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T08:56:23.000000Z",
+     "title": "FINMY Wins $73.85M US Army AW-119 Helicopter Contract",
+     "description": "A U.S. subsidiary of Leonardo S.p.A. (FINMY) received a $73.85M firm-fixed-price contract from the U.S. Army for six AW-119 rotary…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268786/finmy-wins-7385m-us-army-aw119-helicopter-contract",
+     "entities": [
+      {
+       "symbol": "FINMY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.471967
+      },
+      {
+       "symbol": "FINMF",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": 0
       },
       {
-       "symbol": "BRK-B",
+       "symbol": "LDO.MI",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.27264
-      },
-      {
-       "symbol": "BRK-A",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.27264
-      },
-      {
-       "symbol": "ASTS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.15927
-      },
-      {
-       "symbol": "ASTSW",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.15927
-      },
-      {
-       "symbol": "BRYN.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.27264
-      },
-      {
-       "symbol": "BRH.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.27264
-      },
-      {
-       "symbol": "DTEGY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25
-      },
-      {
-       "symbol": "NTDOY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7351
-      },
-      {
-       "symbol": "BRKB.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.27264
+       "country": "it",
+       "sentiment_score": 0
       }
      ]
     }
@@ -3182,41 +3192,131 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:35:08.000000Z",
-     "title": "Personal loan EMI comparison: Borrowing ₹5 lakh for 5 years? Check interest rates and processing fees of 22 lenders",
-     "description": "Compare December 2026 personal loan interest rates, five-year EMIs and processing fees of 22 lenders, including SBI, HDFC Bank and Axis Bank, to understand the total borrowing cost of  ₹5 lakh and  ₹1 lakh loans.",
+     "published_at": "2026-12-23T08:55:37.000000Z",
+     "title": "Indian Bank restores internet banking after days",
+     "description": "Indian Bank’s internet banking services have been restored and have been operational since the early hours of Wednesday, December 23, 2026.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/indian-bank-restores-netbanking-services/article71844419.ece",
+     "entities": [
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T08:55:32.000000Z",
+     "title": "UXIN Gets Nasdaq Minimum Bid Price Notice",
+     "description": "Uxin Limited (UXIN) disclosed a Nasdaq notice dated December 18, 2026, stating that its American Depositary Shares fell short of the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268784/uxin-gets-nasdaq-minimum-bid-price-notice",
+     "entities": [
+      {
+       "symbol": "UXIN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.163282
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T08:52:06.000000Z",
+     "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93",
+     "description": "Sensex was down 119.97 points, or 0.14%, at 82,711.59; Nifty was down 50.70 points, or 0.20%, at 25,414.50",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/it-stocks-weigh-on-sensex-nifty-rupee-nears-93/article71848233.ece",
+     "entities": [
+      {
+       "symbol": "ASIANPAINT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "CIPLA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "TECHM.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.128
+      },
+      {
+       "symbol": "TATACONSUM.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6705
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T08:50:36.000000Z",
+     "title": "TM: Toyota Hybrid Output Set to Outpace Gas-Only Cars in 2026",
+     "description": "Toyota Motor Corp (NYSE: TM) told investors it expects to build 5.05 million hybrid vehicles in 2026 out of 9.7 million total units, and…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268782/tm-toyota-hybrid-output-set-to-outpace-gasonly-cars-in-2026",
+     "entities": [
+      {
+       "symbol": "TMD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.4404
+      },
+      {
+       "symbol": "TM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-23T08:47:52.000000Z",
+     "title": "Defence Mutual Funds returns comparison: HDFC Defence Fund vs Motilal Oswal Nifty India Defence and more - Check winner",
+     "description": "Defence Mutual Funds performance: Defence mutual fund schemes have delivered double-digit returns in 2026. HDFC Defence Fund scheme has generated a return of 28% in the past one year, while Motilal Oswal Nifty India Defence Index Fund has made its investors wealthier by 18%.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/personal-loan-emi-comparison-borrowing-5-lakh-for-5-years-check-interest-rates-and-processing-fees-of-22-lenders-11797989890824.html",
+     "url": "https://www.livemint.com/money/personal-finance/defence-mutual-funds-returns-comparison-hdfc-defence-fund-vs-motilal-oswal-nifty-india-defence-and-more-check-winner-11798014533951.html",
      "entities": [
       {
-       "symbol": "UNIONBANK.NS",
+       "symbol": "HHOF1140DG.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4588
+       "sentiment_score": 0.3818
       },
       {
-       "symbol": "CENTRALBK.NS",
+       "symbol": "HHOF1140RG.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4203
+       "sentiment_score": 0.3818
       },
       {
-       "symbol": "AXISBANK-BL.NS",
+       "symbol": "HBANKETF.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.314433
-      },
-      {
-       "symbol": "FRBA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1578
-      },
-      {
-       "symbol": "CENTRALBK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4203
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -3224,83 +3324,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:32:46.000000Z",
-     "title": "Saba Capital Management Buys BlackRock TCP Capital (TCPC)",
-     "description": "Saba Capital Management, L.P. (Trades, Portfolio) has increased its stake in BlackRock TCP Capital Corp (TCPC), according to a current report disclosing a…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268576/saba-capital-management-buys-blackrock-tcp-capital-tcpc",
+     "published_at": "2026-12-23T08:45:00.000000Z",
+     "title": "Answers To 3 Key Questions About Yields, The Fed, And AI Debt",
+     "description": "Are Treasury yields at an inflection point? What’s next for the Fed? Is the surge in AI-related debt creating bond market opportunities or risks? These are 3 questions our clients are asking",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4979882-answers-to-3-key-questions-about-yields-fed-ai-debt",
      "entities": [
       {
-       "symbol": "TCPC",
+       "symbol": "IVZ",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.447
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T02:30:43.000000Z",
-     "title": "Fivespan Partners Buys BlackLine (BL); Stock 57% Undervalued",
-     "description": "Fivespan Partners, LP (Trades, Portfolio) disclosed an addition to its position in BlackLine Inc (BL) on Dec. 18, 2026, purchasing 709,179 shares at…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268570/fivespan-partners-buys-blackline-bl-stock-57-undervalued",
-     "entities": [
+       "sentiment_score": 0.2247
+      },
       {
-       "symbol": "BL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.389613
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T02:30:33.000000Z",
-     "title": "TSLA: Tesla Sued Over Fatal Autopilot Crash in Illinois",
-     "description": "The family of an Illinois physician killed in a 2025 crash filed a wrongful death lawsuit against Tesla Inc. (TSLA), alleging that the…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268569/tsla-tesla-sued-over-fatal-autopilot-crash-in-illinois",
-     "entities": [
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.35925
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-23T02:30:23.000000Z",
-     "title": "Senvest Management Adds Voyager Technologies (VOYG) Shares",
-     "description": "Senvest Management, LLC (Trades, Portfolio) disclosed an additional purchase of Voyager Technologies Inc (VOYG) shares, according to GuruFocus 13F data…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268568/senvest-management-adds-voyager-technologies-voyg-shares",
-     "entities": [
-      {
-       "symbol": "0J8Z.L",
+       "symbol": "0UAN.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": 0.4767
+       "sentiment_score": 0.2247
       },
       {
-       "symbol": "ILMN",
+       "symbol": "I1VZ34.SA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "NCNO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4767
+       "country": "br",
+       "sentiment_score": 0.2247
       }
      ]
     }
@@ -3308,23 +3354,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:27:50.000000Z",
-     "title": "Ball Corporation: Reasonably Priced Until You Look At The Competition",
-     "description": "Ball Corporation's 23.9% Q3 revenue growth is set against 10.8% comparable operating margins and weaker profitability than Crown.",
+     "published_at": "2026-12-23T08:33:11.000000Z",
+     "title": "Uxin receives Nasdaq notice over minimum bid price deficiency",
+     "description": "Uxin Limited (UXIN) announced on Wednesday that it received a written notice from Nasdaq dated December 18, 2026, stating that the company is out of compliance with the exchange's $1.00 minimum bid price requirement under Listing Rule 5450((a))(1).",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979837-ball-corporation-reasonably-priced-until-you-look-at-the-competition",
+     "url": "https://seekingalpha.com/news/4686020-uxin-receives-nasdaq-notice-over-minimum-bid-price-deficiency",
      "entities": [
       {
-       "symbol": "BLL",
+       "symbol": "UXIN",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3293
-      },
-      {
-       "symbol": "0HL5.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.3293
+       "sentiment_score": 0
       }
      ]
     }
@@ -3332,23 +3372,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:25:04.000000Z",
-     "title": "Global Ship Lease: A 7% Yield Backed By Years Of Locked-In Revenue",
-     "description": "Global Ship Lease's $3.4 billion backlog covers 98% of 2027 days and supports a nearly 7% yield; a Suez Canal return could threaten charter rates.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4979836-global-ship-lease-a-7-percent-yield-backed-by-years-of-locked-in-revenue",
+     "published_at": "2026-12-23T08:30:35.000000Z",
+     "title": "(PONY) Pony.ai Plans Berlin Robotaxi Service With Uber",
+     "description": "Autonomous driving company Pony.ai (NASDAQ: PONY) announced a plan with Verne and Uber (UBER) to offer self-driving ride services in…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9268781/pony-ponyai-plans-berlin-robotaxi-service-with-uber",
      "entities": [
       {
-       "symbol": "GSL-PB",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2331
-      },
-      {
-       "symbol": "GSL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2331
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -3356,41 +3390,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T02:04:41.000000Z",
-     "title": "Coal mine safety spending rose 35% over five years, says Coal Ministry",
-     "description": "Amid ongoing rescue operations at West Bengal's Chinakuri coal mine, the Coal Ministry clarified that only ₹20 crore of the ₹92.5 crore annual scheme outlay was for conservation and safety",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/industry/news/coal-ministry-mine-safety-expenditure-rise-35-per-cent-chinakuri-coal-mine-126122300082_1.html",
+     "published_at": "2026-12-23T08:25:20.000000Z",
+     "title": "Knowledge Economic City’s subsidiary rolls out SAR 35m deal",
+     "description": "Algharra International Real Estate Development Company, a subsidiary of Knowledge Economic City, has signed a SAR 34.70 million contract with Saudi Diyar…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21594455/Knowledge-Economic-City-s-subsidiary-rolls-out-SAR-35m-deal",
      "entities": [
       {
-       "symbol": "COALINDIA.NS",
+       "symbol": "4310.SR",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.049067
-      },
-      {
-       "symbol": "NLCINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "COALINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.049067
-      },
-      {
-       "symbol": "NLCINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1027
+       "country": "sa",
+       "sentiment_score": 0.18655
       }
      ]
     }
    ]
   ],
   "day": "2026-12-23",
-  "n": 8
+  "n": 16
  }
 }
