@@ -1,147 +1,151 @@
 {
- "updated": "2026-12-23T18:04:00+00:00",
+ "updated": "2026-12-24T04:16:38+00:00",
  "scores": {
-  "SGA": 10.0,
-  "XE": 6.788,
-  "GOOG": 6.38,
-  "ANT": 5.378,
-  "SPCX": 5.226,
-  "SNDK": 4.812,
-  "MRNA": 4.625,
-  "HIG": 3.875,
-  "MP": 3.812,
-  "VSNT": 3.75,
-  "CTSH": 3.293,
-  "UXIN": 3.123,
-  "PYPL": 2.401,
-  "KBH": 2.178,
-  "AGLT": 1.985,
-  "XRX": 1.938,
-  "KMPR": 1.938,
-  "GPN": 1.938,
-  "LUCY": 1.938,
-  "TPC": 1.938,
-  "BLLN": 1.938,
-  "SHOP": 1.938,
-  "AXIL": 1.938,
-  "NYT": 1.938,
-  "NXH": 1.938,
-  "CMI": 1.938,
-  "ITT": 1.938,
-  "BLND": 1.938,
-  "BRO": 1.938,
-  "MCY": 1.938,
-  "OPRA": 1.938,
-  "SLSN": 1.938,
-  "TRAX": 1.875,
-  "LEN": 1.875,
-  "AZTA": 1.875,
-  "MARA": 1.875,
-  "LULU": 1.875,
-  "BIRK": 1.875,
-  "BCS": 1.875,
-  "VLO": 1.875,
-  "BAM": 1.875,
-  "WYFI": 1.875,
-  "SRFM": 1.875,
-  "BRUN": 1.875,
-  "ACAD": 1.875,
-  "BTDR": 1.875,
-  "SO": 1.875,
-  "CAH": 1.875,
-  "BFC": 1.855,
-  "FINMY": 1.854,
-  "BIIB": 1.75,
-  "ASTS": 1.5,
-  "COWN": 1.192,
-  "COWNL": 1.192,
-  "YUM": 1.0,
-  "PEPG": 1.0,
-  "HUT": 1.0,
-  "NIO": 1.0,
-  "BE": 1.0,
-  "GM": 1.0,
-  "NDBI": 1.0,
-  "SHEL": 1.0,
-  "PWR": 1.0,
-  "UPS": 1.0,
-  "LH": 1.0,
-  "WM": 1.0,
-  "NKE": 1.0,
-  "ICUI": 1.0,
-  "COO": 1.0,
-  "INSM": 1.0,
-  "EDTK": 1.0,
-  "NUAI": 1.0,
-  "CFRHF": 0.969,
-  "APTV": 0.938,
-  "GDS": 0.938,
-  "SPOT": 0.938,
-  "AMRZ": 0.938,
-  "IVZ": 0.918,
-  "HBRID": 0.88,
-  "PMOID": 0.88,
-  "HBRIY": 0.88,
-  "SKHY": 0.875,
-  "PMOIF": 0.75,
-  "FINMF": 0.75,
-  "PONY": 0.75,
-  "ARCO": 0.75,
-  "VKTX": 0.602,
-  "DAL": 0.359,
-  "TCPC": 0.306,
-  "D": 0.301
+  "SGA": 11.0,
+  "ANT": 6.689,
+  "XE": 5.394,
+  "MRNA": 5.312,
+  "SPCX": 4.613,
+  "SNDK": 4.406,
+  "GOOG": 4.19,
+  "BIIB": 2.875,
+  "MARUY": 2.7,
+  "MARUF": 2.7,
+  "IREN": 2.0,
+  "AGLT": 1.993,
+  "CAH": 1.938,
+  "VLO": 1.938,
+  "HIG": 1.938,
+  "MP": 1.906,
+  "VSNT": 1.875,
+  "ILPT": 1.872,
+  "BDN": 1.872,
+  "SVC": 1.872,
+  "BEN": 1.859,
+  "DHCNL": 1.832,
+  "HTIA": 1.832,
+  "DHC": 1.832,
+  "ASTS": 1.75,
+  "PRMY": 1.7,
+  "CTSH": 1.647,
+  "SBKFF": 1.572,
+  "UXIN": 1.562,
+  "LH": 1.5,
+  "HUT": 1.5,
+  "SHEL": 1.5,
+  "UPS": 1.5,
+  "GM": 1.5,
+  "BE": 1.5,
+  "ICUI": 1.5,
+  "EDTK": 1.5,
+  "NUAI": 1.5,
+  "NDBI": 1.5,
+  "NIO": 1.5,
+  "SKHY": 1.438,
+  "AVGOP": 1.33,
+  "PW": 1.25,
+  "PYPL": 1.2,
+  "KBH": 1.089,
+  "CRCL": 1.0,
+  "ACHR": 1.0,
+  "RDDT": 1.0,
+  "WOLF": 1.0,
+  "PL": 1.0,
+  "OKLO": 1.0,
+  "REG": 1.0,
+  "FOXA": 1.0,
+  "ANNX": 1.0,
+  "QNT": 1.0,
+  "BRO": 0.969,
+  "MCY": 0.969,
+  "SLSN": 0.969,
+  "BLND": 0.969,
+  "NXH": 0.969,
+  "XRX": 0.969,
+  "ITT": 0.969,
+  "TPC": 0.969,
+  "CMI": 0.969,
+  "NYT": 0.969,
+  "OPRA": 0.969,
+  "LUCY": 0.969,
+  "BLLN": 0.969,
+  "GPN": 0.969,
+  "AXIL": 0.969,
+  "KMPR": 0.969,
+  "SHOP": 0.969,
+  "BCS": 0.938,
+  "SO": 0.938,
+  "BRUN": 0.938,
+  "SRFM": 0.938,
+  "TRAX": 0.938,
+  "BTDR": 0.938,
+  "BIRK": 0.938,
+  "AZTA": 0.938,
+  "LEN": 0.938,
+  "WYFI": 0.938,
+  "ACAD": 0.938,
+  "MARA": 0.938,
+  "LULU": 0.938,
+  "BAM": 0.938,
+  "BFC": 0.927,
+  "FINMY": 0.927,
+  "COWN": 0.596,
+  "COWNL": 0.596,
+  "YUM": 0.5,
+  "INSM": 0.5,
+  "WM": 0.5,
+  "NKE": 0.5,
+  "COO": 0.5,
+  "PWR": 0.5,
+  "PEPG": 0.5,
+  "CFRHF": 0.484,
+  "APTV": 0.469,
+  "GDS": 0.469,
+  "SPOT": 0.469,
+  "AMRZ": 0.469,
+  "IVZ": 0.459,
+  "HBRID": 0.44,
+  "HBRIY": 0.44,
+  "PMOID": 0.44,
+  "PMOIF": 0.375,
+  "PONY": 0.375,
+  "ARCO": 0.375,
+  "FINMF": 0.375,
+  "VKTX": 0.301
  },
  "adaptive": [
   "SGA",
-  "XE",
-  "GOOG",
   "ANT",
+  "XE",
+  "MRNA",
   "SPCX",
   "SNDK",
-  "MRNA",
+  "GOOG",
+  "BIIB",
+  "MARUY",
+  "MARUF",
+  "IREN",
+  "AGLT",
+  "CAH",
+  "VLO",
   "HIG",
   "MP",
   "VSNT",
+  "ILPT",
+  "BDN",
+  "SVC",
+  "BEN",
+  "DHCNL",
+  "HTIA",
+  "DHC",
+  "ASTS",
+  "PRMY",
   "CTSH",
+  "SBKFF",
   "UXIN",
-  "PYPL",
-  "KBH",
-  "AGLT",
-  "XRX",
-  "KMPR",
-  "GPN",
-  "LUCY",
-  "TPC",
-  "BLLN",
-  "SHOP",
-  "AXIL",
-  "NYT",
-  "NXH",
-  "CMI",
-  "ITT",
-  "BLND",
-  "BRO",
-  "MCY"
+  "LH"
  ],
  "names": {
-  "EJPRY": "East Japan Railway Co",
-  "EJPRF": "East Japan Railway Co",
-  "GIS": "General Mills Inc",
-  "AEPPZ": "AEPPZ",
-  "GDRX": "GoodRx Holdings, Inc.",
-  "MAMA": "Mama's Creations Inc",
-  "GLOO": "Gloo Holdings, Inc.",
-  "CSX": "CSX Corporation",
-  "COH": "COH",
-  "ONB": "Old National Bancorp",
-  "RKLB": "Rocket Lab Corp",
-  "HCSG": "Healthcare Services Group, Inc.",
-  "SINA": "SINA",
-  "UEC": "Uranium Energy Corp.",
-  "ALNY": "Alnylam Pharmaceuticals, Inc.",
-  "QUBT": "Quantum Computing Inc.",
-  "SRTTY": "ZOZO Inc",
   "SCBFY": "Standard Chartered PLC",
   "SCBFF": "Standard Chartered PLC",
   "FIGS": "FIGS, Inc.",
@@ -724,7 +728,24 @@
   "OPRA": "Opera Ltd",
   "NYT": "The New York Times Company",
   "KMPR": "Kemper Corporation",
-  "KBH": "KB Home"
+  "KBH": "KB Home",
+  "MARUY": "Marubeni Corporation",
+  "MARUF": "Marubeni Corporation",
+  "CAH": "Cardinal Health, Inc.",
+  "VLO": "Valero Energy Corp",
+  "ILPT": "Industrial Logistics Properties Trust",
+  "BDN": "Brandywine Realty Trust",
+  "SVC": "Service Properties Trust",
+  "BEN": "Franklin Templeton, Inc.",
+  "DHCNL": "Diversified Healthcare Trust",
+  "HTIA": "HTIA",
+  "DHC": "Diversified Healthcare Trust",
+  "PRMY": "Primary Bank",
+  "LH": "Labcorp Holdings Inc.",
+  "DVLT": "Datavault AI Inc",
+  "NIPG": "NIP Group Inc.",
+  "SJ": "Scienjoy Holding Corp",
+  "YMT": "Yimutian Inc"
  },
  "earn": {
   "OCC": {
@@ -2880,8 +2901,50 @@
   }
  },
  "mx": {
-  "t": "2026-12-23T18:04:00+00:00",
+  "t": "2026-12-24T04:16:38+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T17:36:43.000000Z",
+     "title": "Metrobank and ICBC Manila Expand Banking Cooperation Between the Philippines and China",
+     "description": "METROPOLITAN Bank & Trust Co. (Metrobank) and Industrial and Commercial Bank of China Limited–Manila Branch (ICBC Manila) have agreed to broaden cooperation across banking services for clients operating between the Philippines and China. The banks formalized the arrangement through a memorandum of u",
+     "source": "chinamoneynetwork.com",
+     "url": "https://www.chinamoneynetwork.com/2026/12/24/metrobank-and-icbc-manila-expand-banking-cooperation-between-the-philippines-and-china",
+     "entities": [
+      {
+       "symbol": "3988.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "1398.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-23T17:21:57.000000Z",
+     "title": "SK Hynix Holds 1.18M Won as Taiex Falls 3.61%",
+     "description": "SK Hynix closed 0.42% lower near 1.18 million won after a 5.21% drop, Samsung rose 1.06% and the Kospi gained 0.97%, while Taiwan's Taiex fell 3.61%.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/sk-hynix-stock-holds-near-1-18-million-won-after-a-5-2-drop-while-taiwan-falls-3-6/",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.103482
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2903,35 +2966,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-23T11:05:58.000000Z",
-     "title": "QQQJ Adds Zscaler (ZS) and Insmed (INSM) on Dec. 21",
-     "description": "Invesco NASDAQ Next Gen 100 ETF (QQQJ) reported $626.8 million in gross ETF activity on Monday, with $18.5 million net bought against $1.18 billion in…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9268929/qqqj-adds-zscaler-zs-and-insmed-insm-on-dec-21",
+     "published_at": "2026-12-23T17:19:04.000000Z",
+     "title": "Business@2026: Looking back at a year of deals, debuts and disputes",
+     "description": "India's corporate landscape saw landmark trade deals, major IPOs, boardroom disputes, leadership changes, labour unrest and high-profile business exits in 2026.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/industry/news/business-2026-looking-back-at-a-year-of-deals-debuts-and-disputes-126122301142_1.html",
      "entities": [
       {
-       "symbol": "9618.HK",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.33525
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-23T05:33:49.000000Z",
-     "title": "Madras HC restrains Foxconn over alleged Tata Sierra design copy: What the court said about striking similarities",
-     "description": "Madras High Court has restrained Foxconn and its group companies from making or selling cars bearing a design similar to the Tata Sierra. The court found a prima facie striking similarity and said Tata Motors risked damage to its goodwill and reputation.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/madras-hc-restrains-foxconn-over-alleged-tata-sierra-design-copy-what-the-court-said-about-striking-similarities-11798002811497.html",
-     "entities": [
-      {
-       "symbol": "2317.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": -0.2263
+       "country": "in",
+       "sentiment_score": 0.1779
       }
      ]
     }
@@ -2973,19 +3018,25 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-23T14:37:51.000000Z",
-     "title": "Delhi court declares ED arrest of Reliance Anil Ambani Group's former MD Sateesh Seth illegal",
-     "description": "Delhi court rules ED arrest of ex-RAAG MD Sateesh Seth illegal for not informing his family in writing, citing constitutional safeguards.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/ex-reliance-anil-ambani-group-mds-arrest-in-pmla-case-illegal-says-delhi-court/article71849505.ece",
+     "published_at": "2026-12-24T03:15:37.000000Z",
+     "title": "Aquirian Completes First Lord Byron Production Blast Under $48m Brightstar Agreement",
+     "description": "The completed blast follows a 2 December update reporting more than 1,500 metres drilled and a maiden blast scheduled for mid-December.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/aquirian-completes-first-lord-byron-production-blast-under-48m-brightstar-agreement",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "BTR.AX",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6597
+       "country": "au",
+       "sentiment_score": 0.4939
+      },
+      {
+       "symbol": "AQN.AX",
+       "type": "equity",
+       "country": "au",
+       "sentiment_score": 0.164633
       }
      ]
     }
@@ -2993,17 +3044,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T17:25:56.000000Z",
-     "title": "META Extends Teen Safety Limits to Instagram, Facebook",
-     "description": "Meta Platforms Inc. (META) announced it is extending its strongest teen safety standard to Instagram and Facebook, adding usage…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9269416/meta-extends-teen-safety-limits-to-instagram-facebook",
+     "published_at": "2026-12-24T02:47:36.000000Z",
+     "title": "Goldman Sachs: The Current Price Needs A 21.4% ROTE Every Year",
+     "description": "Goldman Sachs trades near its rate-adjusted historical multiple, but its price implies 21.4% sustained ROTE versus management’s 15%-17% target.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980071-goldman-sachs-the-current-price-needs-a-21-4-percent-rote-every-year",
      "entities": [
       {
-       "symbol": "META",
+       "symbol": "GS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6908
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "GSGI34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0
       }
      ]
     }
@@ -3011,17 +3068,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T17:14:12.000000Z",
-     "title": "KBH Q4 EPS Drops 31% as Margins Miss; No FY27 Guidance",
-     "description": "(KBH) shares are trading higher despite a Q4 (Nov) earnings miss. EPS fell 31% year over year to $1.07, and revenue declined 9% to $1.54B. KB Home also…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9269414/kbh-q4-eps-drops-31-as-margins-miss-no-fy27-guidance",
+     "published_at": "2026-12-24T02:45:35.000000Z",
+     "title": "Alliance Reaches Agreement in Principle for North Pacific Air Services",
+     "description": "Services are anticipated to begin in July 2027 following operational preparations and the establishment of regulatory arrangements.",
+     "source": "smallcaps.com.au",
+     "url": "https://smallcaps.com.au/article/alliance-reaches-agreement-in-principle-for-north-pacific-air-services",
      "entities": [
       {
-       "symbol": "KBH",
+       "symbol": "AQZ.AX",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1779
+       "country": "au",
+       "sentiment_score": 0.6486
       }
      ]
     }
@@ -3029,41 +3086,437 @@
    [
     "discover",
     {
-     "published_at": "2026-12-23T17:08:25.000000Z",
-     "title": "PYPL Maintained by TD Cowen, PT Lowered to $59",
-     "description": "TD Cowen analyst Bryan Bergin maintained a Hold rating on PayPal Holdings Inc. (NASDAQ: PYPL) and lowered the price target to $59.00 from…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9269412/pypl-maintained-by-td-cowen-pt-lowered-to-59",
+     "published_at": "2026-12-24T02:38:44.000000Z",
+     "title": "Adjustment of F&O contracts of IOC due to dividend",
+     "description": "Zerodha - India's biggest stock broker offering the lowest, cheapest brokerage rates for futures and options, commodity trading, equity and mutual funds",
+     "source": "zerodha.com",
+     "url": "https://zerodha.com/marketintel/bulletin/466232/adjustment-of-fo-contracts-of-ioc-due-to-dividend-5",
      "entities": [
       {
-       "symbol": "COWN",
+       "symbol": "PRMY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.19185
-      },
+       "sentiment_score": 0.7003
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T02:23:59.000000Z",
+     "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
+     "description": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
+     "entities": [
       {
-       "symbol": "COWNL",
+       "symbol": "MARUY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.19185
+       "sentiment_score": 0.3182
       },
       {
-       "symbol": "PYPL",
+       "symbol": "MARUF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.40085
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T02:04:51.000000Z",
+     "title": "RIL, LIC and IOC retain top three spots in ET 500 rankings",
+     "description": "Reliance Industries, Life Insurance Corporation of India and Indian Oil Corporation kept their places in the ET 500. Rajesh Exports moved into fourth, replacing State Bank of India, after FY26 revenue climbed 84% to Rs 7.8 lakh crore. Ten firms generated over 34% of sample revenue and 27.3% of net p",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/podium-finish-again-amid-newbie-buzz/articleshow/137000622.cms",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5719
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T02:00:45.000000Z",
+     "title": "Broadcom (AVGO) EVP Mark Brazeal Sells 12,657 Shares",
+     "description": "Mark Brazeal, Chief Legal & Corp Affairs Officer of Broadcom Inc (AVGO), sold 12,657 shares of the company on 2026-12-23, according to a SEC Filing…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9269937/broadcom-avgo-evp-mark-brazeal-sells-12657-shares",
+     "entities": [
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.330338
       },
       {
-       "symbol": "PYPL.MX",
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.330338
+      },
+      {
+       "symbol": "1YD.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.330338
+      },
+      {
+       "symbol": "AVGO.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.40085
+       "sentiment_score": 0.330338
+      },
+      {
+       "symbol": "0YXG.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.330338
+      },
+      {
+       "symbol": "AVGO34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.330338
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T02:00:22.000000Z",
+     "title": "Apple (AAPL) SVP Jennifer Newstead Sells 2,480 Shares",
+     "description": "Jennifer Newstead, Senior Vice President, General Counsel and Government Affairs at Apple Inc (AAPL), sold 2,480 shares of the company on 2026-12-22…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9269936/apple-aapl-svp-jennifer-newstead-sells-2480-shares",
+     "entities": [
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3874
+      },
+      {
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.3874
+      },
+      {
+       "symbol": "AAPL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.3874
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:30:44.000000Z",
+     "title": "TSLA: Tesla Delivers First Cybercab Robotaxi to Outside Customer",
+     "description": "Tesla Inc. (TSLA) delivered its first Cybercab autonomous vehicle to an outside customer, the company's first sale of its purpose-built…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9269930/tsla-tesla-delivers-first-cybercab-robotaxi-to-outside-customer",
+     "entities": [
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.10914
+      },
+      {
+       "symbol": "TL0.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.10914
+      },
+      {
+       "symbol": "TSLA.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.10914
+      },
+      {
+       "symbol": "TSLA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.10914
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:30:29.000000Z",
+     "title": "Stock Market Today Live, December 24: Stocks to watch today: NHPC, Eicher Motors, Horizon Industrial, TVS Supply Chain, Eicher Motors, Gujarat Alkalies, Clean Max in focus",
+     "description": "Sensex Today, Nifty 50 | Stock Market Live Updates - Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 24th December 2026.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+     "entities": [
+      {
+       "symbol": "CIPLA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "EICHERMOT.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "NHPC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "TECHM.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "CIPLA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "EICHERMOT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "TECHM.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7351
+      },
+      {
+       "symbol": "NHPC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:30:01.000000Z",
+     "title": "The State Of REITs: December 2026 Edition",
+     "description": "REITs averaged -0.62% in November; mid- and large caps gained, while Infrastructure fell 15.69%, and the average NAV discount narrowed to 16.11%.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980060-the-state-of-reits-december-2026-edition",
+     "entities": [
+      {
+       "symbol": "REG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DHC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "DHCNL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "ILPT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.872
+      },
+      {
+       "symbol": "SVC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.872
+      },
+      {
+       "symbol": "BDN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.872
+      },
+      {
+       "symbol": "HTIA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "PW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:28:35.000000Z",
+     "title": "Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max",
+     "description": "A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece",
+     "entities": [
+      {
+       "symbol": "8002.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "MARUY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "MARUF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "9065.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.8807
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:22:39.000000Z",
+     "title": "Too Late to Buy The Home Depot (HD) After 0.3% Rally?",
+     "description": "The Home Depot Inc (HD) shares rose 0.3% to $331.41, extending a modest one-week gain of 0.9%. The stock remains 3.6% lower over the past…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9269928/too-late-to-buy-the-home-depot-hd-after-03-rally",
+     "entities": [
+      {
+       "symbol": "HD",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.23265
+      },
+      {
+       "symbol": "HDI.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.23265
+      },
+      {
+       "symbol": "HD.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.23265
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:21:39.000000Z",
+     "title": "Merck (MRK) Jumps 1.2%, GF Score 81/100",
+     "description": "Merck & Co Inc (MRK) shares rose 1.2% to $137.88, extending a 1-week gain of 2.7% and a 1-month gain of 2.4%. The stock is up 34.5% year…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9269927/merck-mrk-jumps-12-gf-score-81100",
+     "entities": [
+      {
+       "symbol": "MRK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.51655
+      },
+      {
+       "symbol": "6MK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.51655
+      },
+      {
+       "symbol": "MRK.PA",
+       "type": "equity",
+       "country": "fr",
+       "sentiment_score": 0.51655
+      },
+      {
+       "symbol": "MRK.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.51655
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-24T01:20:00.000000Z",
+     "title": "Franklin Natural Resources Fund Q3 2026 Commentary",
+     "description": "Franklin Natural Resources Fund (FNRAX) gained in 3Q26 but trailed its benchmark amid an energy rally. Read the full 3Q26 commentary.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980068-franklin-natural-resources-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "FRK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "0RT6.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "F1RA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.8591
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-23",
-  "n": 20
+  "day": "2026-12-24",
+  "n": 8
  }
 }
