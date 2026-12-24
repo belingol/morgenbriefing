@@ -1,110 +1,94 @@
 {
- "updated": "2026-12-24T11:56:08+00:00",
+ "updated": "2026-12-24T17:53:11+00:00",
  "scores": {
-  "SGA": 11.75,
-  "ANT": 7.672,
-  "BIIB": 5.219,
-  "SKHY": 4.859,
-  "XE": 4.348,
-  "MRNA": 4.328,
-  "SPCX": 4.153,
-  "SNDK": 4.101,
-  "HALO": 3.752,
-  "GWRS": 3.708,
-  "SBKFF": 3.624,
-  "IREN": 3.5,
-  "F": 3.412,
-  "FMCCI": 3.181,
-  "FMCC": 3.181,
-  "FMCKL": 3.181,
-  "GOOG": 2.548,
-  "ASTS": 1.938,
-  "GM": 1.875,
-  "NDBI": 1.875,
-  "EDTK": 1.875,
-  "ICUI": 1.875,
-  "NUAI": 1.875,
-  "BE": 1.875,
-  "HUT": 1.875,
-  "SHEL": 1.875,
-  "UPS": 1.875,
-  "NIO": 1.875,
-  "LH": 1.875,
-  "PL": 1.75,
-  "OKLO": 1.75,
-  "ACHR": 1.75,
-  "RDDT": 1.75,
-  "QNT": 1.75,
-  "ANNX": 1.75,
-  "FOXA": 1.75,
-  "WOLF": 1.75,
-  "CRCL": 1.75,
-  "APO": 1.5,
-  "USDC": 1.5,
-  "CATL": 1.5,
-  "GPGI": 1.5,
-  "MARUF": 0.675,
-  "MARUY": 0.675,
-  "AGLT": 0.498,
-  "HIG": 0.484,
-  "VLO": 0.484,
-  "CAH": 0.484,
-  "MP": 0.476,
-  "VSNT": 0.469,
-  "BDN": 0.468,
-  "SVC": 0.468,
-  "ILPT": 0.468,
-  "BEN": 0.465,
-  "DHCNL": 0.458,
-  "HTIA": 0.458,
-  "DHC": 0.458,
-  "PRMY": 0.425,
-  "CTSH": 0.412,
-  "UXIN": 0.391,
-  "AVGOP": 0.333,
-  "PW": 0.312,
-  "PYPL": 0.3
+  "SGA": 11.875,
+  "ANT": 7.836,
+  "SKHY": 6.429,
+  "MRNA": 5.164,
+  "BIIB": 4.61,
+  "SPCX": 4.076,
+  "XIFR": 4.0,
+  "IREN": 3.75,
+  "SNDK": 3.05,
+  "ASTS": 2.969,
+  "SBKFF": 2.812,
+  "GOOG": 2.274,
+  "XE": 2.174,
+  "ARES": 2.0,
+  "BE": 1.938,
+  "GM": 1.938,
+  "NIO": 1.938,
+  "LH": 1.938,
+  "UPS": 1.938,
+  "ICUI": 1.938,
+  "EDTK": 1.938,
+  "HALO": 1.876,
+  "ACHR": 1.875,
+  "FOXA": 1.875,
+  "ANNX": 1.875,
+  "CRCL": 1.875,
+  "WOLF": 1.875,
+  "QNT": 1.875,
+  "PL": 1.875,
+  "RDDT": 1.875,
+  "OKLO": 1.875,
+  "GWRS": 1.854,
+  "CATL": 1.75,
+  "GPGI": 1.75,
+  "APO": 1.75,
+  "USDC": 1.75,
+  "F": 1.706,
+  "FMCCI": 1.591,
+  "FMCKL": 1.591,
+  "FMCC": 1.591,
+  "ARW": 1.0,
+  "LCID": 1.0,
+  "TPC": 1.0,
+  "APLD": 1.0,
+  "CLMB": 1.0,
+  "DTSS": 1.0,
+  "GD": 1.0,
+  "WST": 1.0,
+  "SHEL": 0.938,
+  "NUAI": 0.938,
+  "NDBI": 0.938,
+  "HUT": 0.938,
+  "MARUY": 0.338,
+  "MARUF": 0.338
  },
  "adaptive": [
   "SGA",
   "ANT",
-  "BIIB",
   "SKHY",
-  "XE",
   "MRNA",
   "BIIB",
   "SPCX",
-  "SNDK",
-  "HALO",
-  "GWRS",
-  "SBKFF",
+  "XIFR",
   "IREN",
-  "F",
-  "FMCCI",
-  "FMCC",
-  "FMCKL",
-  "GOOG",
+  "SNDK",
   "ASTS",
-  "GM",
-  "NDBI",
-  "EDTK",
-  "ICUI",
-  "NUAI",
+  "SBKFF",
+  "GOOG",
+  "XE",
+  "ARES",
   "BE",
-  "HUT",
-  "SHEL",
-  "UPS",
+  "GM",
   "NIO",
   "LH",
-  "PL"
+  "UPS",
+  "ICUI",
+  "EDTK",
+  "HALO",
+  "ACHR",
+  "FOXA",
+  "ANNX",
+  "CRCL",
+  "WOLF",
+  "QNT",
+  "PL",
+  "RDDT"
  ],
  "names": {
-  "SLF": "Sun Life Financial Inc",
-  "GM": "General Motors Co",
-  "MNST": "Monster Beverage Corporation",
-  "AD": "Array Digital Infrastructure Inc",
-  "MMSI": "Merit Medical Systems Inc",
-  "AIR": "AAR CORP.",
   "DAN": "Dana Inc",
   "BLSM": "BlossomHill Therapeutics Inc",
   "NTWO": "Newbury Street II Acquisition Corp",
@@ -698,7 +682,13 @@
   "UPS": "United Parcel Service Inc",
   "NUAI": "New Era Energy & Digital Inc",
   "ICUI": "ICU Medical, Inc.",
-  "PL": "Planet Labs PBC"
+  "PL": "Planet Labs PBC",
+  "XIFR": "XPLR Infrastructure LP",
+  "ARES": "Ares Management Corporation",
+  "ACHR": "Archer Aviation Inc.",
+  "FOXA": "Fox Corp",
+  "ANNX": "Annexon, Inc.",
+  "QNT": "Quantinuum Inc"
  },
  "earn": {
   "OCC": {
@@ -2854,8 +2844,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-24T11:16:25+00:00",
+  "t": "2026-12-24T17:53:11+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-24T11:25:31.000000Z",
+     "title": "SK Hynix (SKHY) Commits $10B to AI Chip Fund",
+     "description": "SK hynix Inc (SKHY) reported plans to commit about 13.4 trillion won, roughly $10 billion, to an external fund focused on artificial…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9270517/sk-hynix-skhy-commits-10b-to-ai-chip-fund",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.352675
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2901,47 +2909,11 @@
    [
     "watch",
     {
-     "published_at": "2026-12-23T17:21:57.000000Z",
-     "title": "SK Hynix Holds 1.18M Won as Taiex Falls 3.61%",
-     "description": "SK Hynix closed 0.42% lower near 1.18 million won after a 5.21% drop, Samsung rose 1.06% and the Kospi gained 0.97%, while Taiwan's Taiex fell 3.61%.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/sk-hynix-stock-holds-near-1-18-million-won-after-a-5-2-drop-while-taiwan-falls-3-6/",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.103482
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-24T09:10:39.000000Z",
-     "title": "Banking Corporate Governance Reforms Bill to adversely impact PSBs, alleges opposition",
-     "description": "Congress and others flag risks to public sector banks as Finance Minister introduces bill to raise foreign investment limit to 49%; referred to Standing Committee on Finance",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/banking-corporate-governance-reforms-bill-to-adversely-impact-psbs-alleges-opposition/article71852085.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-24T07:53:09.000000Z",
-     "title": "FM tables Bill to raise FDI in PSU banks; referred to Standing Committee",
-     "description": "The government on Thursday introduced a bill to raise the FDI limit in state-owned banks to 49 per cent with a voting rights cap in the Lok Sabha, and it was later referred to the Parliament Standing Committee on Finance.",
+     "published_at": "2026-12-24T14:20:41.000000Z",
+     "title": "SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon",
+     "description": "PFC raises Rs 1,915 crore through 20-year bonds at 8.13%; banks have mobilised Rs 22,000 crore through infrastructure bonds so far in FY27.",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/finance/news/fm-tables-bill-to-raise-fdi-in-psu-banks-referred-to-standing-committee-126122400416_1.html",
+     "url": "https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
@@ -2955,281 +2927,35 @@
    [
     "watch",
     {
-     "published_at": "2026-12-24T07:26:50.000000Z",
-     "title": "Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300",
-     "description": "Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece",
+     "published_at": "2026-12-24T14:07:18.000000Z",
+     "title": "CSB Bank detects unauthorised transactions in suspected cyber incident",
+     "description": "The Kerala-based lender temporarily suspended certain digital banking services as a precaution after detecting suspicious transactions, but has since restored the services.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3818
+       "sentiment_score": 0
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-24T10:10:10.000000Z",
-     "title": "Ford’s Cologne Plant Under Consideration for Defense Production Shift",
-     "description": "The historic Ford Motor Company (F) assembly plant in Cologne, Germany, may soon pivot from automobiles to arms. According to reports from the Rheinische",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/fords-cologne-plant-under-consideration-for-defense-production-shift/76750/",
+     "published_at": "2026-12-24T12:57:02.000000Z",
+     "title": "Bank holiday tomorrow, 25 December: SBI, HDFC Bank, ICICI branches shut across India; check when banks will reopen",
+     "description": "Banks across India, including SBI, HDFC Bank and ICICI Bank, will remain closed on 25 December for Christmas. The holiday will be followed by the fourth Saturday and Sunday, with branches scheduled to reopen on 28 December.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holiday-tomorrow-25-december-sbi-hdfc-bank-icici-branches-shut-across-india-check-when-banks-will-reopen-11798116627852.html",
      "entities": [
-      {
-       "symbol": "F",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.27475
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:54:10.000000Z",
-     "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-     "description": "Morgan Stanley argues tighter financial conditions could limit Fed rate hikes in 2027, with balanced markets and potential double-digit stock returns.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.355817
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:39:35.000000Z",
-     "title": "2026 Gainers And Losers: Ather, Shadowfax Lead Rally; Fino, Turtlemint Fall",
-     "description": "EV maker Ather Energy led the gainers’ list, followed by BPC company Honasa Consumer and drone maker ideaForge, which gained 98.81% and 92.2%",
-     "source": "inc42.com",
-     "url": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/",
-     "entities": [
-      {
-       "symbol": "FINOPB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3662
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:38:15.000000Z",
-     "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-     "description": "Supreet Chemicals dominates IPO closing bids, with Krishna Buildspace and Sagar Defence Engineering also securing notable retail support.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
-     "entities": [
-      {
-       "symbol": "NETFSDL26.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11AGG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIESSPM.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "INFRABEES.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11AMD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIEHSPI.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11GPG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11DPD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIEHSPH.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIESSPJ.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIEHSPG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11MPR.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11MPD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "11DPR.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIESSPL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIEHSPL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "08GPG.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "08MPD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIEHSPD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "NIESSPC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:31:41.000000Z",
-     "title": "10 Books About Warren Buffett Wealthy People Read That Middle-Class People Never Open",
-     "description": "The late Warren Buffett's advice to buy wonderful businesses at fair prices sounds simple. The challenge for investors is learning how to recognize a",
-     "source": "newtraderu.com",
-     "url": "https://www.newtraderu.com/2026/12/24/10-books-about-warren-buffett-wealthy-people-read-that-middle-class-people-never-open/",
-     "entities": [
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.2553
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.2553
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.2553
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:17:28.000000Z",
-     "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
-     "description": "ATHENS, Dec 24 (Reuters) - Greece needs to keep cutting its public debt and boost its productivity and competitiveness to return to an A credit rating, Bank of Greece Governor Yannis Stournaras told Reuters on Thursday.",
-     "source": "flipboard.com",
-     "url": "https://www.miamiherald.com/news/nation-world/national/article318714589.html",
-     "entities": [
-      {
-       "symbol": "TELL.AT",
-       "type": "equity",
-       "country": "gr",
-       "sentiment_score": 0.04595
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:10:39.000000Z",
-     "title": "Banking Corporate Governance Reforms Bill to adversely impact PSBs, alleges opposition",
-     "description": "Congress and others flag risks to public sector banks as Finance Minister introduces bill to raise foreign investment limit to 49%; referred to Standing Committee on Finance",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/banking-corporate-governance-reforms-bill-to-adversely-impact-psbs-alleges-opposition/article71852085.ece",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0772
-      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -3237,29 +2963,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-24T09:05:09.000000Z",
-     "title": "US New Home Sales Fall 11% to a Four-Year Low as Mortgage Rates Bite",
-     "description": "US single-family new-home sales fell 11.1% in November to their lowest pace since September 2022, while available supply rose to 10.1 months.",
-     "source": "investitin.com",
-     "url": "https://investitin.com/us-new-home-sales-fall-11-to-a-four-year-low-as-mortgage-rates-bite/",
+     "published_at": "2026-12-24T16:36:42.000000Z",
+     "title": "Will a ‘Santa Claus rally’ give a boost to the stock markets this year? - National",
+     "description": "A  'Santa Claus rally' is typically seen in the five final trading days of the year and the first two of the new year, and could be starting Thursday.",
+     "source": "globalnews.ca",
+     "url": "https://globalnews.ca/news/12205619/santa-claus-rally-2026/",
      "entities": [
       {
-       "symbol": "FMCC",
+       "symbol": "AMD",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0604
+       "sentiment_score": 0.8201
       },
       {
-       "symbol": "FMCKL",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0604
-      },
-      {
-       "symbol": "FMCCI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0604
+       "sentiment_score": 0.8765
       }
      ]
     }
@@ -3267,124 +2987,16 @@
    [
     "discover",
     {
-     "published_at": "2026-12-24T08:58:16.000000Z",
-     "title": "Halozyme Therapeutics: A Decent But Not Great Entry Point",
-     "description": "Halozyme Therapeutics looks investable after a roughly 25% selloff, with shares at 9.7 times FY27 estimated non-GAAP earnings.",
+     "published_at": "2026-12-24T16:29:12.000000Z",
+     "title": "West Pharma: A Strong Recovery, With Little Room For Disappointment",
+     "description": "The bull case for West Pharmaceutical Services, Inc.: Q3 organic growth reached 11.9%, and adjusted operating margin rose to 25.3%; revenue guidance rose.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980125-halozyme-therapeutics-a-decent-but-not-great-entry-point",
+     "url": "https://seekingalpha.com/article/4980221-west-pharma-a-strong-recovery-with-little-room-for-disappointment",
      "entities": [
       {
-       "symbol": "0J2O.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.25075
-      },
-      {
-       "symbol": "HALO",
+       "symbol": "WST",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.25075
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:10:39.000000Z",
-     "title": "Banking Corporate Governance Reforms Bill to adversely impact PSBs, alleges opposition",
-     "description": "Congress and others flag risks to public sector banks as Finance Minister introduces bill to raise foreign investment limit to 49%; referred to Standing Committee on Finance",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/banking-corporate-governance-reforms-bill-to-adversely-impact-psbs-alleges-opposition/article71852085.ece",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T09:05:09.000000Z",
-     "title": "US New Home Sales Fall 11% to a Four-Year Low as Mortgage Rates Bite",
-     "description": "US single-family new-home sales fell 11.1% in November to their lowest pace since September 2022, while available supply rose to 10.1 months.",
-     "source": "investitin.com",
-     "url": "https://investitin.com/us-new-home-sales-fall-11-to-a-four-year-low-as-mortgage-rates-bite/",
-     "entities": [
-      {
-       "symbol": "FMCC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0604
-      },
-      {
-       "symbol": "FMCKL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0604
-      },
-      {
-       "symbol": "FMCCI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0604
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T08:58:16.000000Z",
-     "title": "Halozyme Therapeutics: A Decent But Not Great Entry Point",
-     "description": "Halozyme Therapeutics looks investable after a roughly 25% selloff, with shares at 9.7 times FY27 estimated non-GAAP earnings.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980125-halozyme-therapeutics-a-decent-but-not-great-entry-point",
-     "entities": [
-      {
-       "symbol": "0J2O.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.25075
-      },
-      {
-       "symbol": "HALO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25075
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T08:54:47.000000Z",
-     "title": "After a record year, India's carmakers have a new road to navigate in 2027",
-     "description": "India’s automobile retail sales crossed three crore in 2026, with growth spanning all vehicle categories. Electric registrations rose across segments, while incentives and charging access shape wider industry adoption prospects. CAFE-3 standards begin in April 2027, directing manufacturers toward ef",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/auto/indian-auto-industry-scripts-record-growth-in-2026-cafe-3-evs-new-launches-to-shape-2027/articleshow/137008713.cms",
-     "entities": [
-      {
-       "symbol": "RNO.MI",
-       "type": "equity",
-       "country": "it",
        "sentiment_score": 0
       }
      ]
@@ -3393,53 +3005,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-24T08:50:21.000000Z",
-     "title": "Global Water Resources: Phoenix Grows, The Share Count Grows Faster",
-     "description": "I rate Global Water Resources (GWRS) Hold, with a $6.7 fair value and a 7.6% expected return including dividends.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980123-global-water-resources-phoenix-grows-the-share-count-grows-faster",
+     "published_at": "2026-12-24T16:27:33.000000Z",
+     "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+     "description": "Cyberattacks on Indian banks intensify as BoI and CSB Bank report breaches, highlighting urgent security testing and resilience needs in digital banking.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
      "entities": [
       {
-       "symbol": "GWRS",
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.4723
-      },
-      {
-       "symbol": "GWR.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.4723
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-24T08:50:17.000000Z",
-     "title": "RBI's 2026-2027 banking rule changes: Digital fraud compensation, FD interest, ATM transactions and other updates",
-     "description": "RBI new banking rules: RBI rules taking effect across 2026 and 2027 will change fraud protection, alerts, recurring payments and deposits. Banks must alert customers to electronic transactions of Rs 500 or more, while qualifying fraud victims may receive relief. New controls will let account holders",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/wealth/invest/rbis-2026-2027-banking-rule-changes-digital-fraud-compensation-fd-interest-atm-transactions-and-other-updates/articleshow/137008235.cms",
-     "entities": [
-      {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7783
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.7783
+       "sentiment_score": 0
       }
      ]
     }
    ]
   ],
   "day": "2026-12-24",
-  "n": 16
+  "n": 20
  }
 }
