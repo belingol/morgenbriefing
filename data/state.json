@@ -1,108 +1,98 @@
 {
- "updated": "2026-12-25T11:52:05+00:00",
+ "updated": "2026-12-25T17:54:22+00:00",
  "scores": {
-  "SPCX": 7.51,
-  "XIFR": 7.5,
-  "ANT": 4.729,
-  "SKHY": 4.303,
-  "F": 3.816,
-  "GOOG": 3.784,
-  "ARES": 3.75,
-  "APO": 3.719,
-  "RJF": 3.472,
-  "SBKFF": 2.873,
-  "MRNA": 2.646,
-  "SII": 2.358,
-  "CMWAY": 2.241,
-  "CBAUF": 2.241,
-  "USDC": 1.969,
-  "CATL": 1.969,
-  "APLD": 1.875,
-  "DTSS": 1.875,
-  "LCID": 1.875,
-  "ARW": 1.875,
-  "GD": 1.875,
-  "CLMB": 1.875,
-  "TPC": 1.875,
-  "EMN": 1.83,
-  "YOU": 1.812,
-  "SHOP": 1.75,
-  "XMTR": 1.75,
-  "RIVN": 1.75,
-  "MDCX": 1.75,
-  "MP": 1.75,
-  "WULF": 1.75,
-  "ADSK": 1.75,
-  "DAL": 1.75,
-  "SHAK": 1.75,
-  "BROS": 1.75,
-  "SITM": 1.75,
-  "HWM": 1.75,
-  "HIMS": 1.75,
-  "RGTI": 1.75,
-  "ROK": 1.75,
-  "AVGOP": 1.536,
-  "COMP": 1.5,
-  "WOOF": 1.5,
-  "SGA": 1.484,
-  "CLSK": 1.0,
-  "BIIB": 0.827,
-  "UPS": 0.776,
-  "EQNR": 0.686,
-  "BNS": 0.656,
-  "WM": 0.655,
-  "CM": 0.641,
-  "PSX": 0.599,
-  "PWR": 0.58,
-  "MSI": 0.569,
-  "WMB": 0.569,
-  "ANNX": 0.484,
-  "GPGI": 0.469,
-  "IREN": 0.469,
-  "STOHF": 0.436,
-  "BNSPF": 0.406,
-  "CCIXF": 0.391,
-  "SNDK": 0.381,
-  "ASTS": 0.371,
-  "MNGPF": 0.3
+  "SPCX": 7.755,
+  "XIFR": 6.75,
+  "ANT": 5.364,
+  "SKHY": 4.152,
+  "GOOG": 3.892,
+  "ARES": 3.875,
+  "APO": 2.859,
+  "TPC": 1.938,
+  "GD": 1.938,
+  "CLMB": 1.938,
+  "DTSS": 1.938,
+  "LCID": 1.938,
+  "ARW": 1.938,
+  "F": 1.908,
+  "HWM": 1.875,
+  "XMTR": 1.875,
+  "RGTI": 1.875,
+  "DAL": 1.875,
+  "MP": 1.875,
+  "MDCX": 1.875,
+  "RIVN": 1.875,
+  "WULF": 1.875,
+  "SHOP": 1.875,
+  "HIMS": 1.875,
+  "ADSK": 1.875,
+  "WOOF": 1.75,
+  "RJF": 1.736,
+  "SBKFF": 1.437,
+  "RBLX": 1.387,
+  "WM": 1.328,
+  "MRNA": 1.323,
+  "SNDK": 1.191,
+  "SII": 1.179,
+  "CBAUF": 1.121,
+  "CMWAY": 1.121,
+  "AZN": 1.0,
+  "GGAL": 1.0,
+  "MRSH": 1.0,
+  "AGLT": 1.0,
+  "XE": 1.0,
+  "USDC": 0.985,
+  "CATL": 0.985,
+  "APLD": 0.938,
+  "EMN": 0.915,
+  "YOU": 0.906,
+  "BROS": 0.875,
+  "SITM": 0.875,
+  "ROK": 0.875,
+  "SHAK": 0.875,
+  "AVGOP": 0.768,
+  "COMP": 0.75,
+  "SGA": 0.742,
+  "CLSK": 0.5,
+  "BIIB": 0.413,
+  "UPS": 0.388,
+  "EQNR": 0.343,
+  "BNS": 0.328,
+  "CM": 0.321
  },
  "adaptive": [
   "SPCX",
   "XIFR",
   "ANT",
   "SKHY",
-  "F",
   "GOOG",
   "ARES",
   "APO",
-  "RJF",
-  "SBKFF",
-  "MRNA",
-  "SII",
-  "CMWAY",
-  "CBAUF",
-  "USDC",
-  "CATL",
-  "APLD",
+  "TPC",
+  "GD",
+  "CLMB",
   "DTSS",
   "LCID",
   "ARW",
-  "GD",
-  "CLMB",
-  "TPC",
-  "EMN",
-  "YOU",
-  "SHOP",
+  "F",
+  "HWM",
   "XMTR",
-  "RIVN",
+  "RGTI",
+  "DAL",
+  "MP",
   "MDCX",
-  "MP"
+  "RIVN",
+  "WULF",
+  "SHOP",
+  "HIMS",
+  "ADSK",
+  "WOOF",
+  "RJF",
+  "SBKFF",
+  "RBLX",
+  "WM"
  ],
  "names": {
-  "CMGMY": "Chemring Group PLC",
-  "SLB": "SLB N.V.",
-  "FSLR": "First Solar, Inc.",
-  "FITB": "Fifth Third Bancorp",
   "PYPL": "PayPal Holdings, Inc.",
   "FITBP": "Fifth Third Bancorp",
   "FITBI": "Fifth Third Bancorp",
@@ -698,7 +688,11 @@
   "CBAUF": "Commonwealth Bank of Australia",
   "EMN": "Eastman Chemical Company",
   "YOU": "CLEAR Secure, Inc.",
-  "SHOP": "Shopify Inc."
+  "SHOP": "Shopify Inc.",
+  "HWM": "Howmet Aerospace Inc.",
+  "HIMS": "Hims & Hers Health, Inc.",
+  "WOOF": "Petco Health and Wellness Company Inc",
+  "RBLX": "Roblox Corporation"
  },
  "earn": {
   "OCC": {
@@ -2854,7 +2848,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-25T11:16:33+00:00",
+  "t": "2026-12-25T17:54:22+00:00",
   "a": [
    [
     "watch",
@@ -2895,6 +2889,24 @@
    [
     "watch",
     {
+     "published_at": "2026-12-25T11:00:12.000000Z",
+     "title": "ETF Activity: QQQ Leads, IVV Sold on Dec. 23",
+     "description": "ETF activity was positive on Wednesday, Dec. 23, with 365 ETFs reporting and a net estimated flow of $4.30 billion. QQQ drew an estimated $1.91 billion…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271178/etf-activity-qqq-leads-ivv-sold-on-dec-23",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.34
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-24T23:32:01.000000Z",
      "title": "Mitsubishi UFJ Financial Group (MUFG) Jumps 0.3%, GF Score 73/100",
      "description": "Mitsubishi UFJ Financial Group Inc (MUFG) shares rose 0.3% to $19.04, extending a 1-week gain of 1.8% but sitting 2.2% lower over the…",
@@ -2924,24 +2936,6 @@
        "type": "equity",
        "country": "kr",
        "sentiment_score": 0.152067
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-24T19:08:17.000000Z",
-     "title": "Markets Rally on US-China Trade Truce as Trump Signals Action on Cuba and Tech Exports",
-     "description": "Global markets reacted positively on Thursday to the announcement that the United States and China have agreed to extend their trade truce for another six",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-on-us-china-trade-truce-as-trump-signals-action-on-cuba-and-tech-exports/76780/",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.7506
       }
      ]
     }
@@ -3015,89 +3009,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T10:06:46.000000Z",
-     "title": "Flipkart Minutes orders surge 4x, crosses 1,300 dark stores: interim CEO",
-     "description": "Flipkart’s expansion in quick commerce comes as it battles entrenched rivals Eternal and Swiggy in India’s crowded 10-minute delivery market",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html",
-     "entities": [
-      {
-       "symbol": "WMT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.1196
-      },
-      {
-       "symbol": "WMT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1196
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T09:30:08.000000Z",
-     "title": "Raymond James (RJF) Releases November 2026 Operating Data",
-     "description": "Raymond James Financial (RJF) announced on December 22, 2026, that it has released its operating data for November 2026. The disclosure was made through a…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9271175/raymond-james-rjf-releases-november-2026-operating-data",
-     "entities": [
-      {
-       "symbol": "RJF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.314867
-      },
-      {
-       "symbol": "0KU1.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.314867
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T09:12:35.000000Z",
-     "title": "The year companies kept Rs 97,000 crore: How India Inc's IPO fresh issues matched OFS after a decade",
-     "description": "India’s IPO market is witnessing a shift as companies raise more fresh capital instead of relying primarily on offers for sale. Fresh equity issuance surged 50.5% to a record Rs 96,944 crore in 2026, accounting for 49% of total IPO fundraising. The trend marks a decade-high share and signals a great",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms",
-     "entities": [
-      {
-       "symbol": "CENTRUM.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4884
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T09:08:29.000000Z",
-     "title": "Eastman Chemical: Profit Is Up, But Not From Selling More Chemicals - Hold",
-     "description": "Eastman Chemical's higher nine-month adjusted EBIT reflects retiree-benefit gains and tariff refunds, while segment EBIT stayed essentially flat.",
+     "published_at": "2026-12-25T17:04:40.000000Z",
+     "title": "Micron: Don't Believe The Pricing Projections",
+     "description": "The bull case for Micron Technology, Inc.: a model projects $135 billion in FY2027 free cash flow, while TrendForce got 2 of 8 pricing forecasts right.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980292-eastman-chemical-profit-is-up-but-not-from-selling-more-chemicals-hold",
+     "url": "https://seekingalpha.com/article/4980323-micron-dont-believe-the-pricing-projections",
      "entities": [
       {
-       "symbol": "EMN",
+       "symbol": "MUTC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.3612
+      },
+      {
+       "symbol": "MU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2202
-      },
-      {
-       "symbol": "0IF3.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2202
+       "sentiment_score": 0.3612
       }
      ]
     }
@@ -3105,251 +3033,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T08:54:38.000000Z",
-     "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
-     "description": "India witnessed a series of technology outages in 2026 that disrupted flights, banking, email services, social media and cloud platforms. IndiGo cancelled 287 flights after a Microsoft Azure outage on December 14, affecting more than 51,000 passengers.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/india/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again/articleshow/137036422.cms",
-     "entities": [
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:45:59.000000Z",
-     "title": "8th Pay Commission salary hike: From ₹750 basic pay in 1983 to ₹18,000 in 2016 - Timeline of CPCs decisions",
-     "description": "8th Pay Commission salary hike will likely be implemented from January 2026, according to a Morgan Stanley report. Notably, the 8th Pay Commission report is due in May 2027.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-from-rs-750-basic-pay-in-1983-to-rs-18-000-in-2016-timeline-of-cpcs-decisions-11798187005398.html",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.2263
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:30:52.000000Z",
-     "title": "TSLA: Tesla Wins German Approval to Buy EMAG Assets",
-     "description": "Germany's Federal Cartel Office cleared Tesla Inc. (TSLA) to acquire select assets of EMAG Group, a German precision machine tool maker…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9271173/tsla-tesla-wins-german-approval-to-buy-emag-assets",
-     "entities": [
-      {
-       "symbol": "TL0.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.38998
-      },
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.38998
-      },
-      {
-       "symbol": "TSLA.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.38998
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:19:27.000000Z",
-     "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
-     "description": "Gold could rally in 2027 as rising government debt and currency debasement erode purchasing power, supporting demand. Silver could outperform gold, driven by investment demand, its smaller market, and limited scope for supply growth.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html",
-     "entities": [
-      {
-       "symbol": "SII",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5719
-      },
-      {
-       "symbol": "SII.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.5719
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:14:47.000000Z",
-     "title": "Nifty target of 29,500: 5 factors that could drive India's next market rally, says Avinash Singh - The Economic Times",
-     "description": "After a volatile 2026, Emkay Global Financial Services expects the Nifty to climb to 29,500 by December 2027, implying potential mid-teens returns. In this edition of ETMarkets Smart Talk, Avinash Singh discusses the factors that could drive the next market rally, the impact of global trends and dom",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-nifty-target-of-29500-5-factors-that-could-drive-indias-next-market-rally-says-avinash-singh/articleshow/137035814.cms",
-     "entities": [
-      {
-       "symbol": "EMKAY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.76325
-      },
-      {
-       "symbol": "EMKAY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.76325
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:12:37.000000Z",
-     "title": "Bank Cyberattacks Hit India, Australia: ₹92.54 Crore Taken",
-     "description": "Bank of India, CSB Bank and Praemium report cyber incidents after ₹92.54 crore left Bank of Maharashtra accounts; AMP says 4,950 people's data was accessed.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/indian-and-australian-banks-and-wealth-management-firms-hit-by-wave-of-cyberattacks/",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6808
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6808
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3523
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "PSB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6808
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6808
-      },
-      {
-       "symbol": "PSB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "CMWAY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.4939
-      },
-      {
-       "symbol": "CBAUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.4939
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.6808
-      },
-      {
-       "symbol": "CBAPJ.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": -0.4939
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T08:10:04.000000Z",
-     "title": "TCS, TPG step up data centre bet with fresh ₹850 crore investment",
-     "description": "The fresh infusion comes as the country’s largest IT services firm plans to double down on data centres to provide AI infrastructure, amid the rise of AI tools eating into its tech services revenue.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html",
-     "entities": [
-      {
-       "symbol": "HCLTECH-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T07:53:15.000000Z",
-     "title": "ING Groep: A Great European Bank, But I'll Wait",
-     "description": "ING Groep's 4.2%+ yield and well-covered dividend contrast with 15% net interest income growth, translating into just 3.5% net profit growth.",
+     "published_at": "2026-12-25T16:13:38.000000Z",
+     "title": "Roblox: The Real Money Is In Game Discovery",
+     "description": "The bull case for Roblox: cheaper AI game creation could boost discovery; a model assumes 25% annual bookings growth and a 22% free cash flow margin.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980287-ing-groep-a-great-european-bank-but-ill-wait",
+     "url": "https://seekingalpha.com/article/4980314-roblox-real-money-is-in-game-discovery",
      "entities": [
       {
-       "symbol": "CAPD.L",
+       "symbol": "RBLX",
        "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4767
+       "country": "us",
+       "sentiment_score": 0.386767
       }
      ]
     }
@@ -3357,71 +3051,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T07:51:57.000000Z",
-     "title": "Ford (F) Widens SUV Recall Over Carbon Monoxide Leak",
-     "description": "Ford Motor Co (NYSE: F) expanded its safety guidance for more than 704,000 SUVs under recall, warning occupants that dizziness, nausea…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9271172/ford-f-widens-suv-recall-over-carbon-monoxide-leak",
+     "published_at": "2026-12-25T15:51:00.000000Z",
+     "title": "How to Protect Your Money From Hacking, Fraud, Theft & Cyberattacks",
+     "description": "As AI cyberattacks have been in the news more often, you may be wondering whether your money is safe. That[...]",
+     "source": "looniedoctor.ca",
+     "url": "https://www.looniedoctor.ca/2026/12/25/how-to-protect-your-investment-accounts/",
      "entities": [
       {
-       "symbol": "F",
+       "symbol": "MSFT.MI",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T07:50:45.000000Z",
-     "title": "AVGO: Michael Burry Buys Broadcom, Exits Nvidia Position",
-     "description": "Investor Michael Burry (Trades, Portfolio), known for predicting the 2008 housing crash, disclosed a new position in Broadcom (AVGO) that…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9271171/avgo-michael-burry-buys-broadcom-exits-nvidia-position",
-     "entities": [
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.023556
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.023556
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1954
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-25T07:50:11.000000Z",
-     "title": "Sark – the investment case today",
-     "description": "I am moving on from investing in Sark. Here is what I learned – and what any prospective investor should know.",
-     "source": "undervalued-shares.com",
-     "url": "https://www.undervalued-shares.com/weekly-dispatches/sark-the-investment-case-today/",
-     "entities": [
-      {
-       "symbol": "YOU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.20776
+       "country": "it",
+       "sentiment_score": 0.42845
       }
      ]
     }
    ]
   ],
   "day": "2026-12-25",
-  "n": 16
+  "n": 20
  }
 }
