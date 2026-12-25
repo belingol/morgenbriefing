@@ -1,112 +1,123 @@
 {
- "updated": "2026-12-24T17:53:11+00:00",
+ "updated": "2026-12-25T04:16:31+00:00",
  "scores": {
-  "SGA": 11.875,
-  "ANT": 7.836,
-  "SKHY": 6.429,
-  "MRNA": 5.164,
-  "BIIB": 4.61,
-  "SPCX": 4.076,
-  "XIFR": 4.0,
-  "IREN": 3.75,
-  "SNDK": 3.05,
-  "ASTS": 2.969,
-  "SBKFF": 2.812,
-  "GOOG": 2.274,
-  "XE": 2.174,
-  "ARES": 2.0,
-  "BE": 1.938,
-  "GM": 1.938,
-  "NIO": 1.938,
-  "LH": 1.938,
-  "UPS": 1.938,
-  "ICUI": 1.938,
-  "EDTK": 1.938,
-  "HALO": 1.876,
-  "ACHR": 1.875,
-  "FOXA": 1.875,
-  "ANNX": 1.875,
-  "CRCL": 1.875,
-  "WOLF": 1.875,
-  "QNT": 1.875,
-  "PL": 1.875,
-  "RDDT": 1.875,
-  "OKLO": 1.875,
-  "GWRS": 1.854,
-  "CATL": 1.75,
-  "GPGI": 1.75,
-  "APO": 1.75,
-  "USDC": 1.75,
-  "F": 1.706,
-  "FMCCI": 1.591,
-  "FMCKL": 1.591,
-  "FMCC": 1.591,
-  "ARW": 1.0,
-  "LCID": 1.0,
-  "TPC": 1.0,
-  "APLD": 1.0,
-  "CLMB": 1.0,
-  "DTSS": 1.0,
-  "GD": 1.0,
-  "WST": 1.0,
-  "SHEL": 0.938,
-  "NUAI": 0.938,
-  "NDBI": 0.938,
-  "HUT": 0.938,
-  "MARUY": 0.338,
-  "MARUF": 0.338
+  "ANT": 6.918,
+  "SPCX": 6.038,
+  "XIFR": 6.0,
+  "SGA": 5.938,
+  "SKHY": 5.215,
+  "MRNA": 4.582,
+  "BIIB": 3.305,
+  "GOOG": 3.137,
+  "UPS": 3.105,
+  "ARES": 3.0,
+  "APO": 2.875,
+  "EQNR": 2.745,
+  "BNS": 2.625,
+  "WM": 2.62,
+  "CM": 2.564,
+  "PSX": 2.397,
+  "PWR": 2.32,
+  "MSI": 2.273,
+  "WMB": 2.273,
+  "ANNX": 1.938,
+  "GPGI": 1.875,
+  "USDC": 1.875,
+  "IREN": 1.875,
+  "CATL": 1.875,
+  "STOHF": 1.746,
+  "BNSPF": 1.625,
+  "CCIXF": 1.564,
+  "SNDK": 1.525,
+  "ARW": 1.5,
+  "DTSS": 1.5,
+  "GD": 1.5,
+  "APLD": 1.5,
+  "CLMB": 1.5,
+  "TPC": 1.5,
+  "LCID": 1.5,
+  "ASTS": 1.484,
+  "SBKFF": 1.406,
+  "MNGPF": 1.202,
+  "XE": 1.087,
+  "SITM": 1.0,
+  "SHAK": 1.0,
+  "RGTI": 1.0,
+  "DAL": 1.0,
+  "CSX": 1.0,
+  "MP": 1.0,
+  "RIVN": 1.0,
+  "HWM": 1.0,
+  "XMTR": 1.0,
+  "GRMN": 1.0,
+  "MDCX": 1.0,
+  "SHOP": 1.0,
+  "HIMS": 1.0,
+  "ADSK": 1.0,
+  "DOW": 1.0,
+  "WULF": 1.0,
+  "BROS": 1.0,
+  "HAL": 1.0,
+  "ROK": 1.0,
+  "ICUI": 0.969,
+  "LH": 0.969,
+  "GM": 0.969,
+  "BE": 0.969,
+  "NIO": 0.969,
+  "EDTK": 0.969,
+  "HALO": 0.938,
+  "OKLO": 0.938,
+  "WOLF": 0.938,
+  "ACHR": 0.938,
+  "PL": 0.938,
+  "QNT": 0.938,
+  "RDDT": 0.938,
+  "FOXA": 0.938,
+  "CRCL": 0.938,
+  "GWRS": 0.927,
+  "F": 0.853,
+  "FMCKL": 0.795,
+  "FMCC": 0.795,
+  "FMCCI": 0.795,
+  "WST": 0.5,
+  "HUT": 0.469,
+  "SHEL": 0.469,
+  "NDBI": 0.469,
+  "NUAI": 0.469
  },
  "adaptive": [
-  "SGA",
   "ANT",
+  "SPCX",
+  "XIFR",
+  "SGA",
   "SKHY",
   "MRNA",
   "BIIB",
-  "SPCX",
-  "XIFR",
-  "IREN",
-  "SNDK",
-  "ASTS",
-  "SBKFF",
   "GOOG",
-  "XE",
-  "ARES",
-  "BE",
-  "GM",
-  "NIO",
-  "LH",
   "UPS",
-  "ICUI",
-  "EDTK",
-  "HALO",
-  "ACHR",
-  "FOXA",
+  "ARES",
+  "APO",
+  "EQNR",
+  "BNS",
+  "WM",
+  "CM",
+  "PSX",
+  "PWR",
+  "MSI",
+  "WMB",
   "ANNX",
-  "CRCL",
-  "WOLF",
-  "QNT",
-  "PL",
-  "RDDT"
+  "GPGI",
+  "USDC",
+  "IREN",
+  "CATL",
+  "STOHF",
+  "BNSPF",
+  "CCIXF",
+  "SNDK",
+  "ARW",
+  "DTSS"
  ],
  "names": {
-  "DAN": "Dana Inc",
-  "BLSM": "BlossomHill Therapeutics Inc",
-  "NTWO": "Newbury Street II Acquisition Corp",
-  "BMNR": "BitMine Immersion Technologies, Inc.",
-  "IREN": "IREN Limited",
-  "SHOP": "Shopify Inc.",
-  "ATEN": "A10 Networks, Inc.",
-  "NXST": "Nexstar Media Group Inc",
-  "ABG": "Asbury Automotive Group Inc",
-  "ALIT": "Alight Inc",
-  "RVLV": "Revolve Group, Inc.",
-  "TER": "Teradyne, Inc.",
-  "HRSHF": "Haier Smart Home Co Ltd",
-  "TRVG": "Trivago NV",
-  "CCOI": "Cogent Communications Holdings, Inc.",
-  "DLR": "Digital Realty Trust, Inc.",
-  "HALO": "Halozyme Therapeutics, Inc.",
-  "ORCL": "Oracle Corporation",
   "PLCE": "Children's Place Inc",
   "IMPP": "Imperial Petroleum Inc",
   "SGA": "Saga Communications Inc",
@@ -688,7 +699,25 @@
   "ACHR": "Archer Aviation Inc.",
   "FOXA": "Fox Corp",
   "ANNX": "Annexon, Inc.",
-  "QNT": "Quantinuum Inc"
+  "QNT": "Quantinuum Inc",
+  "APO": "Apollo Global Management, Inc.",
+  "EQNR": "Equinor ASA",
+  "BNS": "The Bank of Nova Scotia",
+  "WM": "Waste Management, Inc.",
+  "CM": "Canadian Imperial Bank of Commerce",
+  "PSX": "Phillips 66",
+  "PWR": "Quanta Services Inc",
+  "WMB": "The Williams Companies, Inc.",
+  "GPGI": "GPGI Inc (Nevada)",
+  "USDC": "USData Corp",
+  "STOHF": "Equinor ASA",
+  "BNSPF": "BNSPF",
+  "CCIXF": "CCIXF",
+  "ARW": "Arrow Electronics, Inc",
+  "DTSS": "Datasea Intelligent Technology Ltd",
+  "BRW": "Saba Capital Income & Opportunities Fund",
+  "OWPC": "Isiah Enterprises Inc",
+  "SABA": "Saba Capital Income & Opportunities Fund II"
  },
  "earn": {
   "OCC": {
@@ -2844,22 +2873,76 @@
   }
  },
  "mx": {
-  "t": "2026-12-24T17:53:11+00:00",
+  "t": "2026-12-25T04:16:31+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-24T11:25:31.000000Z",
-     "title": "SK Hynix (SKHY) Commits $10B to AI Chip Fund",
-     "description": "SK hynix Inc (SKHY) reported plans to commit about 13.4 trillion won, roughly $10 billion, to an external fund focused on artificial…",
+     "published_at": "2026-12-25T00:14:35.000000Z",
+     "title": "UBS Group (UBS) Up 0.6%, GF Value Says Overvalued",
+     "description": "UBS Group AG (UBS) shares rose 0.6% to $44.16, extending a 2.9% gain over the past week. The stock still sits 2.2% lower over one month…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9270517/sk-hynix-skhy-commits-10b-to-ai-chip-fund",
+     "url": "https://www.gurufocus.com/news/9271086/ubs-group-ubs-up-06-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "UBSG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.4073
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-24T23:08:18.000000Z",
+     "title": "Novartis (NVS) Jumps 0.8%, GF Score 79/100",
+     "description": "Novartis AG (NVS) shares rose 0.8% to $152.55, extending a 1-week gain of 1.9%, though the stock is down 1.2% over one month. The shares…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271008/novartis-nvs-jumps-08-gf-score-79100",
+     "entities": [
+      {
+       "symbol": "NOVN.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.3436
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-24T23:32:01.000000Z",
+     "title": "Mitsubishi UFJ Financial Group (MUFG) Jumps 0.3%, GF Score 73/100",
+     "description": "Mitsubishi UFJ Financial Group Inc (MUFG) shares rose 0.3% to $19.04, extending a 1-week gain of 1.8% but sitting 2.2% lower over the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271033/mitsubishi-ufj-financial-group-mufg-jumps-03-gf-score-73100",
+     "entities": [
+      {
+       "symbol": "8306.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.243967
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-24T22:52:44.000000Z",
+     "title": "SK hynix (SKHY): A Smart Investment or a Value Trap? An In-Depth Exploration",
+     "description": "Value-focused investors are always on the hunt for stocks that are priced below their intrinsic value. One such stock that merits attention is SK hynix…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9270992/sk-hynix-skhy-a-smart-investment-or-a-value-trap-an-indepth-exploration",
      "entities": [
       {
        "symbol": "000660.KS",
        "type": "equity",
        "country": "kr",
-       "sentiment_score": 0.352675
+       "sentiment_score": 0.152067
       }
      ]
     }
@@ -2867,17 +2950,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-24T01:07:56.000000Z",
-     "title": "SK hynix (SKHY) Up 1.7% and Still Undervalued",
-     "description": "SK hynix Inc (SKHY) shares rose 1.7% to $127.49, though the stock is still down 0.7% over the past week and up 3.9% over the past month.…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9269913/sk-hynix-skhy-up-17-and-still-undervalued",
+     "published_at": "2026-12-24T19:08:17.000000Z",
+     "title": "Markets Rally on US-China Trade Truce as Trump Signals Action on Cuba and Tech Exports",
+     "description": "Global markets reacted positively on Thursday to the announcement that the United States and China have agreed to extend their trade truce for another six",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-on-us-china-trade-truce-as-trump-signals-action-on-cuba-and-tech-exports/76780/",
      "entities": [
       {
        "symbol": "000660.KS",
        "type": "equity",
        "country": "kr",
-       "sentiment_score": 0.191925
+       "sentiment_score": 0.7506
       }
      ]
     }
@@ -2885,101 +2968,287 @@
    [
     "watch",
     {
-     "published_at": "2026-12-23T17:36:43.000000Z",
-     "title": "Metrobank and ICBC Manila Expand Banking Cooperation Between the Philippines and China",
-     "description": "METROPOLITAN Bank & Trust Co. (Metrobank) and Industrial and Commercial Bank of China Limited–Manila Branch (ICBC Manila) have agreed to broaden cooperation across banking services for clients operating between the Philippines and China. The banks formalized the arrangement through a memorandum of u",
-     "source": "chinamoneynetwork.com",
-     "url": "https://www.chinamoneynetwork.com/2026/12/24/metrobank-and-icbc-manila-expand-banking-cooperation-between-the-philippines-and-china",
+     "published_at": "2026-12-25T00:12:34.000000Z",
+     "title": "Sumitomo Mitsui Financial Group (SMFG) Up 0.2%, GF Score 73",
+     "description": "Sumitomo Mitsui Financial Group Inc (SMFG) shares rose 0.2% to $22.14, extending a 1-week gain of 2.4%, though the stock is down 1.5%…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271084/sumitomo-mitsui-financial-group-smfg-up-02-gf-score-73",
      "entities": [
       {
-       "symbol": "3988.HK",
+       "symbol": "8316.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.473967
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-25T00:00:00.000000Z",
+     "title": "Japan's SMBC eyes driver's seat at Yes Bank with 51% holding",
+     "description": "SMFG is seeking to raise its Yes Bank stake above 51%, subject to approvals and an open offer. An investment of up to ₹40,000 crore could support the plan, apart from payments to minority shareholders. SMBC currently owns 24.99% and plans to combine its Indian operations with Yes Bank after establis",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-eyes-drivers-seat-at-yes-bank-with-51-holding/articleshow/137026481.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.69945
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-24T23:17:16.000000Z",
+     "title": "Is HSBC Holdings (HSBC) Overvalued After 0.4% Rally?",
+     "description": "HSBC Holdings PLC (HSBC) shares rose 0.4% to $78.41, extending a 1-week gain of 3.5%. The stock remains down 4.4% over one month, is up…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271017/is-hsbc-holdings-hsbc-overvalued-after-04-rally",
+     "entities": [
+      {
+       "symbol": "0005.HK",
        "type": "equity",
        "country": "hk",
+       "sentiment_score": 0.340267
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T02:34:28.000000Z",
+     "title": "Iraq Stock Market Report",
+     "description": "Advertising Feature Rabee Securities Iraq Stock Exchange (ISX) market report (trading week ending: 24th December 2026. Please click here to view a table of listed companies and their associated ticker codes. Note: ISX will be closed from December 31, 2026, to January 4, 2027, due to the end-of-year ",
+     "source": "iraq-businessnews.com",
+     "url": "https://www.iraq-businessnews.com/2026/12/25/iraq-stock-market-report-582/",
+     "entities": [
+      {
+       "symbol": "MNGPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T02:02:14.000000Z",
+     "title": "Donald Trump announces 100% tariff on anthracite coal imports from January 11, 2027",
+     "description": "Trump imposes 100% tariff on anthracite coal imports, effective January 11, in a bid to bolster US mining and national security.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.23835
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:55:27.000000Z",
+     "title": "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
+     "description": "Bank of India and peers suspend digital banking amid cyberattack attempts; SBI Life reports a security event, highlighting rising cyber threats in India’s banking sector.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts/article71855432.ece",
+     "entities": [
+      {
+       "symbol": "MAHABANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.926
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.8074
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.8074
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:25:24.000000Z",
+     "title": "Bank of Maharashtra Cyber Fraud: What the Numbers Reveal",
+     "description": "",
+     "source": "indian-share-tips.com",
+     "url": "http://www.blogger.com/feeds/1382783653187338072/posts/default/8462783461789397204",
+     "entities": [
+      {
+       "symbol": "MAHABANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5859
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:19:57.000000Z",
+     "title": "CSX (CSX) Up 0.9%, GF Value Says Overvalued",
+     "description": "CSX Corp (CSX) shares rose 0.9% to $49.51, extending a 4.9% gain over the past week. The stock is still down 0.9% over one month, but it…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271157/csx-csx-up-09-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "CXR.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.519909
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:18:01.000000Z",
+     "title": "Equinor (EQNR) Up 0.2%: GF Value $39.85 vs $38.54",
+     "description": "Equinor ASA (EQNR) shares rose 0.2% to $38.54, extending a 1-week gain of 4.8% even as the stock slipped 0.9% over the past month. The…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271155/equinor-eqnr-up-02-gf-value-3985-vs-3854",
+     "entities": [
+      {
+       "symbol": "EQNR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "E1QN34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "STOHF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "EQNR.OL",
+       "type": "equity",
+       "country": "no",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "EQNRO.OL",
+       "type": "equity",
+       "country": "no",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "EQNRN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.7455
+      },
+      {
+       "symbol": "0A7F.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.7455
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:17:00.000000Z",
+     "title": "Williams Companies (WMB) Up 1.3%, GF Value Says Overvalued",
+     "description": "Williams Companies Inc (WMB) shares rose 1.3% to $74.81, extending a rally that has lifted the stock 6.3% over the past week and 14.2%…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271154/williams-companies-wmb-up-13-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "WMB",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": 0.2732
       },
       {
-       "symbol": "1398.HK",
+       "symbol": "W1MB34.SA",
        "type": "equity",
-       "country": "hk",
+       "country": "br",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "WMB.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "0LXB.L",
+       "type": "equity",
+       "country": "gb",
        "sentiment_score": 0.2732
       }
      ]
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-24T14:20:41.000000Z",
-     "title": "SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon",
-     "description": "PFC raises Rs 1,915 crore through 20-year bonds at 8.13%; banks have mobilised Rs 22,000 crore through infrastructure bonds so far in FY27.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-24T14:07:18.000000Z",
-     "title": "CSB Bank detects unauthorised transactions in suspected cyber incident",
-     "description": "The Kerala-based lender temporarily suspended certain digital banking services as a precaution after detecting suspicious transactions, but has since restored the services.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-24T12:57:02.000000Z",
-     "title": "Bank holiday tomorrow, 25 December: SBI, HDFC Bank, ICICI branches shut across India; check when banks will reopen",
-     "description": "Banks across India, including SBI, HDFC Bank and ICICI Bank, will remain closed on 25 December for Christmas. The holiday will be followed by the fourth Saturday and Sunday, with branches scheduled to reopen on 28 December.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holiday-tomorrow-25-december-sbi-hdfc-bank-icici-branches-shut-across-india-check-when-banks-will-reopen-11798116627852.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-24T16:36:42.000000Z",
-     "title": "Will a ‘Santa Claus rally’ give a boost to the stock markets this year? - National",
-     "description": "A  'Santa Claus rally' is typically seen in the five final trading days of the year and the first two of the new year, and could be starting Thursday.",
-     "source": "globalnews.ca",
-     "url": "https://globalnews.ca/news/12205619/santa-claus-rally-2026/",
+     "published_at": "2026-12-25T01:14:02.000000Z",
+     "title": "Is Motorola Solutions (MSI) Overvalued After 0.7% Rally?",
+     "description": "Motorola Solutions Inc (MSI) shares rose 0.7% to $568.70, extending a run that has lifted the stock 2.8% over one week, 7.5% over one…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271151/is-motorola-solutions-msi-overvalued-after-07-rally",
      "entities": [
       {
-       "symbol": "AMD",
+       "symbol": "MSI",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8201
+       "sentiment_score": 0.27258
       },
       {
-       "symbol": "NVDA",
+       "symbol": "M1SI34.SA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8765
+       "country": "br",
+       "sentiment_score": 0.27258
+      },
+      {
+       "symbol": "MSI.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.27258
+      },
+      {
+       "symbol": "MTLA.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.27258
+      },
+      {
+       "symbol": "0K3H.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.27258
       }
      ]
     }
@@ -2987,17 +3256,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-24T16:29:12.000000Z",
-     "title": "West Pharma: A Strong Recovery, With Little Room For Disappointment",
-     "description": "The bull case for West Pharmaceutical Services, Inc.: Q3 organic growth reached 11.9%, and adjusted operating margin rose to 25.3%; revenue guidance rose.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980221-west-pharma-a-strong-recovery-with-little-room-for-disappointment",
+     "published_at": "2026-12-25T01:12:03.000000Z",
+     "title": "Canadian Imperial Bank (CM) Jumps 0.5%, GF Score 78/100",
+     "description": "Canadian Imperial Bank of Commerce (CM) shares rose 0.5% to $105.66, extending a 1-week gain of 3.5%, though the stock is down 0.1% over…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271149/canadian-imperial-bank-cm-jumps-05-gf-score-78100",
      "entities": [
       {
-       "symbol": "WST",
+       "symbol": "0UNI.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5641
+      },
+      {
+       "symbol": "CM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.5641
+      },
+      {
+       "symbol": "CCIXF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5641
+      },
+      {
+       "symbol": "CM.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.5641
       }
      ]
     }
@@ -3005,23 +3292,203 @@
    [
     "discover",
     {
-     "published_at": "2026-12-24T16:27:33.000000Z",
-     "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
-     "description": "Cyberattacks on Indian banks intensify as BoI and CSB Bank report breaches, highlighting urgent security testing and resilience needs in digital banking.",
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+     "published_at": "2026-12-25T01:10:04.000000Z",
+     "title": "Waste Management (WM) Up 1.1%: GF Value $254.46 vs $241.52",
+     "description": "Waste Management Inc (WM) shares rose 1.1% to $241.52, extending a 2.7% gain over the past week. The stock sits within its 52-week range…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271147/waste-management-wm-up-11-gf-value-25446-vs-24152",
      "entities": [
       {
-       "symbol": "SBKFF",
+       "symbol": "WM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.620133
+      },
+      {
+       "symbol": "UWS.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.620133
+      },
+      {
+       "symbol": "WMI.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.620133
+      },
+      {
+       "symbol": "0LTG.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.620133
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:08:04.000000Z",
+     "title": "Too Late to Buy Comcast (CMCSA) After 1.0% Rally?",
+     "description": "Comcast Corp (CMCSA) shares rose 1.0% to $27.36, extending a 7.1% gain over the past week and a 7.8% gain over the past month. The stock…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271145/too-late-to-buy-comcast-cmcsa-after-10-rally",
+     "entities": [
+      {
+       "symbol": "CMCSA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.414118
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:07:05.000000Z",
+     "title": "Bank of Nova Scotia (BNS) Up 0.4%, GF Value Says Overvalued",
+     "description": "Bank of Nova Scotia (BNS) shares rose 0.4% to close at $80.51, extending a 1-week gain of 2.4%. The stock still sits 5.4% below its level…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271144/bank-of-nova-scotia-bns-up-04-gf-value-says-overvalued",
+     "entities": [
+      {
+       "symbol": "BNS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6249
+      },
+      {
+       "symbol": "BNSPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6249
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:06:04.000000Z",
+     "title": "United Parcel Service (UPS) Up 1.0% and Still Undervalued",
+     "description": "United Parcel Service Inc (UPS) shares rose 1.0% to $115.13, extending a rally that has lifted the stock 5.5% over the past week, 3.9%…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271143/united-parcel-service-ups-up-10-and-still-undervalued",
+     "entities": [
+      {
+       "symbol": "UPS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.135867
+      },
+      {
+       "symbol": "UPSS34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.135867
+      },
+      {
+       "symbol": "UPS.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.135867
+      },
+      {
+       "symbol": "UPAB.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.135867
+      },
+      {
+       "symbol": "UPS.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.135867
+      },
+      {
+       "symbol": "0R08.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.135867
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:05:03.000000Z",
+     "title": "Phillips 66 (PSX) Jumps 0.4%, GF Score 64/100",
+     "description": "Phillips 66 (PSX) shares rose 0.4% to $252.81, extending a strong run that has lifted the stock 4.7% over the past week and 6.7% over the…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271142/phillips-66-psx-jumps-04-gf-score-64100",
+     "entities": [
+      {
+       "symbol": "PSX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3973
+      },
+      {
+       "symbol": "PSX.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3973
+      },
+      {
+       "symbol": "PSXD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3973
+      },
+      {
+       "symbol": "PSX.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.3973
+      },
+      {
+       "symbol": "0KHZ.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3973
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T01:00:12.000000Z",
+     "title": "Is Quanta Services (PWR) Overvalued After 0.5% Rally?",
+     "description": "Quanta Services Inc (PWR) shares rose 0.5% to $667.85, extending a strong run that includes a 2.4% gain over the past week, a 13.3% gain…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271137/is-quanta-services-pwr-overvalued-after-05-rally",
+     "entities": [
+      {
+       "symbol": "PWR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.319567
+      },
+      {
+       "symbol": "Q1UA34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.319567
+      },
+      {
+       "symbol": "0KSR.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.319567
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-24",
-  "n": 20
+  "day": "2026-12-25",
+  "n": 8
  }
 }
