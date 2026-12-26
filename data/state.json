@@ -1,111 +1,108 @@
 {
- "updated": "2026-12-25T17:54:22+00:00",
+ "updated": "2026-12-26T04:16:34+00:00",
  "scores": {
-  "SPCX": 7.755,
-  "XIFR": 6.75,
-  "ANT": 5.364,
-  "SKHY": 4.152,
-  "GOOG": 3.892,
-  "ARES": 3.875,
-  "APO": 2.859,
-  "TPC": 1.938,
-  "GD": 1.938,
-  "CLMB": 1.938,
-  "DTSS": 1.938,
-  "LCID": 1.938,
-  "ARW": 1.938,
-  "F": 1.908,
-  "HWM": 1.875,
-  "XMTR": 1.875,
-  "RGTI": 1.875,
-  "DAL": 1.875,
-  "MP": 1.875,
-  "MDCX": 1.875,
-  "RIVN": 1.875,
-  "WULF": 1.875,
-  "SHOP": 1.875,
-  "HIMS": 1.875,
-  "ADSK": 1.875,
-  "WOOF": 1.75,
-  "RJF": 1.736,
-  "SBKFF": 1.437,
-  "RBLX": 1.387,
-  "WM": 1.328,
-  "MRNA": 1.323,
-  "SNDK": 1.191,
-  "SII": 1.179,
-  "CBAUF": 1.121,
-  "CMWAY": 1.121,
-  "AZN": 1.0,
-  "GGAL": 1.0,
-  "MRSH": 1.0,
-  "AGLT": 1.0,
-  "XE": 1.0,
-  "USDC": 0.985,
-  "CATL": 0.985,
-  "APLD": 0.938,
-  "EMN": 0.915,
-  "YOU": 0.906,
-  "BROS": 0.875,
-  "SITM": 0.875,
-  "ROK": 0.875,
-  "SHAK": 0.875,
-  "AVGOP": 0.768,
-  "COMP": 0.75,
-  "SGA": 0.742,
-  "CLSK": 0.5,
-  "BIIB": 0.413,
-  "UPS": 0.388,
-  "EQNR": 0.343,
-  "BNS": 0.328,
-  "CM": 0.321
+  "GOOG": 4.689,
+  "SPCX": 3.877,
+  "ANT": 3.682,
+  "XIFR": 3.375,
+  "SKHY": 3.076,
+  "SBKFF": 2.196,
+  "F": 2.182,
+  "COIN": 2.062,
+  "ARES": 1.938,
+  "MDCX": 1.938,
+  "WOOF": 1.875,
+  "BEN": 1.859,
+  "ENB": 1.743,
+  "TIF": 1.649,
+  "VLO": 1.572,
+  "DHIL": 1.557,
+  "XE": 1.5,
+  "AGLT": 1.5,
+  "GGAL": 1.5,
+  "FIGS": 1.494,
+  "APO": 1.429,
+  "PGRE": 1.417,
+  "CNQ": 1.296,
+  "MAR": 1.226,
+  "STT": 1.0,
+  "VKTX": 1.0,
+  "CMRC": 1.0,
+  "BVNRY": 1.0,
+  "BVNKF": 1.0,
+  "COO": 1.0,
+  "ARW": 0.969,
+  "LCID": 0.969,
+  "CLMB": 0.969,
+  "GD": 0.969,
+  "TPC": 0.969,
+  "DTSS": 0.969,
+  "RIVN": 0.938,
+  "DAL": 0.938,
+  "XMTR": 0.938,
+  "HIMS": 0.938,
+  "HWM": 0.938,
+  "RGTI": 0.938,
+  "ADSK": 0.938,
+  "WULF": 0.938,
+  "MP": 0.938,
+  "SHOP": 0.938,
+  "RJF": 0.868,
+  "RBLX": 0.694,
+  "WM": 0.664,
+  "MRNA": 0.661,
+  "SNDK": 0.596,
+  "SII": 0.59,
+  "CBAUF": 0.56,
+  "CMWAY": 0.56,
+  "MRSH": 0.5,
+  "AZN": 0.5,
+  "CATL": 0.492,
+  "USDC": 0.492,
+  "APLD": 0.469,
+  "EMN": 0.458,
+  "YOU": 0.453,
+  "BROS": 0.438,
+  "SITM": 0.438,
+  "ROK": 0.438,
+  "SHAK": 0.438,
+  "AVGOP": 0.384,
+  "COMP": 0.375,
+  "SGA": 0.371
  },
  "adaptive": [
-  "SPCX",
-  "XIFR",
-  "ANT",
-  "SKHY",
   "GOOG",
-  "ARES",
-  "APO",
-  "TPC",
-  "GD",
-  "CLMB",
-  "DTSS",
-  "LCID",
-  "ARW",
-  "F",
-  "HWM",
-  "XMTR",
-  "RGTI",
-  "DAL",
-  "MP",
-  "MDCX",
-  "RIVN",
-  "WULF",
-  "SHOP",
-  "HIMS",
-  "ADSK",
-  "WOOF",
-  "RJF",
+  "SPCX",
+  "ANT",
+  "XIFR",
+  "SKHY",
   "SBKFF",
-  "RBLX",
-  "WM"
+  "F",
+  "COIN",
+  "ARES",
+  "MDCX",
+  "WOOF",
+  "BEN",
+  "ENB",
+  "TIF",
+  "VLO",
+  "DHIL",
+  "XE",
+  "AGLT",
+  "GGAL",
+  "FIGS",
+  "APO",
+  "PGRE",
+  "CNQ",
+  "MAR",
+  "STT",
+  "VKTX",
+  "CMRC",
+  "BVNRY",
+  "BVNKF",
+  "COO"
  ],
  "names": {
-  "PYPL": "PayPal Holdings, Inc.",
-  "FITBP": "Fifth Third Bancorp",
-  "FITBI": "Fifth Third Bancorp",
-  "FITBO": "Fifth Third Bancorp",
-  "TPC": "Tutor Perini Corporation",
-  "D": "Dominion Energy, Inc.",
-  "MC": "Moelis & Company",
-  "COGT": "Cogent Biosciences, Inc.",
-  "BR": "Broadridge Financial Solutions Inc",
-  "AIM": "AIM ImmunoTech Inc",
-  "WSFS": "WSFS Financial Corporation",
-  "FRSH": "Freshworks Inc.",
-  "SOFI": "SoFi Technologies, Inc.",
   "USB": "U.S. Bancorp",
   "FMCCI": "Federal Home Loan Mortgage Corp",
   "FMCKL": "Federal Home Loan Mortgage Corp",
@@ -692,7 +689,20 @@
   "HWM": "Howmet Aerospace Inc.",
   "HIMS": "Hims & Hers Health, Inc.",
   "WOOF": "Petco Health and Wellness Company Inc",
-  "RBLX": "Roblox Corporation"
+  "RBLX": "Roblox Corporation",
+  "ENB": "Enbridge Inc.",
+  "DHIL": "Diamond Hill Investment Group, LLC",
+  "GGAL": "Grupo Financiero Galicia S.A.",
+  "FIGS": "FIGS, Inc.",
+  "PGRE": "Paramount Group Inc (Maryland)",
+  "CNQ": "Canadian Natural Resources Ltd",
+  "MAR": "Marriott International, Inc.",
+  "STT": "State Street Corporation",
+  "CMRC": "Commerce.com, Inc.",
+  "BVNRY": "Bavarian Nordic A/S",
+  "BVNKF": "Bavarian Nordic A/S",
+  "COO": "The Cooper Companies, Inc.",
+  "NBH": "Neuberger Municipal Fund Inc"
  },
  "earn": {
   "OCC": {
@@ -2848,7 +2858,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-25T17:54:22+00:00",
+  "t": "2026-12-26T04:16:34+00:00",
   "a": [
    [
     "watch",
@@ -2943,6 +2953,24 @@
    [
     "watch",
     {
+     "published_at": "2026-12-25T18:45:11.000000Z",
+     "title": "Lenders look to boost cyber cover amid rising attacks; premiums stay soft",
+     "description": "India's financial sector has reported a sharp increase in cyber incidents in recent weeks, with lenders disclosing suspected breaches and attempted attacks in quick succession",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/news/lenders-look-to-boost-cyber-cover-amid-rising-attacks-premiums-stay-soft-126122500784_1.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4776
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-25T08:12:37.000000Z",
      "title": "Bank Cyberattacks Hit India, Australia: ₹92.54 Crore Taken",
      "description": "Bank of India, CSB Bank and Praemium report cyber incidents after ₹92.54 crore left Bank of Maharashtra accounts; AMP says 4,950 people's data was accessed.",
@@ -2989,18 +3017,174 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-25T07:07:03.000000Z",
-     "title": "Special FDs: Banks offer up to 7.90% interest on 333-777-day deposits",
-     "description": "Compare returns across seven special deposit tenures, with senior citizens earning higher rates at several banks",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/finance/personal-finance/special-fds-banks-offer-up-to-7-90-interest-on-333-777-day-deposits-126122500249_1.html",
+     "published_at": "2026-12-26T03:36:37.000000Z",
+     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+     "description": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit ba",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "AAPL",
        "type": "equity",
-       "country": "in",
+       "country": "us",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T02:59:32.000000Z",
+     "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+     "description": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
+     "entities": [
+      {
+       "symbol": "GOOG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.743
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.743
+      },
+      {
+       "symbol": "ABEA.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.743
+      },
+      {
+       "symbol": "ABEC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.743
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T02:50:00.000000Z",
+     "title": "ClearBridge Large Cap Value Fund Q3 2026 Commentary",
+     "description": "ClearBridge Large Cap Value Fund's Q3 2026 commentary highlights top contributors, detractors, and quality focus. Read the full analysis.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980343-clearbridge-large-cap-value-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "FRK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.8591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T02:19:29.000000Z",
+     "title": "Visa exec sues hotel over losing $100K in jewellery during Fifa World Cup",
+     "description": "Visa executive Emily McCall alleged that Manhattan's JW Marriott Essex House failed to return heirlooms she left in a room safe during a work assignment linked to the 2026 World Cup final",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/visa-exec-sues-hotel-over-losing-100k-in-jewellery-during-fifa-world-cup-126122600026_1.html",
+     "entities": [
+      {
+       "symbol": "MAR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.2263
+      },
+      {
+       "symbol": "V",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4277
+      },
+      {
+       "symbol": "3V64.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4277
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T02:05:00.000000Z",
+     "title": "Diamond Hill Core Plus Bond Fund Q3 2026 Commentary",
+     "description": "Diamond Hill's Core Plus Bond Fund (DHNIX) fell 3.14% in 3Q26, outperforming the Bloomberg US Aggregate Bond Index. Read the full Q3 market review and outlook.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980332-diamond-hill-core-plus-bond-fund-q3-2026-commentary",
+     "entities": [
+      {
+       "symbol": "DHIL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5574
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T01:06:45.000000Z",
+     "title": "China's lab-grown diamond glut threatens global industry as buyers ditch natural stones",
+     "description": "China's manufacturers have expanded lab-grown diamond output, while domestic consumers increasingly choose these stones over natural diamonds. The resulting supply glut has pushed lab-grown prices far below natural stones and weakened demand for mined diamonds. Chinese diamond demand remains about h",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/international/business/chinas-lab-grown-diamond-glut-threatens-global-industry-as-buyers-ditch-natural-stones/articleshow/137051269.cms",
+     "entities": [
+      {
+       "symbol": "TIF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6486
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T23:19:10.000000Z",
+     "title": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access",
+     "description": "Residents of Sao Paulo are lining up before dawn, racing across Brazil’s biggest city and turning to volunteer-run WhatsApp groups to find vaccines as mpox fears slam into New Year’s celebrations and preparations for Carnival, the world-famous festival that draws millions of revelers each year.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/carnival-in-brazil-faces-mpox-threat-amid-gaps-in-vaccine-access-11798240751054.html",
+     "entities": [
+      {
+       "symbol": "BVNRY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BVNKF",
+       "type": "equity",
+       "country": "us",
        "sentiment_score": 0
       }
      ]
@@ -3009,23 +3193,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T17:04:40.000000Z",
-     "title": "Micron: Don't Believe The Pricing Projections",
-     "description": "The bull case for Micron Technology, Inc.: a model projects $135 billion in FY2027 free cash flow, while TrendForce got 2 of 8 pricing forecasts right.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980323-micron-dont-believe-the-pricing-projections",
+     "published_at": "2026-12-25T21:47:33.000000Z",
+     "title": "An Astonishing Christmas Prediction From Legend Richard Russell",
+     "description": "An Astonishing Christmas Prediction From Legend Richard Russell\n\nHere is an astonishing Christmas prediction from legend Richard Russell.\n\nDecember 25 (King Wor...",
+     "source": "kingworldnews.com",
+     "url": "https://kingworldnews.com/an-astonishing-christmas-prediction-from-legend-richard-russell-2/",
      "entities": [
       {
-       "symbol": "MUTC34.SA",
+       "symbol": "BRKB.BA",
        "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.3612
+       "country": "ar",
+       "sentiment_score": 0.5994
       },
       {
-       "symbol": "MU",
+       "symbol": "BRKBD.BA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3612
+       "country": "ar",
+       "sentiment_score": 0.5994
+      },
+      {
+       "symbol": "BRKBB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.5994
       }
      ]
     }
@@ -3033,17 +3223,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T16:13:38.000000Z",
-     "title": "Roblox: The Real Money Is In Game Discovery",
-     "description": "The bull case for Roblox: cheaper AI game creation could boost discovery; a model assumes 25% annual bookings growth and a 22% free cash flow margin.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980314-roblox-real-money-is-in-game-discovery",
+     "published_at": "2026-12-25T20:44:35.000000Z",
+     "title": "Ford sued over Bronco Sport carbon monoxide deaths after 704K recall",
+     "description": "Families of two Ohio college students filed federal wrongful-death suits against Ford after a 2021 Bronco Sport recall tied to 704,152 SUVs and a 2027 fix timeline.",
+     "source": "foxbusiness.com",
+     "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
      "entities": [
       {
-       "symbol": "RBLX",
+       "symbol": "F",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.386767
+       "sentiment_score": -0.228067
+      },
+      {
+       "symbol": "F.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": -0.228067
+      },
+      {
+       "symbol": "FMC1.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.228067
+      },
+      {
+       "symbol": "F.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.228067
       }
      ]
     }
@@ -3051,23 +3259,167 @@
    [
     "discover",
     {
-     "published_at": "2026-12-25T15:51:00.000000Z",
-     "title": "How to Protect Your Money From Hacking, Fraud, Theft & Cyberattacks",
-     "description": "As AI cyberattacks have been in the news more often, you may be wondering whether your money is safe. That[...]",
-     "source": "looniedoctor.ca",
-     "url": "https://www.looniedoctor.ca/2026/12/25/how-to-protect-your-investment-accounts/",
+     "published_at": "2026-12-25T20:10:33.000000Z",
+     "title": "(COIN) Coinbase Loses $86M in Deposit Flaw Exploit",
+     "description": "Coinbase Global Inc. (NASDAQ: COIN) disclosed that a vulnerability in its deposit processing system was exploited, resulting in the theft…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9271282/coin-coinbase-loses-86m-in-deposit-flaw-exploit",
      "entities": [
       {
-       "symbol": "MSFT.MI",
+       "symbol": "COIN",
        "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.42845
+       "country": "us",
+       "sentiment_score": 0.061975
+      },
+      {
+       "symbol": "1QZ.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.5753
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T19:22:51.000000Z",
+     "title": "Harry Potter HBO Series Cost: Inside the $2 Billion Bet",
+     "description": "HBO's Harry Potter series costs about $25 million an episode and nearly $2 billion in all. What J.K. Rowling gets, and how many subscribers it needs.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/harry-potter-hbo-series-cost-jk-rowling-pay-skydance-stock/",
+     "entities": [
+      {
+       "symbol": "PGRE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4169
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T19:00:17.000000Z",
+     "title": "Types of Crude Oil: Light, Heavy, Sweet, Sour and Prices",
+     "description": "The types of crude oil by API gravity and sulfur, where each line is drawn, what heavy and light crude cost in September 2026, and the grades named.",
+     "source": "equedia.com",
+     "url": "https://equedia.com/types-of-crude-oil",
+     "entities": [
+      {
+       "symbol": "VLO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5719
+      },
+      {
+       "symbol": "CNQ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "ENB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.743
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T18:45:11.000000Z",
+     "title": "Lenders look to boost cyber cover amid rising attacks; premiums stay soft",
+     "description": "India's financial sector has reported a sharp increase in cyber incidents in recent weeks, with lenders disclosing suspected breaches and attempted attacks in quick succession",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/news/lenders-look-to-boost-cyber-cover-amid-rising-attacks-premiums-stay-soft-126122500784_1.html",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.4776
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4776
+      },
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4776
+      },
+      {
+       "symbol": "MAHABANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.6597
+      },
+      {
+       "symbol": "PSB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5859
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4776
+      },
+      {
+       "symbol": "PSB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5859
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T18:35:56.000000Z",
+     "title": "Million‑Dollar Moves People Make Now",
+     "description": "Hitting the $1 million mark is a major achievement, but it’s only the beginning of smart wealth management. To keep that money working for you, it’s crucial",
+     "source": "investedwallet.com",
+     "url": "https://investedwallet.com/15-crucial-financial-moves-to-make-26-dec/",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.1027
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-25T18:23:29.000000Z",
+     "title": "The true spirit of Christmas in Kolkata",
+     "description": "Kolkata observes Christmas through cake traditions that have continued since colonialism ended across generations. These cakes contain raisins, currants, sultanas, figs, peels and cashews, while most versions contain no alcohol. Residents visit bakeries before Burra Din, continuing to queue despite ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/india/the-true-spirit-of-christmas-in-kolkata/articleshow/137047970.cms",
+     "entities": [
+      {
+       "symbol": "FIGS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4939
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-25",
-  "n": 20
+  "day": "2026-12-26",
+  "n": 8
  }
 }
