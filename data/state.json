@@ -1,57 +1,49 @@
 {
- "updated": "2026-12-27T11:11:10+00:00",
+ "updated": "2026-12-27T17:28:48+00:00",
  "scores": {
-  "COIN": 3.89,
-  "ANT": 2.48,
-  "RNSDF": 1.822,
-  "SKHY": 1.692,
-  "CDW": 1.5,
-  "GTX": 1.5,
-  "PAYX": 1.5,
-  "FCX": 1.5,
-  "RNLSY": 1.298,
-  "MCO": 1.202,
-  "AMN": 1.148,
-  "BEN": 1.046,
-  "NGLOY": 1.026,
-  "SBKFF": 1.0,
-  "AHS": 1.0,
-  "F": 0.949,
-  "CMRC": 0.938,
-  "SHCAF": 0.926,
-  "CLCGY": 0.913,
-  "GOOG": 0.668,
-  "OUST": 0.663,
-  "TBBC": 0.659,
-  "MFBP": 0.659,
-  "FRBA": 0.547,
-  "MZDAF": 0.538,
-  "MZDAY": 0.538,
-  "BE": 0.518,
-  "AZZ": 0.51,
-  "RDY": 0.473,
-  "XE": 0.469,
-  "AGLT": 0.469,
-  "GGAL": 0.469,
-  "COO": 0.438,
-  "AATD": 0.375,
-  "NYT": 0.375
+  "SKHY": 2.846,
+  "COIN": 1.945,
+  "SBKFF": 1.882,
+  "PAYX": 1.75,
+  "FCX": 1.75,
+  "CDW": 1.75,
+  "GTX": 1.75,
+  "ALL": 1.612,
+  "ASTS": 1.304,
+  "ANT": 1.24,
+  "RNSDF": 0.911,
+  "RNLSY": 0.649,
+  "MCO": 0.601,
+  "AMN": 0.574,
+  "BEN": 0.523,
+  "NGLOY": 0.513,
+  "AHS": 0.5,
+  "F": 0.474,
+  "CMRC": 0.469,
+  "SHCAF": 0.463,
+  "CLCGY": 0.457,
+  "GOOG": 0.334,
+  "OUST": 0.332,
+  "TBBC": 0.33,
+  "MFBP": 0.33
  },
  "adaptive": [
-  "COIN",
-  "ANT",
-  "RNSDF",
   "SKHY",
-  "CDW",
-  "GTX",
+  "COIN",
+  "SBKFF",
   "PAYX",
   "FCX",
+  "CDW",
+  "GTX",
+  "ALL",
+  "ASTS",
+  "ANT",
+  "RNSDF",
   "RNLSY",
   "MCO",
   "AMN",
   "BEN",
   "NGLOY",
-  "SBKFF",
   "AHS",
   "F",
   "CMRC",
@@ -60,17 +52,9 @@
   "GOOG",
   "OUST",
   "TBBC",
-  "MFBP",
-  "FRBA",
-  "MZDAF",
-  "MZDAY",
-  "BE",
-  "AZZ",
-  "RDY",
-  "XE"
+  "MFBP"
  ],
  "names": {
-  "MOVE": "Corvex Inc",
   "RLNDF": "RoyaLand Company Ltd",
   "OWL": "Blue Owl Capital Inc.",
   "HFBL": "Home Federal Bancorp Inc of Louisiana",
@@ -669,7 +653,8 @@
   "CDW": "CDW Corporation",
   "MCO": "Moody's Corporation",
   "AMN": "AMN Healthcare Services, Inc.",
-  "AHS": "AHS"
+  "AHS": "AHS",
+  "ALL": "The Allstate Corporation"
  },
  "earn": {
   "OCC": {
@@ -2825,11 +2810,65 @@
   }
  },
  "mx": {
-  "t": "2026-12-27T11:11:10+00:00",
+  "t": "2026-12-27T17:28:48+00:00",
   "a": [
    [
     "watch",
     {
+     "published_at": "2026-12-27T12:16:31.000000Z",
+     "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+     "description": "The race to be the leader in the next-generation memory chips just got more intense.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html",
+     "entities": [
+      {
+       "symbol": "000660.KS",
+       "type": "equity",
+       "country": "kr",
+       "sentiment_score": 0.099675
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-27T15:16:47.000000Z",
+     "title": "Japan's SMFG set to acquire controlling stake in YES Bank in ₹74,000 crore deal, board meeting on December 30",
+     "description": "Japan's SMFG is preparing to acquire a controlling stake in YES Bank in a  ₹74,000 crore deal. Here's how the proposed acquisition could affect depositors, borrowers and minority shareholders.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/japans-smfg-set-to-acquire-controlling-stake-in-yes-bank-in-74-000-crore-deal-board-meeting-on-december-30-11798383376446.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8816
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-27T12:00:32.000000Z",
+     "title": "Japan's SMFG set to acquire India's Yes Bank in Rs 74,000 crore deal",
+     "description": "SMBC plans to raise its Yes Bank stake above 51 per cent in a reported transaction. The proposed transaction is valued above 1.3 trillion yen and requires regulatory approvals, including clearance from India's Reserve Bank. SMBC currently holds 24.99 per cent and would make an open offer to minority",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8934
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
      "published_at": "2026-12-27T08:10:51.000000Z",
      "title": "AI-driven cyberattacks in India cut across sectors in 2026",
      "description": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.",
@@ -2846,121 +2885,19 @@
     }
    ],
    [
-    "watch",
-    {
-     "published_at": "2026-12-26T17:35:19.000000Z",
-     "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-     "description": "PRISM rose 17.1% and Fibe gained 11.8%, while 49 of the 74 new-age tech stocks fell this week in a rangd of 0.02% and 10.31%",
-     "source": "inc42.com",
-     "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-     "entities": [
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-26T16:25:16.000000Z",
-     "title": "Indian stock market 2026: Best and worst stocks, sectors and Nifty returns",
-     "description": "Which stocks made money in 2026? A study of 732 Indian stocks reveals multibaggers, biggest losers, sector winners, valuation trends and lessons for 2027.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/portfolio/big-story/indian-stock-market-2026-nifty-50-returns-best-worst-performing-stocks-sectors-multibaggers/article71852120.ece",
-     "entities": [
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6705
-      },
-      {
-       "symbol": "RELIANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6705
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.68065
-      }
-     ]
-    }
-   ],
-   [
     "discover",
     {
-     "published_at": "2026-12-27T10:35:13.000000Z",
-     "title": "CoreHealth Review 2026: Pricing, Pros & Cons",
-     "description": "CoreHealth review: quote-based pricing, 3 plans. Best for employers that want a managed program with little admin work. Updated Dec 2026.",
-     "source": "leadchangegroup.com",
-     "url": "https://leadchangegroup.com/software/corehealth/",
-     "entities": [
-      {
-       "symbol": "CRBK.V",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.53752
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T10:06:00.000000Z",
-     "title": "China to Japan: Hackers widen cyberattacks across Asia over holiday weekend",
-     "description": "Hackers targeted Chinese payment institutions, Japanese government services and South Korean organisations over the holiday weekend",
+     "published_at": "2026-12-27T17:02:07.000000Z",
+     "title": "How RBI's regulations and policies reshaped the banking landscape in 2026",
+     "description": "The RBI widened the scope of the Business Correspondent Banking and Transaction framework, which will help people at the \nbottom of the pyramid access a wider range of banking services",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html",
+     "url": "https://www.business-standard.com/finance/news/how-rbi-s-regulations-and-policies-reshaped-the-banking-landscape-in-2026-126122700752_1.html",
      "entities": [
-      {
-       "symbol": "COIN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.8555
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T08:10:51.000000Z",
-     "title": "AI-driven cyberattacks in India cut across sectors in 2026",
-     "description": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5423
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
       {
        "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": -0.3818
       }
      ]
     }
@@ -2968,59 +2905,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T07:44:21.000000Z",
-     "title": "From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds",
-     "description": "Indian pharma aims for innovation-led growth in 2027, moving beyond generics through complex therapies, biosimilars, CDMOs, and stronger global positioning.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/from-generics-to-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/article71861410.ece",
+     "published_at": "2026-12-27T16:59:53.000000Z",
+     "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+     "description": "Geoffrey Hinton says humanity could soon face a large-scale crisis as AI models become smarter and more efficient.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
      "entities": [
       {
-       "symbol": "SUNPHARMA-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6808
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T07:14:08.000000Z",
-     "title": "Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on",
-     "description": "Nifty bulls face a challenging start to 2027 as historical January weakness, fading FII buying and rising bearish derivatives bets cloud sentiment. Geojit Investments' Anand James outlines crucial support and resistance levels, assesses banking and IT stocks, identifies ICICI Bank as a stronger tech",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/expert-view/niftys-january-curse-anand-james-on-why-bulls-should-be-cautious-and-2-stocks-to-bet-on/articleshow/137077094.cms",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.111367
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:58:25.000000Z",
-     "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
-     "description": "Anthropic closed at a record $157.05, worth more than Meta on 15% of its sales. Up 47.5% in December; bull $165, bear $137.85; unlock on 5 January.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/",
-     "entities": [
-      {
-       "symbol": "SPGI",
+       "symbol": "ALL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.5693
+       "sentiment_score": 0.6124
       },
       {
-       "symbol": "NVDA",
+       "symbol": "A1TT34.SA",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.7845
+       "country": "br",
+       "sentiment_score": 0.6124
       }
      ]
     }
@@ -3028,191 +2929,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T06:57:46.000000Z",
-     "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
-     "description": "SpaceX stock closed at $155.15, up 12.5% in December and 14.9% above its $135 IPO price. Bull $159.90, bear $146.95 for the last four sessions.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
-     "entities": [
-      {
-       "symbol": "SPGI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.20095
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.538
-      },
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:48:56.000000Z",
-     "title": "Pharma industry eyes high-value leap in 2027 amid global headwinds",
-     "description": "The transition marks an effort to move beyond India's traditional strength in affordable generics and establish the country as a global hub for pharmaceutical research",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/industry/news/pharma-industry-eyes-high-value-leap-in-2027-amid-global-headwinds-126122700174_1.html",
-     "entities": [
-      {
-       "symbol": "SUNPHARMA-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6808
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:45:00.000000Z",
-     "title": "AMN Healthcare Services: After +100% Share Price Run Over 1 Year, Downgrade To Hold",
-     "description": "AMN Healthcare Services' 3Q26 revenue rose 13% to $717 million, but gross margin was at the guidance's low end, excluding a $51 million reserve adjustment.",
+     "published_at": "2026-12-27T16:30:00.000000Z",
+     "title": "AST SpaceMobile: This Is Not A Golden Buying Opportunity",
+     "description": "The bear case on AST SpaceMobile: its 26x forward EV-to-revenue valuation sits alongside free cash flow expected to stay negative through 2030.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980440-amn-healthcare-services-downgrade-to-hold-after-plus-100-percent-share-price-run",
+     "url": "https://seekingalpha.com/article/4980455-ast-spacemobile-this-is-not-a-golden-buying-opportunity",
      "entities": [
       {
-       "symbol": "AMN",
+       "symbol": "ASTS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.148
-      },
-      {
-       "symbol": "AHS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:44:26.000000Z",
-     "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
-     "description": "The accused, Shruti and Mayur Bafna, will be produced before a court later in the day and the police will seek their custody for seven days for further probe",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/india-news/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids-126122700175_1.html",
-     "entities": [
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.39225
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:10:42.000000Z",
-     "title": "COIN: Coinbase Hack Exploits Deposit Flaw, Drains Funds",
-     "description": "Coinbase Global Inc. (NASDAQ: COIN) confirmed that hackers stole funds from the cryptocurrency exchange by exploiting a flaw in its…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9272783/coin-coinbase-hack-exploits-deposit-flaw-drains-funds",
-     "entities": [
-      {
-       "symbol": "COIN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.034382
-      },
-      {
-       "symbol": "1QZ.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.5719
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T06:06:41.000000Z",
-     "title": "Business events",
-     "description": "JANUARY 13 — Massy Holdings Ltd annual general meeting at 10 a.m. at the Hyatt Regency Trinidad, Port of Spain, and by live webcast. JANUARY 14 — Tropical Battery Company Ltd publishes its delayed audited financial statements for the year ended September 30, 2026. FEBRUARY 25 — Guardian Holdings Ltd",
-     "source": "jamaica-gleaner.com",
-     "url": "https://jamaica-gleaner.com/article/business/20261227/business-events",
-     "entities": [
-      {
-       "symbol": "JSE.JO",
-       "type": "equity",
-       "country": "za",
-       "sentiment_score": -0.2263
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T04:25:00.000000Z",
-     "title": "China's F-35B, Or The Discount Version? Mystery Stealth Jet Sparks A Guessing Game",
-     "description": "A blurry stealth jet over Guizhou has everyone asking if China reverse-engineered built its own F-35B. The patent offered as proof is for a plane with two engines. This one appears to have one.",
-     "source": "zerohedge.com",
-     "url": "https://www.zerohedge.com/markets/chinas-f-35b-or-discount-version-mystery-stealth-jet-sparks-guessing-game",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.8512
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T04:17:07.000000Z",
-     "title": "SC upheld EC's power to conduct SIR, dealt with many politically sensitive cases in 2026",
-     "description": "The Supreme Court dealt with several politically sensitive and landmark cases in 2026, ruling on issues ranging from voter roll revisions and judicial appointments to food labelling, workers' rights and religious freedom.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/india/sc-upheld-ecs-power-to-conduct-sir-dealt-with-many-politically-sensitive-cases-in-2026/articleshow/137074794.cms",
-     "entities": [
-      {
-       "symbol": "RELIANCEPP.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3478
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T04:08:32.000000Z",
-     "title": "EUSA: Broadening Beyond Mega Cap Tech Likely To Continue In 2027",
-     "description": "The bull case for EUSA: it offers broad sector exposure and gained about 9% over the past year; the Roundhill Magnificent Seven ETF was slightly down.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980427-eusa-broadening-beyond-mega-cap-tech-likely-to-continue-in-2027",
-     "entities": [
-      {
-       "symbol": "MCO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
+       "sentiment_score": 0.30405
       }
      ]
     }
    ]
   ],
   "day": "2026-12-27",
-  "n": 16
+  "n": 20
  }
 }
