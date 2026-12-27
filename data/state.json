@@ -1,77 +1,75 @@
 {
- "updated": "2026-12-27T04:16:52+00:00",
+ "updated": "2026-12-27T11:11:10+00:00",
  "scores": {
-  "RNSDF": 3.644,
-  "ANT": 2.96,
-  "RNLSY": 2.596,
-  "BEN": 2.092,
-  "NGLOY": 2.052,
-  "F": 1.897,
-  "CMRC": 1.875,
-  "SHCAF": 1.852,
-  "CLCGY": 1.827,
-  "SKHY": 1.385,
-  "GOOG": 1.337,
-  "OUST": 1.326,
-  "TBBC": 1.318,
-  "MFBP": 1.318,
-  "FRBA": 1.094,
-  "MZDAY": 1.077,
-  "MZDAF": 1.077,
-  "BE": 1.036,
-  "AZZ": 1.02,
-  "GTX": 1.0,
-  "FCX": 1.0,
-  "CDW": 1.0,
-  "PAYX": 1.0,
-  "RDY": 0.947,
-  "AGLT": 0.938,
-  "GGAL": 0.938,
-  "XE": 0.938,
-  "COO": 0.875,
-  "AATD": 0.75,
-  "NYT": 0.75,
-  "SPCX": 0.484,
-  "WOOF": 0.484,
-  "XIFR": 0.422,
-  "VKTX": 0.375
+  "COIN": 3.89,
+  "ANT": 2.48,
+  "RNSDF": 1.822,
+  "SKHY": 1.692,
+  "CDW": 1.5,
+  "GTX": 1.5,
+  "PAYX": 1.5,
+  "FCX": 1.5,
+  "RNLSY": 1.298,
+  "MCO": 1.202,
+  "AMN": 1.148,
+  "BEN": 1.046,
+  "NGLOY": 1.026,
+  "SBKFF": 1.0,
+  "AHS": 1.0,
+  "F": 0.949,
+  "CMRC": 0.938,
+  "SHCAF": 0.926,
+  "CLCGY": 0.913,
+  "GOOG": 0.668,
+  "OUST": 0.663,
+  "TBBC": 0.659,
+  "MFBP": 0.659,
+  "FRBA": 0.547,
+  "MZDAF": 0.538,
+  "MZDAY": 0.538,
+  "BE": 0.518,
+  "AZZ": 0.51,
+  "RDY": 0.473,
+  "XE": 0.469,
+  "AGLT": 0.469,
+  "GGAL": 0.469,
+  "COO": 0.438,
+  "AATD": 0.375,
+  "NYT": 0.375
  },
  "adaptive": [
-  "RNSDF",
+  "COIN",
   "ANT",
+  "RNSDF",
+  "SKHY",
+  "CDW",
+  "GTX",
+  "PAYX",
+  "FCX",
   "RNLSY",
+  "MCO",
+  "AMN",
   "BEN",
   "NGLOY",
+  "SBKFF",
+  "AHS",
   "F",
   "CMRC",
   "SHCAF",
   "CLCGY",
-  "SKHY",
   "GOOG",
   "OUST",
   "TBBC",
   "MFBP",
   "FRBA",
-  "MZDAY",
   "MZDAF",
+  "MZDAY",
   "BE",
   "AZZ",
-  "GTX",
-  "FCX",
-  "CDW",
-  "PAYX",
   "RDY",
-  "AGLT",
-  "GGAL",
-  "XE",
-  "COO",
-  "AATD",
-  "NYT"
+  "XE"
  ],
  "names": {
-  "RIVN": "Rivian Automotive, Inc.",
-  "NRIX": "Nurix Therapeutics, Inc.",
-  "DRK": "Darkhorse Technologies Inc",
   "MOVE": "Corvex Inc",
   "RLNDF": "RoyaLand Company Ltd",
   "OWL": "Blue Owl Capital Inc.",
@@ -668,7 +666,10 @@
   "MZDAF": "Mazda Motor Corporation",
   "GTX": "Garrett Motion Inc.",
   "FCX": "Freeport-McMoRan Inc",
-  "CDW": "CDW Corporation"
+  "CDW": "CDW Corporation",
+  "MCO": "Moody's Corporation",
+  "AMN": "AMN Healthcare Services, Inc.",
+  "AHS": "AHS"
  },
  "earn": {
   "OCC": {
@@ -2824,8 +2825,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-27T04:16:52+00:00",
+  "t": "2026-12-27T11:11:10+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-27T08:10:51.000000Z",
+     "title": "AI-driven cyberattacks in India cut across sectors in 2026",
+     "description": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2875,61 +2894,73 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-26T14:19:19.000000Z",
-     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
-     "description": "Security trackers have found no established evidence linking these episodes to a single coordinated attack, the fallout has already been steep",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html",
+     "published_at": "2026-12-27T10:35:13.000000Z",
+     "title": "CoreHealth Review 2026: Pricing, Pros & Cons",
+     "description": "CoreHealth review: quote-based pricing, 3 plans. Best for employers that want a managed program with little admin work. Updated Dec 2026.",
+     "source": "leadchangegroup.com",
+     "url": "https://leadchangegroup.com/software/corehealth/",
+     "entities": [
+      {
+       "symbol": "CRBK.V",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.53752
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T10:06:00.000000Z",
+     "title": "China to Japan: Hackers widen cyberattacks across Asia over holiday weekend",
+     "description": "Hackers targeted Chinese payment institutions, Japanese government services and South Korean organisations over the holiday weekend",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html",
+     "entities": [
+      {
+       "symbol": "COIN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.8555
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T08:10:51.000000Z",
+     "title": "AI-driven cyberattacks in India cut across sectors in 2026",
+     "description": "Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.5193
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T03:05:00.000000Z",
-     "title": "BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary",
-     "description": "BrandywineGLOBAL Flexible Bond Fund (LFLIX, LFLAX) Q3 2026 commentary: rates, credit, and emerging markets review. Read the full outlook now.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980426-brandywineglobal-flexible-bond-fund-q3-2026-commentary",
-     "entities": [
-      {
-       "symbol": "BEN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
+       "sentiment_score": 0
       },
       {
-       "symbol": "FRK.DE",
+       "symbol": "MAHABANK.NS",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-27T02:47:10.000000Z",
-     "title": "Thousands protest against Israel's Eisenkot government as tensions rise",
-     "description": "TThe demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Pa",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/thousands-protest-against-israel-s-eisenkot-government-as-tensions-rise-126122700049_1.html",
-     "entities": [
+       "country": "in",
+       "sentiment_score": -0.5423
+      },
       {
-       "symbol": "OUST",
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.32595
+       "sentiment_score": 0
       }
      ]
     }
@@ -2937,17 +2968,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T02:39:50.000000Z",
-     "title": "Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January",
-     "description": "Banks across India will operate for four working days between December 28 and 31 before several cities observe New Year holidays on January 1, 2027. Check the complete city-wise bank holiday schedule for December and January.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html",
+     "published_at": "2026-12-27T07:44:21.000000Z",
+     "title": "From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds",
+     "description": "Indian pharma aims for innovation-led growth in 2027, moving beyond generics through complex therapies, biosimilars, CDMOs, and stronger global positioning.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/from-generics-to-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/article71861410.ece",
+     "entities": [
+      {
+       "symbol": "SUNPHARMA-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6808
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T07:14:08.000000Z",
+     "title": "Nifty's January curse: Anand James on why bulls should be cautious and 2 stocks to bet on",
+     "description": "Nifty bulls face a challenging start to 2027 as historical January weakness, fading FII buying and rising bearish derivatives bets cloud sentiment. Geojit Investments' Anand James outlines crucial support and resistance levels, assesses banking and IT stocks, identifies ICICI Bank as a stronger tech",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/expert-view/niftys-january-curse-anand-james-on-why-bulls-should-be-cautious-and-2-stocks-to-bet-on/articleshow/137077094.cms",
      "entities": [
       {
        "symbol": "HDB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.3818
+       "sentiment_score": 0.111367
       }
      ]
     }
@@ -2955,77 +3004,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T01:33:20.000000Z",
-     "title": "MDJ's Market Predictions 2027",
-     "description": "Kyle breaks down his economic and market predictions for 2027",
-     "source": "milliondollarjourney.com",
-     "url": "https://milliondollarjourney.com/market-predictions-2027.htm",
+     "published_at": "2026-12-27T06:58:25.000000Z",
+     "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
+     "description": "Anthropic closed at a record $157.05, worth more than Meta on 15% of its sales. Up 47.5% in December; bull $165, bear $137.85; unlock on 5 January.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/",
      "entities": [
       {
-       "symbol": "MSFT.MI",
+       "symbol": "SPGI",
        "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.20448
+       "country": "us",
+       "sentiment_score": 0.5693
       },
       {
-       "symbol": "NVDA.MI",
+       "symbol": "NVDA",
        "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.05229
-      },
-      {
-       "symbol": "ATD-B.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.8316
-      },
-      {
-       "symbol": "ATD-A.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.8316
-      },
-      {
-       "symbol": "T.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.5423
-      },
-      {
-       "symbol": "TRP.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.7759
-      },
-      {
-       "symbol": "IFC.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.7506
-      },
-      {
-       "symbol": "ENB.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.8344
-      },
-      {
-       "symbol": "ENB-PFV.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.8344
-      },
-      {
-       "symbol": "FTS.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.8344
-      },
-      {
-       "symbol": "SHOP.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": -0.0109
+       "country": "us",
+       "sentiment_score": 0.7845
       }
      ]
     }
@@ -3033,35 +3028,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T01:00:00.000000Z",
-     "title": "What We’re Reading (Week Ending 27 December 2026) : The Good Investors %",
-     "description": "The Good Investors What We’re Reading (Week Ending 27 December 2026) What We're Reading :",
-     "source": "thegoodinvestors.sg",
-     "url": "https://www.thegoodinvestors.sg/what-were-reading-week-ending-27-december-2026/",
+     "published_at": "2026-12-27T06:57:46.000000Z",
+     "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
+     "description": "SpaceX stock closed at $155.15, up 12.5% in December and 14.9% above its $135 IPO price. Bull $159.90, bear $146.95 for the last four sessions.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
      "entities": [
       {
-       "symbol": "SHCAF",
+       "symbol": "SPGI",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8519
+       "sentiment_score": 0.20095
       },
       {
-       "symbol": "MFBP",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3182
+       "sentiment_score": 0.538
       },
       {
-       "symbol": "TBBC",
+       "symbol": "TSLA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3182
-      },
-      {
-       "symbol": "CLCGY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8268
+       "sentiment_score": -0.0772
       }
      ]
     }
@@ -3069,41 +3058,59 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T00:47:07.000000Z",
-     "title": "Now, Jio Payments Bank Hit By ₹3.6 Cr Cyber Fraud: Report",
-     "description": "Amid a surge in AI-led cyberattacks, Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr.",
-     "source": "inc42.com",
-     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+     "published_at": "2026-12-27T06:48:56.000000Z",
+     "title": "Pharma industry eyes high-value leap in 2027 amid global headwinds",
+     "description": "The transition marks an effort to move beyond India's traditional strength in affordable generics and establish the country as a global hub for pharmaceutical research",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/industry/news/pharma-industry-eyes-high-value-leap-in-2027-amid-global-headwinds-126122700174_1.html",
+     "entities": [
+      {
+       "symbol": "SUNPHARMA-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6808
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T06:45:00.000000Z",
+     "title": "AMN Healthcare Services: After +100% Share Price Run Over 1 Year, Downgrade To Hold",
+     "description": "AMN Healthcare Services' 3Q26 revenue rose 13% to $717 million, but gross margin was at the guidance's low end, excluding a $51 million reserve adjustment.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980440-amn-healthcare-services-downgrade-to-hold-after-plus-100-percent-share-price-run",
+     "entities": [
+      {
+       "symbol": "AMN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.148
+      },
+      {
+       "symbol": "AHS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T06:44:26.000000Z",
+     "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
+     "description": "The accused, Shruti and Mayur Bafna, will be produced before a court later in the day and the police will seek their custody for seven days for further probe",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/india-news/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids-126122700175_1.html",
      "entities": [
       {
        "symbol": "MAHABANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.886
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5423
-      },
-      {
-       "symbol": "PSB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4019
-      },
-      {
-       "symbol": "PSB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4019
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5423
+       "sentiment_score": -0.39225
       }
      ]
     }
@@ -3111,83 +3118,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T23:50:33.000000Z",
-     "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
-     "description": "A GuruFocus review of market data showed that Apple Inc. (AAPL) and Berkshire Hathaway (BRK.B) have held up better than the broader chip…",
+     "published_at": "2026-12-27T06:10:42.000000Z",
+     "title": "COIN: Coinbase Hack Exploits Deposit Flaw, Drains Funds",
+     "description": "Coinbase Global Inc. (NASDAQ: COIN) confirmed that hackers stole funds from the cryptocurrency exchange by exploiting a flaw in its…",
      "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9272772/aapl-brkb-rise-as-chip-stocks-slump",
+     "url": "https://www.gurufocus.com/news/9272783/coin-coinbase-hack-exploits-deposit-flaw-drains-funds",
      "entities": [
       {
-       "symbol": "AAPL.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "AAPL",
+       "symbol": "COIN",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.48735
+       "sentiment_score": 0.034382
       },
       {
-       "symbol": "AAPL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "AAPLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "BRKB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5986
-      },
-      {
-       "symbol": "BRKBD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5986
-      },
-      {
-       "symbol": "AAPLC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "BRKBB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.5986
-      },
-      {
-       "symbol": "AAPLCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "AAPL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "AAPL.NE",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.48735
-      },
-      {
-       "symbol": "APC.DE",
+       "symbol": "1QZ.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.48735
+       "sentiment_score": -0.5719
       }
      ]
     }
@@ -3195,17 +3142,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T22:31:27.000000Z",
-     "title": "NGLOY: Chile Keeps Anglo American's Los Bronces Mine Shut",
-     "description": "Chile's mining minister, Daniel Mas, said that Anglo American (NGLOY) is still far from winning approval to restart its Los Bronces…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9272769/ngloy-chile-keeps-anglo-americans-los-bronces-mine-shut",
+     "published_at": "2026-12-27T06:06:41.000000Z",
+     "title": "Business events",
+     "description": "JANUARY 13 — Massy Holdings Ltd annual general meeting at 10 a.m. at the Hyatt Regency Trinidad, Port of Spain, and by live webcast. JANUARY 14 — Tropical Battery Company Ltd publishes its delayed audited financial statements for the year ended September 30, 2026. FEBRUARY 25 — Guardian Holdings Ltd",
+     "source": "jamaica-gleaner.com",
+     "url": "https://jamaica-gleaner.com/article/business/20261227/business-events",
      "entities": [
       {
-       "symbol": "NGLOY",
+       "symbol": "JSE.JO",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.05225
+       "country": "za",
+       "sentiment_score": -0.2263
       }
      ]
     }
@@ -3213,17 +3160,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T22:08:18.000000Z",
-     "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
-     "description": "Nvidia (NVDA) continues to serve as the market's primary AI bellwether, but recent months have introduced unprecedented uncertainty. The stock has faced",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-sector-volatility-nvidia-and-alphabet-navigate-regulatory-hurdles-and-strategic-shifts/76839/",
+     "published_at": "2026-12-27T04:25:00.000000Z",
+     "title": "China's F-35B, Or The Discount Version? Mystery Stealth Jet Sparks A Guessing Game",
+     "description": "A blurry stealth jet over Guizhou has everyone asking if China reverse-engineered built its own F-35B. The patent offered as proof is for a plane with two engines. This one appears to have one.",
+     "source": "zerohedge.com",
+     "url": "https://www.zerohedge.com/markets/chinas-f-35b-or-discount-version-mystery-stealth-jet-sparks-guessing-game",
      "entities": [
       {
-       "symbol": "GOOGL",
+       "symbol": "MSCL.SN",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.29266
+       "country": "cl",
+       "sentiment_score": -0.8512
       }
      ]
     }
@@ -3231,203 +3178,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T21:16:15.000000Z",
-     "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
-     "description": "Ford Motor Company's cost savings must lift earnings and cash flow; Model e losses persist, and Cologne production closure could require up to $1.6 billion in cash.",
+     "published_at": "2026-12-27T04:17:07.000000Z",
+     "title": "SC upheld EC's power to conduct SIR, dealt with many politically sensitive cases in 2026",
+     "description": "The Supreme Court dealt with several politically sensitive and landmark cases in 2026, ruling on issues ranging from voter roll revisions and judicial appointments to food labelling, workers' rights and religious freedom.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/news/india/sc-upheld-ecs-power-to-conduct-sir-dealt-with-many-politically-sensitive-cases-in-2026/articleshow/137074794.cms",
+     "entities": [
+      {
+       "symbol": "RELIANCEPP.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.3478
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T04:08:32.000000Z",
+     "title": "EUSA: Broadening Beyond Mega Cap Tech Likely To Continue In 2027",
+     "description": "The bull case for EUSA: it offers broad sector exposure and gained about 9% over the past year; the Roundhill Magnificent Seven ETF was slightly down.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral",
+     "url": "https://seekingalpha.com/article/4980427-eusa-broadening-beyond-mega-cap-tech-likely-to-continue-in-2027",
      "entities": [
       {
-       "symbol": "F",
+       "symbol": "MCO",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6249
-      },
-      {
-       "symbol": "FMC1.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.6249
-      },
-      {
-       "symbol": "F.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.6249
-      },
-      {
-       "symbol": "F.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.6249
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T18:55:35.000000Z",
-     "title": "RNSDF Recalls 2,200 Alpine A390 EVs Over Engine Fire Risk",
-     "description": "Renault (RNSDF) told owners of about 2,200 Alpine A390 electric vehicles to stop driving them because of a risk of engine fire. For…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9272765/rnsdf-recalls-2200-alpine-a390-evs-over-engine-fire-risk",
-     "entities": [
-      {
-       "symbol": "RNL.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.090883
-      },
-      {
-       "symbol": "RNO.PA",
-       "type": "equity",
-       "country": "fr",
-       "sentiment_score": 0.090883
-      },
-      {
-       "symbol": "RNLSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.090883
-      },
-      {
-       "symbol": "RNSDF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.138518
-      },
-      {
-       "symbol": "RNO.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.090883
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T18:05:09.000000Z",
-     "title": "Mazda Explores Alternative Southeast Asian Sea Routes Amid Chinese Port Congestion – Thailand Business News",
-     "description": "Mazda Diverts Maritime Logistics Toward Southeast Asian Hubs Amid Chinese Port Congestion Shifting Maritime Corridors and Regional Capacity Constraints Japanese",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/347897-mazda-explores-alternative-southeast-asian-sea-routes-amid-chinese-port-congestion",
-     "entities": [
-      {
-       "symbol": "MZDAY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0772
-      },
-      {
-       "symbol": "MZDAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.0772
-      },
-      {
-       "symbol": "7261.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": -0.0772
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T18:04:19.000000Z",
-     "title": "Renault issues global recall of 2,200 Alpine EVs over overheating risk",
-     "description": "Alpine is developing an electric version of the A110, a project that is proving more difficult than initially expected, and the electric sports crossover A390 hasn't been selling well",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/renault-issues-global-recall-of-2-200-alpine-evs-over-overheating-risk-126122600897_1.html",
-     "entities": [
-      {
-       "symbol": "RNL.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.505275
-      },
-      {
-       "symbol": "RNO.PA",
-       "type": "equity",
-       "country": "fr",
-       "sentiment_score": -0.505275
-      },
-      {
-       "symbol": "RNLSY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.505275
-      },
-      {
-       "symbol": "RNSDF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.505275
-      },
-      {
-       "symbol": "RNO.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": -0.505275
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T17:57:42.000000Z",
-     "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
-     "description": "DRDO has asked a Bharat Forge-led consortium to form a special purpose vehicle for India's  ₹15,000 crore AMCA project. The group will develop five prototypes of the country's planned fifth-generation stealth fighter.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
-     "entities": [
-      {
-       "symbol": "HAL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      },
-      {
-       "symbol": "HAL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T17:42:18.000000Z",
-     "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-     "description": "Ambuja Cements faces over ₹102 crore GST demands and penalties, plans to appeal, with potential ITC irregularities for FY 2022-23.",
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
-     "entities": [
-      {
-       "symbol": "AMBUJACEM.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.111
-      },
-      {
-       "symbol": "AMBUJACEM.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.111
+       "sentiment_score": 0.2023
       }
      ]
     }
    ]
   ],
   "day": "2026-12-27",
-  "n": 8
+  "n": 16
  }
 }
