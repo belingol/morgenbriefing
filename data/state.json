@@ -1,86 +1,74 @@
 {
- "updated": "2026-12-26T16:57:31+00:00",
+ "updated": "2026-12-27T04:16:52+00:00",
  "scores": {
-  "ANT": 3.921,
-  "GOOG": 2.673,
-  "FRBA": 2.188,
-  "BE": 2.071,
-  "AZZ": 2.039,
-  "RDY": 1.893,
-  "XE": 1.875,
-  "AGLT": 1.875,
-  "GGAL": 1.875,
-  "COO": 1.75,
-  "CMRC": 1.75,
-  "NYT": 1.5,
-  "AATD": 1.5,
-  "SPCX": 0.969,
-  "WOOF": 0.969,
-  "XIFR": 0.844,
-  "SKHY": 0.769,
-  "VKTX": 0.75,
-  "SBKFF": 0.549,
-  "F": 0.545,
-  "COIN": 0.515,
-  "MDCX": 0.484,
-  "ARES": 0.484,
-  "BEN": 0.465,
-  "ENB": 0.436,
-  "TIF": 0.412,
-  "VLO": 0.393,
-  "DHIL": 0.389,
-  "FIGS": 0.373,
-  "APO": 0.357,
-  "PGRE": 0.354,
-  "CNQ": 0.324,
-  "MAR": 0.306
+  "RNSDF": 3.644,
+  "ANT": 2.96,
+  "RNLSY": 2.596,
+  "BEN": 2.092,
+  "NGLOY": 2.052,
+  "F": 1.897,
+  "CMRC": 1.875,
+  "SHCAF": 1.852,
+  "CLCGY": 1.827,
+  "SKHY": 1.385,
+  "GOOG": 1.337,
+  "OUST": 1.326,
+  "TBBC": 1.318,
+  "MFBP": 1.318,
+  "FRBA": 1.094,
+  "MZDAY": 1.077,
+  "MZDAF": 1.077,
+  "BE": 1.036,
+  "AZZ": 1.02,
+  "GTX": 1.0,
+  "FCX": 1.0,
+  "CDW": 1.0,
+  "PAYX": 1.0,
+  "RDY": 0.947,
+  "AGLT": 0.938,
+  "GGAL": 0.938,
+  "XE": 0.938,
+  "COO": 0.875,
+  "AATD": 0.75,
+  "NYT": 0.75,
+  "SPCX": 0.484,
+  "WOOF": 0.484,
+  "XIFR": 0.422,
+  "VKTX": 0.375
  },
  "adaptive": [
+  "RNSDF",
   "ANT",
+  "RNLSY",
+  "BEN",
+  "NGLOY",
+  "F",
+  "CMRC",
+  "SHCAF",
+  "CLCGY",
+  "SKHY",
   "GOOG",
+  "OUST",
+  "TBBC",
+  "MFBP",
   "FRBA",
+  "MZDAY",
+  "MZDAF",
   "BE",
   "AZZ",
+  "GTX",
+  "FCX",
+  "CDW",
+  "PAYX",
   "RDY",
-  "XE",
   "AGLT",
   "GGAL",
+  "XE",
   "COO",
-  "CMRC",
-  "NYT",
   "AATD",
-  "SPCX",
-  "WOOF",
-  "XIFR",
-  "SKHY",
-  "VKTX",
-  "SBKFF",
-  "F",
-  "COIN",
-  "MDCX",
-  "ARES",
-  "BEN",
-  "ENB",
-  "TIF",
-  "VLO",
-  "DHIL",
-  "FIGS",
-  "APO"
+  "NYT"
  ],
  "names": {
-  "HEI": "HEICO Corporation",
-  "TTC": "The Toro Company",
-  "NDSN": "Nordson Corporation",
-  "WOR": "Worthington Enterprises, Inc.",
-  "LHX": "L3Harris Technologies, Inc.",
-  "FISV": "Fiserv Inc",
-  "FSLY": "Fastly, Inc.",
-  "NNWWF": "North West Company Inc",
-  "CIGI": "Colliers International Group Inc",
-  "NTRS": "Northern Trust Corporation",
-  "KMI": "Kinder Morgan, Inc.",
-  "FNV": "Franco-Nevada Corp",
-  "UNM": "Unum Group",
   "RIVN": "Rivian Automotive, Inc.",
   "NRIX": "Nurix Therapeutics, Inc.",
   "DRK": "Darkhorse Technologies Inc",
@@ -667,7 +655,20 @@
   "FRBA": "FIRST BANK (Hamilton)",
   "AZZ": "AZZ Inc",
   "RDY": "Dr. Reddy's Laboratories Limited",
-  "AATD": "AATD"
+  "AATD": "AATD",
+  "RNSDF": "Renault SA",
+  "RNLSY": "Renault SA",
+  "NGLOY": "Anglo American PLC",
+  "SHCAF": "Sharp Corp",
+  "CLCGY": "Clicks Group Limited",
+  "OUST": "Ouster, Inc.",
+  "TBBC": "Triad Business Bank",
+  "MFBP": "Optus Financial Corp",
+  "MZDAY": "Mazda Motor Corporation",
+  "MZDAF": "Mazda Motor Corporation",
+  "GTX": "Garrett Motion Inc.",
+  "FCX": "Freeport-McMoRan Inc",
+  "CDW": "CDW Corporation"
  },
  "earn": {
   "OCC": {
@@ -2823,22 +2824,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-26T10:59:39+00:00",
+  "t": "2026-12-27T04:16:52+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-25T11:00:12.000000Z",
-     "title": "ETF Activity: QQQ Leads, IVV Sold on Dec. 23",
-     "description": "ETF activity was positive on Wednesday, Dec. 23, with 365 ETFs reporting and a net estimated flow of $4.30 billion. QQQ drew an estimated $1.91 billion…",
-     "source": "gurufocus.com",
-     "url": "https://www.gurufocus.com/news/9271178/etf-activity-qqq-leads-ivv-sold-on-dec-23",
+     "published_at": "2026-12-26T17:35:19.000000Z",
+     "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+     "description": "PRISM rose 17.1% and Fibe gained 11.8%, while 49 of the 74 new-age tech stocks fell this week in a rangd of 0.02% and 10.31%",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.34
+       "country": "in",
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -2846,53 +2847,47 @@
    [
     "watch",
     {
-     "published_at": "2026-12-26T05:30:24.000000Z",
-     "title": "Multiple banks report cyberattack incidents in December 2026: Know your rights and what you can do in emergency cases",
-     "description": "December 2026 cyber incidents disrupted Indian banks and prompted investigations. Bank of India paused transfers, SBI reported customer records had surfaced, and CSB Bank disclosed unauthorised account transactions. Kotak suspended services after cloud activity; Bank of Maharashtra flagged corporate",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms",
+     "published_at": "2026-12-26T16:25:16.000000Z",
+     "title": "Indian stock market 2026: Best and worst stocks, sectors and Nifty returns",
+     "description": "Which stocks made money in 2026? A study of 732 Indian stocks reveals multibaggers, biggest losers, sector winners, valuation trends and lessons for 2027.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/portfolio/big-story/indian-stock-market-2026-nifty-50-returns-best-worst-performing-stocks-sectors-multibaggers/article71852120.ece",
+     "entities": [
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.68065
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-26T14:19:19.000000Z",
+     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
+     "description": "Security trackers have found no established evidence linking these episodes to a single coordinated attack, the fallout has already been steep",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3769
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-26T04:00:34.000000Z",
-     "title": "Why India's latest banking reform falls short of meaningful change",
-     "description": "The new banking reform Bill falls short of deeper PSU privatisation, raising concerns over efficiency and returns on public investment.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/opinion/columns/why-india-s-latest-banking-reform-falls-short-of-meaningful-change-126122500863_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4391
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-26T03:36:37.000000Z",
-     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-     "description": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit ba",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-     "entities": [
-      {
-       "symbol": "9984.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.10994
+       "sentiment_score": -0.5193
       }
      ]
     }
@@ -2900,17 +2895,137 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T09:59:02.000000Z",
-     "title": "Carmakers are breaking up with their rear badges",
-     "description": "We reviewed the backend of 319 vehicles and found nearly half feature prominent wordmarking. The traditional badge is also disappearing.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/carmakers-are-breaking-up-with-their-rear-badges-2026-12",
+     "published_at": "2026-12-27T03:05:00.000000Z",
+     "title": "BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary",
+     "description": "BrandywineGLOBAL Flexible Bond Fund (LFLIX, LFLAX) Q3 2026 commentary: rates, credit, and emerging markets review. Read the full outlook now.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980426-brandywineglobal-flexible-bond-fund-q3-2026-commentary",
      "entities": [
       {
-       "symbol": "VOW3.MI",
+       "symbol": "BEN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "FRK.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.8591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T02:47:10.000000Z",
+     "title": "Thousands protest against Israel's Eisenkot government as tensions rise",
+     "description": "TThe demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Pa",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/thousands-protest-against-israel-s-eisenkot-government-as-tensions-rise-126122700049_1.html",
+     "entities": [
+      {
+       "symbol": "OUST",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.32595
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T02:39:50.000000Z",
+     "title": "Bank holidays this week: SBI, HDFC Bank, ICICI wil be closed on these days from 28 December to 3 January",
+     "description": "Banks across India will operate for four working days between December 28 and 31 before several cities observe New Year holidays on January 1, 2027. Check the complete city-wise bank holiday schedule for December and January.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-bank-icici-wil-be-closed-on-these-days-from-28-december-to-3-january-check-details-11798338604257.html",
+     "entities": [
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T01:33:20.000000Z",
+     "title": "MDJ's Market Predictions 2027",
+     "description": "Kyle breaks down his economic and market predictions for 2027",
+     "source": "milliondollarjourney.com",
+     "url": "https://milliondollarjourney.com/market-predictions-2027.htm",
+     "entities": [
+      {
+       "symbol": "MSFT.MI",
        "type": "equity",
        "country": "it",
-       "sentiment_score": -0.25
+       "sentiment_score": 0.20448
+      },
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.05229
+      },
+      {
+       "symbol": "ATD-B.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "ATD-A.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.8316
+      },
+      {
+       "symbol": "T.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.5423
+      },
+      {
+       "symbol": "TRP.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.7759
+      },
+      {
+       "symbol": "IFC.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.7506
+      },
+      {
+       "symbol": "ENB.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.8344
+      },
+      {
+       "symbol": "ENB-PFV.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.8344
+      },
+      {
+       "symbol": "FTS.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.8344
+      },
+      {
+       "symbol": "SHOP.TO",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.0109
       }
      ]
     }
@@ -2918,17 +3033,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T09:15:28.000000Z",
-     "title": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here",
-     "description": "During the investigation, Pune police found that an auto-rickshaw driver in the city was allegedly offered money in exchange for access to his bank account, according to a report.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html",
+     "published_at": "2026-12-27T01:00:00.000000Z",
+     "title": "What We’re Reading (Week Ending 27 December 2026) : The Good Investors %",
+     "description": "The Good Investors What We’re Reading (Week Ending 27 December 2026) What We're Reading :",
+     "source": "thegoodinvestors.sg",
+     "url": "https://www.thegoodinvestors.sg/what-were-reading-week-ending-27-december-2026/",
+     "entities": [
+      {
+       "symbol": "SHCAF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8519
+      },
+      {
+       "symbol": "MFBP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "TBBC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "CLCGY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8268
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-27T00:47:07.000000Z",
+     "title": "Now, Jio Payments Bank Hit By ₹3.6 Cr Cyber Fraud: Report",
+     "description": "Amid a surge in AI-led cyberattacks, Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr.",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
      "entities": [
       {
        "symbol": "MAHABANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.53145
+       "sentiment_score": -0.886
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5423
+      },
+      {
+       "symbol": "PSB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4019
+      },
+      {
+       "symbol": "PSB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.4019
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.5423
       }
      ]
     }
@@ -2936,29 +3111,83 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T09:04:44.000000Z",
-     "title": "Warren Buffett Leaves $160 Billion for Charity in His Children’s Hands",
-     "description": "Warren Buffett's will leaves a Berkshire Hathaway stake worth about $160 billion to a family foundation, with his three children directing it to charity.",
-     "source": "investitin.com",
-     "url": "https://investitin.com/warren-buffett-leaves-160-billion-for-charity-in-his-childrens-hands/",
+     "published_at": "2026-12-26T23:50:33.000000Z",
+     "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
+     "description": "A GuruFocus review of market data showed that Apple Inc. (AAPL) and Berkshire Hathaway (BRK.B) have held up better than the broader chip…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9272772/aapl-brkb-rise-as-chip-stocks-slump",
      "entities": [
+      {
+       "symbol": "AAPL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "AAPL.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "AAPLD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.48735
+      },
       {
        "symbol": "BRKB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.2732
+       "sentiment_score": 0.5986
       },
       {
        "symbol": "BRKBD.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.2732
+       "sentiment_score": 0.5986
+      },
+      {
+       "symbol": "AAPLC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.48735
       },
       {
        "symbol": "BRKBB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.2732
+       "sentiment_score": 0.5986
+      },
+      {
+       "symbol": "AAPLCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "AAPL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "AAPL.NE",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.48735
+      },
+      {
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.48735
       }
      ]
     }
@@ -2966,17 +3195,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T08:56:53.000000Z",
-     "title": "AZZ: My View Of Whether The Good Times Last",
-     "description": "AZZ is rated a Hold, as it benefits from secular tailwinds in grid modernization, electrification, and infrastructure investment.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980369-azz-my-view-of-whether-good-times-last",
+     "published_at": "2026-12-26T22:31:27.000000Z",
+     "title": "NGLOY: Chile Keeps Anglo American's Los Bronces Mine Shut",
+     "description": "Chile's mining minister, Daniel Mas, said that Anglo American (NGLOY) is still far from winning approval to restart its Los Bronces…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9272769/ngloy-chile-keeps-anglo-americans-los-bronces-mine-shut",
      "entities": [
       {
-       "symbol": "AZZ",
+       "symbol": "NGLOY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.359033
+       "sentiment_score": 0.05225
       }
      ]
     }
@@ -2984,17 +3213,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T08:42:58.000000Z",
-     "title": "8th Pay Commission: Motilal Oswal estimates ₹2.8 lakh crore fiscal cost; Budget 2027 may offer clarity on pay revision",
-     "description": "Motilal Oswal estimates that the 8th Pay Commission could raise government salaries and pensions, with a fiscal cost of  ₹2.4-2.8 lakh crore under its different fitment factor scenarios. It expects a broad pay-revision announcement in the Union Budget 2027.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-motilal-oswal-estimates-2-8-lakh-crore-fiscal-cost-budget-2027-may-offer-clarity-on-pay-revision-11798270513965.html",
+     "published_at": "2026-12-26T22:08:18.000000Z",
+     "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
+     "description": "Nvidia (NVDA) continues to serve as the market's primary AI bellwether, but recent months have introduced unprecedented uncertainty. The stock has faced",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-sector-volatility-nvidia-and-alphabet-navigate-regulatory-hurdles-and-strategic-shifts/76839/",
      "entities": [
       {
-       "symbol": "AXISBANK-BL.NS",
+       "symbol": "GOOGL",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5859
+       "country": "us",
+       "sentiment_score": 0.29266
       }
      ]
     }
@@ -3002,41 +3231,149 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T08:37:18.000000Z",
-     "title": "How to Choose a Personal Loan: Compare Interest, EMI, Fees and Foreclosure Terms",
-     "description": "Need funds urgently? A personal loan can help, but the price alone shouldn't decide it. Monthly instalments, fees and early repayment rules matter too. An offer that looks affordable upfront can cost",
+     "published_at": "2026-12-26T21:16:15.000000Z",
+     "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
+     "description": "Ford Motor Company's cost savings must lift earnings and cash flow; Model e losses persist, and Cologne production closure could require up to $1.6 billion in cash.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral",
+     "entities": [
+      {
+       "symbol": "F",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6249
+      },
+      {
+       "symbol": "FMC1.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.6249
+      },
+      {
+       "symbol": "F.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.6249
+      },
+      {
+       "symbol": "F.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": 0.6249
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T18:55:35.000000Z",
+     "title": "RNSDF Recalls 2,200 Alpine A390 EVs Over Engine Fire Risk",
+     "description": "Renault (RNSDF) told owners of about 2,200 Alpine A390 electric vehicles to stop driving them because of a risk of engine fire. For…",
+     "source": "gurufocus.com",
+     "url": "https://www.gurufocus.com/news/9272765/rnsdf-recalls-2200-alpine-a390-evs-over-engine-fire-risk",
+     "entities": [
+      {
+       "symbol": "RNL.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.090883
+      },
+      {
+       "symbol": "RNO.PA",
+       "type": "equity",
+       "country": "fr",
+       "sentiment_score": 0.090883
+      },
+      {
+       "symbol": "RNLSY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.090883
+      },
+      {
+       "symbol": "RNSDF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.138518
+      },
+      {
+       "symbol": "RNO.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.090883
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T18:05:09.000000Z",
+     "title": "Mazda Explores Alternative Southeast Asian Sea Routes Amid Chinese Port Congestion – Thailand Business News",
+     "description": "Mazda Diverts Maritime Logistics Toward Southeast Asian Hubs Amid Chinese Port Congestion Shifting Maritime Corridors and Regional Capacity Constraints Japanese",
+     "source": "thailand-business-news.com",
+     "url": "https://www.thailand-business-news.com/news/347897-mazda-explores-alternative-southeast-asian-sea-routes-amid-chinese-port-congestion",
+     "entities": [
+      {
+       "symbol": "MZDAY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0772
+      },
+      {
+       "symbol": "MZDAF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0772
+      },
+      {
+       "symbol": "7261.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": -0.0772
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-26T18:04:19.000000Z",
+     "title": "Renault issues global recall of 2,200 Alpine EVs over overheating risk",
+     "description": "Alpine is developing an electric version of the A110, a project that is proving more difficult than initially expected, and the electric sports crossover A390 hasn't been selling well",
      "source": "business-standard.com",
-     "url": "https://www.business-standard.com/content/specials/how-to-choose-a-personal-loan-compare-interest-emi-fees-and-foreclosure-terms-126121900986_1.html",
+     "url": "https://www.business-standard.com/world-news/renault-issues-global-recall-of-2-200-alpine-evs-over-overheating-risk-126122600897_1.html",
      "entities": [
       {
-       "symbol": "FRBA",
+       "symbol": "RNL.DE",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.45855
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T08:18:32.000000Z",
-     "title": "Bloom Energy: Faster To Power, Easier To Permit",
-     "description": "Bloom Energy is a Buy, as data centers pivot to on-site power, with roughly 60% sales growth projected for 2027 at today's 117x EV/EBIT.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980365-bloom-energy-faster-to-power-easier-to-permit",
-     "entities": [
-      {
-       "symbol": "BE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.38075
+       "country": "de",
+       "sentiment_score": -0.505275
       },
       {
-       "symbol": "0A4L.L",
+       "symbol": "RNO.PA",
        "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.38075
+       "country": "fr",
+       "sentiment_score": -0.505275
+      },
+      {
+       "symbol": "RNLSY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.505275
+      },
+      {
+       "symbol": "RNSDF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.505275
+      },
+      {
+       "symbol": "RNO.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": -0.505275
       }
      ]
     }
@@ -3044,23 +3381,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T07:57:20.000000Z",
-     "title": "Who is Anupam Kumar? Why KFC and Pizza Hut India operator Devyani International CFO resigned, and what's next",
-     "description": "Devyani International said in a regulatory filing that Kumar will cease to be the company's CFO and key managerial personnel with effect from the close of business hours on January 8, 2027.",
+     "published_at": "2026-12-26T17:57:42.000000Z",
+     "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
+     "description": "DRDO has asked a Bharat Forge-led consortium to form a special purpose vehicle for India's  ₹15,000 crore AMCA project. The group will develop five prototypes of the country's planned fifth-generation stealth fighter.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/people/who-is-anupam-kumar-why-kfc-and-pizza-hut-india-operator-devyani-international-cfo-resigned-and-whats-next-11798270899906.html",
+     "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
      "entities": [
       {
-       "symbol": "DEVYANI.NS",
+       "symbol": "HAL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.25
+       "sentiment_score": 0.5859
       },
       {
-       "symbol": "DEVYANI.BO",
+       "symbol": "HAL.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.25
+       "sentiment_score": 0.5859
       }
      ]
     }
@@ -3068,209 +3405,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-26T07:29:20.000000Z",
-     "title": "Listed REITs vs real estate mutual funds explained: Key differences, 2026 returns and which investment came out on top",
-     "description": "Listed REITs offer rental-linked income and potential capital appreciation, while real estate mutual funds provide exposure to REITs and property stocks. Their one-year returns varied across individual REITs and real estate funds, reflecting differences in their underlying investments.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/listed-reits-vs-real-estate-mutual-funds-explained-key-differences-2026-returns-and-which-investment-came-out-on-top-11798263815808.html",
+     "published_at": "2026-12-26T17:42:18.000000Z",
+     "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+     "description": "Ambuja Cements faces over ₹102 crore GST demands and penalties, plans to appeal, with potential ITC irregularities for FY 2022-23.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
      "entities": [
       {
-       "symbol": "BANKINDIA.NS",
+       "symbol": "AMBUJACEM.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4939
+       "sentiment_score": 0.111
       },
       {
-       "symbol": "DLF.NS",
+       "symbol": "AMBUJACEM.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "PRESTIGE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "DLF-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "DLF.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "EMBASSY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.872
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "MINDSPACE.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.872
-      },
-      {
-       "symbol": "PRESTIGE.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T07:28:11.000000Z",
-     "title": "Who is Erez Israeli? Meet Dr. Reddy’s CEO who is stepping down after nearly nine years; here's why he resigned",
-     "description": "Dr. Reddy’s Laboratories CEO Erez Israeli has resigned and will step down on March 31, 2027, after nearly nine years with the company. G V Prasad will oversee the leadership transition as the pharmaceutical major begins its search for a successor.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/people/who-is-erez-israeli-meet-dr-reddy-s-ceo-who-is-stepping-down-after-nearly-nine-years-heres-why-he-resigned-11798269512043.html",
-     "entities": [
-      {
-       "symbol": "RDY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2625
-      },
-      {
-       "symbol": "DRREDDY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2625
-      },
-      {
-       "symbol": "DRREDDY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2625
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T07:16:33.000000Z",
-     "title": "F&O Talk: 25,600 is the immediate resistance for Nifty, says Sudeep Shah; gives 5 stocks for final week of 2026",
-     "description": "Stocks slid Thursday: Sensex dropped 786 points and Nifty 246 as rate concerns, fading momentum and macro pressures tempered outlook, Sudeep Shah said. He flagged cautious near-term prospects, with Nifty support at 25,000, resistance near 25,550 and Sensex support around 81,200. Foreign investors so",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/expert-view/fo-talk-25600-is-the-immediate-resistance-for-nifty-says-sudeep-shah-gives-5-stocks-for-final-week-of-2026/articleshow/137056116.cms",
-     "entities": [
-      {
-       "symbol": "ADANIPOWER.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T06:58:03.000000Z",
-     "title": "Nvidia Stock $141.83: Chip Bill Deadline Falls on 1 January",
-     "description": "Nvidia closed at $141.83 on Christmas Eve, flat on the week after an S&P rating cut and the SpaceX report. Bull $145.93, bear $133.61; Trump must act on the chip bill by 1 Jan.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.093213
-      },
-      {
-       "symbol": "NYT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SPGI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.467725
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T06:57:53.000000Z",
-     "title": "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday",
-     "description": "The Dow closed at 50,539.15 on Christmas Eve, up 5.15% in 2026 and 7% below its August record. Bull 51,257, bear 49,575; Fed minutes 30 Dec, chip bill deadline 1 Jan.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/dow-jones-50539-saturday-week-ahead-four-sessions-left-fed-minutes-wednesday-bull-51257-bear-49575/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.0258
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T06:56:28.000000Z",
-     "title": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
-     "description": "SpiceJet crisis: The directive to vacate the office space applies only to some AAI-operated airports, not to airports operated under the public-private partnership model. Here's all you need to know.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-vacate-office-space-at-some-airports-what-we-know-so-far-11798266986202.html",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.345314
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-26T05:46:27.000000Z",
-     "title": "Karur Vysya Bank briefly suspends services on mobile banking app; restores later",
-     "description": "Karur Vysya Bank briefly suspended its DLite mobile banking app as a precaution after detecting suspicious activity originating from certain IP addresses. The lender said the identified IPs were blocked, services have been restored and no further suspicious activity has been detected.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html",
-     "entities": [
-      {
-       "symbol": "KARURVYSYA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "KARURVYSYA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
+       "sentiment_score": 0.111
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-26",
-  "n": 16
+  "day": "2026-12-27",
+  "n": 8
  }
 }
