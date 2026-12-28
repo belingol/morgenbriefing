@@ -1,69 +1,73 @@
 {
- "updated": "2026-12-28T04:17:07+00:00",
+ "updated": "2026-12-28T11:16:42+00:00",
  "scores": {
-  "ANT": 3.62,
-  "SBKFF": 3.343,
-  "SKHY": 2.423,
-  "CTBK": 1.853,
-  "GKPRF": 1.605,
-  "NSRGF": 1.128,
-  "DRI": 1.0,
-  "SPCX": 1.0,
-  "SYY": 1.0,
-  "PFGC": 1.0,
-  "WULF": 1.0,
-  "AIFC": 1.0,
-  "KDP": 1.0,
-  "APLD": 1.0,
-  "IREN": 1.0,
-  "COIN": 0.973,
-  "PAYX": 0.875,
-  "GTX": 0.875,
-  "FCX": 0.875,
-  "CDW": 0.875,
-  "ALL": 0.806,
-  "ASTS": 0.652,
-  "RNSDF": 0.456,
-  "RNLSY": 0.325,
-  "MCO": 0.3
+  "ANT": 4.81,
+  "SBKFF": 3.093,
+  "SKHY": 2.212,
+  "BEN": 1.859,
+  "AIFC": 1.5,
+  "WULF": 1.5,
+  "APLD": 1.5,
+  "SPCX": 1.5,
+  "IREN": 1.5,
+  "SMFNF": 1.491,
+  "PLAN": 1.418,
+  "FMCKL": 1.382,
+  "FMCCI": 1.382,
+  "FMCC": 1.382,
+  "EGHT": 1.366,
+  "PRMY": 1.238,
+  "OTTR": 1.159,
+  "SCBFY": 1.103,
+  "SCBFF": 1.103,
+  "CTBK": 0.926,
+  "GKPRF": 0.802,
+  "NSRGF": 0.564,
+  "SYY": 0.5,
+  "DRI": 0.5,
+  "KDP": 0.5,
+  "PFGC": 0.5,
+  "COIN": 0.486,
+  "CDW": 0.438,
+  "FCX": 0.438,
+  "GTX": 0.438,
+  "PAYX": 0.438,
+  "ALL": 0.403,
+  "ASTS": 0.326
  },
  "adaptive": [
   "ANT",
   "SBKFF",
   "SKHY",
+  "BEN",
+  "AIFC",
+  "WULF",
+  "APLD",
+  "SPCX",
+  "IREN",
+  "SMFNF",
+  "PLAN",
+  "FMCKL",
+  "FMCCI",
+  "FMCC",
+  "EGHT",
+  "PRMY",
+  "OTTR",
+  "SCBFY",
+  "SCBFF",
   "CTBK",
   "GKPRF",
   "NSRGF",
-  "DRI",
-  "SPCX",
   "SYY",
-  "PFGC",
-  "WULF",
-  "AIFC",
+  "DRI",
   "KDP",
-  "APLD",
-  "IREN",
+  "PFGC",
   "COIN",
-  "PAYX",
-  "GTX",
-  "FCX",
   "CDW",
-  "ALL",
-  "ASTS",
-  "RNSDF",
-  "RNLSY",
-  "MCO"
+  "FCX",
+  "GTX"
  ],
  "names": {
-  "MORN": "Morningstar, Inc.",
-  "NKE": "NIKE, Inc.",
-  "JBL": "Jabil Inc.",
-  "ABM": "ABM Industries Inc",
-  "MLKN": "MillerKnoll, Inc.",
-  "CULP": "Culp Inc",
-  "LAKE": "Lakeland Industries Inc",
-  "FCEL": "Fuelcell Energy Inc",
-  "MITK": "Mitek Systems Inc",
   "DLHC": "DLH Holdings Corp",
   "KMTS": "Kestra Medical Technologies, Ltd.",
   "ASYS": "Amtech Systems Inc",
@@ -654,7 +658,16 @@
   "PFGC": "Performance Food Group Company",
   "AIFC": "AI Financial Corp",
   "KDP": "Keurig Dr Pepper Inc",
-  "IREN": "IREN Limited"
+  "IREN": "IREN Limited",
+  "SMFNF": "Sumitomo Mitsui Financial Group, Inc.",
+  "PLAN": "PLAN",
+  "FMCKL": "Federal Home Loan Mortgage Corp",
+  "FMCCI": "Federal Home Loan Mortgage Corp",
+  "FMCC": "Federal Home Loan Mortgage Corp",
+  "EGHT": "8x8 Inc",
+  "OTTR": "Otter Tail Corporation",
+  "SCBFY": "Standard Chartered PLC",
+  "SCBFF": "Standard Chartered PLC"
  },
  "earn": {
   "OCC": {
@@ -2810,8 +2823,26 @@
   }
  },
  "mx": {
-  "t": "2026-12-28T04:17:07+00:00",
+  "t": "2026-12-28T11:16:42+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2026-12-28T03:06:35.000000Z",
+     "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
+     "description": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+     "entities": [
+      {
+       "symbol": "ROG.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": -0.4767
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2851,275 +2882,53 @@
    [
     "watch",
     {
-     "published_at": "2026-12-28T03:38:11.000000Z",
-     "title": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
-     "description": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsidiary, with an official announcement expected December 30.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7964
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T02:22:37.000000Z",
-     "title": "Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3",
-     "description": "Banks across most parts of India will remain open for much of the week from December 28 to January 3, with closures in select cities for regional observances and New Year's Day. Here's the state-wise holiday schedule and the banking services customers can access.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T02:03:01.000000Z",
-     "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
-     "description": "Analysts are cautiously optimistic about HDFC Bank for 2027, with the focus gradually shifting from post-merger consolidation to sustainable earnings growth and profitability expansion.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
-     "entities": [
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.51745
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.61175
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T03:38:11.000000Z",
-     "title": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
-     "description": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsidiary, with an official announcement expected December 30.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7964
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T03:19:27.000000Z",
-     "title": "Conceptia Technologies IPO opens today: Here's all you need to know about the SME issue",
-     "description": "Bengaluru-based Conceptia Technologies' Rs 21.07 crore IPO opens on December 28 and closes on December 30. The issue is entirely a fresh offering of 26.02 lakh shares, priced at Rs 77–81 apiece. The company plans to list on NSE Emerge on January 4, 2027, at a targeted valuation of Rs 71.1 crore.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/conceptia-technologies-ipo-opens-today-heres-all-you-need-to-know-about-the-sme-issue/articleshow/137095790.cms",
-     "entities": [
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T03:17:37.000000Z",
-     "title": "Oswal Cables IPO opens today: Should you subscribe? Check price band, objectives and brokerage reviews",
-     "description": "Oswal Cables' Rs 435 crore IPO opens on December 28 and closes on December 30, with a price band of Rs 100–106 per share. The issue comprises a fresh issue worth Rs 300 crore and an OFS of 1.27 crore shares worth Rs 135 crore by promoter group members. The company is targeting a post-listing valuati",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms",
-     "entities": [
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5106
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T02:22:37.000000Z",
-     "title": "Bank holidays this week: SBI, Axis Bank to be closed on these days from December 28 to January 3",
-     "description": "Banks across most parts of India will remain open for much of the week from December 28 to January 3, with closures in select cities for regional observances and New Year's Day. Here's the state-wise holiday schedule and the banking services customers can access.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-axis-bank-to-be-closed-on-these-days-from-december-28-to-january-3-check-full-schedule-11798423780445.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.39185
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T02:03:01.000000Z",
-     "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
-     "description": "Analysts are cautiously optimistic about HDFC Bank for 2027, with the focus gradually shifting from post-merger consolidation to sustainable earnings growth and profitability expansion.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
-     "entities": [
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.51745
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.61175
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.61175
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T01:52:50.000000Z",
-     "title": "Gatekeeper Systems: Strong Results Set Up A Big 2027 Ahead",
-     "description": "Gatekeeper Systems maintains a Buy rating, as the turnaround, backlog, and growth opportunities outweigh a not-that-cheap valuation multiple.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980488-gatekeeper-systems-strong-results-set-up-a-big-2027-ahead",
-     "entities": [
-      {
-       "symbol": "GKPRF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.60545
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T01:49:33.000000Z",
-     "title": "Court Dismisses Mahakitsiri Family’s Claim Against Nestlé in QCP Case – Thailand Business News",
-     "description": "Nestlé Wins 100 Billion Baht Lawsuit as Thai Court Dismisses Mahagitsiri Claims The Central Intellectual Property and International Trade Court dismissed a clai",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/347958-court-dismisses-mahakitsiri-familys-claim-against-nestle-in-qcp-case",
-     "entities": [
-      {
-       "symbol": "NESNN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "NSRGY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "NSRGF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "NESNE.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.128
-      },
-      {
-       "symbol": "NESN.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.128
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T01:34:15.000000Z",
-     "title": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
-     "description": "Stocks update: NTPC Green, Bharat Forge, BEML and more dominate headlines with new projects, orders, buybacks, and expansions across energy, infrastructure, and manufacturing.",
+     "published_at": "2026-12-28T08:13:00.000000Z",
+     "title": "Loan disbursal under PM Surya Ghar hits Rs Rs 49,863 Cr",
+     "description": "Under the PM Surya Ghar: Muft Bijli Yojana, the government sanctioned loans have surpassed 31.28 lakh nationwide with cumulative value hitting Rs 49,863.04 crore.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/loan-disbursal-under-pm-surya-ghar-hits-49863-crore/article71864420.ece",
      "entities": [
       {
-       "symbol": "NETWORK.BO",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
-      },
+       "sentiment_score": 0.4215
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-28T07:40:03.000000Z",
+     "title": "Jio Payments Bank loses Rs 3.63 crore to hackers",
+     "description": "Hackers stole Rs 3.63 crore from Jio Payments Bank in 110 unauthorised transfers after breaching the vendor’s IT system.",
+     "source": "medianama.com",
+     "url": "https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/",
+     "entities": [
       {
-       "symbol": "STLTECH.BO",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
-      },
+       "sentiment_score": -0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-28T05:24:32.000000Z",
+     "title": "Japan's SMFG confirms plans under consideration to raise stake in Yes Bank",
+     "description": "The Japanese banking group has acknowledged considering an additional share purchase, amid reports that it may raise its holding to 51% from the current 24.99%",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/companies/news/japan-smfg-confirms-plans-under-consideration-to-raise-stake-in-yes-bank-126122800238_1.html",
+     "entities": [
       {
-       "symbol": "IRCON.BO",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4019
+       "sentiment_score": 0.5859
       }
      ]
     }
@@ -3127,17 +2936,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T01:20:48.000000Z",
-     "title": "Four blind spots for investors in Indian stocks in 2027",
-     "description": "India’s equity market has lagged peers despite growth, as currency weakness has reduced relative returns. AI could disrupt India’s software exports and outsourcing services, which depend on routine, hourly work. Job losses may curb consumer demand and weaken borrowers’ repayment capacity, creating r",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
+     "published_at": "2026-12-28T10:23:00.000000Z",
+     "title": "Royce Small-Cap Fund Q3 2026 Commentary",
+     "description": "Royce Small-Cap Fund declined 8.0% for the quarter, lagging its benchmark, Russell 2000 Index, which was down 7.2% for the same period.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980536-royce-small-cap-fund-q3-2026-commentary",
      "entities": [
       {
-       "symbol": "CARBN.OL",
+       "symbol": "BEN",
        "type": "equity",
-       "country": "no",
-       "sentiment_score": 0.1779
+       "country": "us",
+       "sentiment_score": 0.8591
+      },
+      {
+       "symbol": "0RT6.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.8591
       }
      ]
     }
@@ -3145,71 +2960,221 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T01:16:29.000000Z",
-     "title": "Axis Bank reports cybersecurity breach, says operations, customer services unaffected; joins list of affected lenders",
-     "description": "Axis Bank has disclosed a cybersecurity incident, joining a growing list of Indian lenders to report such events in recent weeks. While the bank said its operations and customer services remain unaffected, it has yet to disclose details about the incident.",
+     "published_at": "2026-12-28T10:09:26.000000Z",
+     "title": "SMFG says it is evaluating additional stake in Yes Bank amid takeover reports",
+     "description": "On Monday, Yes Bank said it routinely evaluates various opportunities in the ordinary course of business to drive growth and expansion.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+     "url": "https://www.livemint.com/news/mfg-says-it-is-evaluating-additional-stake-in-yes-bank-amid-takeover-reports-11798449556632.html",
      "entities": [
       {
-       "symbol": "KARURVYSYA.NS",
+       "symbol": "SMFNF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4906
+      },
+      {
+       "symbol": "0LAF.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.4906
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T10:00:00.000000Z",
+     "title": "When Your Noncompete Agreement is Flawed: A Cautionary Tale for Employers",
+     "description": "In early 2024, the Federal Trade Commission (FTC) finalized a rule that would have banned most noncompete agreements for workers, including senior executives. With the ban set to take effect in early September 2024, litigation ensued, and a federal judge in Texas issued an order putting the rule on ",
+     "source": "hrdailyadvisor.blr.com",
+     "url": "https://hrdailyadvisor.hci.org/2026/12/28/when-your-noncompete-agreement-is-flawed-a-cautionary-tale-for-employers/",
+     "entities": [
+      {
+       "symbol": "PLAN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.418
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T09:55:05.000000Z",
+     "title": "China Tightens Corporate Payment Controls Following Cyberattacks",
+     "description": "Several Chinese banks and companies are tightening controls on direct payment systems after a wave of cyberattacks exploited financial software",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm",
+     "entities": [
+      {
+       "symbol": "STAN.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "SCBFY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "SCBFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "37ZL.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.1027
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T09:42:19.000000Z",
+     "title": "Saudi German Health’s board member resigns",
+     "description": "Middle East Healthcare Company (Saudi German Health) announced the resignation of board member Abdulkarim Hamad Alnujaidi, effective December 26, citing…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21595298/Saudi-German-Health-s-board-member-resigns",
+     "entities": [
+      {
+       "symbol": "4009.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.2263
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T09:38:58.000000Z",
+     "title": "Otter Tail: A Cheap Utility With An Expensive Complication",
+     "description": "Otter Tail's utility targets roughly 10% annual rate-base growth; plastics profits could fall from about $128 million to $45 million-$50 million by 2028.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication",
+     "entities": [
+      {
+       "symbol": "OTTR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1591
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T08:45:23.000000Z",
+     "title": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
+     "description": "Singh told employees that the airline is in talks with several investors and has received ₹150 crore under ECLGS, while awaiting the next tranche of government-backed funding.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
+     "entities": [
+      {
+       "symbol": "SPICEJET.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.197333
+       "sentiment_score": 0.1629
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T08:40:35.000000Z",
+     "title": "Knowledge Economic City’s unit inks SAR 263m sale deal",
+     "description": "Algharraa International Real Estate Development Company, a subsidiary of Knowledge Economic City, has sold two land plots totaling 29,239 square meters in…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21595276/Knowledge-Economic-City-s-unit-inks-SAR-263m-sale-deal",
+     "entities": [
+      {
+       "symbol": "4310.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.5574
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T08:30:18.000000Z",
+     "title": "8x8, Inc.: Too Much Depends On Whether Financial Model Targets Are Achieved",
+     "description": "The latest outlook calls for 8x8 to grow again in FY2027 after returning to growth in FY2026, but the pace of growth is too low to justify present valuations.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980520-8x8-inc-stock-too-much-depends-on-whether-financial-model-targets-achieved",
+     "entities": [
+      {
+       "symbol": "EGHT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.36555
       },
+      {
+       "symbol": "0IFS.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.36555
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T08:27:03.000000Z",
+     "title": "Saudi stc to acquire majority stake in Jordan’s Umniah for SAR 2.2bn",
+     "description": "Saudi Telecom Company (stc) has agreed to acquire a 96% stake in Jordan-based Umniah Telecommunications Company for SAR 2.20 billion ($575 million), with the…",
+     "source": "english.mubasher.info",
+     "url": "https://english.mubasher.info/news/21595270/Saudi-stc-to-acquire-majority-stake-in-Jordan-s-Umniah-for-SAR-2-2bn",
+     "entities": [
+      {
+       "symbol": "7010.SR",
+       "type": "equity",
+       "country": "sa",
+       "sentiment_score": 0.3404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T08:15:26.000000Z",
+     "title": "Global banks urge households to keep cash at home: Here's what to know",
+     "description": "Cyberattacks and banking outages are prompting authorities abroad to recommend cash reserves.",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/finance/personal-finance/global-banks-urge-households-to-keep-cash-at-home-here-s-what-to-know-126122800448_1.html",
+     "entities": [
       {
        "symbol": "MAHABANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": 0.5994
       },
       {
        "symbol": "INDIANB.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.060525
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.060525
-      },
-      {
-       "symbol": "KOTAKBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.6597
-      },
-      {
-       "symbol": "CSBBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "KARURVYSYA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.197333
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.2263
+       "sentiment_score": 0.5994
       },
       {
        "symbol": "INDIANB.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.296
+       "sentiment_score": 0.5994
       }
      ]
     }
@@ -3217,47 +3182,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T01:00:00.000000Z",
-     "title": "Indians invested overseas, NRIs sent money home: How new rules changed cross-border flows",
-     "description": "India’s GIFT City expanded overseas investment access in 2026, while tax incentives were extended for eligible financial businesses. New rules enabled residents to buy foreign stocks through local intermediaries, and retail participation rose during the year. NRIs faced rupee losses before currency ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/wealth/invest/indians-invested-overseas-nris-sent-money-home-how-new-rules-changed-cross-border-flows/articleshow/137043649.cms",
+     "published_at": "2026-12-28T08:13:36.000000Z",
+     "title": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC",
+     "description": "Equitas Small Finance Bank has raised $80 million, including $50 million from IFC and rupee-denominated funding worth $30 million, to expand lending to small businesses and agriculture",
+     "source": "business-standard.com",
+     "url": "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
      "entities": [
       {
-       "symbol": "CTBK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8531
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.4588
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T01:00:00.000000Z",
-     "title": "Credit card devaluations: More benefit cuts expected in 2027; should you reassess your card?",
-     "description": "Credit card changes in 2026: Choose credit cards for their utility, not their perceived prestige. Banks will keep introducing attractive benefits to acquire customers, but they will also keep withdrawing or modifying them when the economics stop working.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms",
-     "entities": [
-      {
-       "symbol": "AXISBANK-BL.NS",
+       "symbol": "EQUITASBNK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.742867
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.80075
+       "sentiment_score": 0.067433
       }
      ]
     }
@@ -3265,28 +3200,46 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T00:30:00.000000Z",
-     "title": "Financial services sector braces for leadership changes in 2027",
-     "description": "While several incumbents are eligible for reappointment, regulatory tenure ceilings and retirement rules could bring new faces to the helm of some institutions. Malhotra, who took charge as the 26th RBI governor in December 2024, will complete his three-year term on December 10, 2027. He is eligible",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/news/economy/finance/financial-services-sector-braces-for-leadership-changes-in-2027/articleshow/137089608.cms",
+     "published_at": "2026-12-28T08:13:00.000000Z",
+     "title": "Loan disbursal under PM Surya Ghar hits Rs Rs 49,863 Cr",
+     "description": "Under the PM Surya Ghar: Muft Bijli Yojana, the government sanctioned loans have surpassed 31.28 lakh nationwide with cumulative value hitting Rs 49,863.04 crore.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/loan-disbursal-under-pm-surya-ghar-hits-49863-crore/article71864420.ece",
      "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
+      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "PNB.NS",
+       "type": "equity",
+       "country": "in",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.45815
       },
       {
        "symbol": "SBIN.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": 0.4215
       },
       {
-       "symbol": "SBKFF",
+       "symbol": "PNB.BO",
        "type": "equity",
-       "country": "us",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -3295,17 +3248,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T22:42:31.000000Z",
-     "title": "SA Asks: What's the best-positioned AI developer stock right now?",
-     "description": "What's the best-positioned AI developer stock right now for investors? Seeking Alpha investors offer their picks. Read more here.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now",
+     "published_at": "2026-12-28T08:02:02.000000Z",
+     "title": "BCG: AI users are five times more likely to switch banks",
+     "description": "New BCG research across nine markets finds AI-informed customers are among the most valuable and the most mobile in retail banking.",
+     "source": "thefintechtimes.com",
+     "url": "https://thefintechtimes.com/banking/bcg-ai-users-are-five-times-more-likely-switch-banks",
      "entities": [
       {
-       "symbol": "GOOGL",
+       "symbol": "PRMY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6369
+       "sentiment_score": 0.23835
       }
      ]
     }
@@ -3313,23 +3266,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-27T22:04:01.000000Z",
-     "title": "'Everywhere we look, the Creator Economy is winning.' User-generated content platforms beat rivals",
-     "description": "‘Open’ platforms that embrace UGC are beating ‘closed’ platforms as AI enables better content discovery and faster content creation.\"",
+     "published_at": "2026-12-28T08:02:00.000000Z",
+     "title": "Jamie Dimon blames 'our own stupid policies' for unaffordable housing—two-bedrooms have jumped 44.5%",
+     "description": "Easing mortgage rules could save the buyer of a $200,000 home $37 to $61 a month, by the JPMorgan CEO’s own estimate of what red tape adds to rates.",
      "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/27/creator-economy-user-generated-content-platforms-social-media-influencers/",
+     "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/",
      "entities": [
       {
-       "symbol": "APP",
+       "symbol": "FMCC",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8625
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FMCKL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FMCCI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
       }
      ]
     }
    ]
   ],
   "day": "2026-12-28",
-  "n": 8
+  "n": 16
  }
 }
