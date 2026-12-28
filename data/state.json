@@ -1,61 +1,86 @@
 {
- "updated": "2026-12-28T13:09:42+00:00",
+ "updated": "2026-12-28T21:39:25+00:00",
  "scores": {
-  "ANT": 5.405,
-  "SBKFF": 2.968,
-  "BEN": 2.789,
-  "SMFNF": 2.236,
-  "PLAN": 2.127,
-  "SKHY": 2.106,
-  "FMCKL": 2.073,
-  "FMCC": 2.073,
-  "FMCCI": 2.073,
-  "EGHT": 2.049,
-  "PRMY": 1.857,
-  "SPCX": 1.75,
-  "IREN": 1.75,
-  "WULF": 1.75,
-  "AIFC": 1.75,
-  "APLD": 1.75,
-  "OTTR": 1.739,
-  "SCBFF": 1.654,
-  "SCBFY": 1.654,
-  "SGRY": 1.0,
-  "CTBK": 0.463,
-  "GKPRF": 0.401
+  "ANT": 7.703,
+  "SPCX": 4.875,
+  "SKHY": 3.053,
+  "SNDK": 3.0,
+  "IREN": 2.875,
+  "SGRY": 2.5,
+  "UAL": 2.0,
+  "COIN": 2.0,
+  "WULF": 1.875,
+  "APLD": 1.875,
+  "AIFC": 1.875,
+  "SBKFF": 1.484,
+  "LUV": 1.421,
+  "DAL": 1.421,
+  "BEN": 1.395,
+  "SMFNF": 1.118,
+  "PLAN": 1.063,
+  "FMCCI": 1.036,
+  "FMCKL": 1.036,
+  "FMCC": 1.036,
+  "EGHT": 1.024,
+  "UTHR": 1.0,
+  "TTWO": 1.0,
+  "EFX": 1.0,
+  "LMRI": 1.0,
+  "WDAY": 1.0,
+  "ACHR": 1.0,
+  "MSTR": 1.0,
+  "GEHC": 1.0,
+  "CLYM": 1.0,
+  "BE": 1.0,
+  "NXPI": 1.0,
+  "QXL": 1.0,
+  "GOOG": 1.0,
+  "SKYD": 1.0,
+  "CCL": 1.0,
+  "RCL": 1.0,
+  "IBKR": 1.0,
+  "GLW": 1.0,
+  "LIVN": 1.0,
+  "MP": 1.0,
+  "DOW": 1.0,
+  "PRMY": 0.928,
+  "OTTR": 0.87,
+  "SCBFF": 0.827,
+  "SCBFY": 0.827
  },
  "adaptive": [
   "ANT",
+  "SPCX",
+  "SKHY",
+  "SNDK",
+  "IREN",
+  "SGRY",
+  "UAL",
+  "COIN",
+  "WULF",
+  "APLD",
+  "AIFC",
   "SBKFF",
+  "LUV",
+  "DAL",
   "BEN",
   "SMFNF",
   "PLAN",
-  "SKHY",
+  "FMCCI",
   "FMCKL",
   "FMCC",
-  "FMCCI",
   "EGHT",
-  "PRMY",
-  "SPCX",
-  "IREN",
-  "WULF",
-  "AIFC",
-  "APLD",
-  "OTTR",
-  "SCBFF",
-  "SCBFY",
-  "SGRY",
-  "CTBK",
-  "GKPRF"
+  "UTHR",
+  "TTWO",
+  "EFX",
+  "LMRI",
+  "WDAY",
+  "ACHR",
+  "MSTR",
+  "GEHC",
+  "CLYM"
  ],
  "names": {
-  "KMTS": "Kestra Medical Technologies, Ltd.",
-  "ASYS": "Amtech Systems Inc",
-  "FEIM": "Frequency Electronics Inc",
-  "GNSS": "Genasys Inc",
-  "CSBR": "Champions Oncology Inc",
-  "FWDI": "Forward Industries Inc",
-  "AXR": "AMREP Corp",
   "ZDGE": "Zedge Inc",
   "PFX": "PhenixFIN Corp",
   "BLIN": "Bridgeline Digital Inc",
@@ -648,7 +673,14 @@
   "OTTR": "Otter Tail Corporation",
   "SCBFY": "Standard Chartered PLC",
   "SCBFF": "Standard Chartered PLC",
-  "SGRY": "Surgery Partners, Inc."
+  "SGRY": "Surgery Partners, Inc.",
+  "LUV": "Southwest Airlines Co",
+  "UTHR": "United Therapeutics Corp",
+  "EFX": "Equifax Inc.",
+  "LMRI": "Lumexa Imaging Holdings, Inc.",
+  "MSTR": "Strategy Inc",
+  "GEHC": "GE HealthCare Technologies Inc.",
+  "CLYM": "Climb Bio Inc"
  },
  "earn": {
   "OCC": {
@@ -2804,7 +2836,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-28T11:16:42+00:00",
+  "t": "2026-12-28T21:39:25+00:00",
   "a": [
    [
     "watch",
@@ -2845,383 +2877,71 @@
    [
     "watch",
     {
-     "published_at": "2026-12-27T12:16:31.000000Z",
-     "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-     "description": "The race to be the leader in the next-generation memory chips just got more intense.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.099675
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T08:13:00.000000Z",
-     "title": "Loan disbursal under PM Surya Ghar hits Rs Rs 49,863 Cr",
-     "description": "Under the PM Surya Ghar: Muft Bijli Yojana, the government sanctioned loans have surpassed 31.28 lakh nationwide with cumulative value hitting Rs 49,863.04 crore.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/loan-disbursal-under-pm-surya-ghar-hits-49863-crore/article71864420.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T07:40:03.000000Z",
-     "title": "Jio Payments Bank loses Rs 3.63 crore to hackers",
-     "description": "Hackers stole Rs 3.63 crore from Jio Payments Bank in 110 unauthorised transfers after breaching the vendor’s IT system.",
-     "source": "medianama.com",
-     "url": "https://www.medianama.com/2026/12/223-jio-payments-bank-cyberattack/",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4404
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T05:24:32.000000Z",
-     "title": "Japan's SMFG confirms plans under consideration to raise stake in Yes Bank",
-     "description": "The Japanese banking group has acknowledged considering an additional share purchase, amid reports that it may raise its holding to 51% from the current 24.99%",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/japan-smfg-confirms-plans-under-consideration-to-raise-stake-in-yes-bank-126122800238_1.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T10:23:00.000000Z",
-     "title": "Royce Small-Cap Fund Q3 2026 Commentary",
-     "description": "Royce Small-Cap Fund declined 8.0% for the quarter, lagging its benchmark, Russell 2000 Index, which was down 7.2% for the same period.",
+     "published_at": "2026-12-28T16:51:05.000000Z",
+     "title": "Toyota's And Nissan's Potential Partnership Is Positive For Both",
+     "description": "The bull case for Toyota Motor Corporation and Nissan: Toyota reportedly may supply Nissan hybrid systems or take a stake, supporting Nissan's shaky turnaround.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980536-royce-small-cap-fund-q3-2026-commentary",
+     "url": "https://seekingalpha.com/article/4980618-toyota-and-nissan-potential-partnership-is-positive-for-both",
      "entities": [
       {
-       "symbol": "BEN",
+       "symbol": "7203.T",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
+       "country": "jp",
+       "sentiment_score": 0.2301
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-28T10:09:26.000000Z",
-     "title": "SMFG says it is evaluating additional stake in Yes Bank amid takeover reports",
-     "description": "On Monday, Yes Bank said it routinely evaluates various opportunities in the ordinary course of business to drive growth and expansion.",
+     "published_at": "2026-12-28T17:34:55.000000Z",
+     "title": "Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt",
+     "description": "SBI alerted affected customers through SMS, email and WhatsApp after a cyber breach. Here's",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/news/mfg-says-it-is-evaluating-additional-stake-in-yes-bank-amid-takeover-reports-11798449556632.html",
+     "url": "https://www.livemint.com/industry/banking/worried-about-your-sbi-account-3-75-lakh-records-reportedly-on-dark-web-only-4-280-customers-affected-says-govt-11798478391022.html",
      "entities": [
       {
-       "symbol": "SMFNF",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4906
-      },
-      {
-       "symbol": "0LAF.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.4906
+       "country": "in",
+       "sentiment_score": -0.1531
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-28T10:00:00.000000Z",
-     "title": "When Your Noncompete Agreement is Flawed: A Cautionary Tale for Employers",
-     "description": "In early 2024, the Federal Trade Commission (FTC) finalized a rule that would have banned most noncompete agreements for workers, including senior executives. With the ban set to take effect in early September 2024, litigation ensued, and a federal judge in Texas issued an order putting the rule on ",
-     "source": "hrdailyadvisor.blr.com",
-     "url": "https://hrdailyadvisor.hci.org/2026/12/28/when-your-noncompete-agreement-is-flawed-a-cautionary-tale-for-employers/",
+     "published_at": "2026-12-28T16:18:44.000000Z",
+     "title": "Personal finance changes from January 2027: How new income tax, banking, credit card and UPI rules affect you",
+     "description": "New tax law, revised banking rules, digital fraud compensation and credit card charges are among the key changes affecting consumers.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/personal-finance-changes-from-january-2027-how-new-income-tax-banking-credit-card-and-upi-rules-affect-you-11798469272461.html",
      "entities": [
       {
-       "symbol": "PLAN",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.418
+       "country": "in",
+       "sentiment_score": -0.2732
       }
      ]
     }
    ],
    [
-    "discover",
+    "watch",
     {
-     "published_at": "2026-12-28T09:55:05.000000Z",
-     "title": "China Tightens Corporate Payment Controls Following Cyberattacks",
-     "description": "Several Chinese banks and companies are tightening controls on direct payment systems after a wave of cyberattacks exploited financial software",
+     "published_at": "2026-12-28T16:07:40.000000Z",
+     "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
+     "description": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of",
      "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm",
      "entities": [
-      {
-       "symbol": "STAN.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "SCBFY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "SCBFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "37ZL.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.1027
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T09:42:19.000000Z",
-     "title": "Saudi German Health’s board member resigns",
-     "description": "Middle East Healthcare Company (Saudi German Health) announced the resignation of board member Abdulkarim Hamad Alnujaidi, effective December 26, citing…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21595298/Saudi-German-Health-s-board-member-resigns",
-     "entities": [
-      {
-       "symbol": "4009.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.2263
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T09:38:58.000000Z",
-     "title": "Otter Tail: A Cheap Utility With An Expensive Complication",
-     "description": "Otter Tail's utility targets roughly 10% annual rate-base growth; plastics profits could fall from about $128 million to $45 million-$50 million by 2028.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980530-otter-tail-a-cheap-utility-with-an-expensive-complication",
-     "entities": [
-      {
-       "symbol": "OTTR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1591
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:45:23.000000Z",
-     "title": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
-     "description": "Singh told employees that the airline is in talks with several investors and has received ₹150 crore under ECLGS, while awaiting the next tranche of government-backed funding.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
-     "entities": [
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1629
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:40:35.000000Z",
-     "title": "Knowledge Economic City’s unit inks SAR 263m sale deal",
-     "description": "Algharraa International Real Estate Development Company, a subsidiary of Knowledge Economic City, has sold two land plots totaling 29,239 square meters in…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21595276/Knowledge-Economic-City-s-unit-inks-SAR-263m-sale-deal",
-     "entities": [
-      {
-       "symbol": "4310.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.5574
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:30:18.000000Z",
-     "title": "8x8, Inc.: Too Much Depends On Whether Financial Model Targets Are Achieved",
-     "description": "The latest outlook calls for 8x8 to grow again in FY2027 after returning to growth in FY2026, but the pace of growth is too low to justify present valuations.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980520-8x8-inc-stock-too-much-depends-on-whether-financial-model-targets-achieved",
-     "entities": [
-      {
-       "symbol": "EGHT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.36555
-      },
-      {
-       "symbol": "0IFS.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.36555
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:27:03.000000Z",
-     "title": "Saudi stc to acquire majority stake in Jordan’s Umniah for SAR 2.2bn",
-     "description": "Saudi Telecom Company (stc) has agreed to acquire a 96% stake in Jordan-based Umniah Telecommunications Company for SAR 2.20 billion ($575 million), with the…",
-     "source": "english.mubasher.info",
-     "url": "https://english.mubasher.info/news/21595270/Saudi-stc-to-acquire-majority-stake-in-Jordan-s-Umniah-for-SAR-2-2bn",
-     "entities": [
-      {
-       "symbol": "7010.SR",
-       "type": "equity",
-       "country": "sa",
-       "sentiment_score": 0.3404
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:15:26.000000Z",
-     "title": "Global banks urge households to keep cash at home: Here's what to know",
-     "description": "Cyberattacks and banking outages are prompting authorities abroad to recommend cash reserves.",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/finance/personal-finance/global-banks-urge-households-to-keep-cash-at-home-here-s-what-to-know-126122800448_1.html",
-     "entities": [
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5994
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5994
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5994
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:13:36.000000Z",
-     "title": "Equitas Small Finance Bank raises $80 million, with $50 million from IFC",
-     "description": "Equitas Small Finance Bank has raised $80 million, including $50 million from IFC and rupee-denominated funding worth $30 million, to expand lending to small businesses and agriculture",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
-     "entities": [
-      {
-       "symbol": "EQUITASBNK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.067433
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-28T08:13:00.000000Z",
-     "title": "Loan disbursal under PM Surya Ghar hits Rs Rs 49,863 Cr",
-     "description": "Under the PM Surya Ghar: Muft Bijli Yojana, the government sanctioned loans have surpassed 31.28 lakh nationwide with cumulative value hitting Rs 49,863.04 crore.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/loan-disbursal-under-pm-surya-ghar-hits-49863-crore/article71864420.ece",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4215
-      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "PNB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.45815
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4215
-      },
-      {
-       "symbol": "PNB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": 0.3454
       }
      ]
     }
@@ -3229,17 +2949,41 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T08:02:02.000000Z",
-     "title": "BCG: AI users are five times more likely to switch banks",
-     "description": "New BCG research across nine markets finds AI-informed customers are among the most valuable and the most mobile in retail banking.",
-     "source": "thefintechtimes.com",
-     "url": "https://thefintechtimes.com/banking/bcg-ai-users-are-five-times-more-likely-switch-banks",
+     "published_at": "2026-12-28T20:35:20.000000Z",
+     "title": "Storm Slamming US Northeast Upends Travel, Knocks Out Power",
+     "description": "Powerful winds and rising floodwaters have stranded drivers and grounded hundreds of flights in the Northeast United States, as a sprawling storm approaches its peak ahead of the evening commute.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/news/us-news/storm-slamming-us-northeast-upends-travel-knocks-out-power-11798490121535.html",
      "entities": [
       {
-       "symbol": "PRMY",
+       "symbol": "SWN.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "OYC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "UAL",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.23835
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "DAL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "LUV",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
       }
      ]
     }
@@ -3247,35 +2991,47 @@
    [
     "discover",
     {
-     "published_at": "2026-12-28T08:02:00.000000Z",
-     "title": "Jamie Dimon blames 'our own stupid policies' for unaffordable housing—two-bedrooms have jumped 44.5%",
-     "description": "Easing mortgage rules could save the buyer of a $200,000 home $37 to $61 a month, by the JPMorgan CEO’s own estimate of what red tape adds to rates.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/",
+     "published_at": "2026-12-28T20:16:37.000000Z",
+     "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade)",
+     "description": "The bear case on Nvidia Corporation: its top four customers made up 48% of nine-month fiscal 2027 revenue and are developing AI chips, but Amazon and Meta buy GPUs.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980664-nvidia-biggest-threat-when-customers-become-competitors-rating-upgrade",
      "entities": [
       {
-       "symbol": "FMCC",
+       "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.3818
+       "sentiment_score": 0.7506
       },
       {
-       "symbol": "FMCKL",
+       "symbol": "NVD.DE",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
+       "country": "de",
+       "sentiment_score": 0.7506
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-28T20:01:08.000000Z",
+     "title": "CALF: Looking Back On A Big Year For Free Cash Flow",
+     "description": "The bull case for CALF: its 9.2x earnings valuation and 10.3% long-term EPS growth face recession risk from consumer-heavy holdings.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980661-calf-looking-back-on-a-big-year-for-free-cash-flow",
+     "entities": [
       {
-       "symbol": "FMCCI",
+       "symbol": "GOS.DE",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
+       "country": "de",
+       "sentiment_score": 0.5106
       }
      ]
     }
    ]
   ],
   "day": "2026-12-28",
-  "n": 16
+  "n": 20
  }
 }
