@@ -1,115 +1,111 @@
 {
- "updated": "2026-12-29T04:16:43+00:00",
+ "updated": "2026-12-29T11:16:55+00:00",
  "scores": {
-  "ANT": 6.851,
-  "SNDK": 5.5,
-  "SPCX": 5.438,
-  "BEN": 4.416,
-  "SGRY": 4.25,
-  "SKHY": 3.526,
-  "IREN": 3.438,
-  "COIN": 3.0,
+  "SNDK": 6.75,
+  "SPCX": 5.719,
+  "ANT": 5.425,
+  "SGRY": 5.125,
+  "SKHY": 3.763,
+  "IREN": 3.719,
+  "COIN": 3.5,
+  "BEN": 2.208,
+  "DLEGF": 2.201,
   "UAL": 2.0,
-  "AIFC": 1.938,
-  "DLEGF": 1.778,
-  "CM": 1.681,
-  "CCIXF": 1.681,
-  "LIVN": 1.5,
-  "ACHR": 1.5,
-  "GEHC": 1.5,
-  "QXL": 1.5,
-  "RCL": 1.5,
-  "UTHR": 1.5,
-  "TTWO": 1.5,
-  "SKYD": 1.5,
-  "WDAY": 1.5,
-  "CCL": 1.5,
-  "IBKR": 1.5,
-  "LMRI": 1.5,
-  "EFX": 1.5,
-  "GLW": 1.5,
-  "DOW": 1.5,
-  "GOOG": 1.5,
-  "BE": 1.5,
-  "MP": 1.5,
-  "CLYM": 1.5,
-  "MSTR": 1.5,
-  "NXPI": 1.5,
-  "GMGSF": 1.266,
-  "TXG": 1.0,
-  "SMR": 1.0,
-  "NDAQ": 1.0,
-  "OPRA": 1.0,
-  "MRNA": 1.0,
-  "WRD": 1.0,
-  "LCID": 1.0,
-  "RIVN": 1.0,
-  "MWC": 1.0,
-  "INOD": 1.0,
-  "PENG": 1.0,
-  "FLEX": 1.0,
-  "APTV": 1.0,
-  "AVGOP": 1.0,
-  "BDX": 1.0,
-  "GRML": 1.0,
-  "CBLL": 1.0,
-  "NAVN": 1.0,
-  "TMDX": 1.0,
-  "SBC": 1.0,
-  "MNDY": 1.0,
-  "MGN": 1.0,
-  "PGY": 1.0,
-  "WULF": 0.938,
-  "APLD": 0.938,
-  "SBKFF": 0.742,
-  "LUV": 0.711,
-  "DAL": 0.711,
-  "SMFNF": 0.559,
-  "PLAN": 0.531,
-  "FMCCI": 0.518,
-  "FMCC": 0.518,
-  "FMCKL": 0.518,
-  "EGHT": 0.512,
-  "PRMY": 0.464,
-  "OTTR": 0.435,
-  "SCBFY": 0.413,
-  "SCBFF": 0.413
+  "RCL": 1.75,
+  "WDAY": 1.75,
+  "CCL": 1.75,
+  "MSTR": 1.75,
+  "GEHC": 1.75,
+  "UTHR": 1.75,
+  "LIVN": 1.75,
+  "QXL": 1.75,
+  "BE": 1.75,
+  "ACHR": 1.75,
+  "GLW": 1.75,
+  "IBKR": 1.75,
+  "NXPI": 1.75,
+  "SKYD": 1.75,
+  "MP": 1.75,
+  "DOW": 1.75,
+  "EFX": 1.75,
+  "TTWO": 1.75,
+  "GOOG": 1.75,
+  "CLYM": 1.75,
+  "LMRI": 1.75,
+  "JFR": 1.557,
+  "EQOS": 1.51,
+  "APTV": 1.5,
+  "OPRA": 1.5,
+  "NAVN": 1.5,
+  "MNDY": 1.5,
+  "PGY": 1.5,
+  "CBLL": 1.5,
+  "SMR": 1.5,
+  "GRML": 1.5,
+  "TMDX": 1.5,
+  "TXG": 1.5,
+  "MRNA": 1.5,
+  "WRD": 1.5,
+  "INOD": 1.5,
+  "RIVN": 1.5,
+  "MWC": 1.5,
+  "BDX": 1.5,
+  "LCID": 1.5,
+  "FLEX": 1.5,
+  "PENG": 1.5,
+  "POAHF": 1.402,
+  "POAHY": 1.402,
+  "SBKFF": 1.371,
+  "VWAPY": 1.359,
+  "DASH": 1.194,
+  "VG": 1.0,
+  "SVC": 1.0,
+  "AIFC": 0.969,
+  "CM": 0.841,
+  "CCIXF": 0.841,
+  "GMGSF": 0.633,
+  "SBC": 0.5,
+  "NDAQ": 0.5,
+  "AVGOP": 0.5,
+  "MGN": 0.5,
+  "APLD": 0.469,
+  "WULF": 0.469,
+  "LUV": 0.355,
+  "DAL": 0.355
  },
  "adaptive": [
-  "ANT",
   "SNDK",
   "SPCX",
-  "BEN",
+  "ANT",
   "SGRY",
   "SKHY",
   "IREN",
   "COIN",
-  "UAL",
-  "AIFC",
+  "BEN",
   "DLEGF",
-  "CM",
-  "CCIXF",
-  "LIVN",
-  "ACHR",
-  "GEHC",
-  "QXL",
+  "UAL",
   "RCL",
-  "UTHR",
-  "TTWO",
-  "SKYD",
   "WDAY",
   "CCL",
-  "IBKR",
-  "LMRI",
-  "EFX",
+  "MSTR",
+  "GEHC",
+  "UTHR",
+  "LIVN",
+  "QXL",
+  "BE",
+  "ACHR",
   "GLW",
+  "IBKR",
+  "NXPI",
+  "SKYD",
+  "MP",
   "DOW",
+  "EFX",
+  "TTWO",
   "GOOG",
-  "BE"
+  "CLYM"
  ],
  "names": {
-  "LAES": "Sealsq Corp",
-  "BNY": "Bank of New York Mellon Corp",
   "MDCX": "Medicus Pharma Ltd",
   "WDAY": "Workday, Inc.",
   "ASTS": "AST SpaceMobile, Inc.",
@@ -707,7 +703,9 @@
   "NMI": "Nuveen Municipal High Income Fund, Inc",
   "NMZ": "Nuveen Municipal High Income Opportunity Fund",
   "NOBH": "Nobility Homes Inc",
-  "SRAX": "SRAX, Inc."
+  "SRAX": "SRAX, Inc.",
+  "NXPI": "NXP Semiconductors NV",
+  "TTWO": "Take-Two Interactive Software, Inc."
  },
  "earn": {
   "OCC": {
@@ -2863,40 +2861,34 @@
   }
  },
  "mx": {
-  "t": "2026-12-29T04:16:43+00:00",
+  "t": "2026-12-29T11:16:55+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-28T03:06:35.000000Z",
-     "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
-     "description": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
-     "source": "business-standard.com",
-     "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+     "published_at": "2026-12-29T08:08:25.000000Z",
+     "title": "South Korea Eyes 2027 Bond Index Upgrade; China Warns of AI Hacking Wave",
+     "description": "The South Korean government is intensifying efforts to upgrade its sovereign debt classification within the Bloomberg Global Aggregate Bond Index. Finance and",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/south-korea-eyes-2027-bond-index-upgrade-china-warns-of-ai-hacking-wave/76924/",
      "entities": [
       {
-       "symbol": "ROG.SW",
+       "symbol": "1288.HK",
        "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T01:49:33.000000Z",
-     "title": "Court Dismisses Mahakitsiri Family’s Claim Against Nestlé in QCP Case – Thailand Business News",
-     "description": "Nestlé Wins 100 Billion Baht Lawsuit as Thai Court Dismisses Mahagitsiri Claims The Central Intellectual Property and International Trade Court dismissed a clai",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/347958-court-dismisses-mahakitsiri-familys-claim-against-nestle-in-qcp-case",
-     "entities": [
+       "country": "hk",
+       "sentiment_score": 0.1027
+      },
       {
-       "symbol": "NESN.SW",
+       "symbol": "0939.HK",
        "type": "equity",
-       "country": "ch",
-       "sentiment_score": 0.128
+       "country": "hk",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "1398.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.1027
       }
      ]
     }
@@ -2940,149 +2932,59 @@
    [
     "watch",
     {
-     "published_at": "2026-12-28T16:51:05.000000Z",
-     "title": "Toyota's And Nissan's Potential Partnership Is Positive For Both",
-     "description": "The bull case for Toyota Motor Corporation and Nissan: Toyota reportedly may supply Nissan hybrid systems or take a stake, supporting Nissan's shaky turnaround.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980618-toyota-and-nissan-potential-partnership-is-positive-for-both",
-     "entities": [
-      {
-       "symbol": "7203.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.2301
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T23:30:00.000000Z",
-     "title": "Japan's SMFG confirms plans to raise stake in Yes Bank, says no decision yet on proposed deal",
-     "description": "SMFG confirmed it is considering buying additional Yes Bank shares but has made no decision. SMFG currently holds 24.99% of Yes Bank through its subsidiary, Sumitomo Mitsui Banking Corporation, in India. Reports say SMFG may seek more than 51% ownership, requiring regulatory approval and an open off",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-confirms-plans-to-raise-stake-in-yes-bank-says-no-decision-yet-on-proposed-deal/articleshow/137120255.cms",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.802
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T17:34:55.000000Z",
-     "title": "Worried about your SBI account? 3.75 lakh records reportedly on dark web; only 4,280 customers affected, says govt",
-     "description": "SBI alerted affected customers through SMS, email and WhatsApp after a cyber breach. Here's",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/worried-about-your-sbi-account-3-75-lakh-records-reportedly-on-dark-web-only-4-280-customers-affected-says-govt-11798478391022.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1531
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T16:18:44.000000Z",
-     "title": "Personal finance changes from January 2027: How new income tax, banking, credit card and UPI rules affect you",
-     "description": "New tax law, revised banking rules, digital fraud compensation and credit card charges are among the key changes affecting consumers.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/personal-finance-changes-from-january-2027-how-new-income-tax-banking-credit-card-and-upi-rules-affect-you-11798469272461.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.2732
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T02:57:27.000000Z",
-     "title": "Samsung takes on Sony with new 200MP image sensor",
-     "description": "Samsung Electronics has begun mass production of its largest mobile image sensor by optical format, stepping up competition with Sony for orders from Chinese smartphone makers seeking to differentiate their flagship devices through camera hardware.",
-     "source": "digitimes.com",
-     "url": "https://www.digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T02:50:02.000000Z",
-     "title": "Trump to let China chip curbs become law, testing trade truce",
-     "description": "Trump’s refusal to sign the legislation allows the US president to distance himself from the package of new restrictions, but it’s unlikely that will be enough to prevent a response from Beijing",
+     "published_at": "2026-12-29T10:13:45.000000Z",
+     "title": "Top 3 Worst-Performing Sectors in 2026: Biggest Sectoral Losers",
+     "description": "IT, fast-moving consumer goods and oil and gas were the worst-performing major Nifty sectors in the year to 24 December 2026, NSE data showed. The benchmark Nifty 50 slipped 3.30% over the same period.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+     "url": "https://www.thehindubusinessline.com/markets/top-3-worst-performing-sectors-in-2026-what-dragged-them-down/article71868017.ece",
      "entities": [
       {
-       "symbol": "AMD.DE",
+       "symbol": "ITC.NS",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.296
+       "country": "in",
+       "sentiment_score": -0.1027
       },
       {
-       "symbol": "ASMF.DE",
+       "symbol": "INFY.NS",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.296
-      },
+       "country": "in",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-29T07:47:31.000000Z",
+     "title": "Sensex sinks 509 pts as selling pressure deepens; Nifty also fell",
+     "description": "Benchmark indices extended losses on Tuesday afternoon, with selling in Reliance Industries and HDFC Bank weighing on the market.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
+     "entities": [
       {
-       "symbol": "1YD.DE",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "de",
+       "country": "in",
        "sentiment_score": 0
-      },
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-29T06:56:21.000000Z",
+     "title": "HDFC Bank shares falls, annual streak at risk",
+     "description": "HDFC Bank shares fell 0.71% to ₹851.50 at noon on Tuesday on the National Stock Exchange (NSE), down ₹6.05 from the previous close of ₹857.55.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-falls-annual-streak-at-risk/article71867749.ece",
+     "entities": [
       {
-       "symbol": "AMD",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "AVGO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AVGOP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AMD.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "AVGO.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
+       "country": "in",
+       "sentiment_score": 0.25985
       }
      ]
     }
@@ -3090,41 +2992,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T02:38:35.000000Z",
-     "title": "Amid recent AI-powered attacks, finance ministry asks public sector banks to review cybersecurity preparedness",
-     "description": "The Finance Ministry has asked public sector banks to review their cybersecurity preparedness amid a spate of reported breaches. The move comes as the RBI flags rising cyber threats, including AI-enabled attacks, as a growing risk to India's financial stability.",
+     "published_at": "2026-12-29T10:30:42.000000Z",
+     "title": "IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees",
+     "description": "The developments come against a backdrop of changing workforce requirements, tighter US immigration policies and efforts by technology companies to adapt their employee base to evolving business needs.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/amid-recent-ai-powered-attacks-finance-ministry-asks-public-sector-banks-to-review-cybersecurity-preparedness-11798511120800.html",
+     "url": "https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html",
      "entities": [
       {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5267
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.083333
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T02:28:40.000000Z",
-     "title": "Are Nextdc (ASX:NXT) shares a buy after rejecting the takeover offer?",
-     "description": "The Nextdc Ltd (ASX:NXT) share price is up 0.8% after announcing it rejects a takeover offer from Goodman Group (ASX:GMG) and Digital Realty.",
-     "source": "raskmedia.com.au",
-     "url": "https://www.raskmedia.com.au/2026/12/29/are-nextdc-asxnxt-shares-a-buy-after-rejecting-the-takeover-offer/",
-     "entities": [
-      {
-       "symbol": "GMGSF",
+       "symbol": "IBM",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.266225
+       "sentiment_score": 0.12785
       }
      ]
     }
@@ -3132,35 +3010,65 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T01:35:00.000000Z",
-     "title": "Putnam Large Cap Value Fund Q3 2026 Commentary",
-     "description": "Putnam Large Cap Value Fund underperformed its benchmark in Q3 2026 amid market volatility. Read the full commentary for portfolio insights and outlook.",
+     "published_at": "2026-12-29T10:13:45.000000Z",
+     "title": "Top 3 Worst-Performing Sectors in 2026: Biggest Sectoral Losers",
+     "description": "IT, fast-moving consumer goods and oil and gas were the worst-performing major Nifty sectors in the year to 24 December 2026, NSE data showed. The benchmark Nifty 50 slipped 3.30% over the same period.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/top-3-worst-performing-sectors-in-2026-what-dragged-them-down/article71868017.ece",
+     "entities": [
+      {
+       "symbol": "ITC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1027
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T10:00:00.000000Z",
+     "title": "Same Rule, Different Results: Waiving EFAA Right to Avoid Arbitration",
+     "description": "The Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act (EFAA), a 2021 federal law, allows an employee who alleges sexual harassment to keep the case in court even if they signed a pre-dispute arbitration agreement. Two recent decisions confirm that an employee can waive that right",
+     "source": "hrdailyadvisor.blr.com",
+     "url": "https://hrdailyadvisor.hci.org/2026/12/29/same-rule-different-results-waiving-efaa-right-to-avoid-arbitration/",
+     "entities": [
+      {
+       "symbol": "DASH.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.1944
+      },
+      {
+       "symbol": "DASH",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.1944
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T09:55:43.000000Z",
+     "title": "Service Properties Trust: A Long Road Ahead For This Hotel And Retail REIT",
+     "description": "Service Properties Trust's hotel and retail REIT has an AFFO-covered dividend, alongside leverage risk and a below-investment-grade rating in 2025.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980705-putnam-large-cap-value-fund-q3-2026-commentary",
+     "url": "https://seekingalpha.com/article/4980767-service-properties-trust-a-long-road-ahead-for-this-hotel-and-retail-reit",
      "entities": [
       {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "BEN",
+       "symbol": "SVC",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "FRK.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
+       "sentiment_score": 0
       }
      ]
     }
@@ -3168,47 +3076,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T01:08:12.000000Z",
-     "title": "Asian Markets Advance as Investors Await Fed Minutes; HBO’s ‘Harry Potter’ Shatters Records",
-     "description": "Asian markets traded with a positive bias on Tuesday, with the MSCI Asia Pacific Index advancing 0.3%. Gains were concentrated in the technology sector,",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/asian-markets-advance-as-investors-await-fed-minutes-hbos-harry-potter-shatters-records/76916/",
+     "published_at": "2026-12-29T09:02:02.000000Z",
+     "title": "Diginex partners with WMSJ to extend ESG disclosure tools into MENA",
+     "description": "Diginex and WMSJ will jointly support banks and corporates across Arab markets with climate and sustainability disclosure readiness.",
+     "source": "thefintechtimes.com",
+     "url": "https://thefintechtimes.com/regulation/diginex-partners-wmsj-extend-esg-disclosure-tools-mena",
      "entities": [
       {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T01:05:00.000000Z",
-     "title": "Social Security Numbers And Phone Numbers: What A Former CIBC Employee Allegedly Leaked Online",
-     "description": "An Illinois man has filed a proposed class-action lawsuit against Chicago-based CIBC Bank USA over a data breach...",
-     "source": "zerohedge.com",
-     "url": "https://www.zerohedge.com/personal-finance/social-security-numbers-and-phone-numbers-what-former-cibc-employee-allegedly",
-     "entities": [
-      {
-       "symbol": "CM",
+       "symbol": "EQOS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6808
-      },
-      {
-       "symbol": "CCIXF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6808
-      },
-      {
-       "symbol": "CM.TO",
-       "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.6808
+       "sentiment_score": 0.5105
       }
      ]
     }
@@ -3216,95 +3094,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T01:01:55.000000Z",
-     "title": "Axis Bank reports cybersecurity incident, says no impact on operations",
-     "description": "Axis Bank disclosed a cybersecurity incident, but said its review found no impact on operations or customer services. The reports come amid a wider wave: at least nine banks and an insurer flagged incidents or concerns over the past two weeks. Disclosures included transaction fraud at Bank of Mahara",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-reports-cybersecurity-incident-says-no-impact-on-operations/articleshow/137125020.cms",
-     "entities": [
-      {
-       "symbol": "KARURVYSYA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4944
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0258
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.7906
-      },
-      {
-       "symbol": "PSB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.7906
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.06755
-      },
-      {
-       "symbol": "KARURVYSYA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4944
-      },
-      {
-       "symbol": "PSB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.7906
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.7906
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T01:00:00.000000Z",
-     "title": "Putnam U.S. Small Cap Growth Equity SMA Q3 2026 Commentary",
-     "description": "Putnam U.S. Small Cap Growth Equity SMA underperformed the Russell 2000 Growth Index in Q3 2026. Read the full commentary for key contributors and outlook.",
+     "published_at": "2026-12-29T08:27:25.000000Z",
+     "title": "JFR: Balanced Risks Heading Into A Murky 2027",
+     "description": "JFR's roughly 12% NAV discount offsets a murky 2027 credit outlook; only about 10% of its 13% distribution is cash-flow supported.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980704-putnam-us-small-cap-growth-equity-sma-q3-2026-commentary",
+     "url": "https://seekingalpha.com/article/4980753-jfr-balanced-risks-heading-into-a-murky-2027",
      "entities": [
       {
-       "symbol": "0RT6.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "BEN",
+       "symbol": "JFR",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "F1RA34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.8591
-      },
-      {
-       "symbol": "FRK.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.8591
+       "sentiment_score": 0.5574
       }
      ]
     }
@@ -3312,209 +3112,35 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T00:50:36.000000Z",
-     "title": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
-     "description": "Asian stocks rose modestly after Cuba refrained from retaliating to a US strike, calming immediate fears. Technology shares stayed cautious as Donald Trump supported legislation limiting China’s access to advanced AI chips, potentially worsening tensions. Japan and South Korea advanced, while US fut",
+     "published_at": "2026-12-29T08:21:37.000000Z",
+     "title": "Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi",
+     "description": "FarEye Technologies has filed its DRHP with Sebi for an IPO comprising an offer for sale of 4.82 crore shares. Backed by Microsoft and other investors, the logistics software company reported FY26 revenue growth of 25.26% annually, while narrowing its net loss by 82%. Its shares will list on BSE and",
      "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/microsoft-dhl-backed-delivery-software-firm-fareye-technologies-files-ipo-papers-with-sebi/articleshow/137133162.cms",
      "entities": [
       {
-       "symbol": "CANBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.69445
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.69445
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.69445
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T00:45:39.000000Z",
-     "title": "Singular Health Signs US$2.55m FIU Medical Imaging Pilot Agreement",
-     "description": "The agreement replaces a non-binding MOU, with five milestone payments targeted between January and May 2027.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/singular-health-signs-us-2-55m-fiu-medical-imaging-pilot-agreement",
-     "entities": [
-      {
-       "symbol": "SHG.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.4939
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T00:36:21.000000Z",
-     "title": "WTVG & WTVU: 9% Shareholder Yield UCITS ETFs by WisdomTree",
-     "description": "I was actually trying to find another WisdomTree UCITS ETF. I had heard that they launched a new trend following one. I did manage to find the WisdomTree All-Weather Commodities Strategy UCITS ETF …",
-     "source": "investmentmoats.com",
-     "url": "https://investmentmoats.com/money/wtvg-wtvu-shareholder-yield-ucits-etf/",
-     "entities": [
-      {
-       "symbol": "SANC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.54105
-      },
-      {
-       "symbol": "APC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.0671
-      },
-      {
-       "symbol": "NOAA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "AEND.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "AXA.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "PFE.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "8GM.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.6979
-      },
-      {
-       "symbol": "NOA3.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "AENF.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "ITU.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.423867
-      },
-      {
-       "symbol": "CTP2.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "NCB.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.64985
-      },
-      {
-       "symbol": "BNP.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.54105
-      },
-      {
-       "symbol": "2HP.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.4767
-      },
-      {
-       "symbol": "GAP.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.128
-      },
-      {
-       "symbol": "3HM.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.19734
-      },
-      {
-       "symbol": "ADB.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.423867
-      },
-      {
-       "symbol": "AGN.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "AXA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.7003
-      },
-      {
-       "symbol": "BNP.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.54105
-      },
-      {
-       "symbol": "NOKIA.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.4939
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T00:18:54.000000Z",
-     "title": "Pharma counters shine as IT, FMCG struggle to recover",
-     "description": "Market performance was mixed across time horizons: nearly every sector rose over three months, but the Nifty 50 still trailed its year-earlier level. Pharma led decisively, climbing 16.6% in the quarter and 38.4% over twelve months, while healthcare gained 29.9% annually. IT and FMCG rebounded recen",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/pharma-counters-shine-as-it-fmcg-struggle-to-recover/articleshow/137124257.cms",
-     "entities": [
-      {
-       "symbol": "HCLTECH-BL.NS",
+       "symbol": "BLUEDART.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0.3818
       },
       {
-       "symbol": "HDB.BA",
+       "symbol": "ISEC.NS",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.34
+       "country": "in",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "BLUEDART.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "KUSHAL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -3522,53 +3148,329 @@
    [
     "discover",
     {
-     "published_at": "2026-12-29T00:18:27.000000Z",
-     "title": "Delta Electronics Thailand wins approval for US$400 million expansion",
-     "description": "Thailand's Board of Investment (BOI) announced on December 28 that it had approved Delta Electronics Thailand's expansion project worth more than THB13.6 billion (US$398.7 million). The new capacity, located in the Bangpoo Industrial Estate in Samut Prakan, is expected to begin production in October",
-     "source": "digitimes.com",
-     "url": "https://www.digitimes.com/news/a20261228PD232/delta-electronics-expansion-production-2027-data.html",
+     "published_at": "2026-12-29T08:09:57.000000Z",
+     "title": "Stronger rupee, weak demand to weigh on India's IT sector performance in Q3FY27: Report",
+     "description": "JM Financial said the quarter was broadly progressing in line with expectations, with the usual seasonal slowdown in business activity affecting revenue growth.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/stronger-rupee-weak-demand-to-weigh-on-indias-it-sector-performance-in-q3fy27-report/article71867951.ece",
+     "entities": [
+      {
+       "symbol": "JMFINANCIL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.27024
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T08:08:25.000000Z",
+     "title": "South Korea Eyes 2027 Bond Index Upgrade; China Warns of AI Hacking Wave",
+     "description": "The South Korean government is intensifying efforts to upgrade its sovereign debt classification within the Bloomberg Global Aggregate Bond Index. Finance and",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/south-korea-eyes-2027-bond-index-upgrade-china-warns-of-ai-hacking-wave/76924/",
+     "entities": [
+      {
+       "symbol": "1288.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "0939.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.1027
+      },
+      {
+       "symbol": "1398.HK",
+       "type": "equity",
+       "country": "hk",
+       "sentiment_score": 0.1027
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T08:04:03.000000Z",
+     "title": "Apple Is Winning The Smartphone War, But At What Price?",
+     "description": "The bear case on Apple: rising memory costs compress margins, while FY2028 Products gross margin is forecast at 38%, versus 36.5% in FY2027.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980743-apple-is-winning-the-smartphone-war-but-at-what-price",
+     "entities": [
+      {
+       "symbol": "AAPL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPL.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPLD.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPLC.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPLCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPL.NE",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "APC.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AAPL.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.064
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T07:51:57.000000Z",
+     "title": "Shriram Food Industry IPO booked over 4x so far on Day 2. Should you apply?",
+     "description": "Shriram Food Industry's Rs 150.5 crore IPO was subscribed 4.13 times by the second day, led by strong institutional demand. However, SBI Securities has advised investors to avoid the issue, citing its trading-led business model, weak margins, declining profitability and lack of a sustainable competi",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/shriram-food-industry-ipo-booked-over-4x-so-far-on-day-2-should-you-apply/articleshow/137132306.cms",
+     "entities": [
+      {
+       "symbol": "ADANIENT.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.128
+      },
+      {
+       "symbol": "ADANIENT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T07:47:31.000000Z",
+     "title": "Sensex sinks 509 pts as selling pressure deepens; Nifty also fell",
+     "description": "Benchmark indices extended losses on Tuesday afternoon, with selling in Reliance Industries and HDFC Bank weighing on the market.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece",
+     "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "SUNPHARMA-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "INDIGO.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "ASIANPAINT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "BAJAJ-AUTO.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1779
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BEL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "RELIANCE.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "RELIANCEPP.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TATACONSUM.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.128
+      },
+      {
+       "symbol": "TRENT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T07:37:37.000000Z",
+     "title": "SpiceJet Chief Ajay Singh Offers to Step Down as Angry Staff Storm HQ",
+     "description": "SpiceJet Chairman and Managing Director Ajay Singh has offered to step down if it helps attract new investors, as angry staffers stormed the airline's headquarters over unpaid salaries amid an escalating financial crisis.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/spicejet-chief-ajay-singh-offers-to-resign-as-protesting-staff-storm-hq-over-unpaid-salaries/20261229.htm",
+     "entities": [
+      {
+       "symbol": "SPICEJET.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.019663
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T07:35:13.000000Z",
+     "title": "Porsche Automobil: Why VWAPY Beats It For Most Investors",
+     "description": "Porsche Automobil's 34% NAV discount is near peers; direct Volkswagen ownership yields 8.1% versus 6.9% for its leveraged holding company.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4980734-porsche-automobil-why-vwapy-beats-it-for-most-investors",
+     "entities": [
+      {
+       "symbol": "VWAPY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3592
+      },
+      {
+       "symbol": "POAHY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.4019
+      },
+      {
+       "symbol": "POAHF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.4019
+      },
+      {
+       "symbol": "PAH3.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": -0.4019
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-29T07:33:12.000000Z",
+     "title": "Delta Electronics to Invest 13.6 Billion Baht in Thailand AI Server and Data-Centre Hardware – Thailand Business News",
+     "description": "Thailand has approved a 13.6-billion-baht Delta Electronics expansion to manufacture printed circuit boards and electrical equipment for AI servers and data cen",
+     "source": "thailand-business-news.com",
+     "url": "https://www.thailand-business-news.com/business/348204-delta-electronics-13-6-billion-baht-thailand-ai-server-data-centre-investment",
      "entities": [
       {
        "symbol": "DLEGF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.7783
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-29T00:17:29.000000Z",
-     "title": "Market breadth turns weak in December. What’s weighing on stocks?",
-     "description": "The BSE’s advance-decline ratio slipped to 0.88 in December, its weakest reading since March 2026. Sensex and Nifty lost about 3%, even as mid- and small-cap indexes advanced during 2026. Thin trading, limited foreign participation and profit-taking dampened activity. Analysts see heavyweight stocks",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-breadth-hits-9-month-low-weakness-visible-across-segments/articleshow/137124535.cms",
-     "entities": [
-      {
-       "symbol": "TATAMTRDVR.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5719
-      },
-      {
-       "symbol": "MOTILALOFS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5106
-      },
-      {
-       "symbol": "TATAMOTORS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.5719
+       "sentiment_score": 0.31245
       }
      ]
     }
    ]
   ],
   "day": "2026-12-29",
-  "n": 8
+  "n": 16
  }
 }
