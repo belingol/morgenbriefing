@@ -1,91 +1,107 @@
 {
- "updated": "2026-12-30T11:54:43+00:00",
+ "updated": "2026-12-30T18:39:35+00:00",
  "scores": {
-  "SPCX": 9.866,
-  "ANT": 7.795,
-  "GOOG": 6.252,
-  "ZTS": 3.75,
-  "SBKFF": 2.829,
-  "FTNT": 2.506,
-  "F": 2.472,
-  "RBGLY": 2.371,
-  "RBGPF": 2.371,
-  "APTV": 2.172,
-  "VG": 1.969,
-  "MTENY": 1.944,
-  "CTSH": 1.938,
-  "KR": 1.938,
-  "DGXX": 1.875,
-  "CI": 1.875,
-  "CVS": 1.875,
-  "CSGP": 1.875,
-  "VCYT": 1.875,
-  "NTRA": 1.875,
-  "NKE": 1.875,
-  "DKNG": 1.875,
-  "AGPU": 1.875,
-  "VTSI": 1.875,
-  "NXST": 1.875,
-  "GLGDF": 1.786,
-  "HXL": 1.75,
-  "HPQ": 1.75,
-  "ASTS": 1.75,
-  "NSC": 1.75,
-  "GM": 1.702,
-  "MKL": 1.539,
-  "PUMP": 1.5,
-  "HIMS": 1.0,
-  "SNDK": 0.836,
-  "IREN": 0.616,
-  "SGRY": 0.598,
-  "SKHY": 0.492,
-  "WRD": 0.484,
-  "MRNA": 0.484,
-  "LCID": 0.484,
-  "RIVN": 0.484,
-  "COIN": 0.484,
-  "POETF": 0.348,
-  "IVZ": 0.306
+  "SPCX": 11.933,
+  "ANT": 8.898,
+  "GOOG": 7.126,
+  "SKHY": 3.246,
+  "AGPU": 2.938,
+  "ZTS": 2.875,
+  "TEVA": 2.746,
+  "FTNT": 2.381,
+  "MRNA": 2.242,
+  "R": 2.0,
+  "CVS": 1.938,
+  "CI": 1.938,
+  "DKNG": 1.938,
+  "VCYT": 1.938,
+  "VTSI": 1.938,
+  "CSGP": 1.938,
+  "NKE": 1.938,
+  "NSC": 1.875,
+  "HXL": 1.875,
+  "HPQ": 1.875,
+  "ASTS": 1.875,
+  "PUMP": 1.75,
+  "ESLT": 1.746,
+  "ICL": 1.746,
+  "HIMS": 1.5,
+  "BB": 1.44,
+  "NICE": 1.421,
+  "SNDK": 1.418,
+  "SBKFF": 1.415,
+  "F": 1.236,
+  "RPRX": 1.226,
+  "RBGPF": 1.185,
+  "RBGLY": 1.185,
+  "APTV": 1.086,
+  "HXHX": 1.0,
+  "VANI": 1.0,
+  "TPC": 1.0,
+  "DRI": 1.0,
+  "BE": 1.0,
+  "NRG": 1.0,
+  "GTES": 1.0,
+  "FANG": 1.0,
+  "CBRS": 1.0,
+  "ADPT": 1.0,
+  "CRL": 1.0,
+  "GRAB": 1.0,
+  "ZETA": 1.0,
+  "ASPN": 1.0,
+  "PLSE": 1.0,
+  "MOBI": 1.0,
+  "UTHR": 1.0,
+  "ROK": 1.0,
+  "CLRO": 1.0,
+  "GH": 1.0,
+  "MTDR": 1.0,
+  "QXL": 1.0,
+  "VG": 0.985,
+  "MTENY": 0.972,
+  "CTSH": 0.969,
+  "KR": 0.969,
+  "NXST": 0.938,
+  "NTRA": 0.938,
+  "DGXX": 0.938,
+  "GLGDF": 0.893,
+  "GM": 0.851,
+  "MKL": 0.769,
+  "IREN": 0.308
  },
  "adaptive": [
   "SPCX",
   "ANT",
   "GOOG",
-  "ZTS",
-  "SBKFF",
-  "FTNT",
-  "F",
-  "RBGLY",
-  "RBGPF",
-  "APTV",
-  "VG",
-  "MTENY",
-  "CTSH",
-  "KR",
-  "DGXX",
-  "CI",
-  "CVS",
-  "CSGP",
-  "VCYT",
-  "NTRA",
-  "NKE",
-  "DKNG",
+  "SKHY",
   "AGPU",
+  "ZTS",
+  "TEVA",
+  "FTNT",
+  "MRNA",
+  "R",
+  "CVS",
+  "CI",
+  "DKNG",
+  "VCYT",
   "VTSI",
-  "NXST",
-  "GLGDF",
+  "CSGP",
+  "NKE",
+  "NSC",
   "HXL",
   "HPQ",
   "ASTS",
-  "NSC"
+  "PUMP",
+  "ESLT",
+  "ICL",
+  "HIMS",
+  "BB",
+  "NICE",
+  "SNDK",
+  "SBKFF",
+  "F"
  ],
  "names": {
-  "WGO": "Winnebago Industries, Inc.",
-  "SIF": "SIFCO Industries Inc",
-  "MB": "Masterbeef Group",
-  "MSBB": "Mercer Bancorp Inc",
-  "RYSMF": "Royal Standard Minerals Inc",
-  "SODI": "Solitron Devices Inc",
   "PKTX": "ProtoKinetix Inc",
   "PMCB": "PharmaCyte Biotech Inc",
   "PURE": "PURE Biosciences Inc",
@@ -679,7 +695,13 @@
   "HXL": "Hexcel Corporation",
   "ASTS": "AST SpaceMobile, Inc.",
   "MTENY": "MTENY",
-  "GLGDF": "GoGold Resources Inc."
+  "GLGDF": "GoGold Resources Inc.",
+  "TEVA": "Teva Pharmaceutical Industries Limited",
+  "PUMP": "ProPetro Holding Corp.",
+  "ESLT": "Elbit Systems Ltd.",
+  "ICL": "ICL Group Ltd.",
+  "BB": "BlackBerry Limited",
+  "NICE": "NICE Ltd."
  },
  "earn": {
   "STZ": {
@@ -2922,34 +2944,22 @@
   }
  },
  "mx": {
-  "t": "2026-12-30T11:16:28+00:00",
+  "t": "2026-12-30T18:39:35+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-29T08:08:25.000000Z",
-     "title": "South Korea Eyes 2027 Bond Index Upgrade; China Warns of AI Hacking Wave",
-     "description": "The South Korean government is intensifying efforts to upgrade its sovereign debt classification within the Bloomberg Global Aggregate Bond Index. Finance and",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/south-korea-eyes-2027-bond-index-upgrade-china-warns-of-ai-hacking-wave/76924/",
+     "published_at": "2026-12-30T13:28:38.000000Z",
+     "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+     "description": "The Fed minutes “will likely underscore the committee’s high tolerance for an equity-market correction,” said Andrew Sacher of Bloomberg Economics.",
+     "source": "zerohedge.com",
+     "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
      "entities": [
       {
-       "symbol": "1288.HK",
+       "symbol": "000660.KS",
        "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "0939.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.1027
-      },
-      {
-       "symbol": "1398.HK",
-       "type": "equity",
-       "country": "hk",
-       "sentiment_score": 0.1027
+       "country": "kr",
+       "sentiment_score": 0.00635
       }
      ]
     }
@@ -2957,59 +2967,65 @@
    [
     "watch",
     {
-     "published_at": "2026-12-30T08:49:28.000000Z",
-     "title": "EPFO 3.0 delayed: UPI and ATM-based PF withdrawals miss December 2026 target; when will new facilities launch in 2027?",
-     "description": "EPFO 3.0’s proposed UPI and ATM-based PF withdrawal facilities missed the reported December 2026 target. However, the broader EPFO 3.0 rollout is expected to take place in February 2027, according to reports.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/epfo-3-0-delayed-upi-and-atm-based-pf-withdrawals-miss-december-2026-target-when-will-new-facilities-launch-in-2027-11798616127756.html",
+     "published_at": "2026-12-30T11:57:31.000000Z",
+     "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+     "description": "BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
+     "entities": [
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.11315
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2263
+      },
+      {
+       "symbol": "RELIANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2263
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-30T11:36:21.000000Z",
+     "title": "Japan’s SMBC to up stake in YES BANK from 24.90% to 62%",
+     "description": "The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/japans-smbcto-up-stake-in-yes-bank-from-2490-to-62/article71872487.ece",
+     "entities": [
+      {
+       "symbol": "8316.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.6751
+      }
+     ]
+    }
+   ],
+   [
+    "watch",
+    {
+     "published_at": "2026-12-30T10:01:00.000000Z",
+     "title": "Bandhan Bank Flags Cyber Incident As RBI-Regulated Entities Face Surge In Attacks",
+     "description": "Bandhan Bank has reported a cybersecurity incident joining a growing list of Indian lenders facing digital disruptions and cyber attacks, as government data reveals a sharp surge in financial sector breaches and losses in 2026.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/bandhan-bank-cybersecurity-incident-lenders-face-rising-cyber-attacks-in-2026/20261230.htm",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-30T08:30:04.000000Z",
-     "title": "HDFC Bank shares dip around 2%",
-     "description": "HDFC Bank stock slides near 2% as court case and target raise shuffle trading, with mixed weekly and yearly performance indicators.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
-     "entities": [
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.263833
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-30T05:17:25.000000Z",
-     "title": "Stock Markets Today: Sensex, Nifty Rebound Sharply",
-     "description": "Indian benchmark indices Sensex and Nifty rebounded sharply in early trade on Wednesday, driven by sustained foreign fund inflows and easing crude oil prices.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/sensex-and-nifty-rebound-sharply-in-early-trade-on-december30-amid-fii-inflows/20261230.htm",
-     "entities": [
-      {
-       "symbol": "BAJFINANCE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1531
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1531
+       "sentiment_score": -0.51725
       }
      ]
     }
@@ -3017,413 +3033,101 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T09:48:59.000000Z",
-     "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
-     "description": "Singapore is reeling from a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in one of the",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm",
+     "published_at": "2026-12-30T17:01:45.000000Z",
+     "title": "Royalty Pharma: The Market Is Discounting Too Much",
+     "description": "The bull case for Royalty Pharma: 2030 targets of at least $4.7 billion in receipts and about $7.50 in cash flow per share imply roughly 9x cash flow.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981075-royalty-pharma-the-market-is-discounting-too-much",
+     "entities": [
+      {
+       "symbol": "RPRX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2261
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T16:55:00.000000Z",
+     "title": "Cybersecurity Stocks Run Following Google Cyber Attack",
+     "description": "Cybersecurity stocks run after Google disclosed an attacker stole code from two Gemini 4 AI models, lifting CrowdStrike, Palo Alto Networks and Rubrik.",
+     "source": "investorideas.com",
+     "url": "https://www.investorideas.com/news/2026/defense/12302-cybersecurity-stocks-run-following-google-cyber-attack.asp",
      "entities": [
       {
        "symbol": "FTNT",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6705
-      },
-      {
-       "symbol": "FTNT.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.6705
-      },
-      {
-       "symbol": "0IR9.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.6705
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T09:05:09.000000Z",
-     "title": "GoGold Resources: A Quality Silver Mining Company With A Rock-Solid Balance Sheet",
-     "description": "The bull case for GoGold Resources: $289 million cash exceeds estimated capital costs, and Los Ricos South commissioning is expected in early 2028.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981021-gogold-resources-a-quality-silver-mining-company-with-a-rock-solid-balance-sheet",
-     "entities": [
-      {
-       "symbol": "GLGDF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1909
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T09:00:25.000000Z",
-     "title": "FinTechs Turn Their In-House AI Tools Into New Products",
-     "description": "Ramp and Infinite are taking AI tools they developed to solve their own business problems and offering them to other companies.",
-     "source": "pymnts.com",
-     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fintechs-turn-in-house-ai-tools-into-new-products/",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:51:05.000000Z",
-     "title": "Robert Ravi gets another six months at BSNL, MTNL amid leadership transition: What we know",
-     "description": "The Centre has extended A Robert J Ravi's tenure as BSNL and MTNL CMD by six months, effective October 15, 2026, ahead of former Nokia executive Tarun Chhabra taking charge as BSNL's full-time chief.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/people/a-robert-j-ravi-gets-another-six-months-at-bsnl-mtnl-amid-leadership-transition-what-we-know-11798619092781.html",
-     "entities": [
-      {
-       "symbol": "MTENY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "MTNL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "MTNL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:49:28.000000Z",
-     "title": "EPFO 3.0 delayed: UPI and ATM-based PF withdrawals miss December 2026 target; when will new facilities launch in 2027?",
-     "description": "EPFO 3.0’s proposed UPI and ATM-based PF withdrawal facilities missed the reported December 2026 target. However, the broader EPFO 3.0 rollout is expected to take place in February 2027, according to reports.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/epfo-3-0-delayed-upi-and-atm-based-pf-withdrawals-miss-december-2026-target-when-will-new-facilities-launch-in-2027-11798616127756.html",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5859
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5859
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:43:16.000000Z",
-     "title": "Cupid wipes out $1.4 billion on derivatives debut",
-     "description": "Cupid tumbles 26% as derivatives debut wipes out $1.4B in market value for Indian condom maker, highlighting stretched valuations.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-wipes-out-14-billion-on-derivatives-debut/article71871870.ece",
-     "entities": [
-      {
-       "symbol": "RKT.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5809
-      },
-      {
-       "symbol": "RBGLY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5809
-      },
-      {
-       "symbol": "RBGPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5809
-      },
-      {
-       "symbol": "3RB.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.5809
-      },
-      {
-       "symbol": "RBN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.5809
-      },
-      {
-       "symbol": "RB.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.5809
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:40:34.000000Z",
-     "title": "Credit card spending fell 10% in Nov sequentially",
-     "description": "Credit card spending in India declined 10.2 per cent sequentially to ~2.19 trillion in November following the festival season sales, even as card issuers ramped up customer acquisition with record monthly card additions.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/credit-card-spending-drops-10-in-november-after-festive-peak/20261230.htm",
-     "entities": [
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.733675
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.79925
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:38:19.000000Z",
-     "title": "Red Sea Tensions Escalate Amid Major ASML Deal and Cooling Spanish Inflation",
-     "description": "Maritime security concerns reached a fever pitch on Wednesday morning following reports from the United Kingdom Maritime Trade Operations (UKMTO). A vehicle",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/red-sea-tensions-escalate-amid-major-asml-deal-and-cooling-spanish-inflation/76980/",
-     "entities": [
-      {
-       "symbol": "F.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.64755
-      },
-      {
-       "symbol": "F",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.64755
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:34:55.000000Z",
-     "title": "Disney: The Bull Case Is Playing Out, But The Upside Is Fading (Rating Downgrade)",
-     "description": "Disney's FY27 outlook calls for double-digit adjusted EPS growth and approximately $11 billion in free cash flow; little room for error remains.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981017-disney-the-bull-case-is-playing-out-but-the-upside-is-fading-rating-downgrade",
-     "entities": [
-      {
-       "symbol": "DIS.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.6124
-      },
-      {
-       "symbol": "DISCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.6124
-      },
-      {
-       "symbol": "DIS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6124
-      },
-      {
-       "symbol": "WDP.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.6124
-      },
-      {
-       "symbol": "DIS.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.6124
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:30:28.000000Z",
-     "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive",
-     "description": "Markets faced a tough 2026 amid war, oil shocks, inflation, and FI outflows, but earnings recovery and 2027 catalysts offer cautious optimism.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/from-west-asia-war-to-weak-rupee-five-factors-that-battered-indian-markets-in-2026/article71871814.ece",
-     "entities": [
-      {
-       "symbol": "EMKAY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.64115
-      },
-      {
-       "symbol": "EMKAY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.64115
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:30:04.000000Z",
-     "title": "HDFC Bank shares dip around 2%",
-     "description": "HDFC Bank stock slides near 2% as court case and target raise shuffle trading, with mixed weekly and yearly performance indicators.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
-     "entities": [
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.263833
-      },
-      {
-       "symbol": "ISEC.NS",
-       "type": "equity",
-       "country": "in",
        "sentiment_score": 0.128
       },
       {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.263833
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:19:11.000000Z",
-     "title": "Dutch fund named lead plaintiff in US class action against HDFC Bank",
-     "description": "A US court has appointed a Dutch investment fund as the lead plaintiff in a securities class action lawsuit against HDFC Bank over alleged undisclosed payments and preferential interest rates to secure deposits.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.0172
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:11:35.000000Z",
-     "title": "General Motors Company Is Cheap, But That Won't Offset The Weakness That Is On Its Way",
-     "description": "General Motors' attractive valuation and Q3 profit growth face falling sales and market share; Q4 expectations imply lower revenue and adjusted profits.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981014-general-motors-company-is-cheap-but-that-wont-offset-the-weakness-that-is-on-its-way",
-     "entities": [
-      {
-       "symbol": "8GM.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.1349
-      },
-      {
-       "symbol": "GM.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.1349
-      },
-      {
-       "symbol": "GM",
+       "symbol": "ZS",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.1349
+       "sentiment_score": 0.128
       },
       {
-       "symbol": "GMCO34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.1349
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:11:19.000000Z",
-     "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
-     "description": "Mamaearth parent Honasa Consumer’s board has approved the purchase of an additional 26% stake in Couch Commerce, which owns oral…",
-     "source": "inc42.com",
-     "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
-     "entities": [
-      {
-       "symbol": "ISTLTD.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T08:02:02.000000Z",
-     "title": "Guidewire acquires London insurtech hyperexponential for $2.1bn",
-     "description": "The NYSE-listed P&C platform has closed its $1.7bn cash acquisition of hx, with up to $400m more tied to recurring revenue targets.",
-     "source": "thefintechtimes.com",
-     "url": "https://thefintechtimes.com/insurance/guidewire-acquires-london-insurtech-hyperexponential-21bn",
-     "entities": [
-      {
-       "symbol": "MKL",
+       "symbol": "PANW",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.0258
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "BB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4404
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T16:53:06.000000Z",
+     "title": "Wed: Palo Alto Networks again stands out",
+     "description": "Palo Alto Networks rose strongly as the market edged higher while Camtek led the declines.",
+     "source": "en.globes.co.il",
+     "url": "https://en.globes.co.il/en/article-wed-palo-alto-networks-again-stands-out-1001569730",
+     "entities": [
+      {
+       "symbol": "ESLT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7456
+      },
+      {
+       "symbol": "NICE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4215
+      },
+      {
+       "symbol": "PANW",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3728
+      },
+      {
+       "symbol": "ICL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7456
+      },
+      {
+       "symbol": "TEVA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7456
       }
      ]
     }
    ]
   ],
   "day": "2026-12-30",
-  "n": 16
+  "n": 20
  }
 }
