@@ -1,134 +1,118 @@
 {
- "updated": "2026-12-30T04:16:46+00:00",
+ "updated": "2026-12-30T11:16:28+00:00",
  "scores": {
-  "SPCX": 9.465,
-  "ANT": 7.178,
-  "GOOG": 7.011,
-  "SNDK": 3.344,
-  "ZTS": 3.0,
-  "APTV": 2.688,
-  "IREN": 2.465,
-  "SGRY": 2.39,
-  "SKHY": 1.97,
-  "WRD": 1.938,
-  "LCID": 1.938,
-  "RIVN": 1.938,
-  "COIN": 1.938,
-  "MRNA": 1.938,
-  "VG": 1.875,
-  "SBKFF": 1.803,
-  "CTSH": 1.75,
-  "KR": 1.75,
-  "VCYT": 1.5,
-  "VTSI": 1.5,
-  "NKE": 1.5,
-  "NXST": 1.5,
-  "CVS": 1.5,
-  "CI": 1.5,
-  "NTRA": 1.5,
-  "DGXX": 1.5,
-  "AGPU": 1.5,
-  "CSGP": 1.5,
-  "DKNG": 1.5,
-  "POETF": 1.394,
-  "IVZ": 1.225,
-  "HPQ": 1.0,
-  "NSC": 1.0,
-  "UAL": 1.0,
-  "PAAS": 1.0,
-  "HXL": 1.0,
-  "ASTS": 1.0,
-  "CCL": 0.969,
-  "QXL": 0.969,
-  "DOW": 0.969,
-  "GLW": 0.969,
-  "LIVN": 0.969,
-  "NXPI": 0.969,
-  "BE": 0.969,
-  "TTWO": 0.969,
-  "ACHR": 0.969,
-  "EFX": 0.969,
-  "SKYD": 0.969,
-  "MP": 0.969,
-  "WDAY": 0.969,
-  "RCL": 0.969,
-  "MSTR": 0.969,
-  "IBKR": 0.969,
-  "MWC": 0.938,
-  "TXG": 0.938,
-  "INOD": 0.938,
-  "PGY": 0.938,
-  "FLEX": 0.938,
-  "NAVN": 0.938,
-  "PENG": 0.938,
-  "GRML": 0.938,
-  "MNDY": 0.938,
-  "CBLL": 0.938,
-  "BDX": 0.938,
-  "OPRA": 0.938,
-  "TMDX": 0.938,
-  "SMR": 0.938,
-  "MCHP": 0.886,
-  "DLEGF": 0.603,
-  "JFR": 0.584,
-  "EQOS": 0.567,
-  "POAHY": 0.526,
-  "POAHF": 0.526,
-  "CIM": 0.526,
-  "VWAPY": 0.51,
-  "INSW": 0.5,
-  "ALGM": 0.5,
-  "CACI": 0.5,
-  "TTMI": 0.5,
-  "RRX": 0.5,
-  "CLYM": 0.469,
-  "UTHR": 0.469,
-  "LMRI": 0.469,
-  "GEHC": 0.469,
-  "DASH": 0.448,
-  "SVC": 0.375
+  "SPCX": 9.732,
+  "ANT": 7.589,
+  "GOOG": 6.505,
+  "ZTS": 3.5,
+  "SBKFF": 2.487,
+  "APTV": 2.344,
+  "VG": 1.938,
+  "KR": 1.875,
+  "CTSH": 1.875,
+  "NKE": 1.75,
+  "NTRA": 1.75,
+  "NXST": 1.75,
+  "CSGP": 1.75,
+  "CVS": 1.75,
+  "DGXX": 1.75,
+  "DKNG": 1.75,
+  "VCYT": 1.75,
+  "AGPU": 1.75,
+  "VTSI": 1.75,
+  "CI": 1.75,
+  "SNDK": 1.672,
+  "FTNT": 1.671,
+  "F": 1.648,
+  "RBGLY": 1.581,
+  "RBGPF": 1.581,
+  "NSC": 1.5,
+  "HPQ": 1.5,
+  "HXL": 1.5,
+  "ASTS": 1.5,
+  "MTENY": 1.296,
+  "IREN": 1.232,
+  "SGRY": 1.195,
+  "GLGDF": 1.191,
+  "GM": 1.135,
+  "MKL": 1.026,
+  "PUMP": 1.0,
+  "SKHY": 0.985,
+  "RIVN": 0.969,
+  "LCID": 0.969,
+  "WRD": 0.969,
+  "COIN": 0.969,
+  "MRNA": 0.969,
+  "POETF": 0.697,
+  "IVZ": 0.613,
+  "UAL": 0.5,
+  "PAAS": 0.5,
+  "DOW": 0.484,
+  "IBKR": 0.484,
+  "WDAY": 0.484,
+  "CCL": 0.484,
+  "NXPI": 0.484,
+  "ACHR": 0.484,
+  "RCL": 0.484,
+  "MSTR": 0.484,
+  "TTWO": 0.484,
+  "BE": 0.484,
+  "SKYD": 0.484,
+  "MP": 0.484,
+  "GLW": 0.484,
+  "QXL": 0.484,
+  "EFX": 0.484,
+  "LIVN": 0.484,
+  "INOD": 0.469,
+  "OPRA": 0.469,
+  "NAVN": 0.469,
+  "PENG": 0.469,
+  "FLEX": 0.469,
+  "TMDX": 0.469,
+  "TXG": 0.469,
+  "BDX": 0.469,
+  "MWC": 0.469,
+  "MNDY": 0.469,
+  "GRML": 0.469,
+  "SMR": 0.469,
+  "CBLL": 0.469,
+  "PGY": 0.469,
+  "MCHP": 0.443,
+  "DLEGF": 0.301
  },
  "adaptive": [
   "SPCX",
   "ANT",
   "GOOG",
-  "SNDK",
   "ZTS",
-  "APTV",
-  "IREN",
-  "SGRY",
-  "SKHY",
-  "WRD",
-  "LCID",
-  "RIVN",
-  "COIN",
-  "MRNA",
-  "VG",
   "SBKFF",
-  "CTSH",
+  "APTV",
+  "VG",
   "KR",
-  "VCYT",
-  "VTSI",
+  "CTSH",
   "NKE",
-  "NXST",
-  "CVS",
-  "CI",
   "NTRA",
-  "DGXX",
-  "AGPU",
+  "NXST",
   "CSGP",
+  "CVS",
+  "DGXX",
   "DKNG",
-  "POETF"
+  "VCYT",
+  "AGPU",
+  "VTSI",
+  "CI",
+  "SNDK",
+  "FTNT",
+  "F",
+  "RBGLY",
+  "RBGPF",
+  "NSC",
+  "HPQ",
+  "HXL",
+  "ASTS",
+  "MTENY"
  ],
  "names": {
-  "ETSY": "Etsy, Inc.",
-  "LYV": "Live Nation Entertainment, Inc.",
-  "GIL": "Gildan Activewear Inc",
-  "GYRO": "Gyrodyne LLC",
-  "AEYE": "AudioEye Inc",
-  "Z": "Zillow Group, Inc.",
-  "PESI": "Perma-Fix Environmental Services Inc",
-  "CCL": "Carnival Corporation Ltd",
   "DRI": "Darden Restaurants Inc",
   "WGO": "Winnebago Industries, Inc.",
   "SIF": "SIFCO Industries Inc",
@@ -720,7 +704,15 @@
   "NVG": "Nuveen AMT-Free Municipal Credit Income Fund",
   "NZF": "Nuveen Municipal Credit Income Fund",
   "PCYO": "Pure Cycle Corp",
-  "SELX": "Semilux International Ltd"
+  "SELX": "Semilux International Ltd",
+  "FTNT": "Fortinet, Inc",
+  "RBGLY": "Reckitt Benckiser Group PLC",
+  "RBGPF": "Reckitt Benckiser Group PLC",
+  "NSC": "Norfolk Southern Corp",
+  "HPQ": "HP Inc",
+  "HXL": "Hexcel Corporation",
+  "ASTS": "AST SpaceMobile, Inc.",
+  "MTENY": "MTENY"
  },
  "earn": {
   "STZ": {
@@ -2963,7 +2955,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-30T04:16:46+00:00",
+  "t": "2026-12-30T11:16:28+00:00",
   "a": [
    [
     "watch",
@@ -2998,53 +2990,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-29T01:08:12.000000Z",
-     "title": "Asian Markets Advance as Investors Await Fed Minutes; HBO’s ‘Harry Potter’ Shatters Records",
-     "description": "Asian markets traded with a positive bias on Tuesday, with the MSCI Asia Pacific Index advancing 0.3%. Gains were concentrated in the technology sector,",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/asian-markets-advance-as-investors-await-fed-minutes-hbos-harry-potter-shatters-records/76916/",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.4215
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-28T23:08:15.000000Z",
-     "title": "SK Hynix Unveils 3D DRAM Roadmap: 100-Layer Prototype Targeted for 2027",
-     "description": "SK Hynix (000660.KS) has officially set a timeline for the next evolution of memory technology, targeting a 3D-stacked DRAM prototype in 2027. This move comes",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/sk-hynix-unveils-3d-dram-roadmap-100-layer-prototype-targeted-for-2027/76912/",
-     "entities": [
-      {
-       "symbol": "000660.KS",
-       "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.1871
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2026-12-30T03:24:41.000000Z",
-     "title": "RBI allows state-run oil refiners to source most dollars from open market",
-     "description": "Eases dedicated facility as rupee stabilises; refiners now meet about 70% of needs in market after earlier full central bank support",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece",
+     "published_at": "2026-12-30T08:49:28.000000Z",
+     "title": "EPFO 3.0 delayed: UPI and ATM-based PF withdrawals miss December 2026 target; when will new facilities launch in 2027?",
+     "description": "EPFO 3.0’s proposed UPI and ATM-based PF withdrawal facilities missed the reported December 2026 target. However, the broader EPFO 3.0 rollout is expected to take place in February 2027, according to reports.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/epfo-3-0-delayed-upi-and-atm-based-pf-withdrawals-miss-december-2026-target-when-will-new-facilities-launch-in-2027-11798616127756.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5267
+       "sentiment_score": 0.5859
       }
      ]
     }
@@ -3052,17 +3008,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-30T02:11:01.000000Z",
-     "title": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
-     "description": "Markets update: major corporate moves include orders, fundraises, acquisitions, partnerships, and expansions across energy, tech, and manufacturing sectors.",
+     "published_at": "2026-12-30T08:30:04.000000Z",
+     "title": "HDFC Bank shares dip around 2%",
+     "description": "HDFC Bank stock slides near 2% as court case and target raise shuffle trading, with mixed weekly and yearly performance indicators.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.3818
+       "sentiment_score": 0.263833
       }
      ]
     }
@@ -3070,14 +3026,20 @@
    [
     "watch",
     {
-     "published_at": "2026-12-30T00:38:40.000000Z",
-     "title": "SBI stock drops 2% as digital banking outage raises concerns",
-     "description": "SBI shares declined 2% on Tuesday after an overnight technical fault interrupted digital banking, temporarily limiting access to Yono, UPI and other online services before operations resumed. The stock opened at ₹1,105, slipped to ₹1,079 and finished at ₹1,085. As similar outages affect banks, the R",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms",
+     "published_at": "2026-12-30T05:17:25.000000Z",
+     "title": "Stock Markets Today: Sensex, Nifty Rebound Sharply",
+     "description": "Indian benchmark indices Sensex and Nifty rebounded sharply in early trade on Wednesday, driven by sustained foreign fund inflows and easing crude oil prices.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/sensex-and-nifty-rebound-sharply-in-early-trade-on-december30-amid-fii-inflows/20261230.htm",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "BAJFINANCE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.1531
+      },
+      {
+       "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0.1531
@@ -3088,41 +3050,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T03:49:58.000000Z",
-     "title": "Rupee records steepest weekly fall since mid-September",
-     "description": "Union Bank sees depreciation pressure from year-end dollar demand and oil near $90; expected range 92.80-94.00 this week",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-records-steepest-weekly-fall-since-mid-september/article71871218.ece",
+     "published_at": "2026-12-30T09:48:59.000000Z",
+     "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+     "description": "Singapore is reeling from a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in one of the",
+     "source": "insurancejournal.com",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm",
      "entities": [
       {
-       "symbol": "UNIONBANK.NS",
+       "symbol": "FTNT",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.4773
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T03:24:41.000000Z",
-     "title": "RBI allows state-run oil refiners to source most dollars from open market",
-     "description": "Eases dedicated facility as rupee stabilises; refiners now meet about 70% of needs in market after earlier full central bank support",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece",
-     "entities": [
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
+       "country": "us",
+       "sentiment_score": 0.6705
       },
       {
-       "symbol": "SBIN.BO",
+       "symbol": "FTNT.MX",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
+       "country": "mx",
+       "sentiment_score": 0.6705
+      },
+      {
+       "symbol": "0IR9.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.6705
       }
      ]
     }
@@ -3130,17 +3080,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T03:23:26.000000Z",
-     "title": "Nvidia: A 51% Drop Is Not A Buy Signal",
-     "description": "Nvidia stock faces risks from the Export Controls Modernization Act, while GPU leasing raises concerns about capital intensity.",
+     "published_at": "2026-12-30T09:05:09.000000Z",
+     "title": "GoGold Resources: A Quality Silver Mining Company With A Rock-Solid Balance Sheet",
+     "description": "The bull case for GoGold Resources: $289 million cash exceeds estimated capital costs, and Los Ricos South commissioning is expected in early 2028.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal",
+     "url": "https://seekingalpha.com/article/4981021-gogold-resources-a-quality-silver-mining-company-with-a-rock-solid-balance-sheet",
      "entities": [
       {
-       "symbol": "NVDA.BA",
+       "symbol": "GLGDF",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.06435
+       "country": "us",
+       "sentiment_score": 0.1909
       }
      ]
     }
@@ -3148,131 +3098,17 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T03:21:06.000000Z",
-     "title": "Google Gemini AI code stolen in cyberattack; experts warn of security risks",
-     "description": "Cybersecurity warns stolen Google Gemini code/weights could unleash unconstrained AI, enabling vast criminal exploitation and wider system attacks.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/google-gemini-ai-code-stolen-in-cyberattack-raising-fears-of-more-sophisticated-hacks/article71871195.ece",
-     "entities": [
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOOGL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.2023
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.2023
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T02:16:16.000000Z",
-     "title": "POET Technologies: Offers Some Promise, But The Overall Investment Case Is Not Sound",
-     "description": "POET Technologies' technical competence in the optical interconnect space deserves credit, as does its recent commercial momentum.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980969-poet-technologies-offers-some-promise-but-the-overall-investment-case-is-not-sound",
-     "entities": [
-      {
-       "symbol": "POETF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.39425
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T02:11:01.000000Z",
-     "title": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
-     "description": "Markets update: major corporate moves include orders, fundraises, acquisitions, partnerships, and expansions across energy, tech, and manufacturing sectors.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "1522.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "1522A.TW",
-       "type": "equity",
-       "country": "tw",
-       "sentiment_score": 0.4939
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3818
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T01:59:45.000000Z",
-     "title": "Morgan Stanley Series A Now Offers Increased Yields And Higher Coupon Potential (Rating Upgrade)",
-     "description": "Morgan Stanley Series A's announced $0.3197 quarterly dividend implies an annualized yield at 7.2%, with potential for further higher coupons if short-term rates rise.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980965-morgan-stanley-series-a-now-offer-increased-yields-and-higher-coupon-potential-upgrade",
+     "published_at": "2026-12-30T09:00:25.000000Z",
+     "title": "FinTechs Turn Their In-House AI Tools Into New Products",
+     "description": "Ramp and Infinite are taking AI tools they developed to solve their own business problems and offering them to other companies.",
+     "source": "pymnts.com",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fintechs-turn-in-house-ai-tools-into-new-products/",
      "entities": [
       {
        "symbol": "MSCL.SN",
        "type": "equity",
        "country": "cl",
-       "sentiment_score": 0.2732
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -3280,107 +3116,29 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T01:57:25.000000Z",
-     "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
-     "description": "Meta chief AI officer Alexandr Wang apologized for \"totally dumb and wrong\" language after leaked audio revealed derogatory remarks about humans compared with advancing AI.",
-     "source": "foxbusiness.com",
-     "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
-     "entities": [
-      {
-       "symbol": "META",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6872
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T01:46:05.000000Z",
-     "title": "Disney, Albertsons drop medical coverage for some working spouses: report",
-     "description": "Rising healthcare costs are prompting employers like Disney and Albertsons to drop medical coverage for working spouses who have access to their own job-based plans.",
-     "source": "video.foxbusiness.com",
-     "url": "https://www.foxbusiness.com/lifestyle/disney-albertsons-drop-medical-coverage-some-working-spouses",
-     "entities": [
-      {
-       "symbol": "MSFT.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.103267
-      },
-      {
-       "symbol": "DISND.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3506
-      },
-      {
-       "symbol": "MSFTD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.103267
-      },
-      {
-       "symbol": "MSFTB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.103267
-      },
-      {
-       "symbol": "MSFTC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.103267
-      },
-      {
-       "symbol": "DISNC.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.3506
-      },
-      {
-       "symbol": "UNHD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.106
-      },
-      {
-       "symbol": "MSFTCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.103267
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-30T01:32:30.000000Z",
-     "title": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants",
-     "description": "Johnson & Johnson is moving ahead with a $5.5 billion settlement of thousands of lawsuits alleging its talc products caused ovarian cancer. The company plans to make an initial $3 billion payment in the first quarter of 2027.",
+     "published_at": "2026-12-30T08:51:05.000000Z",
+     "title": "Robert Ravi gets another six months at BSNL, MTNL amid leadership transition: What we know",
+     "description": "The Centre has extended A Robert J Ravi's tenure as BSNL and MTNL CMD by six months, effective October 15, 2026, ahead of former Nokia executive Tarun Chhabra taking charge as BSNL's full-time chief.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/johnson-johnson-moves-ahead-with-5-5-billion-talc-settlement-what-it-means-for-cancer-claimants-explained-11798593149296.html",
+     "url": "https://www.livemint.com/companies/people/a-robert-j-ravi-gets-another-six-months-at-bsnl-mtnl-amid-leadership-transition-what-we-know-11798619092781.html",
      "entities": [
       {
-       "symbol": "DJNJ2.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.68905
-      },
-      {
-       "symbol": "DJNJ3.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.68905
-      },
-      {
-       "symbol": "JNJ",
+       "symbol": "MTENY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.68905
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "MTNL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
+      },
+      {
+       "symbol": "MTNL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
       }
      ]
     }
@@ -3388,41 +3146,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T01:18:01.000000Z",
-     "title": "Lam Research: A Buy Despite The Export Bill",
-     "description": "The bull case for Lam Research: FY27 consensus EPS is rising; weaker wafer fab spending poses a larger CY28 risk than China losses under the export bill.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980962-lam-research-stock-buy-despite-export-bill",
+     "published_at": "2026-12-30T08:49:28.000000Z",
+     "title": "EPFO 3.0 delayed: UPI and ATM-based PF withdrawals miss December 2026 target; when will new facilities launch in 2027?",
+     "description": "EPFO 3.0’s proposed UPI and ATM-based PF withdrawal facilities missed the reported December 2026 target. However, the broader EPFO 3.0 rollout is expected to take place in February 2027, according to reports.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/epfo-3-0-delayed-upi-and-atm-based-pf-withdrawals-miss-december-2026-target-when-will-new-facilities-launch-in-2027-11798616127756.html",
      "entities": [
       {
-       "symbol": "LRCX",
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.5859
+      },
+      {
+       "symbol": "SBKFF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.5859
       },
       {
-       "symbol": "L1RC34.SA",
+       "symbol": "SBIN.BO",
        "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
+       "country": "in",
+       "sentiment_score": 0.5859
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:43:16.000000Z",
+     "title": "Cupid wipes out $1.4 billion on derivatives debut",
+     "description": "Cupid tumbles 26% as derivatives debut wipes out $1.4B in market value for Indian condom maker, highlighting stretched valuations.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-wipes-out-14-billion-on-derivatives-debut/article71871870.ece",
+     "entities": [
+      {
+       "symbol": "RKT.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.5809
       },
       {
-       "symbol": "LAR.DE",
+       "symbol": "RBGLY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5809
+      },
+      {
+       "symbol": "RBGPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5809
+      },
+      {
+       "symbol": "3RB.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0
+       "sentiment_score": 0.5809
       },
       {
-       "symbol": "LRCX.MX",
+       "symbol": "RBN.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0
+       "sentiment_score": 0.5809
       },
       {
-       "symbol": "0JT5.L",
+       "symbol": "RB.L",
        "type": "equity",
        "country": "gb",
-       "sentiment_score": 0
+       "sentiment_score": 0.5809
       }
      ]
     }
@@ -3430,17 +3224,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T01:15:38.000000Z",
-     "title": "Novonix Defaults on US$7m Yorkville Instalment, Triggering 18% Interest",
-     "description": "Yorkville may seek repayment or share conversion from 20 January 2027 if the default remains unremedied and has not been waived in writing.",
-     "source": "smallcaps.com.au",
-     "url": "https://smallcaps.com.au/article/novonix-defaults-on-us-7m-yorkville-instalment-triggering-18-interest",
+     "published_at": "2026-12-30T08:40:34.000000Z",
+     "title": "Credit card spending fell 10% in Nov sequentially",
+     "description": "Credit card spending in India declined 10.2 per cent sequentially to ~2.19 trillion in November following the festival season sales, even as card issuers ramped up customer acquisition with record monthly card additions.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/credit-card-spending-drops-10-in-november-after-festive-peak/20261230.htm",
      "entities": [
       {
-       "symbol": "NVX.AX",
+       "symbol": "AXISBANK-BL.NS",
        "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.423633
+       "country": "in",
+       "sentiment_score": 0.733675
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.79925
       }
      ]
     }
@@ -3448,29 +3248,23 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T01:10:00.000000Z",
-     "title": "Invesco Global Opportunities Fund Q3 2026 Commentary",
-     "description": "Invesco Global Opportunities Fund underperformed in Q3 2026 amid tech and industrials headwinds. Read the full quarterly portfolio review and outlook.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4980967-invesco-global-opportunities-fund-q3-2026-commentary",
+     "published_at": "2026-12-30T08:38:19.000000Z",
+     "title": "Red Sea Tensions Escalate Amid Major ASML Deal and Cooling Spanish Inflation",
+     "description": "Maritime security concerns reached a fever pitch on Wednesday morning following reports from the United Kingdom Maritime Trade Operations (UKMTO). A vehicle",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/red-sea-tensions-escalate-amid-major-asml-deal-and-cooling-spanish-inflation/76980/",
      "entities": [
       {
-       "symbol": "IVZ",
+       "symbol": "F.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.64755
+      },
+      {
+       "symbol": "F",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.2247
-      },
-      {
-       "symbol": "I1VZ34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.2247
-      },
-      {
-       "symbol": "0UAN.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.2247
+       "sentiment_score": 0.64755
       }
      ]
     }
@@ -3478,17 +3272,113 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T01:06:07.000000Z",
-     "title": "Credit card year-end checklist 2026: 8 things you should review before your January 2027 statement",
-     "description": "Credit card year-end checklist 2026: Review eight important aspects, including outstanding dues, interest charges, annual fees, reward points, credit utilisation and card security before your January 2027 credit card statement.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/credit-card-year-end-checklist-2026-8-things-you-should-review-before-your-january-2027-statement-11798385408498.html",
+     "published_at": "2026-12-30T08:34:55.000000Z",
+     "title": "Disney: The Bull Case Is Playing Out, But The Upside Is Fading (Rating Downgrade)",
+     "description": "Disney's FY27 outlook calls for double-digit adjusted EPS growth and approximately $11 billion in free cash flow; little room for error remains.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981017-disney-the-bull-case-is-playing-out-but-the-upside-is-fading-rating-downgrade",
+     "entities": [
+      {
+       "symbol": "DIS.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.6124
+      },
+      {
+       "symbol": "DISCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.6124
+      },
+      {
+       "symbol": "DIS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6124
+      },
+      {
+       "symbol": "WDP.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.6124
+      },
+      {
+       "symbol": "DIS.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.6124
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:30:28.000000Z",
+     "title": "Sensex, Nifty annual performance 2026: Global shocks weigh on markets; 2027 outlook positive",
+     "description": "Markets faced a tough 2026 amid war, oil shocks, inflation, and FI outflows, but earnings recovery and 2027 catalysts offer cautious optimism.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/from-west-asia-war-to-weak-rupee-five-factors-that-battered-indian-markets-in-2026/article71871814.ece",
+     "entities": [
+      {
+       "symbol": "EMKAY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.64115
+      },
+      {
+       "symbol": "EMKAY.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.64115
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:30:04.000000Z",
+     "title": "HDFC Bank shares dip around 2%",
+     "description": "HDFC Bank stock slides near 2% as court case and target raise shuffle trading, with mixed weekly and yearly performance indicators.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
+     "entities": [
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.263833
+      },
+      {
+       "symbol": "ISEC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.128
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.263833
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:19:11.000000Z",
+     "title": "Dutch fund named lead plaintiff in US class action against HDFC Bank",
+     "description": "A US court has appointed a Dutch investment fund as the lead plaintiff in a securities class action lawsuit against HDFC Bank over alleged undisclosed payments and preferential interest rates to secure deposits.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/hdfc-bank-us-class-action-dutch-fund-appointed-lead-plaintiff/20261230.htm",
      "entities": [
       {
        "symbol": "HDB.BA",
        "type": "equity",
        "country": "ar",
-       "sentiment_score": 0.872
+       "sentiment_score": 0.0172
       }
      ]
     }
@@ -3496,89 +3386,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-30T00:58:59.000000Z",
-     "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
-     "description": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+     "published_at": "2026-12-30T08:11:35.000000Z",
+     "title": "General Motors Company Is Cheap, But That Won't Offset The Weakness That Is On Its Way",
+     "description": "General Motors' attractive valuation and Q3 profit growth face falling sales and market share; Q4 expectations imply lower revenue and adjusted profits.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981014-general-motors-company-is-cheap-but-that-wont-offset-the-weakness-that-is-on-its-way",
      "entities": [
       {
-       "symbol": "META",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.133
-      },
-      {
-       "symbol": "GOOG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.34
-      },
-      {
-       "symbol": "GOOGL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOOGL.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOGLD.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOOGL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOOG.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOOGCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "ABEA.DE",
+       "symbol": "8GM.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": -0.25595
+       "sentiment_score": 0.1349
       },
       {
-       "symbol": "ABEC.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": -0.25595
-      },
-      {
-       "symbol": "GOOGL.MX",
+       "symbol": "GM.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": -0.25595
+       "sentiment_score": 0.1349
       },
       {
-       "symbol": "GOOG.MX",
+       "symbol": "GM",
        "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.25595
+       "country": "us",
+       "sentiment_score": 0.1349
+      },
+      {
+       "symbol": "GMCO34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.1349
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:11:19.000000Z",
+     "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
+     "description": "Mamaearth parent Honasa Consumer’s board has approved the purchase of an additional 26% stake in Couch Commerce, which owns oral…",
+     "source": "inc42.com",
+     "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
+     "entities": [
+      {
+       "symbol": "ISTLTD.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.296
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-30T08:02:02.000000Z",
+     "title": "Guidewire acquires London insurtech hyperexponential for $2.1bn",
+     "description": "The NYSE-listed P&C platform has closed its $1.7bn cash acquisition of hx, with up to $400m more tied to recurring revenue targets.",
+     "source": "thefintechtimes.com",
+     "url": "https://thefintechtimes.com/insurance/guidewire-acquires-london-insurtech-hyperexponential-21bn",
+     "entities": [
+      {
+       "symbol": "MKL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.0258
       }
      ]
     }
    ]
   ],
   "day": "2026-12-30",
-  "n": 8
+  "n": 16
  }
 }
