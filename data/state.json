@@ -1,104 +1,101 @@
 {
- "updated": "2026-12-31T12:21:39+00:00",
+ "updated": "2026-12-31T18:56:43+00:00",
  "scores": {
-  "ANT": 16.362,
-  "SPCX": 13.742,
-  "GOOG": 10.39,
-  "MRNA": 5.53,
-  "OKTA": 5.0,
-  "SKHY": 3.906,
-  "R": 3.75,
-  "SNDK": 3.677,
-  "DOV": 2.904,
-  "AR": 2.499,
-  "AGPU": 2.117,
-  "TEVA": 2.093,
-  "PUMP": 1.969,
-  "FARYF": 1.944,
-  "HIMS": 1.938,
-  "BB": 1.93,
-  "BE": 1.875,
-  "GH": 1.875,
-  "MTDR": 1.875,
-  "QXL": 1.875,
-  "GRAB": 1.875,
-  "NRG": 1.875,
-  "DRI": 1.875,
-  "UTHR": 1.875,
-  "TPC": 1.875,
-  "ASPN": 1.875,
-  "CBRS": 1.875,
-  "ROK": 1.875,
-  "MOBI": 1.875,
-  "PLSE": 1.875,
-  "GTES": 1.875,
-  "ADPT": 1.875,
-  "KR": 1.871,
-  "AESI": 1.75,
-  "LEN": 1.75,
-  "HTFL": 1.75,
-  "CNMD": 1.75,
-  "AAOI": 1.75,
-  "RKLB": 1.75,
-  "IRTC": 1.75,
-  "AVPT": 1.75,
-  "CHTR": 1.75,
-  "APLD": 1.75,
-  "SIBN": 1.75,
-  "RIOT": 1.75,
-  "XNCR": 1.67,
-  "GEN": 1.5,
-  "BLW": 1.5,
-  "S": 1.5,
-  "ASTS": 1.234,
-  "SBKFF": 0.909,
-  "EIGQ": 0.5,
-  "BPAC": 0.5,
-  "BKDKP": 0.415,
-  "SWK": 0.415,
-  "FANG": 0.375,
-  "ZTS": 0.359,
-  "CACC": 0.336
+  "ANT": 19.181,
+  "SPCX": 13.871,
+  "GOOG": 12.195,
+  "OKTA": 5.5,
+  "MRNA": 4.765,
+  "R": 3.875,
+  "NRG": 3.628,
+  "SKHY": 2.953,
+  "SNDK": 2.838,
+  "AGPU": 2.058,
+  "TEVA": 2.046,
+  "BB": 1.965,
+  "DRI": 1.938,
+  "GRAB": 1.938,
+  "ROK": 1.938,
+  "ADPT": 1.938,
+  "TPC": 1.938,
+  "ASPN": 1.938,
+  "MOBI": 1.938,
+  "GTES": 1.938,
+  "MTDR": 1.938,
+  "GH": 1.938,
+  "UTHR": 1.938,
+  "KR": 1.935,
+  "IRTC": 1.875,
+  "AESI": 1.875,
+  "AAOI": 1.875,
+  "CHTR": 1.875,
+  "HTFL": 1.875,
+  "CNMD": 1.875,
+  "SIBN": 1.875,
+  "LEN": 1.875,
+  "RKLB": 1.875,
+  "APLD": 1.875,
+  "RIOT": 1.875,
+  "AVPT": 1.875,
+  "S": 1.75,
+  "GEN": 1.75,
+  "ASTS": 1.617,
+  "BWLKF": 1.524,
+  "DOV": 1.452,
+  "AR": 1.25,
+  "EADSF": 1.0,
+  "F": 1.0,
+  "FMCKL": 1.0,
+  "GEHC": 1.0,
+  "DNZOY": 1.0,
+  "BORR": 1.0,
+  "AIR": 1.0,
+  "FTNT": 1.0,
+  "FMCCI": 1.0,
+  "PUMP": 0.985,
+  "FARYF": 0.972,
+  "HIMS": 0.969,
+  "CBRS": 0.938,
+  "QXL": 0.938,
+  "PLSE": 0.938,
+  "BE": 0.938,
+  "XNCR": 0.835,
+  "BLW": 0.75,
+  "SBKFF": 0.455
  },
  "adaptive": [
   "ANT",
   "SPCX",
   "GOOG",
-  "MRNA",
   "OKTA",
-  "SKHY",
+  "MRNA",
   "R",
+  "NRG",
+  "SKHY",
   "SNDK",
-  "DOV",
-  "AR",
   "AGPU",
   "TEVA",
-  "PUMP",
-  "FARYF",
-  "HIMS",
   "BB",
-  "BE",
-  "GH",
-  "MTDR",
-  "QXL",
-  "GRAB",
-  "NRG",
   "DRI",
-  "UTHR",
+  "GRAB",
+  "ROK",
+  "ADPT",
   "TPC",
   "ASPN",
-  "CBRS",
-  "ROK",
   "MOBI",
-  "PLSE"
+  "GTES",
+  "MTDR",
+  "GH",
+  "UTHR",
+  "KR",
+  "IRTC",
+  "AESI",
+  "AAOI",
+  "CHTR",
+  "HTFL",
+  "CNMD"
  ],
  "names": {
-  "AGXI": "AGXI",
-  "PFS": "Provident Financial Services Inc",
-  "AQUC": "Aquaron Acquisition Corp",
-  "BACK": "IMAC Holdings Inc",
-  "HUBC": "Hub Cyber Security Ltd",
-  "WPM": "Wheaton Precious Metals Corp",
   "ALK": "Alaska Air Group Inc",
   "SKHSY": "Sekisui House Ltd",
   "TCLAF": "Transcontinental Inc",
@@ -692,7 +689,13 @@
   "OAKU": "Oak Woods Acquisition Corp",
   "DOV": "Dover Corporation",
   "AR": "Antero Resources Corporation",
-  "FARYF": "FAR Ltd"
+  "FARYF": "FAR Ltd",
+  "IRTC": "iRhythm Holdings, Inc",
+  "AESI": "Atlas Energy Solutions Inc.",
+  "AAOI": "Applied Optoelectronics, Inc.",
+  "CHTR": "Charter Communications, Inc.",
+  "HTFL": "Heartflow, Inc",
+  "CNMD": "CONMED Corporation"
  },
  "earn": {
   "WS": {
@@ -3080,7 +3083,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-31T11:16:28+00:00",
+  "t": "2026-12-31T18:56:43+00:00",
   "a": [
    [
     "watch",
@@ -3121,23 +3124,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-31T08:25:23.000000Z",
-     "title": "TCS shares gain 3% ahead of Jan 12 results",
-     "description": "Shares of TCS rose 3.19% to ₹2,510.10 on the NSE as of 1.17 pm on Thursday, a gain of ₹77.70 over the previous close of ₹2,432.40. The stock touched an intraday high of ₹2,517.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+     "published_at": "2026-12-31T14:07:22.000000Z",
+     "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+     "description": "ICICI Bank joins a string of digital outages across India’s banks, highlighting ongoing cybersecurity concerns and precautionary service suspensions.",
+     "source": "thehindu.com",
+     "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
      "entities": [
       {
-       "symbol": "TCS.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3404
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2023
+       "sentiment_score": -0.6369
       }
      ]
     }
@@ -3145,23 +3142,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-31T08:02:37.000000Z",
-     "title": "Nifty tops 25,200, Sensex up 542 points",
-     "description": "Benchmark indices extended gains on Thursday afternoon, the last session of 2026, with the Nifty 50 moving above 25,200. BSE Ltd led gainers on the index, while UltraTech Cement led losers.",
+     "published_at": "2026-12-31T12:58:01.000000Z",
+     "title": "Sensex, Nifty snap 10-year winning run",
+     "description": "Sensex, Nifty fall 3–4% for the year despite Thursday rebound; pharma leads sector gains over 33% as DIIs invest ₹6.65 lakh crore to limit losses; Nifty SmallCap edges up over 9% even as Midcap ends a tad higher in 2026",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
      "entities": [
       {
-       "symbol": "ICICIBANK.NS",
+       "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "TCS.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1531
+       "sentiment_score": -0.7579
       },
       {
        "symbol": "SUNPHARMA.NS",
@@ -3175,347 +3166,35 @@
    [
     "watch",
     {
-     "published_at": "2026-12-31T07:55:34.000000Z",
-     "title": "HDFC Bank shares gain on year’s last day",
-     "description": "HDFC Bank shares rose 1.51% to ₹844.40 at 1.03 pm on Thursday on the National Stock Exchange (NSE), up ₹12.60 from the previous close of ₹831.80.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece",
+     "published_at": "2026-12-31T12:30:00.000000Z",
+     "title": "8th Pay Commission Fitment Factor: 2.57 कैसे बना, 1.83 कहाँ से आया और 2.86, 3.83 का सच",
+     "description": "Fitment factor क्या है, 7th CPC में 2.57 कैसे बना, उसी तरीके से 8th CPC में 1.83 क्यों बनता है और असली बढ़ोतरी 14% क्यों।",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2026/12/blog-post.html",
      "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
       {
        "symbol": "HDFCBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.6647
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T10:31:41.000000Z",
-     "title": "New loan aims to rescue lapsed life policies",
-     "description": "UGRO and The Policy Exchange launch CLIP, a digital loan reviving lapsed life policies by paying arrears, secured against the policy.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/new-loan-aims-to-rescue-lapsed-life-policies/article71876191.ece",
-     "entities": [
-      {
-       "symbol": "UGROCAP.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6124
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T10:13:03.000000Z",
-     "title": "Asian financial firms tighten online controls amid cyber threats over holidays",
-     "description": "Cyber incidents and precautionary curbs have hit Asian financial firms during the year-end holiday period, disrupting online services and heightening concerns about fraud",
-     "source": "brandequity.economictimes.indiatimes.com",
-     "url": "https://brandequity.economictimes.indiatimes.com/news/digital/asian-financial-firms-tighten-online-controls-amid-cyber-threats-over-holidays/137193726",
-     "entities": [
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.23385
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.40165
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T10:12:13.000000Z",
-     "title": "Gen Z Is Doing Research As a Hobby to Reject AI Brainrot",
-     "description": "Researchmaxxing, or research as a hobby, is the latest trend among Gen Z and millennials looking to reject AI brainrot and sharpen critical thinking.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/research-hobby-researchmaxxing-ai-brainrot-2026-12",
-     "entities": [
-      {
-       "symbol": "FAR.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "FARYF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T10:11:48.000000Z",
-     "title": "Dover's Data Center Boom Has A Refrigerator Problem",
-     "description": "Dover's data-center cooling opportunity is set against 18% Climate organic sales growth and an adjusted EBITDA margin that fell to 18%.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981263-dovers-stock-data-center-boom-has-refrigerator-problem",
-     "entities": [
-      {
-       "symbol": "DOV",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.936
-      },
-      {
-       "symbol": "D1OV34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.936
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T10:03:39.000000Z",
-     "title": "Capex is back, but it is not broad-based, Axis Bank’s Vijay Mudbagal",
-     "description": "Axis Bank’s wholesale growth underlines selective capex revival, expanded One Axis services, and disciplined underwriting amid cybersecurity and digital expansion.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/money-and-banking/capex-is-back-but-it-is-not-broad-based-axis-banks-vijay-mudbagal/article71876109.ece",
-     "entities": [
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5205
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T09:52:47.000000Z",
-     "title": "BJP donations at ₹2,414 crore in FY26, over 18 times Congress's ₹130.69 crore",
-     "description": "BJP tops donations in FY26 with ₹2,414 crore, while Congress falls; audited accounts are pending release.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/bjp-receives-2414-crore-in-donations-in-fy26-over-18-times-congress/article71876076.ece",
-     "entities": [
-      {
-       "symbol": "EIHOTEL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "TRIDENT.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TRIDENT.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "EIHOTEL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T09:33:48.000000Z",
-     "title": "Xencor: Compelling Clinical Catalysts Meet A Re-Rated Valuation",
-     "description": "Xencor's XmAb819 has a 45.5% confirmed response rate in 11 patients, while XmAb942 faces TL1A competition ahead of second-half 2027 results.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981256-xencor-compelling-clinical-catalysts-meet-a-re-rated-valuation",
-     "entities": [
-      {
-       "symbol": "XNCR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.11315
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T09:21:26.000000Z",
-     "title": "Infopark retains CRISIL A/Stable credit rating for fourth year; income grows 10%",
-     "description": "Infopark preserves CRISIL A/Stable rating for fourth year, with 10% revenue growth, solid liquidity, and government-backed financial resilience.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/infopark-retains-crisil-astable-rating-for-fourth-consecutive-year/article71876096.ece",
-     "entities": [
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T09:16:18.000000Z",
-     "title": "Cabot: Looking At Whether The Correction Makes Sense",
-     "description": "Cabot's low leverage, liquidity, and well-covered 3% dividend support resilience, though structural overcapacity and prolonged negative sentiment could constrain returns.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981251-cabot-looking-at-whether-the-correction-makes-sense",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T09:08:04.000000Z",
-     "title": "Australia’s Woolworths Loses $647M in Sales to Cyberattacks, Recovery Underway",
-     "description": "Australian grocer Woolworths said on Thursday that cyberattacks had cost it about A$1 billion ($647.20 million) in sales between December 8 and 30, but it",
-     "source": "insurancejournal.com",
-     "url": "https://www.insurancejournal.com/news/international/2026/12/31/897612.htm",
-     "entities": [
-      {
-       "symbol": "COL.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "WOW.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.18885
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T08:38:07.000000Z",
-     "title": "Woolworths loses $1 billion in sales to cyberattacks",
-     "description": "Australian grocer Woolworths said today that cyberattacks had cost it about A$1 billion ($647.20m) in sales between December 8 and 30, but it expects to restore online shopping services in Australia by the end of January.",
-     "source": "rte.ie",
-     "url": "https://www.rte.ie/news/business/2026/1231/1604387-woolworths-loses-1-billion-in-sales-to-cyberattacks/",
-     "entities": [
-      {
-       "symbol": "COL.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "WOW.AX",
-       "type": "equity",
-       "country": "au",
-       "sentiment_score": 0.208986
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T08:37:41.000000Z",
-     "title": "Antero Resources: Production Growth And Margin Improvements Support A Buy Rating",
-     "description": "Antero expects ORRI, VPP, and transportation changes to deliver $140 million in annualized margin improvements by mid-2027.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981249-antero-resources-production-growth-and-margin-improvements-support-a-buy-rating",
-     "entities": [
-      {
-       "symbol": "AR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.666033
-      },
-      {
-       "symbol": "0A71.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.666033
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T08:34:19.000000Z",
-     "title": "Bhavin Mehta is Pharmexcil’s new chairman",
-     "description": "The Pharmaceuticals Export Promotion Council of India (Pharmexcil) has appointed its new Chairman, Bhavin Mukund Mehta, who has taken charge of the body that spearheads pharma exports.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/bhavin-mehta-is-pharmexcils-new-chairman/article71875971.ece",
-     "entities": [
-      {
-       "symbol": "KILITCH.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "KILITCH.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T08:25:23.000000Z",
-     "title": "TCS shares gain 3% ahead of Jan 12 results",
-     "description": "Shares of TCS rose 3.19% to ₹2,510.10 on the NSE as of 1.17 pm on Thursday, a gain of ₹77.70 over the previous close of ₹2,432.40. The stock touched an intraday high of ₹2,517.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
-     "entities": [
-      {
-       "symbol": "TCS.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3404
-      },
-      {
-       "symbol": "COFORGE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2023
+       "sentiment_score": 0.29565
       },
       {
        "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.2023
+       "sentiment_score": 0.29295
       }
      ]
     }
@@ -3523,23 +3202,77 @@
    [
     "discover",
     {
-     "published_at": "2026-12-31T08:08:35.000000Z",
-     "title": "BLW: A Wide Discount Puts This CEF On Hold (Rating Upgrade)",
-     "description": "BLW trades at a wide discount to NAV, while mid-to-high 30% leverage magnifies downside, and its 12% distribution relies on return of capital.",
+     "published_at": "2026-12-31T17:28:21.000000Z",
+     "title": "Boardwalktech Software Corp. (BWLK:CA) Shareholder/Analyst Call Prepared Remarks Transcript",
+     "description": "Boardwalktech Software Corp. (BWLK:CA) Shareholder/Analyst Call December 31, 2026 10:00 AM ESTCompany ParticipantsAndrew Duncan - President, CEO &...",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981244-blw-a-wide-discount-puts-this-cef-on-hold-upgrade",
+     "url": "https://seekingalpha.com/article/4981357-boardwalktech-software-corp-bwlk-ca-shareholder-analyst-call-prepared-remarks-transcript",
      "entities": [
       {
-       "symbol": "BLW",
+       "symbol": "BWLKF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.5244
+      },
+      {
+       "symbol": "BWLK.V",
+       "type": "equity",
+       "country": "ca",
+       "sentiment_score": 0.5244
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T17:25:41.000000Z",
+     "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks",
+     "description": "The average long-term U.S. mortgage rate has hit its highest level in six weeks, another setback for home shoppers who’ve had to grapple with elevated borrowing costs as home loan rates have pushed higher most of this year",
+     "source": "abcnews.go.com",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+     "entities": [
+      {
+       "symbol": "FMCKL",
        "type": "equity",
        "country": "us",
        "sentiment_score": 0
+      },
+      {
+       "symbol": "FMCCI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T17:13:46.000000Z",
+     "title": "Kiewit, GE Vernova to Build $3.2B Texas Power Plant for Undisclosed AI Hyperscaler",
+     "description": "NRG Energy is developing the behind the meter plant in Freestone County under its 'Bring Your Own Power",
+     "source": "enr.com",
+     "url": "https://www.enr.com/articles/64631-kiewit-ge-vernova-to-build-32b-texas-power-plant-for-undisclosed-ai-hyperscaler",
+     "entities": [
+      {
+       "symbol": "NRA.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.6908
+      },
+      {
+       "symbol": "NRG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6908
       }
      ]
     }
    ]
   ],
   "day": "2026-12-31",
-  "n": 16
+  "n": 20
  }
 }
