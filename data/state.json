@@ -1,135 +1,122 @@
 {
- "updated": "2027-01-01T04:16:24+00:00",
+ "updated": "2027-01-01T11:16:42+00:00",
  "scores": {
-  "ANT": 18.59,
-  "GOOG": 10.098,
-  "SPCX": 8.936,
-  "OKTA": 3.75,
-  "SNDK": 2.669,
-  "MRNA": 2.382,
-  "TPC": 2.219,
+  "ANT": 14.295,
+  "GOOG": 7.049,
+  "SPCX": 5.468,
+  "SBKFF": 3.59,
+  "F": 3.0,
+  "SNDK": 2.653,
+  "ADM": 2.0,
   "SEDG": 2.0,
-  "PACB": 2.0,
-  "BB": 1.982,
-  "AVPT": 1.938,
-  "AAOI": 1.938,
-  "R": 1.938,
-  "S": 1.875,
-  "GEN": 1.875,
-  "NRG": 1.814,
-  "ASTS": 1.808,
-  "AVGOP": 1.63,
-  "VLKPF": 1.562,
-  "VWAPY": 1.562,
-  "VLKAF": 1.562,
-  "VWAGY": 1.562,
-  "GEHC": 1.5,
-  "F": 1.5,
-  "FTNT": 1.5,
-  "EADSF": 1.5,
-  "DNZOY": 1.5,
-  "BORR": 1.5,
-  "AIR": 1.5,
-  "SKHY": 1.476,
-  "SFBQF": 1.47,
-  "SOBKY": 1.47,
-  "SBKFF": 1.292,
-  "NRC": 1.25,
-  "BCPC": 1.25,
-  "VIVK": 1.226,
-  "PPRUF": 1.137,
-  "PPRUY": 1.137,
-  "AGPU": 1.029,
-  "TEVA": 1.023,
-  "VICI": 1.0,
-  "GLW": 1.0,
-  "ATI": 1.0,
-  "DBX": 1.0,
-  "SNX": 1.0,
-  "TDOC": 1.0,
-  "TROW": 1.0,
-  "OKE": 1.0,
-  "STZ": 1.0,
-  "LEGN": 1.0,
-  "CWEN": 1.0,
-  "RPM": 1.0,
-  "FIG": 1.0,
-  "GTES": 0.969,
-  "ADPT": 0.969,
-  "MOBI": 0.969,
-  "UTHR": 0.969,
-  "ASPN": 0.969,
-  "MTDR": 0.969,
-  "GRAB": 0.969,
-  "DRI": 0.969,
-  "ROK": 0.969,
-  "GH": 0.969,
-  "KR": 0.968,
-  "APLD": 0.938,
-  "CNMD": 0.938,
-  "RIOT": 0.938,
-  "AESI": 0.938,
-  "IRTC": 0.938,
-  "CHTR": 0.938,
-  "HTFL": 0.938,
-  "SIBN": 0.938,
-  "LEN": 0.938,
-  "RKLB": 0.938,
-  "BWLKF": 0.762,
-  "DOV": 0.726,
-  "AR": 0.625,
-  "FMCKL": 0.5,
-  "FMCCI": 0.5,
-  "PUMP": 0.492,
-  "FARYF": 0.486,
-  "HIMS": 0.484,
-  "BE": 0.469,
-  "PLSE": 0.469,
-  "CBRS": 0.469,
-  "QXL": 0.469,
-  "XNCR": 0.417,
-  "BLW": 0.375
+  "AAOI": 1.969,
+  "OKTA": 1.875,
+  "LTOUF": 1.836,
+  "GEHC": 1.75,
+  "FTNT": 1.75,
+  "BORR": 1.75,
+  "DNZOY": 1.75,
+  "EADSF": 1.75,
+  "AIR": 1.75,
+  "LEGN": 1.5,
+  "FIG": 1.5,
+  "TDOC": 1.5,
+  "OKE": 1.5,
+  "TROW": 1.5,
+  "GLW": 1.5,
+  "CMC": 1.22,
+  "MRNA": 1.191,
+  "TPC": 1.109,
+  "NIO": 1.0,
+  "PYPL": 1.0,
+  "PACB": 1.0,
+  "BB": 0.991,
+  "R": 0.969,
+  "AVPT": 0.969,
+  "GEN": 0.938,
+  "S": 0.938,
+  "NRG": 0.907,
+  "ASTS": 0.904,
+  "AVGOP": 0.815,
+  "VLKAF": 0.781,
+  "VWAGY": 0.781,
+  "VWAPY": 0.781,
+  "VLKPF": 0.781,
+  "SKHY": 0.738,
+  "SOBKY": 0.735,
+  "SFBQF": 0.735,
+  "BCPC": 0.625,
+  "NRC": 0.625,
+  "VIVK": 0.613,
+  "PPRUY": 0.569,
+  "PPRUF": 0.569,
+  "AGPU": 0.514,
+  "TEVA": 0.511,
+  "RPM": 0.5,
+  "CWEN": 0.5,
+  "VICI": 0.5,
+  "ATI": 0.5,
+  "STZ": 0.5,
+  "DBX": 0.5,
+  "SNX": 0.5,
+  "GH": 0.484,
+  "KR": 0.484,
+  "GRAB": 0.484,
+  "UTHR": 0.484,
+  "ROK": 0.484,
+  "MOBI": 0.484,
+  "MTDR": 0.484,
+  "DRI": 0.484,
+  "GTES": 0.484,
+  "ASPN": 0.484,
+  "ADPT": 0.484,
+  "HTFL": 0.469,
+  "RIOT": 0.469,
+  "APLD": 0.469,
+  "RKLB": 0.469,
+  "IRTC": 0.469,
+  "LEN": 0.469,
+  "AESI": 0.469,
+  "SIBN": 0.469,
+  "CHTR": 0.469,
+  "CNMD": 0.469,
+  "BWLKF": 0.381,
+  "DOV": 0.363,
+  "AR": 0.312
  },
  "adaptive": [
   "ANT",
   "GOOG",
   "SPCX",
-  "OKTA",
+  "SBKFF",
+  "F",
   "SNDK",
+  "ADM",
+  "SEDG",
+  "AAOI",
+  "OKTA",
+  "LTOUF",
+  "GEHC",
+  "FTNT",
+  "BORR",
+  "DNZOY",
+  "EADSF",
+  "AIR",
+  "LEGN",
+  "FIG",
+  "TDOC",
+  "OKE",
+  "TROW",
+  "GLW",
+  "CMC",
   "MRNA",
   "TPC",
-  "SEDG",
+  "NIO",
+  "PYPL",
   "PACB",
-  "BB",
-  "AVPT",
-  "AAOI",
-  "R",
-  "S",
-  "GEN",
-  "NRG",
-  "ASTS",
-  "AVGOP",
-  "VLKPF",
-  "VWAPY",
-  "VLKAF",
-  "VWAGY",
-  "GEHC",
-  "F",
-  "FTNT",
-  "EADSF",
-  "DNZOY",
-  "BORR",
-  "AIR",
-  "SKHY"
+  "BB"
  ],
  "names": {
-  "SQZZF": "SQZZF",
-  "EFLVF": "EFLVF",
-  "RGNX": "REGENXBIO Inc.",
-  "MSN": "Emerson Radio Corp",
-  "XPRO": "Expro Ltd",
-  "SYF": "Synchrony Financial",
-  "BKR": "Baker Hughes Company",
   "ELVA": "Electrovaya Inc",
   "JOB": "GEE Group Inc",
   "ES": "Eversource Energy",
@@ -722,7 +709,14 @@
   "FPF": "First Trust Intermediate Duration Preferred & Income Fund",
   "HURC": "Hurco Companies Inc",
   "MENS": "Jyong Biotech Ltd",
-  "WNDW": "SolarWindow Technologies Inc"
+  "WNDW": "SolarWindow Technologies Inc",
+  "ADM": "Archer-daniels-midland Co",
+  "LEGN": "Legend Biotech Corporation",
+  "FIG": "Figma, Inc.",
+  "TDOC": "Teladoc Health Inc",
+  "OKE": "ONEOK, Inc. (Oklahoma)",
+  "TROW": "T. Rowe Price Group, Inc.",
+  "PYPL": "PayPal Holdings, Inc."
  },
  "earn": {
   "AIR": {
@@ -3168,58 +3162,22 @@
   }
  },
  "mx": {
-  "t": "2027-01-01T04:16:24+00:00",
+  "t": "2027-01-01T11:16:42+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2026-12-31T03:42:18.000000Z",
-     "title": "From Google to Samsung: Tracking cyberattacks, web outages",
-     "description": "Tracking global cyberattacks, outages, and breaches across industries, plus AI-powered threats and high-profile data incidents.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/from-google-to-samsung-tracking-cyberattacks-web-outages/article71875091.ece",
-     "entities": [
-      {
-       "symbol": "ROG.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "watch",
-    {
-     "published_at": "2027-01-01T01:30:00.000000Z",
-     "title": "8th Pay Commission Salary Table: Level 1 से 18 तक नई Basic, हर महीने का फ़र्क और Arrears",
-     "description": "8th Pay Commission में Level 1 से 18 तक अनुमानित नई Basic Pay, हर महीने का फ़र्क, NPS के बाद हाथ में रकम और 24 महीने का arrears।",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2027/01/blog-post.html",
+     "published_at": "2027-01-01T08:42:35.000000Z",
+     "title": "Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report",
+     "description": "Several government officials and employees who have accounts with Bank of Maharashtra were stunned when their accounts showed a zero balance on Friday despite their salaries being credited, according to local media.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "ICICIBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
+       "sentiment_score": -0.5423
       }
      ]
     }
@@ -3227,17 +3185,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-31T14:07:22.000000Z",
-     "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
-     "description": "ICICI Bank joins a string of digital outages across India’s banks, highlighting ongoing cybersecurity concerns and precautionary service suspensions.",
-     "source": "thehindu.com",
-     "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+     "published_at": "2027-01-01T08:13:26.000000Z",
+     "title": "Sensex, Nifty erase early losses as auto stocks gain",
+     "description": "Nifty Auto rose 1.07%, FMCG 0.55%, Chemicals 0.44%, Private Bank 0.34%, Cement 0.15% and Financial Services 0.11%",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.6369
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -3245,23 +3203,17 @@
    [
     "watch",
     {
-     "published_at": "2026-12-31T12:58:01.000000Z",
-     "title": "Sensex, Nifty snap 10-year winning run",
-     "description": "Sensex, Nifty fall 3–4% for the year despite Thursday rebound; pharma leads sector gains over 33% as DIIs invest ₹6.65 lakh crore to limit losses; Nifty SmallCap edges up over 9% even as Midcap ends a tad higher in 2026",
+     "published_at": "2027-01-01T07:24:37.000000Z",
+     "title": "L&T Technology Services secures $68.62 million deal to deploy engineering intelligence across industrial operations",
+     "description": "L&T Technology Services inks a $68.62 million, five-year deal to deploy Engineering Intelligence across global industrial OT operations and security.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
+     "url": "https://www.thehindubusinessline.com/info-tech/lt-technology-services-secures-6862-million-deal-to-deploy-engineering-intelligence-across-industrial-operations/article71879394.ece",
      "entities": [
       {
-       "symbol": "INFY.NS",
+       "symbol": "LT.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.7579
-      },
-      {
-       "symbol": "SUNPHARMA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
+       "sentiment_score": 0.836
       }
      ]
     }
@@ -3269,161 +3221,221 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T01:30:00.000000Z",
-     "title": "8th Pay Commission Salary Table: Level 1 से 18 तक नई Basic, हर महीने का फ़र्क और Arrears",
-     "description": "8th Pay Commission में Level 1 से 18 तक अनुमानित नई Basic Pay, हर महीने का फ़र्क, NPS के बाद हाथ में रकम और 24 महीने का arrears।",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2027/01/blog-post.html",
+     "published_at": "2027-01-01T10:01:02.000000Z",
+     "title": "Ford's CEO tells us his list of New Year's resolutions",
+     "description": "Ford's CEO tells Business Insider he's planning a properly gearhead-y 2027. And some yoga.",
+     "source": "businessinsider.com",
+     "url": "https://www.businessinsider.com/fords-ceo-new-years-resolution-2026-12",
      "entities": [
       {
-       "symbol": "SBKFF",
+       "symbol": "F",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.064
+       "sentiment_score": -0.25
       },
       {
-       "symbol": "AXISBANK.NS",
+       "symbol": "F.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": -0.25
+      },
+      {
+       "symbol": "F.SW",
+       "type": "equity",
+       "country": "ch",
+       "sentiment_score": -0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T10:00:12.000000Z",
+     "title": "Commercial Metals Company: A Better Backdrop Heading Into 2027",
+     "description": "Commercial Metals Company looks compelling as a long-term infrastructure growth story, trading at roughly 8–10 times earnings after its selloff.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981413-commercial-metals-company-better-backdrop-heading-into-2027",
+     "entities": [
+      {
+       "symbol": "CMC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.2202
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T08:43:43.000000Z",
+     "title": "Tata Motors' December CV sales rise 18% to 50,154 units",
+     "description": "Tata Motors’ December CV sales rise 18% to 50,154 units, with strong domestic growth and a surge in international volumes.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece",
+     "entities": [
+      {
+       "symbol": "TATAMTRDVR-BL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21505
+       "sentiment_score": 0
       },
+      {
+       "symbol": "TTM.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T08:42:35.000000Z",
+     "title": "Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report",
+     "description": "Several government officials and employees who have accounts with Bank of Maharashtra were stunned when their accounts showed a zero balance on Friday despite their salaries being credited, according to local media.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html",
+     "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.064
+       "sentiment_score": -0.5423
       },
       {
-       "symbol": "ICICIBANK.NS",
+       "symbol": "MAHABANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.1517
+       "sentiment_score": -0.26272
       },
       {
-       "symbol": "INDUSINDBK.NS",
+       "symbol": "PSB.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "BANKINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "IFCI.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
+       "sentiment_score": 0.25
       },
       {
        "symbol": "AXISBANK-BL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "ICDSLTD.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.2732
-      },
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
-      },
-      {
-       "symbol": "ACC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1027
+       "sentiment_score": 0.25
       },
       {
        "symbol": "SBIN.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.064
+       "sentiment_score": -0.5423
       },
       {
-       "symbol": "HDFCBANK.BO",
+       "symbol": "PSB.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.29565
+       "sentiment_score": 0.25
       },
       {
-       "symbol": "ICICIBANK.BO",
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.5423
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T08:13:26.000000Z",
+     "title": "Sensex, Nifty erase early losses as auto stocks gain",
+     "description": "Nifty Auto rose 1.07%, FMCG 0.55%, Chemicals 0.44%, Private Bank 0.34%, Cement 0.15% and Financial Services 0.11%",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
+     "entities": [
+      {
+       "symbol": "AXISBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.1517
+       "sentiment_score": -0.34
       },
       {
-       "symbol": "INDUSINDBK.BO",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.14495
+       "sentiment_score": 0.4019
       },
       {
-       "symbol": "INFY.BO",
+       "symbol": "BANKINDIA.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.29295
+       "sentiment_score": 0.4019
       },
       {
-       "symbol": "IDFC.BO",
+       "symbol": "CIPLA.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.6346
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "TATACONSUM.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.34
+      },
+      {
+       "symbol": "EICHERMOT.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0772
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.34
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.34
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "CIPLA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.4019
+      },
+      {
+       "symbol": "EICHERMOT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.0772
       },
       {
        "symbol": "BANKINDIA.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.16895
+       "sentiment_score": 0.4019
       },
       {
-       "symbol": "INDIANB.BO",
+       "symbol": "TATACONSUM.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.264
+       "sentiment_score": -0.34
       },
       {
-       "symbol": "IFCI.BO",
+       "symbol": "SBKFF",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
+       "country": "us",
+       "sentiment_score": 0.4019
       }
      ]
     }
@@ -3431,47 +3443,17 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T01:13:30.000000Z",
-     "title": "Stock Market Today Live:",
-     "description": "Sensex Today, Nifty 50 | Stock Market Live Updates - Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 1 January 2027",
+     "published_at": "2027-01-01T08:04:12.000000Z",
+     "title": "BSE shares rise as new fees kick in",
+     "description": "BSE shares rise after new fees; trading volume high as revised charges take effect.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
-     "entities": [
-      {
-       "symbol": "VIJAYA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T00:30:00.000000Z",
-     "title": "Stock market holiday: Are NSE, BSE closed today for New Year? Here's the market holidays list for 2027",
-     "description": "Indian equity markets will open Friday, January 1, 2027, although several global exchanges will be closed. The NSE, BSE and MCX will trade normally, then domestic markets will pause for the January 2-3 weekend. Regular equity hours run 9:15 am-3:30 pm. Ten weekday holidays are listed, starting with ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-market-holiday-are-nse-bse-closed-today-for-new-year-heres-the-market-holidays-list-for-2027/articleshow/137212824.cms",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece",
      "entities": [
       {
        "symbol": "BSE.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.3243
-      },
-      {
-       "symbol": "MCX.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MCX.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": 0.6486
       }
      ]
     }
@@ -3479,17 +3461,17 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T00:10:07.000000Z",
-     "title": "SpiceJet delays June 2026 quarter results to January 30, 2027, amid financial crisis",
-     "description": "SpiceJet delays June-quarter results to by January 30, 2027 as new auditors review finances amid cash crunch and revival efforts.",
+     "published_at": "2027-01-01T07:55:22.000000Z",
+     "title": "Swelect Energy Systems commissions a 5MW solar plant at Davanagere",
+     "description": "Swelect Energy Systems has commissioned a 5 MW Solar Power Plant at Urlakatte Pallagatte Village in Davanagere, Karnataka.",
      "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/crisis-hit-spicejet-pushes-june-quarter-earnings-deadline-to-january-30/article71878026.ece",
+     "url": "https://www.thehindubusinessline.com/companies/swelect-energy-systems-commissions-a-5mw-solar-plant-at-davanagere/article71879505.ece",
      "entities": [
       {
-       "symbol": "SPICEJET.BO",
+       "symbol": "SWELECTES.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.127
+       "sentiment_score": 0.1366
       }
      ]
     }
@@ -3497,65 +3479,83 @@
    [
     "discover",
     {
-     "published_at": "2026-12-31T23:58:13.000000Z",
-     "title": "Trump offers lower auto tariffs to global manufacturers building new plants in the US",
-     "description": "Trump offers reduced tariffs for global automakers building new US plants, with quotas on imports and equipment exemptions.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/news/world/trump-offers-tariff-cuts-to-global-automakers-building-new-us-plants/article71878521.ece",
+     "published_at": "2027-01-01T07:46:46.000000Z",
+     "title": "Mutual fund portfolio overlap check: 5 things investors must review before starting new SIPs in 2027 new year",
+     "description": "Mutual fund overlap check: Starting more SIPs in 2027 may not necessarily make your mutual fund portfolio more diversified. Hidden overlap across schemes could leave you exposed to the same stocks and sectors without you realising it.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/mutual-fund-portfolio-overlap-check-5-things-investors-must-review-before-starting-new-sip-in-2027-new-year-11798787888064.html",
      "entities": [
       {
-       "symbol": "VOW3.DE",
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.2023
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T07:41:55.000000Z",
+     "title": "RVNL edges up, but stays near 52-week low",
+     "description": "Shares of Rail Vikas Nigam Limited (RVNL) traded marginally higher on Friday, remaining close to the 52-week low touched a day earlier",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece",
+     "entities": [
+      {
+       "symbol": "RVNL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3182
+      },
+      {
+       "symbol": "RVNL.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3182
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T07:38:34.000000Z",
+     "title": "Archer Daniels Midland Company (ADM) Dividend Stock Analysis",
+     "description": "",
+     "source": "dividend-growth-stocks.com",
+     "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/2266814111160578024",
+     "entities": [
+      {
+       "symbol": "ADM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "ADM.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.562
+       "sentiment_score": 0
       },
       {
-       "symbol": "VOW.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.562
-      },
-      {
-       "symbol": "VWAGY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.562
-      },
-      {
-       "symbol": "VWAPY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.562
-      },
-      {
-       "symbol": "VLKAF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.562
-      },
-      {
-       "symbol": "VLKPF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.562
-      },
-      {
-       "symbol": "VOW3N.MX",
+       "symbol": "ADM.MX",
        "type": "equity",
        "country": "mx",
-       "sentiment_score": 0.562
+       "sentiment_score": 0
       },
       {
-       "symbol": "VOW3.MI",
+       "symbol": "0JQQ.L",
        "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.562
+       "country": "gb",
+       "sentiment_score": 0
       },
       {
-       "symbol": "VOW.PR",
+       "symbol": "A1DM34.SA",
        "type": "equity",
-       "country": "cz",
-       "sentiment_score": 0.562
+       "country": "br",
+       "sentiment_score": 0
       }
      ]
     }
@@ -3563,371 +3563,173 @@
    [
     "discover",
     {
-     "published_at": "2026-12-31T23:20:00.000000Z",
-     "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
-     "description": "The S&P fell in eight months out of twelve and still finished higher. Chips doubled, then lost a third. Nvidia lost its CEO for 11 days. And here is what all of you read...",
-     "source": "zerohedge.com",
-     "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+     "published_at": "2027-01-01T07:35:21.000000Z",
+     "title": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?",
+     "description": "Swiggy shares fell after rival Zepto raised Rs 444 crore from existing investors ahead of its IPO. Zepto issued shares at Rs 30.63 apiece, a 19% discount to its October 2025 fundraising price, following its earlier decision to defer its IPO amid muted valuation interest.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms",
      "entities": [
       {
-       "symbol": "MSCL.SN",
+       "symbol": "NCC.BO",
        "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.034167
+       "country": "in",
+       "sentiment_score": 0.5267
       },
       {
-       "symbol": "GOOGL",
+       "symbol": "ZYDUSWELL.BO",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.7506
+       "country": "in",
+       "sentiment_score": 0.296
       },
       {
-       "symbol": "AVGO",
+       "symbol": "ZOMATO.BO",
        "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6304
+       "country": "in",
+       "sentiment_score": 0.6486
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T07:24:37.000000Z",
+     "title": "L&T Technology Services secures $68.62 million deal to deploy engineering intelligence across industrial operations",
+     "description": "L&T Technology Services inks a $68.62 million, five-year deal to deploy Engineering Intelligence across global industrial OT operations and security.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/info-tech/lt-technology-services-secures-6862-million-deal-to-deploy-engineering-intelligence-across-industrial-operations/article71879394.ece",
+     "entities": [
+      {
+       "symbol": "LTTS.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.80185
       },
       {
-       "symbol": "AVGOP",
+       "symbol": "LTOUF",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6304
+       "sentiment_score": 0.836
       },
+      {
+       "symbol": "LT.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.836
+      },
+      {
+       "symbol": "LTTS.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.80185
+      },
+      {
+       "symbol": "LT.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.836
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T07:01:04.000000Z",
+     "title": "Ion Exchange shares gain 3% after bagging Rs 162 crore BPCL O&M order",
+     "description": "The five-year contract covers operation and maintenance of the RODM plant, condensate polishing unit, DM plant and associated facilities at BPCL's Kochi refinery, including consumables, with progressive billing. Ion Exchange also won a Rs 199.20 crore Adani Power order on December 22 for condensate ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms",
+     "entities": [
+      {
+       "symbol": "ADANIPOWER.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.836
+      },
+      {
+       "symbol": "BPCL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.8047
+      },
+      {
+       "symbol": "NCC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.802
+      },
+      {
+       "symbol": "ZYDUSWELL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6486
+      },
+      {
+       "symbol": "ADANIPOWER.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.836
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T06:59:53.000000Z",
+     "title": "Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday",
+     "description": "Anthropic fell 5.65% to $144.70 on 31 December. Why, what the late privacy notice means, and the 303M-share lock-up on 5 January. Bear $137.85, bull $157.05.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/anthropic-ant-stock-145-friday-303m-share-lock-up-ends-tuesday-bull-157-bear-138/",
+     "entities": [
+      {
+       "symbol": "TSLA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.09895
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T06:59:36.000000Z",
+     "title": "MU Stock $680: Nine Straight Losses, First Since 2015",
+     "description": "Micron closed 2026 at $680.03 after nine straight losses, the first such run since 2015, yet up 138% on the year. Bear $665.15, bull $760: what drives it now.",
+     "source": "financefeeds.com",
+     "url": "https://financefeeds.com/micron-mu-stock-680-friday-nine-day-slide-bull-760-bear-665/",
+     "entities": [
       {
        "symbol": "NVDA",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.06315
+       "sentiment_score": -0.3182
       },
       {
-       "symbol": "MSFT",
+       "symbol": "WDC",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.19355
-      },
-      {
-       "symbol": "NRC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25
-      },
-      {
-       "symbol": "SNDK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.25
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T23:13:10.000000Z",
-     "title": "SBPS and Nomupay link platforms for two-way Japan market access",
-     "description": "SoftBank's payments arm and Dublin-based Nomupay are connecting their networks to give merchants direct access to Japan and 14-plus markets beyond it.",
-     "source": "thefintechtimes.com",
-     "url": "https://thefintechtimes.com/payments/sbps-and-nomupay-link-platforms-two-way-japan-market-access",
-     "entities": [
-      {
-       "symbol": "SOBKY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4697
-      },
-      {
-       "symbol": "9434.T",
-       "type": "equity",
-       "country": "jp",
-       "sentiment_score": 0.4697
-      },
-      {
-       "symbol": "SFBQF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4697
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T23:06:02.000000Z",
-     "title": "Island Concrete seeks $750m, valuing itself at $3.75b",
-     "description": "Island Concrete Company Limited (ICCL) aims to raise $750 million from the public in an offer that sells one-fifth of the business. A full take-up would value the whole company at $3.75 billion - about 17 times the $224.6 million of equity on its balance sheet. It would be the first share offer on t",
-     "source": "jamaica-gleaner.com",
-     "url": "https://jamaica-gleaner.com/article/business/20261231/island-concrete-seeks-750m-valuing-itself-375b",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4588
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T23:02:14.000000Z",
-     "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target",
-     "description": "Genuine Parts Company's free cash flow after dividends fell from over $600 million in 2022 to less than $40 million at the current midpoint.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981390-genuine-parts-the-dividend-reset-changes-things-im-cutting-my-price-target",
-     "entities": [
-      {
-       "symbol": "CAPD.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": -0.4767
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:15:05.000000Z",
-     "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
-     "description": "In the most recent trading session, VICI Properties Inc. (VICI) closed at $23.23, indicating a -1.36% shift from the previous trading day.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053744/why-vici-properties-inc-vici-dipped-more-than-broader-market-today?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053744",
-     "entities": [
-      {
-       "symbol": "VICI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:15:04.000000Z",
-     "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
-     "description": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053749/solaredge-technologies-sedg-dips-more-than-broader-market-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053749",
-     "entities": [
-      {
-       "symbol": "SEDG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:15:04.000000Z",
-     "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
-     "description": "Pacific Biosciences of California (PACB) reached $1.63 at the closing of the latest trading day, reflecting a -2.4% change compared to its last close.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053748/why-pacific-biosciences-of-california-pacb-dipped-more-than-broader-market-today?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053748",
-     "entities": [
-      {
-       "symbol": "PACB",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:12:42.000000Z",
-     "title": "Kering: The De Meo Backlash Puts Gucci's Top-Client Strategy To The Test",
-     "description": "Kering SA improves financially, but Gucci’s recovery remains uncertain as De Meo’s comments risk alienating top clients it aims to make 25% of revenue.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981385-kering-the-de-meo-backlash-puts-guccis-top-client-strategy-to-the-test",
-     "entities": [
-      {
-       "symbol": "KER.MI",
-       "type": "equity",
-       "country": "it",
-       "sentiment_score": 0.1366
-      },
-      {
-       "symbol": "PPRUY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1366
-      },
-      {
-       "symbol": "PPRUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.1366
-      },
-      {
-       "symbol": "PPX.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.1366
-      },
-      {
-       "symbol": "KER.PA",
-       "type": "equity",
-       "country": "fr",
-       "sentiment_score": 0.1366
-      },
-      {
-       "symbol": "KERN.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:09:07.000000Z",
-     "title": "[DowJonesToday]Dow Jones Ends 2026 With Year-End Sell-Off Amid Growth Concerns",
-     "description": "The Dow Jones Industrial Average (^DJI) finished the final trading session of the year on a somber note, as the index was down 441.73 (-0.88%) points today to",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-ends-2026-with-year-end-sell-off-amid-growth-concerns/77073/",
-     "entities": [
-      {
-       "symbol": "JNJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "DJNJ2.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "DJNJ3.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T22:07:12.000000Z",
-     "title": "Tech and AI Sectors Shine Amid Quiet Year-End Trading Session",
-     "description": "On this final trading day of 2026, Thursday, December 31st, the U.S. stock market is navigating a session characterized by low holiday volume and a slight",
-     "source": "thestockmarketwatch.com",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-sectors-shine-amid-quiet-year-end-trading-session/77072/",
-     "entities": [
-      {
-       "symbol": "BCPC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.25
-      },
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8
+       "sentiment_score": -0.3182
       },
       {
        "symbol": "MU",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.7845
+       "sentiment_score": -0.1655
       },
       {
-       "symbol": "STZ",
+       "symbol": "SNDK",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "STZ-B",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SNX",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TPC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.25
-      },
-      {
-       "symbol": "RPM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "IWM.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4091
-      },
-      {
-       "symbol": "VIVK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.2263
-      },
-      {
-       "symbol": "MTE.DE",
-       "type": "equity",
-       "country": "de",
-       "sentiment_score": 0.7845
-      },
-      {
-       "symbol": "MU.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0.7845
-      },
-      {
-       "symbol": "STZ.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0A62.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MUTC34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0.7845
-      },
-      {
-       "symbol": "STZB34.SA",
-       "type": "equity",
-       "country": "br",
-       "sentiment_score": 0
+       "sentiment_score": -0.3182
       }
      ]
     }
    ]
   ],
   "day": "2027-01-01",
-  "n": 8
+  "n": 16
  }
 }
