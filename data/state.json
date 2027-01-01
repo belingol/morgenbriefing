@@ -1,121 +1,128 @@
 {
- "updated": "2026-12-31T18:56:43+00:00",
+ "updated": "2027-01-01T04:16:24+00:00",
  "scores": {
-  "ANT": 19.181,
-  "SPCX": 13.871,
-  "GOOG": 12.195,
-  "OKTA": 5.5,
-  "MRNA": 4.765,
-  "R": 3.875,
-  "NRG": 3.628,
-  "SKHY": 2.953,
-  "SNDK": 2.838,
-  "AGPU": 2.058,
-  "TEVA": 2.046,
-  "BB": 1.965,
-  "DRI": 1.938,
-  "GRAB": 1.938,
-  "ROK": 1.938,
-  "ADPT": 1.938,
-  "TPC": 1.938,
-  "ASPN": 1.938,
-  "MOBI": 1.938,
-  "GTES": 1.938,
-  "MTDR": 1.938,
-  "GH": 1.938,
-  "UTHR": 1.938,
-  "KR": 1.935,
-  "IRTC": 1.875,
-  "AESI": 1.875,
-  "AAOI": 1.875,
-  "CHTR": 1.875,
-  "HTFL": 1.875,
-  "CNMD": 1.875,
-  "SIBN": 1.875,
-  "LEN": 1.875,
-  "RKLB": 1.875,
-  "APLD": 1.875,
-  "RIOT": 1.875,
-  "AVPT": 1.875,
-  "S": 1.75,
-  "GEN": 1.75,
-  "ASTS": 1.617,
-  "BWLKF": 1.524,
-  "DOV": 1.452,
-  "AR": 1.25,
-  "EADSF": 1.0,
-  "F": 1.0,
-  "FMCKL": 1.0,
-  "GEHC": 1.0,
-  "DNZOY": 1.0,
-  "BORR": 1.0,
-  "AIR": 1.0,
-  "FTNT": 1.0,
-  "FMCCI": 1.0,
-  "PUMP": 0.985,
-  "FARYF": 0.972,
-  "HIMS": 0.969,
-  "CBRS": 0.938,
-  "QXL": 0.938,
-  "PLSE": 0.938,
-  "BE": 0.938,
-  "XNCR": 0.835,
-  "BLW": 0.75,
-  "SBKFF": 0.455
+  "ANT": 18.59,
+  "GOOG": 10.098,
+  "SPCX": 8.936,
+  "OKTA": 3.75,
+  "SNDK": 2.669,
+  "MRNA": 2.382,
+  "TPC": 2.219,
+  "SEDG": 2.0,
+  "PACB": 2.0,
+  "BB": 1.982,
+  "AVPT": 1.938,
+  "AAOI": 1.938,
+  "R": 1.938,
+  "S": 1.875,
+  "GEN": 1.875,
+  "NRG": 1.814,
+  "ASTS": 1.808,
+  "AVGOP": 1.63,
+  "VLKPF": 1.562,
+  "VWAPY": 1.562,
+  "VLKAF": 1.562,
+  "VWAGY": 1.562,
+  "GEHC": 1.5,
+  "F": 1.5,
+  "FTNT": 1.5,
+  "EADSF": 1.5,
+  "DNZOY": 1.5,
+  "BORR": 1.5,
+  "AIR": 1.5,
+  "SKHY": 1.476,
+  "SFBQF": 1.47,
+  "SOBKY": 1.47,
+  "SBKFF": 1.292,
+  "NRC": 1.25,
+  "BCPC": 1.25,
+  "VIVK": 1.226,
+  "PPRUF": 1.137,
+  "PPRUY": 1.137,
+  "AGPU": 1.029,
+  "TEVA": 1.023,
+  "VICI": 1.0,
+  "GLW": 1.0,
+  "ATI": 1.0,
+  "DBX": 1.0,
+  "SNX": 1.0,
+  "TDOC": 1.0,
+  "TROW": 1.0,
+  "OKE": 1.0,
+  "STZ": 1.0,
+  "LEGN": 1.0,
+  "CWEN": 1.0,
+  "RPM": 1.0,
+  "FIG": 1.0,
+  "GTES": 0.969,
+  "ADPT": 0.969,
+  "MOBI": 0.969,
+  "UTHR": 0.969,
+  "ASPN": 0.969,
+  "MTDR": 0.969,
+  "GRAB": 0.969,
+  "DRI": 0.969,
+  "ROK": 0.969,
+  "GH": 0.969,
+  "KR": 0.968,
+  "APLD": 0.938,
+  "CNMD": 0.938,
+  "RIOT": 0.938,
+  "AESI": 0.938,
+  "IRTC": 0.938,
+  "CHTR": 0.938,
+  "HTFL": 0.938,
+  "SIBN": 0.938,
+  "LEN": 0.938,
+  "RKLB": 0.938,
+  "BWLKF": 0.762,
+  "DOV": 0.726,
+  "AR": 0.625,
+  "FMCKL": 0.5,
+  "FMCCI": 0.5,
+  "PUMP": 0.492,
+  "FARYF": 0.486,
+  "HIMS": 0.484,
+  "BE": 0.469,
+  "PLSE": 0.469,
+  "CBRS": 0.469,
+  "QXL": 0.469,
+  "XNCR": 0.417,
+  "BLW": 0.375
  },
  "adaptive": [
   "ANT",
-  "SPCX",
   "GOOG",
+  "SPCX",
   "OKTA",
-  "MRNA",
-  "R",
-  "NRG",
-  "SKHY",
   "SNDK",
-  "AGPU",
-  "TEVA",
-  "BB",
-  "DRI",
-  "GRAB",
-  "ROK",
-  "ADPT",
+  "MRNA",
   "TPC",
-  "ASPN",
-  "MOBI",
-  "GTES",
-  "MTDR",
-  "GH",
-  "UTHR",
-  "KR",
-  "IRTC",
-  "AESI",
+  "SEDG",
+  "PACB",
+  "BB",
+  "AVPT",
   "AAOI",
-  "CHTR",
-  "HTFL",
-  "CNMD"
+  "R",
+  "S",
+  "GEN",
+  "NRG",
+  "ASTS",
+  "AVGOP",
+  "VLKPF",
+  "VWAPY",
+  "VLKAF",
+  "VWAGY",
+  "GEHC",
+  "F",
+  "FTNT",
+  "EADSF",
+  "DNZOY",
+  "BORR",
+  "AIR",
+  "SKHY"
  ],
  "names": {
-  "ALK": "Alaska Air Group Inc",
-  "SKHSY": "Sekisui House Ltd",
-  "TCLAF": "Transcontinental Inc",
-  "SKHSF": "Sekisui House Ltd",
-  "RR": "Richtech Robotics Inc.",
-  "AAL": "American Airlines Group Inc.",
-  "TRLN": "TRLN",
-  "RXRX": "Recursion Pharmaceuticals, Inc.",
-  "BL": "BlackLine, Inc.",
-  "VNET": "VNET Group, Inc.",
-  "FUN": "Six Flags Entertainment Corp",
-  "DORM": "Dorman Products, Inc.",
-  "BP": "BP PLC",
-  "ALLO": "Allogene Therapeutics, Inc.",
-  "BIIB": "Biogen Inc.",
-  "HBCYF": "HSBC Holdings PLC",
-  "MCQEF": "Macquarie Group Ltd",
-  "MQBKY": "Macquarie Group Ltd",
-  "JPMMV": "JPMMV",
-  "JPMML": "JPMML",
   "SQZZF": "SQZZF",
   "EFLVF": "EFLVF",
   "RGNX": "REGENXBIO Inc.",
@@ -695,9 +702,87 @@
   "AAOI": "Applied Optoelectronics, Inc.",
   "CHTR": "Charter Communications, Inc.",
   "HTFL": "Heartflow, Inc",
-  "CNMD": "CONMED Corporation"
+  "CNMD": "CONMED Corporation",
+  "SEDG": "Solaredge Technologies, Inc",
+  "PACB": "Pacific Biosciences of California, Inc",
+  "S": "SentinelOne Inc",
+  "GEN": "Gen Digital Inc.",
+  "AVGOP": "AVGOP",
+  "VLKPF": "Volkswagen AG",
+  "VLKAF": "Volkswagen AG",
+  "VWAGY": "Volkswagen AG",
+  "DNZOY": "DENSO CORPORATION",
+  "BORR": "Borr Drilling Limited",
+  "LW": "Lamb Weston Holdings, Inc.",
+  "CRI": "Carter's, Inc.",
+  "HELE": "Helen of Troy Ltd",
+  "SMPL": "The Simply Good Foods Company",
+  "AXG": "Solowin Holdings Ltd",
+  "CYDY": "Cytodyn Inc",
+  "FPF": "First Trust Intermediate Duration Preferred & Income Fund",
+  "HURC": "Hurco Companies Inc",
+  "MENS": "Jyong Biotech Ltd",
+  "WNDW": "SolarWindow Technologies Inc"
  },
  "earn": {
+  "AIR": {
+   "t": 1798776984,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 1.18,
+     "e": 1.0437,
+     "s": 13.06
+    },
+    {
+     "p": "2026-03-31",
+     "a": 1.25,
+     "e": 1.1644,
+     "s": 7.35
+    },
+    {
+     "p": "2026-06-30",
+     "a": 1.53,
+     "e": 1.3981,
+     "s": 9.43
+    },
+    {
+     "p": "2026-09-30",
+     "a": 1.49,
+     "e": 1.2991,
+     "s": 14.69
+    }
+   ]
+  },
+  "LW": {
+   "t": 1798776984,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.69,
+     "e": 0.6696,
+     "s": 3.05
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.72,
+     "e": 0.6312,
+     "s": 14.07
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.87,
+     "e": 0.6444,
+     "s": 35.01
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.75,
+     "e": 0.6053,
+     "s": 23.91
+    }
+   ]
+  },
   "WS": {
    "t": 1798690581,
    "h": [
@@ -3083,7 +3168,7 @@
   }
  },
  "mx": {
-  "t": "2026-12-31T18:56:43+00:00",
+  "t": "2027-01-01T04:16:24+00:00",
   "a": [
    [
     "watch",
@@ -3106,17 +3191,35 @@
    [
     "watch",
     {
-     "published_at": "2026-12-30T13:28:38.000000Z",
-     "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
-     "description": "The Fed minutes “will likely underscore the committee’s high tolerance for an equity-market correction,” said Andrew Sacher of Bloomberg Economics.",
-     "source": "zerohedge.com",
-     "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
+     "published_at": "2027-01-01T01:30:00.000000Z",
+     "title": "8th Pay Commission Salary Table: Level 1 से 18 तक नई Basic, हर महीने का फ़र्क और Arrears",
+     "description": "8th Pay Commission में Level 1 से 18 तक अनुमानित नई Basic Pay, हर महीने का फ़र्क, NPS के बाद हाथ में रकम और 24 महीने का arrears।",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2027/01/blog-post.html",
      "entities": [
       {
-       "symbol": "000660.KS",
+       "symbol": "SBIN.NS",
        "type": "equity",
-       "country": "kr",
-       "sentiment_score": 0.00635
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
       }
      ]
     }
@@ -3164,14 +3267,26 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2026-12-31T12:30:00.000000Z",
-     "title": "8th Pay Commission Fitment Factor: 2.57 कैसे बना, 1.83 कहाँ से आया और 2.86, 3.83 का सच",
-     "description": "Fitment factor क्या है, 7th CPC में 2.57 कैसे बना, उसी तरीके से 8th CPC में 1.83 क्यों बनता है और असली बढ़ोतरी 14% क्यों।",
+     "published_at": "2027-01-01T01:30:00.000000Z",
+     "title": "8th Pay Commission Salary Table: Level 1 से 18 तक नई Basic, हर महीने का फ़र्क और Arrears",
+     "description": "8th Pay Commission में Level 1 से 18 तक अनुमानित नई Basic Pay, हर महीने का फ़र्क, NPS के बाद हाथ में रकम और 24 महीने का arrears।",
      "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2026/12/blog-post.html",
+     "url": "https://www.simpletaxindia.net/2027/01/blog-post.html",
      "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "AXISBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
@@ -3185,40 +3300,130 @@
        "sentiment_score": -0.1517
       },
       {
+       "symbol": "INDUSINDBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
        "symbol": "HDFCBANK.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0.29565
       },
       {
+       "symbol": "BANKINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
        "symbol": "INFY.NS",
        "type": "equity",
        "country": "in",
        "sentiment_score": 0.29295
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2026-12-31T17:28:21.000000Z",
-     "title": "Boardwalktech Software Corp. (BWLK:CA) Shareholder/Analyst Call Prepared Remarks Transcript",
-     "description": "Boardwalktech Software Corp. (BWLK:CA) Shareholder/Analyst Call December 31, 2026 10:00 AM ESTCompany ParticipantsAndrew Duncan - President, CEO &...",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981357-boardwalktech-software-corp-bwlk-ca-shareholder-analyst-call-prepared-remarks-transcript",
-     "entities": [
-      {
-       "symbol": "BWLKF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.5244
       },
       {
-       "symbol": "BWLK.V",
+       "symbol": "IDFC.NS",
        "type": "equity",
-       "country": "ca",
-       "sentiment_score": 0.5244
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "IFCI.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ICDSLTD.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ACC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1027
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "INFY.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "IFCI.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
       }
      ]
     }
@@ -3226,22 +3431,46 @@
    [
     "discover",
     {
-     "published_at": "2026-12-31T17:25:41.000000Z",
-     "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks",
-     "description": "The average long-term U.S. mortgage rate has hit its highest level in six weeks, another setback for home shoppers who’ve had to grapple with elevated borrowing costs as home loan rates have pushed higher most of this year",
-     "source": "abcnews.go.com",
-     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+     "published_at": "2027-01-01T01:13:30.000000Z",
+     "title": "Stock Market Today Live:",
+     "description": "Sensex Today, Nifty 50 | Stock Market Live Updates - Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 1 January 2027",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
      "entities": [
       {
-       "symbol": "FMCKL",
+       "symbol": "VIJAYA.NS",
        "type": "equity",
-       "country": "us",
+       "country": "in",
+       "sentiment_score": 0.296
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T00:30:00.000000Z",
+     "title": "Stock market holiday: Are NSE, BSE closed today for New Year? Here's the market holidays list for 2027",
+     "description": "Indian equity markets will open Friday, January 1, 2027, although several global exchanges will be closed. The NSE, BSE and MCX will trade normally, then domestic markets will pause for the January 2-3 weekend. Regular equity hours run 9:15 am-3:30 pm. Ten weekday holidays are listed, starting with ",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-market-holiday-are-nse-bse-closed-today-for-new-year-heres-the-market-holidays-list-for-2027/articleshow/137212824.cms",
+     "entities": [
+      {
+       "symbol": "BSE.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.3243
+      },
+      {
+       "symbol": "MCX.NS",
+       "type": "equity",
+       "country": "in",
        "sentiment_score": 0
       },
       {
-       "symbol": "FMCCI",
+       "symbol": "MCX.BO",
        "type": "equity",
-       "country": "us",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -3250,29 +3479,455 @@
    [
     "discover",
     {
-     "published_at": "2026-12-31T17:13:46.000000Z",
-     "title": "Kiewit, GE Vernova to Build $3.2B Texas Power Plant for Undisclosed AI Hyperscaler",
-     "description": "NRG Energy is developing the behind the meter plant in Freestone County under its 'Bring Your Own Power",
-     "source": "enr.com",
-     "url": "https://www.enr.com/articles/64631-kiewit-ge-vernova-to-build-32b-texas-power-plant-for-undisclosed-ai-hyperscaler",
+     "published_at": "2027-01-01T00:10:07.000000Z",
+     "title": "SpiceJet delays June 2026 quarter results to January 30, 2027, amid financial crisis",
+     "description": "SpiceJet delays June-quarter results to by January 30, 2027 as new auditors review finances amid cash crunch and revival efforts.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/crisis-hit-spicejet-pushes-june-quarter-earnings-deadline-to-january-30/article71878026.ece",
      "entities": [
       {
-       "symbol": "NRA.DE",
+       "symbol": "SPICEJET.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.127
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T23:58:13.000000Z",
+     "title": "Trump offers lower auto tariffs to global manufacturers building new plants in the US",
+     "description": "Trump offers reduced tariffs for global automakers building new US plants, with quotas on imports and equipment exemptions.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/trump-offers-tariff-cuts-to-global-automakers-building-new-us-plants/article71878521.ece",
+     "entities": [
+      {
+       "symbol": "VOW3.DE",
        "type": "equity",
        "country": "de",
-       "sentiment_score": 0.6908
+       "sentiment_score": 0.562
       },
       {
-       "symbol": "NRG",
+       "symbol": "VOW.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VWAGY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": 0.6908
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VWAPY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VLKAF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VLKPF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VOW3N.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VOW3.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.562
+      },
+      {
+       "symbol": "VOW.PR",
+       "type": "equity",
+       "country": "cz",
+       "sentiment_score": 0.562
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T23:20:00.000000Z",
+     "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
+     "description": "The S&P fell in eight months out of twelve and still finished higher. Chips doubled, then lost a third. Nvidia lost its CEO for 11 days. And here is what all of you read...",
+     "source": "zerohedge.com",
+     "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": -0.034167
+      },
+      {
+       "symbol": "GOOGL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.7506
+      },
+      {
+       "symbol": "AVGO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6304
+      },
+      {
+       "symbol": "AVGOP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6304
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.06315
+      },
+      {
+       "symbol": "MSFT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.19355
+      },
+      {
+       "symbol": "NRC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      },
+      {
+       "symbol": "SNDK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T23:13:10.000000Z",
+     "title": "SBPS and Nomupay link platforms for two-way Japan market access",
+     "description": "SoftBank's payments arm and Dublin-based Nomupay are connecting their networks to give merchants direct access to Japan and 14-plus markets beyond it.",
+     "source": "thefintechtimes.com",
+     "url": "https://thefintechtimes.com/payments/sbps-and-nomupay-link-platforms-two-way-japan-market-access",
+     "entities": [
+      {
+       "symbol": "SOBKY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4697
+      },
+      {
+       "symbol": "9434.T",
+       "type": "equity",
+       "country": "jp",
+       "sentiment_score": 0.4697
+      },
+      {
+       "symbol": "SFBQF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.4697
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T23:06:02.000000Z",
+     "title": "Island Concrete seeks $750m, valuing itself at $3.75b",
+     "description": "Island Concrete Company Limited (ICCL) aims to raise $750 million from the public in an offer that sells one-fifth of the business. A full take-up would value the whole company at $3.75 billion - about 17 times the $224.6 million of equity on its balance sheet. It would be the first share offer on t",
+     "source": "jamaica-gleaner.com",
+     "url": "https://jamaica-gleaner.com/article/business/20261231/island-concrete-seeks-750m-valuing-itself-375b",
+     "entities": [
+      {
+       "symbol": "CAPD.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": -0.4588
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T23:02:14.000000Z",
+     "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target",
+     "description": "Genuine Parts Company's free cash flow after dividends fell from over $600 million in 2022 to less than $40 million at the current midpoint.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981390-genuine-parts-the-dividend-reset-changes-things-im-cutting-my-price-target",
+     "entities": [
+      {
+       "symbol": "CAPD.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": -0.4767
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:15:05.000000Z",
+     "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
+     "description": "In the most recent trading session, VICI Properties Inc. (VICI) closed at $23.23, indicating a -1.36% shift from the previous trading day.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053744/why-vici-properties-inc-vici-dipped-more-than-broader-market-today?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053744",
+     "entities": [
+      {
+       "symbol": "VICI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:15:04.000000Z",
+     "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+     "description": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053749/solaredge-technologies-sedg-dips-more-than-broader-market-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053749",
+     "entities": [
+      {
+       "symbol": "SEDG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:15:04.000000Z",
+     "title": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
+     "description": "Pacific Biosciences of California (PACB) reached $1.63 at the closing of the latest trading day, reflecting a -2.4% change compared to its last close.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053748/why-pacific-biosciences-of-california-pacb-dipped-more-than-broader-market-today?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3053748",
+     "entities": [
+      {
+       "symbol": "PACB",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:12:42.000000Z",
+     "title": "Kering: The De Meo Backlash Puts Gucci's Top-Client Strategy To The Test",
+     "description": "Kering SA improves financially, but Gucci’s recovery remains uncertain as De Meo’s comments risk alienating top clients it aims to make 25% of revenue.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981385-kering-the-de-meo-backlash-puts-guccis-top-client-strategy-to-the-test",
+     "entities": [
+      {
+       "symbol": "KER.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.1366
+      },
+      {
+       "symbol": "PPRUY",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1366
+      },
+      {
+       "symbol": "PPRUF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.1366
+      },
+      {
+       "symbol": "PPX.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.1366
+      },
+      {
+       "symbol": "KER.PA",
+       "type": "equity",
+       "country": "fr",
+       "sentiment_score": 0.1366
+      },
+      {
+       "symbol": "KERN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.1366
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:09:07.000000Z",
+     "title": "[DowJonesToday]Dow Jones Ends 2026 With Year-End Sell-Off Amid Growth Concerns",
+     "description": "The Dow Jones Industrial Average (^DJI) finished the final trading session of the year on a somber note, as the index was down 441.73 (-0.88%) points today to",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-ends-2026-with-year-end-sell-off-amid-growth-concerns/77073/",
+     "entities": [
+      {
+       "symbol": "JNJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.6486
+      },
+      {
+       "symbol": "DJNJ2.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.6486
+      },
+      {
+       "symbol": "DJNJ3.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.6486
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2026-12-31T22:07:12.000000Z",
+     "title": "Tech and AI Sectors Shine Amid Quiet Year-End Trading Session",
+     "description": "On this final trading day of 2026, Thursday, December 31st, the U.S. stock market is navigating a session characterized by low holiday volume and a slight",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-sectors-shine-amid-quiet-year-end-trading-session/77072/",
+     "entities": [
+      {
+       "symbol": "BCPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      },
+      {
+       "symbol": "NVDA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.8
+      },
+      {
+       "symbol": "MU",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.7845
+      },
+      {
+       "symbol": "STZ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "STZ-B",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "SNX",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TPC",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      },
+      {
+       "symbol": "RPM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "IWM.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4091
+      },
+      {
+       "symbol": "VIVK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.2263
+      },
+      {
+       "symbol": "MTE.DE",
+       "type": "equity",
+       "country": "de",
+       "sentiment_score": 0.7845
+      },
+      {
+       "symbol": "MU.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0.7845
+      },
+      {
+       "symbol": "STZ.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "0A62.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "MUTC34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0.7845
+      },
+      {
+       "symbol": "STZB34.SA",
+       "type": "equity",
+       "country": "br",
+       "sentiment_score": 0
       }
      ]
     }
    ]
   ],
-  "day": "2026-12-31",
-  "n": 20
+  "day": "2027-01-01",
+  "n": 8
  }
 }
