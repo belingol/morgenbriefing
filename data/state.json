@@ -1,96 +1,77 @@
 {
- "updated": "2027-01-01T12:51:17+00:00",
+ "updated": "2027-01-01T18:58:29+00:00",
  "scores": {
-  "ANT": 12.148,
-  "GOOG": 7.524,
-  "SBKFF": 4.739,
-  "SPCX": 4.734,
-  "F": 3.75,
-  "ADM": 3.0,
-  "LTOUF": 2.754,
-  "SNDK": 2.645,
-  "AAOI": 1.985,
-  "OKTA": 1.938,
-  "GEHC": 1.875,
-  "DNZOY": 1.875,
-  "AIR": 1.875,
-  "EADSF": 1.875,
-  "BORR": 1.875,
-  "FTNT": 1.875,
-  "CMC": 1.83,
-  "GLW": 1.75,
-  "TROW": 1.75,
-  "LEGN": 1.75,
-  "FIG": 1.75,
-  "PYPL": 1.5,
-  "NIO": 1.5,
-  "SEDG": 1.0,
-  "GM": 1.0,
-  "TDOC": 0.75,
-  "OKE": 0.75,
-  "MRNA": 0.596,
-  "TPC": 0.554,
-  "PACB": 0.5,
-  "BB": 0.495,
-  "R": 0.484,
-  "AVPT": 0.484,
-  "GEN": 0.469,
-  "S": 0.469,
-  "NRG": 0.454,
-  "ASTS": 0.452,
-  "AVGOP": 0.407,
-  "VLKPF": 0.391,
-  "VWAGY": 0.391,
-  "VWAPY": 0.391,
-  "VLKAF": 0.391,
-  "SKHY": 0.369,
-  "SFBQF": 0.367,
-  "SOBKY": 0.367,
-  "NRC": 0.312,
-  "BCPC": 0.312,
-  "VIVK": 0.306
+  "ANT": 10.074,
+  "GOOG": 8.762,
+  "SPCX": 4.367,
+  "SBKFF": 3.369,
+  "F": 2.875,
+  "NIO": 2.75,
+  "AAOI": 1.993,
+  "OKTA": 1.969,
+  "BORR": 1.938,
+  "DNZOY": 1.938,
+  "FTNT": 1.938,
+  "AIR": 1.938,
+  "GEHC": 1.938,
+  "GLW": 1.875,
+  "LEGN": 1.875,
+  "FIG": 1.875,
+  "TROW": 1.875,
+  "ADM": 1.5,
+  "GM": 1.5,
+  "LTOUF": 1.377,
+  "SNDK": 1.323,
+  "BYDDF": 1.0,
+  "FIVE": 1.0,
+  "CHTR": 1.0,
+  "NTSK": 1.0,
+  "SIG": 1.0,
+  "DCI": 1.0,
+  "LNG": 1.0,
+  "AEO": 1.0,
+  "CBRL": 1.0,
+  "MRAAY": 1.0,
+  "EADSF": 0.938,
+  "CMC": 0.915,
+  "PYPL": 0.75,
+  "SEDG": 0.5,
+  "OKE": 0.375,
+  "TDOC": 0.375
  },
  "adaptive": [
   "ANT",
   "GOOG",
-  "SBKFF",
   "SPCX",
+  "SBKFF",
   "F",
-  "ADM",
-  "LTOUF",
-  "SNDK",
+  "NIO",
   "AAOI",
   "OKTA",
-  "GEHC",
-  "DNZOY",
-  "AIR",
-  "EADSF",
   "BORR",
+  "DNZOY",
   "FTNT",
-  "CMC",
+  "AIR",
+  "GEHC",
   "GLW",
-  "TROW",
   "LEGN",
   "FIG",
-  "PYPL",
-  "NIO",
-  "SEDG",
+  "TROW",
+  "ADM",
   "GM",
-  "TDOC",
-  "OKE",
-  "MRNA",
-  "TPC",
-  "PACB"
+  "LTOUF",
+  "SNDK",
+  "BYDDF",
+  "FIVE",
+  "CHTR",
+  "NTSK",
+  "SIG",
+  "DCI",
+  "LNG",
+  "AEO",
+  "CBRL"
  ],
  "names": {
-  "JOB": "GEE Group Inc",
-  "ES": "Eversource Energy",
-  "RIO": "Rio Tinto PLC",
-  "CACI": "CACI International Inc",
-  "NSANY": "Nissan Motor Co., Ltd",
-  "UHS": "Universal Health Services, Inc.",
-  "AEG": "Aegon Ltd",
-  "N": "N",
   "RTNTF": "Rio Tinto Ltd",
   "RTPPF": "Rio Tinto PLC",
   "BMY": "Bristol-Myers Squibb Company",
@@ -682,7 +663,15 @@
   "OKE": "ONEOK, Inc. (Oklahoma)",
   "TROW": "T. Rowe Price Group, Inc.",
   "PYPL": "PayPal Holdings, Inc.",
-  "GM": "General Motors Company"
+  "GM": "General Motors Company",
+  "BYDDF": "BYD Company Limited",
+  "FIVE": "Five Below, Inc",
+  "NTSK": "Netskope, Inc.",
+  "SIG": "Signet Jewelers Limited",
+  "DCI": "Donaldson Co Inc",
+  "LNG": "Cheniere Energy, Inc.",
+  "AEO": "American Eagle Outfitters, Inc.",
+  "CBRL": "Cracker Barrel Old Country Store Inc"
  },
  "earn": {
   "AIR": {
@@ -2661,489 +2650,25 @@
      "s": 1.29
     }
    ]
-  },
-  "MRVL": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 0.8,
-     "e": 0.8033,
-     "s": -0.41
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.8,
-     "e": 0.8076,
-     "s": -0.94
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.94,
-     "e": 0.9422,
-     "s": -0.23
-    },
-    {
-     "p": "2026-12-31",
-     "a": 1.11,
-     "e": 1.1133,
-     "s": -0.3
-    }
-   ]
-  },
-  "MDB": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 1.65,
-     "e": 1.4645,
-     "s": 12.67
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.32,
-     "e": 1.1993,
-     "s": 10.06
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.9,
-     "e": 1.6135,
-     "s": 17.76
-    },
-    {
-     "p": "2026-12-31",
-     "a": 1.68,
-     "e": 1.6273,
-     "s": 3.24
-    }
-   ]
-  },
-  "GTLB": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 0.3,
-     "e": 0.2342,
-     "s": 28.1
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.23,
-     "e": 0.2113,
-     "s": 8.85
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.24,
-     "e": 0.1831,
-     "s": 31.08
-    },
-    {
-     "p": "2026-12-31",
-     "a": 0.24,
-     "e": 0.2036,
-     "s": 17.88
-    }
-   ]
-  },
-  "CRM": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 3.25,
-     "e": 2.8867,
-     "s": 12.59
-    },
-    {
-     "p": "2026-03-31",
-     "a": 3.81,
-     "e": 3.0752,
-     "s": 23.89
-    },
-    {
-     "p": "2026-06-30",
-     "a": 3.88,
-     "e": 3.1482,
-     "s": 23.25
-    },
-    {
-     "p": "2026-09-30",
-     "a": 5.9,
-     "e": 3.3065,
-     "s": 78.44
-    }
-   ]
-  },
-  "SNOW": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.35,
-     "e": 0.3164,
-     "s": 10.62
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.32,
-     "e": 0.2768,
-     "s": 15.61
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.39,
-     "e": 0.3246,
-     "s": 20.15
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.62,
-     "e": 0.4552,
-     "s": 36.2
-    }
-   ]
-  },
-  "CRDO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.67,
-     "e": 0.5018,
-     "s": 33.52
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.07,
-     "e": 0.9744,
-     "s": 9.81
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.16,
-     "e": 1.0497,
-     "s": 10.51
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.2,
-     "e": 1.1912,
-     "s": 0.74
-    }
-   ]
-  },
-  "NIO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.29,
-     "e": -0.0121,
-     "s": 2496.69
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.02,
-     "e": -0.1539,
-     "s": 113.0
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.01,
-     "e": -0.2599,
-     "s": 103.85
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.016,
-     "e": -0.0939,
-     "s": 117.04
-    }
-   ]
-  },
-  "NTAP": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 2.12,
-     "e": 2.1063,
-     "s": 0.65
-    },
-    {
-     "p": "2026-06-30",
-     "a": 2.43,
-     "e": 2.3122,
-     "s": 5.09
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.58,
-     "e": 2.163,
-     "s": 19.28
-    },
-    {
-     "p": "2026-12-31",
-     "a": 2.84,
-     "e": 2.6603,
-     "s": 6.75
-    }
-   ]
-  },
-  "CPRT": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 0.36,
-     "e": 0.4,
-     "s": -10.0
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.43,
-     "e": 0.4143,
-     "s": 3.79
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.35,
-     "e": 0.3912,
-     "s": -10.53
-    },
-    {
-     "p": "2026-12-31",
-     "a": 0.37,
-     "e": 0.4046,
-     "s": -8.55
-    }
-   ]
-  },
-  "AEO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.53,
-     "e": 0.4395,
-     "s": 20.59
-    },
-    {
-     "p": "2026-03-31",
-     "a": 0.84,
-     "e": 0.7235,
-     "s": 16.1
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.14,
-     "e": 0.122,
-     "s": 14.75
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.08,
-     "e": 0.2222,
-     "s": -64.0
-    }
-   ]
-  },
-  "SIG": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 6.25,
-     "e": 6.1742,
-     "s": 1.23
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.56,
-     "e": 1.3691,
-     "s": 13.94
-    },
-    {
-     "p": "2026-09-30",
-     "a": 2.19,
-     "e": 1.7538,
-     "s": 24.87
-    },
-    {
-     "p": "2027-09-30",
-     "a": 1.32,
-     "e": 0.8551,
-     "s": 54.37
-    }
-   ]
-  },
-  "FIVE": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.68,
-     "e": 0.2479,
-     "s": 174.3
-    },
-    {
-     "p": "2026-03-31",
-     "a": 4.31,
-     "e": 4.0836,
-     "s": 5.54
-    },
-    {
-     "p": "2026-06-30",
-     "a": 2.22,
-     "e": 1.7921,
-     "s": 23.88
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.68,
-     "e": 1.4194,
-     "s": 18.36
-    }
-   ]
-  },
-  "VFS": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": -0.6,
-     "e": -0.3636,
-     "s": -65.02
-    },
-    {
-     "p": "2026-03-31",
-     "a": -0.48,
-     "e": -0.3131,
-     "s": -53.31
-    },
-    {
-     "p": "2026-06-30",
-     "a": -0.02,
-     "e": -0.3333,
-     "s": 94.0
-    },
-    {
-     "p": "2026-09-30",
-     "a": -12064.65,
-     "e": -0.3771,
-     "s": -3199223.79
-    }
-   ]
-  },
-  "COO": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.15,
-     "e": 1.1244,
-     "s": 2.28
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.1,
-     "e": 1.0403,
-     "s": 5.74
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.21,
-     "e": 1.107,
-     "s": 9.3
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.15,
-     "e": 1.1293,
-     "s": 1.83
-    }
-   ]
-  },
-  "DCI": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2026-03-31",
-     "a": 0.83,
-     "e": 0.8975,
-     "s": -7.52
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.06,
-     "e": 1.0576,
-     "s": 0.23
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.15,
-     "e": 1.1384,
-     "s": 1.02
-    },
-    {
-     "p": "2027-03-31",
-     "a": 1.07,
-     "e": 0.984,
-     "s": 8.74
-    }
-   ]
-  },
-  "M": {
-   "t": 1796225850,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 0.09,
-     "e": -0.1435,
-     "s": 162.72
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.67,
-     "e": 1.5647,
-     "s": 6.73
-    },
-    {
-     "p": "2026-06-30",
-     "a": 0.13,
-     "e": 0.0264,
-     "s": 392.42
-    },
-    {
-     "p": "2026-09-30",
-     "a": 0.4,
-     "e": 0.3777,
-     "s": 5.9
-    }
-   ]
   }
  },
  "mx": {
-  "t": "2027-01-01T11:16:42+00:00",
+  "t": "2027-01-01T18:58:29+00:00",
   "a": [
    [
     "watch",
     {
-     "published_at": "2027-01-01T08:42:35.000000Z",
-     "title": "Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report",
-     "description": "Several government officials and employees who have accounts with Bank of Maharashtra were stunned when their accounts showed a zero balance on Friday despite their salaries being credited, according to local media.",
+     "published_at": "2027-01-01T16:37:27.000000Z",
+     "title": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
+     "description": "The recruitment comes amid a spate of cyberattacks targeting Indian banks, including State Bank of India, Bank of India, Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Axis Bank and Saraswat Bank.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html",
+     "url": "https://www.livemint.com/industry/rbi-seeks-technology-ai-and-cybersecurity-experts-as-cyber-threats-mount-11798817550255.html",
      "entities": [
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.5423
+       "sentiment_score": 0
       }
      ]
     }
@@ -3151,17 +2676,23 @@
    [
     "watch",
     {
-     "published_at": "2027-01-01T08:13:26.000000Z",
-     "title": "Sensex, Nifty erase early losses as auto stocks gain",
-     "description": "Nifty Auto rose 1.07%, FMCG 0.55%, Chemicals 0.44%, Private Bank 0.34%, Cement 0.15% and Financial Services 0.11%",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
+     "published_at": "2027-01-01T15:34:48.000000Z",
+     "title": "Bus operator Chartered Speed moves towards IPO, files DRHP for Rs 600 crore issue",
+     "description": "Bus operator Chartered Speed has filed its DRHP with Sebi to raise up to Rs 600 crore through an IPO. The issue comprises a fresh share sale of Rs 450 crore and an offer for sale of Rs 150 crore. The company plans to use Rs 350 crore to repay borrowings.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/bus-operator-chartered-speed-moves-towards-ipo-files-drhp-for-rs-600-crore-issue/articleshow/137228341.cms",
      "entities": [
       {
-       "symbol": "SBIN.NS",
+       "symbol": "HDFCBANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.4019
+       "sentiment_score": 0.6908
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6908
       }
      ]
     }
@@ -3169,17 +2700,17 @@
    [
     "watch",
     {
-     "published_at": "2027-01-01T07:24:37.000000Z",
-     "title": "L&T Technology Services secures $68.62 million deal to deploy engineering intelligence across industrial operations",
-     "description": "L&T Technology Services inks a $68.62 million, five-year deal to deploy Engineering Intelligence across global industrial OT operations and security.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/lt-technology-services-secures-6862-million-deal-to-deploy-engineering-intelligence-across-industrial-operations/article71879394.ece",
+     "published_at": "2027-01-01T13:32:49.000000Z",
+     "title": "Post Office FD interest rate 2027: 7.5% for 5 years with tax benefit; should you invest now? Check details",
+     "description": "The Post Office FD suits conservative savers who want a fixed, guaranteed return and can leave the money alone for five years.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/post-office-fd-interest-rate-2027-7-5-for-5-years-with-tax-benefit-should-you-invest-now-check-details-11798806763704.html",
      "entities": [
       {
-       "symbol": "LT.NS",
+       "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.836
+       "sentiment_score": 0
       }
      ]
     }
@@ -3187,29 +2718,17 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T10:01:02.000000Z",
-     "title": "Ford's CEO tells us his list of New Year's resolutions",
-     "description": "Ford's CEO tells Business Insider he's planning a properly gearhead-y 2027. And some yoga.",
+     "published_at": "2027-01-01T17:00:17.000000Z",
+     "title": "The best running headphones",
+     "description": "We tested more than a dozen earbuds to find the best headphones for running, whether you're outside on a jog or inside grinding on a treadmill.",
      "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/fords-ceo-new-years-resolution-2026-12",
+     "url": "https://www.businessinsider.com/guides/tech/best-running-headphones-tested",
      "entities": [
       {
-       "symbol": "F",
+       "symbol": "SONY",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.25
-      },
-      {
-       "symbol": "F.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": -0.25
-      },
-      {
-       "symbol": "F.SW",
-       "type": "equity",
-       "country": "ch",
-       "sentiment_score": -0.25
+       "sentiment_score": 0.8504
       }
      ]
     }
@@ -3217,310 +2736,52 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T10:00:12.000000Z",
-     "title": "Commercial Metals Company: A Better Backdrop Heading Into 2027",
-     "description": "Commercial Metals Company looks compelling as a long-term infrastructure growth story, trading at roughly 8–10 times earnings after its selloff.",
-     "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981413-commercial-metals-company-better-backdrop-heading-into-2027",
-     "entities": [
-      {
-       "symbol": "CMC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.2202
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T08:43:43.000000Z",
-     "title": "Tata Motors' December CV sales rise 18% to 50,154 units",
-     "description": "Tata Motors’ December CV sales rise 18% to 50,154 units, with strong domestic growth and a surge in international volumes.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/tata-motors-december-cv-sales-rise-18-to-50154-units/article71879575.ece",
-     "entities": [
-      {
-       "symbol": "TATAMTRDVR-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "TTM.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T08:42:35.000000Z",
-     "title": "Bank of Maharashtra glitch? Mantralaya employees find zero balance despite salary credits: Report",
-     "description": "Several government officials and employees who have accounts with Bank of Maharashtra were stunned when their accounts showed a zero balance on Friday despite their salaries being credited, according to local media.",
+     "published_at": "2027-01-01T16:37:27.000000Z",
+     "title": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
+     "description": "The recruitment comes amid a spate of cyberattacks targeting Indian banks, including State Bank of India, Bank of India, Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Axis Bank and Saraswat Bank.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/banking/bank-of-maharashtra-glitch-mantralaya-employees-find-zero-balance-despite-salary-credits-report-11798792017955.html",
+     "url": "https://www.livemint.com/industry/rbi-seeks-technology-ai-and-cybersecurity-experts-as-cyber-threats-mount-11798817550255.html",
      "entities": [
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.5423
+       "sentiment_score": 0
       },
       {
        "symbol": "MAHABANK.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.26272
+       "sentiment_score": 0
       },
       {
-       "symbol": "PSB.NS",
+       "symbol": "INDIANB.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.25
+       "sentiment_score": 0
       },
       {
        "symbol": "AXISBANK-BL.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.25
+       "sentiment_score": 0
       },
       {
        "symbol": "SBIN.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.5423
-      },
-      {
-       "symbol": "PSB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.25
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.5423
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T08:13:26.000000Z",
-     "title": "Sensex, Nifty erase early losses as auto stocks gain",
-     "description": "Nifty Auto rose 1.07%, FMCG 0.55%, Chemicals 0.44%, Private Bank 0.34%, Cement 0.15% and Financial Services 0.11%",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
-     "entities": [
-      {
-       "symbol": "AXISBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "BANKINDIA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "CIPLA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "TATACONSUM.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "EICHERMOT.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "AXISBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "CIPLA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "EICHERMOT.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.0772
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.4019
-      },
-      {
-       "symbol": "TATACONSUM.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.34
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.4019
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T08:04:12.000000Z",
-     "title": "BSE shares rise as new fees kick in",
-     "description": "BSE shares rise after new fees; trading volume high as revised charges take effect.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece",
-     "entities": [
-      {
-       "symbol": "BSE.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:55:22.000000Z",
-     "title": "Swelect Energy Systems commissions a 5MW solar plant at Davanagere",
-     "description": "Swelect Energy Systems has commissioned a 5 MW Solar Power Plant at Urlakatte Pallagatte Village in Davanagere, Karnataka.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/companies/swelect-energy-systems-commissions-a-5mw-solar-plant-at-davanagere/article71879505.ece",
-     "entities": [
-      {
-       "symbol": "SWELECTES.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.1366
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:46:46.000000Z",
-     "title": "Mutual fund portfolio overlap check: 5 things investors must review before starting new SIPs in 2027 new year",
-     "description": "Mutual fund overlap check: Starting more SIPs in 2027 may not necessarily make your mutual fund portfolio more diversified. Hidden overlap across schemes could leave you exposed to the same stocks and sectors without you realising it.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/mutual-fund-portfolio-overlap-check-5-things-investors-must-review-before-starting-new-sip-in-2027-new-year-11798787888064.html",
-     "entities": [
-      {
-       "symbol": "HDB.BA",
-       "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.2023
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:41:55.000000Z",
-     "title": "RVNL edges up, but stays near 52-week low",
-     "description": "Shares of Rail Vikas Nigam Limited (RVNL) traded marginally higher on Friday, remaining close to the 52-week low touched a day earlier",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/rvnl-edges-up-but-stays-near-52-week-low/article71879470.ece",
-     "entities": [
-      {
-       "symbol": "RVNL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3182
-      },
-      {
-       "symbol": "RVNL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:38:34.000000Z",
-     "title": "Archer Daniels Midland Company (ADM) Dividend Stock Analysis",
-     "description": "",
-     "source": "dividend-growth-stocks.com",
-     "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/2266814111160578024",
-     "entities": [
-      {
-       "symbol": "ADM",
-       "type": "equity",
-       "country": "us",
        "sentiment_score": 0
       },
       {
-       "symbol": "ADM.DE",
+       "symbol": "INDIANB.BO",
        "type": "equity",
-       "country": "de",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "ADM.MX",
-       "type": "equity",
-       "country": "mx",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "0JQQ.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "A1DM34.SA",
-       "type": "equity",
-       "country": "br",
+       "country": "in",
        "sentiment_score": 0
       }
      ]
@@ -3529,166 +2790,16 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T07:35:21.000000Z",
-     "title": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?",
-     "description": "Swiggy shares fell after rival Zepto raised Rs 444 crore from existing investors ahead of its IPO. Zepto issued shares at Rs 30.63 apiece, a 19% discount to its October 2025 fundraising price, following its earlier decision to defer its IPO amid muted valuation interest.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms",
+     "published_at": "2027-01-01T16:35:14.000000Z",
+     "title": "David Protein CEO: GLP-1 drugs killed diet trends—and is making the future of food harder to predict",
+     "description": "About 10% of the U.S. population has used GLP-1 drugs, helping to create a projected $82 billion market this year.",
+     "source": "fortune.com",
+     "url": "https://fortune.com/article/why-does-david-protein-ceo-say-diet-trends-are-over-because-of-glp-1s/",
      "entities": [
       {
-       "symbol": "NCC.BO",
+       "symbol": "MSCL.SN",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.5267
-      },
-      {
-       "symbol": "ZYDUSWELL.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.296
-      },
-      {
-       "symbol": "ZOMATO.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:24:37.000000Z",
-     "title": "L&T Technology Services secures $68.62 million deal to deploy engineering intelligence across industrial operations",
-     "description": "L&T Technology Services inks a $68.62 million, five-year deal to deploy Engineering Intelligence across global industrial OT operations and security.",
-     "source": "thehindubusinessline.com",
-     "url": "https://www.thehindubusinessline.com/info-tech/lt-technology-services-secures-6862-million-deal-to-deploy-engineering-intelligence-across-industrial-operations/article71879394.ece",
-     "entities": [
-      {
-       "symbol": "LTTS.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.80185
-      },
-      {
-       "symbol": "LTOUF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "LT.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "LTTS.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.80185
-      },
-      {
-       "symbol": "LT.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.836
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T07:01:04.000000Z",
-     "title": "Ion Exchange shares gain 3% after bagging Rs 162 crore BPCL O&M order",
-     "description": "The five-year contract covers operation and maintenance of the RODM plant, condensate polishing unit, DM plant and associated facilities at BPCL's Kochi refinery, including consumables, with progressive billing. Ion Exchange also won a Rs 199.20 crore Adani Power order on December 22 for condensate ",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms",
-     "entities": [
-      {
-       "symbol": "ADANIPOWER.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.836
-      },
-      {
-       "symbol": "BPCL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.8047
-      },
-      {
-       "symbol": "NCC.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.802
-      },
-      {
-       "symbol": "ZYDUSWELL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6486
-      },
-      {
-       "symbol": "ADANIPOWER.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.836
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T06:59:53.000000Z",
-     "title": "Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday",
-     "description": "Anthropic fell 5.65% to $144.70 on 31 December. Why, what the late privacy notice means, and the 303M-share lock-up on 5 January. Bear $137.85, bull $157.05.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/anthropic-ant-stock-145-friday-303m-share-lock-up-ends-tuesday-bull-157-bear-138/",
-     "entities": [
-      {
-       "symbol": "TSLA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.09895
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T06:59:36.000000Z",
-     "title": "MU Stock $680: Nine Straight Losses, First Since 2015",
-     "description": "Micron closed 2026 at $680.03 after nine straight losses, the first such run since 2015, yet up 138% on the year. Bear $665.15, bull $760: what drives it now.",
-     "source": "financefeeds.com",
-     "url": "https://financefeeds.com/micron-mu-stock-680-friday-nine-day-slide-bull-760-bear-665/",
-     "entities": [
-      {
-       "symbol": "NVDA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3182
-      },
-      {
-       "symbol": "WDC",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.3182
-      },
-      {
-       "symbol": "MU",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.1655
-      },
-      {
-       "symbol": "SNDK",
-       "type": "equity",
-       "country": "us",
+       "country": "cl",
        "sentiment_score": -0.3182
       }
      ]
@@ -3696,6 +2807,6 @@
    ]
   ],
   "day": "2027-01-01",
-  "n": 16
+  "n": 20
  }
 }
