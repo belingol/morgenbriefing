@@ -1,101 +1,91 @@
 {
- "updated": "2027-01-02T04:16:31+00:00",
+ "updated": "2027-01-02T11:16:49+00:00",
  "scores": {
-  "GOOG": 8.381,
-  "ANT": 5.037,
-  "SBKFF": 3.748,
-  "SPCX": 3.183,
-  "ESE": 2.382,
-  "NIO": 2.375,
-  "VIRT": 2.25,
-  "AON": 2.0,
-  "BKR": 2.0,
-  "FIG": 1.938,
-  "LEGN": 1.938,
-  "GLW": 1.938,
-  "GM": 1.75,
-  "LNG": 1.5,
-  "NTSK": 1.5,
-  "MRAAY": 1.5,
-  "F": 1.438,
-  "FNMAN": 1.382,
-  "FNMA": 1.382,
-  "FNMAJ": 1.382,
-  "FNMAS": 1.382,
-  "FNMAL": 1.382,
-  "FNMAO": 1.382,
-  "FNMAH": 1.382,
-  "FNMAP": 1.382,
-  "FNMFM": 1.382,
-  "FNMFN": 1.382,
-  "FNMFO": 1.382,
-  "FNMAM": 1.382,
-  "FNMAI": 1.382,
-  "FNMAG": 1.382,
-  "FNMAK": 1.382,
-  "FNMAT": 1.382,
-  "FUL": 1.273,
-  "MRNA": 1.0,
-  "AAOI": 0.997,
-  "OKTA": 0.985,
-  "DNZOY": 0.969,
-  "FTNT": 0.969,
-  "BORR": 0.969,
-  "AIR": 0.969,
-  "GEHC": 0.969,
-  "TROW": 0.938,
-  "ADM": 0.75,
-  "LTOUF": 0.689,
-  "SNDK": 0.661,
-  "BYDDF": 0.5,
-  "CHTR": 0.5,
-  "AEO": 0.5,
-  "CBRL": 0.5,
-  "SIG": 0.5,
-  "DCI": 0.5,
-  "FIVE": 0.5,
-  "EADSF": 0.469,
-  "CMC": 0.458,
-  "PYPL": 0.375
+  "GOOG": 7.191,
+  "SPCX": 2.591,
+  "ANT": 2.518,
+  "NIO": 2.188,
+  "GLW": 1.969,
+  "GM": 1.875,
+  "SBKFF": 1.874,
+  "MRAAY": 1.75,
+  "NTSK": 1.75,
+  "LNG": 1.75,
+  "IR": 1.526,
+  "MRNA": 1.5,
+  "ORIC": 1.418,
+  "ESE": 1.191,
+  "SMPL": 1.153,
+  "CLPR": 1.137,
+  "VIRT": 1.125,
+  "DLEGF": 1.103,
+  "BKR": 1.0,
+  "AON": 1.0,
+  "FIG": 0.969,
+  "LEGN": 0.969,
+  "F": 0.719,
+  "FNMAK": 0.691,
+  "FNMAL": 0.691,
+  "FNMA": 0.691,
+  "FNMAI": 0.691,
+  "FNMFM": 0.691,
+  "FNMAH": 0.691,
+  "FNMAG": 0.691,
+  "FNMAM": 0.691,
+  "FNMAN": 0.691,
+  "FNMAO": 0.691,
+  "FNMAP": 0.691,
+  "FNMAJ": 0.691,
+  "FNMAS": 0.691,
+  "FNMFN": 0.691,
+  "FNMFO": 0.691,
+  "FNMAT": 0.691,
+  "FUL": 0.636,
+  "AAOI": 0.498,
+  "OKTA": 0.492,
+  "FTNT": 0.484,
+  "AIR": 0.484,
+  "BORR": 0.484,
+  "DNZOY": 0.484,
+  "GEHC": 0.484,
+  "TROW": 0.469,
+  "ADM": 0.375,
+  "LTOUF": 0.344,
+  "SNDK": 0.331
  },
  "adaptive": [
   "GOOG",
-  "ANT",
-  "SBKFF",
   "SPCX",
-  "ESE",
+  "ANT",
   "NIO",
-  "VIRT",
-  "AON",
-  "BKR",
-  "FIG",
-  "LEGN",
   "GLW",
   "GM",
-  "LNG",
-  "NTSK",
+  "SBKFF",
   "MRAAY",
+  "NTSK",
+  "LNG",
+  "IR",
+  "MRNA",
+  "ORIC",
+  "ESE",
+  "SMPL",
+  "CLPR",
+  "VIRT",
+  "DLEGF",
+  "BKR",
+  "AON",
+  "FIG",
+  "LEGN",
   "F",
-  "FNMAN",
-  "FNMA",
-  "FNMAJ",
-  "FNMAS",
+  "FNMAK",
   "FNMAL",
-  "FNMAO",
-  "FNMAH",
-  "FNMAP",
+  "FNMA",
+  "FNMAI",
   "FNMFM",
-  "FNMFN",
-  "FNMFO",
-  "FNMAM",
-  "FNMAI"
+  "FNMAH",
+  "FNMAG"
  ],
  "names": {
-  "OCC": "Optical Cable Corp",
-  "OPXS": "Optex Systems Holdings Inc",
-  "CTXR": "Citius Pharmaceuticals Inc",
-  "AIMUF": "Aimfinity Investment Corp I",
-  "AOREF": "American Overseas Group Ltd",
   "ARKR": "Ark Restaurants Corp",
   "BNBX": "BNB Plus Corp",
   "CCTG": "CCSC Technology International Holdings Ltd",
@@ -690,9 +680,43 @@
   "FNMAM": "Federal National Mortgage Association",
   "FNMAI": "Federal National Mortgage Association",
   "ACP": "abrdn Income Credit Strategies Fund",
-  "LQWC": "LifeQuest World Corp"
+  "LQWC": "LifeQuest World Corp",
+  "IR": "Ingersoll Rand Inc.",
+  "ORIC": "ORIC Pharmaceuticals, Inc.",
+  "CLPR": "Clipper Realty Inc.",
+  "FNMAK": "Federal National Mortgage Association",
+  "FNMAG": "Federal National Mortgage Association"
  },
  "earn": {
+  "SMPL": {
+   "t": 1798888609,
+   "h": [
+    {
+     "p": "2025-12-31",
+     "a": 0.39,
+     "e": 0.363,
+     "s": 7.44
+    },
+    {
+     "p": "2026-03-31",
+     "a": 0.45,
+     "e": 0.4026,
+     "s": 11.77
+    },
+    {
+     "p": "2026-06-30",
+     "a": 0.42,
+     "e": 0.3603,
+     "s": 16.57
+    },
+    {
+     "p": "2026-09-30",
+     "a": 0.44,
+     "e": 0.4154,
+     "s": 5.92
+    }
+   ]
+  },
   "AIR": {
    "t": 1798776984,
    "h": [
@@ -2640,40 +2664,47 @@
      "s": -479.78
     }
    ]
-  },
-  "BLBD": {
-   "t": 1796273247,
-   "h": [
-    {
-     "p": "2025-12-31",
-     "a": 1.0,
-     "e": 0.8327,
-     "s": 20.09
-    },
-    {
-     "p": "2026-03-31",
-     "a": 1.0,
-     "e": 0.9011,
-     "s": 10.98
-    },
-    {
-     "p": "2026-06-30",
-     "a": 1.28,
-     "e": 1.327,
-     "s": -3.54
-    },
-    {
-     "p": "2026-09-30",
-     "a": 1.48,
-     "e": 1.4612,
-     "s": 1.29
-    }
-   ]
   }
  },
  "mx": {
-  "t": "2027-01-02T04:16:31+00:00",
+  "t": "2027-01-02T11:16:49+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2027-01-02T03:30:00.000000Z",
+     "title": "ITR-U Calculator 2027: Updated Return Extra Tax and Why 31 March 2027 Is Important",
+     "description": "Missed your ITR? See the ITR-U extra tax for each year (25% to 70%), use the free calculator and know why filing before 31 March 2027 saves money.",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2027/01/itr-u-calculator-2027-updated-return.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2729,85 +2760,43 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2027-01-01T15:34:48.000000Z",
-     "title": "Bus operator Chartered Speed moves towards IPO, files DRHP for Rs 600 crore issue",
-     "description": "Bus operator Chartered Speed has filed its DRHP with Sebi to raise up to Rs 600 crore through an IPO. The issue comprises a fresh share sale of Rs 450 crore and an offer for sale of Rs 150 crore. The company plans to use Rs 350 crore to repay borrowings.",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/bus-operator-chartered-speed-moves-towards-ipo-files-drhp-for-rs-600-crore-issue/articleshow/137228341.cms",
+     "published_at": "2027-01-02T10:15:32.000000Z",
+     "title": "Simply Good Foods: Q1 Earnings Preview; Awaiting The Turnaround",
+     "description": "The Simply Good Foods Company remains a hold, and a $12.50 price target implies roughly 4% downside, with FY27 a reset year.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981496-simply-good-foods-q1-earnings-preview-awaiting-the-turnaround",
      "entities": [
       {
-       "symbol": "HDFCBANK.NS",
+       "symbol": "SMPL",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6908
+       "country": "us",
+       "sentiment_score": 0.1531
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T10:15:00.000000Z",
+     "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+     "description": "Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them",
+     "source": "theregister.com",
+     "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+     "entities": [
+      {
+       "symbol": "MSFT.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.6249
       },
-      {
-       "symbol": "INFY.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6908
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-02T02:33:24.000000Z",
-     "title": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
-     "description": "Cash-strapped SpiceJet has pushed its June quarter results deadline to January 30, 2027, citing a change in statutory auditors. The delay comes amid mounting financial woes, flight cancellations and employee protests over unpaid salaries.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html",
-     "entities": [
-      {
-       "symbol": "SPICEJET.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.246063
-      },
-      {
-       "symbol": "SPICEJET.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.246063
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-02T02:10:26.000000Z",
-     "title": "Huawei Revenue Forecast to Exceed 1 Trillion Yuan in 2026, Reaching New High – Thailand Business News",
-     "description": "Huawei Targets Record Revenue Above 1 Trillion Yuan in 2026 as Chip Supply Remains Tight Huawei expects its revenue to exceed 1 trillion yuan, or roughly US$150",
-     "source": "thailand-business-news.com",
-     "url": "https://www.thailand-business-news.com/news/348817-huawei-revenue-forecast-to-exceed-1-trillion-yuan-in-2026-reaching-new-high",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": 0.4939
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-02T01:55:15.000000Z",
-     "title": "METASTONE Open-Sources Meta-Infer, a Long-Context Inference Engine for PCIe GPU Clusters",
-     "description": "METASTONE open-sourced Meta-Infer under Apache 2.0, a long-context inference engine for PCIe GPU clusters that it says delivers 1.66x to 2.79x the throughput of SGLang v1.0.1.",
-     "source": "pandaily.com",
-     "url": "https://pandaily.com/metastone-open-sources-meta-infer-long-context-pcie-gpu-inference",
-     "entities": [
       {
        "symbol": "NVDA.MI",
        "type": "equity",
        "country": "it",
-       "sentiment_score": 0.3612
+       "sentiment_score": 0
       }
      ]
     }
@@ -2815,23 +2804,17 @@
    [
     "discover",
     {
-     "published_at": "2027-01-02T01:37:43.000000Z",
-     "title": "Cupid says FY27 revenue could exceed ₹880 crore guidance, PAT to beat ₹275 crore target",
-     "description": "Cupid shares fell as much as 26% after the stock joined India’s derivatives market, giving traders a new way to bet against it. The decline followed a roughly 126-fold gain since 2021.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+     "published_at": "2027-01-02T10:04:25.000000Z",
+     "title": "ORIC Pharmaceuticals: Still In The 'Potential' Stage",
+     "description": "ORIC Pharmaceuticals' rinzimetostat matched Pfizer's 84% five-month progression-free survival in early studies, but Pfizer has a Phase 3 head start.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981494-oric-pharmaceuticals-still-in-potential-stage",
      "entities": [
       {
-       "symbol": "CUPID.BO",
+       "symbol": "ORIC",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.248
-      },
-      {
-       "symbol": "CUPID.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.248
+       "country": "us",
+       "sentiment_score": -0.418
       }
      ]
     }
@@ -2839,161 +2822,269 @@
    [
     "discover",
     {
-     "published_at": "2027-01-02T01:30:00.000000Z",
-     "title": "8th Pay Commission Arrears और Tax: किसे Form 39 से फ़ायदा, किसे नहीं (Level-wise उदाहरण)",
-     "description": "8th CPC arrears एक साथ मिले तो tax कितना? Level 6 पर शून्य, Level 8 पर ₹81,815 तक। Section 157 relief और Form 39 के कदम।",
-     "source": "simpletaxindia.net",
-     "url": "https://www.simpletaxindia.net/2027/01/blog-post_02.html",
+     "published_at": "2027-01-02T09:51:19.000000Z",
+     "title": "Clipper Realty: This 12% REIT Remains A Sell",
+     "description": "Clipper Realty is rated a Sell, as its 12.9% dividend yield is unsupported, and the May 2027 loan reset could add roughly $22.6 million in annual interest.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981492-clipper-realty-this-12-percent-reit-remains-a-sell",
      "entities": [
       {
-       "symbol": "AXISBANK.NS",
+       "symbol": "CLPR",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.21505
+       "country": "us",
+       "sentiment_score": 0.1366
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T09:13:56.000000Z",
+     "title": "UAE partially closes airspace after Iran conflict flares up",
+     "description": "UAE partially closes airspace amid Iran-Israel conflict, causing Dubai-bound disruptions as major carriers cancel flights and global air traffic concerns rise.",
+     "source": "thehindubusinessline.com",
+     "url": "https://www.thehindubusinessline.com/news/world/uae-partially-closes-airspace-after-iran-conflict-flares-up/article71883024.ece",
+     "entities": [
+      {
+       "symbol": "AIRN.MX",
+       "type": "equity",
+       "country": "mx",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T09:09:19.000000Z",
+     "title": "How to Build a Success Mindset Using the 5 Psychological Principles of Charlie Munger",
+     "description": "Charlie Munger, the late vice chairman of Berkshire Hathaway and Warren Buffett's longtime partner, argued that long-term success comes from avoiding",
+     "source": "newtraderu.com",
+     "url": "https://www.newtraderu.com/2027/01/02/how-to-build-a-success-mindset-using-the-5-psychological-principles-of-charlie-munger/",
+     "entities": [
+      {
+       "symbol": "BRKB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": -0.34
       },
       {
-       "symbol": "SBIN.NS",
+       "symbol": "BRKBD.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
+       "country": "ar",
+       "sentiment_score": -0.34
       },
       {
-       "symbol": "ICICIBANK.NS",
+       "symbol": "BRKBB.BA",
        "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "HDFCBANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
+       "country": "ar",
+       "sentiment_score": -0.34
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T08:59:56.000000Z",
+     "title": "NSE to introduce futures contracts on Bharat Bond Index",
+     "description": "The National Stock Exchange is set to launch corporate bond index futures on the Nifty Bharat Bond Index, offering investors new tools for portfolio hedging and risk management.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/nse-to-introduce-futures-contracts-on-bharat-bond-index/20270102.htm",
+     "entities": [
       {
        "symbol": "BANKINDIA.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.16895
-      },
+       "sentiment_score": 0.6486
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T08:23:14.000000Z",
+     "title": "Indonesian President Prabowo to visit Mukesh Ambani’s Jamnagar refinery for fuel talks",
+     "description": "Indonesian President Prabowo Subianto is expected to visit Reliance Industries’ Jamnagar refinery during a January trip to India. The visit may include talks on importing refined petroleum products, as Indonesia seeks to diversify fuel suppliers and secure supplies. Indonesia imports large quantitie",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-indonesian-president-prabowo-to-visit-mukesh-ambanis-jamnagar-refinery-for-fuel-talks/articleshow/137242732.cms",
+     "entities": [
       {
-       "symbol": "INDIANB.NS",
+       "symbol": "RELIANCEPP.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.264
-      },
+       "sentiment_score": 0.5292
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T08:08:21.000000Z",
+     "title": "Middle East Conflict Escalates: Kuwait Intercepts Iranian Missiles, Fordow Nuclear Site Hit",
+     "description": "The Middle East has entered a volatile new phase of conflict as Kuwait and Saudi Arabia reported intercepting hostile Iranian missile attacks early Saturday",
+     "source": "thestockmarketwatch.com",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/middle-east-conflict-escalates-kuwait-intercepts-iranian-missiles-fordow-nuclear-site-hit/77110/",
+     "entities": [
       {
-       "symbol": "INFY.NS",
+       "symbol": "0KZC.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3818
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T07:46:27.000000Z",
+     "title": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+     "description": "The 8th Pay Commission, oil prices, gold and silver, the rupee and interest rates could shape your finances in 2027, influencing household spending, savings, and investment returns. AI spending, corporate earnings and foreign fund flows will also affect where investment opportunities emerge.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-gold-oil-rupee-ai-spending-interest-rates-and-more-key-factors-to-watch-for-your-money-in-2027-11798871614897.html",
+     "entities": [
+      {
+       "symbol": "MAN50ETF.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.29295
+       "sentiment_score": 0.211425
       },
       {
-       "symbol": "IDFC.NS",
+       "symbol": "MANXT50ETF.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.6346
+       "sentiment_score": 0.211425
       },
       {
-       "symbol": "IFCI.NS",
+       "symbol": "MAESGETF.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.7925
+       "sentiment_score": 0.211425
       },
       {
-       "symbol": "AXISBANK-BL.NS",
+       "symbol": "MAFANG.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21505
+       "sentiment_score": 0.211425
       },
       {
-       "symbol": "ICDSLTD.NS",
+       "symbol": "MAFSETF.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.2732
-      },
+       "sentiment_score": 0.211425
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T07:17:31.000000Z",
+     "title": "The Binge and the Bill: Thailand’s Business Year, 2026 – Thailand Business News",
+     "description": "Thailand’s 2026 business year was defined by contrasts: record-breaking exports and an unprecedented trade deficit, a stock market shaken and then buoyed by AI",
+     "source": "thailand-business-news.com",
+     "url": "https://www.thailand-business-news.com/opinion/348837-the-binge-and-the-bill-thailands-business-year-2026",
+     "entities": [
       {
-       "symbol": "HDB.BA",
+       "symbol": "DLEGF",
        "type": "equity",
-       "country": "ar",
-       "sentiment_score": 0.29565
-      },
+       "country": "us",
+       "sentiment_score": 0.1027
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T06:41:51.000000Z",
+     "title": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+     "description": "Motilal Oswal sees stronger earnings prospects for BSE and Groww, driven by recovering derivatives volumes, rising retail participation, margin funding expansion and revenue diversification.",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms",
+     "entities": [
       {
-       "symbol": "AXISBANK.BO",
+       "symbol": "MPSLTD.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0.21505
+       "sentiment_score": 0.75625
+      },
+      {
+       "symbol": "MPSLTD.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.75625
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T06:32:07.000000Z",
+     "title": "42 mutual funds invest Rs 24,917 crore in IPO anchor books in 2026; ICICI Prudential MF takes the lead - IPO anchor books in 2026",
+     "description": "As IPO volumes have scaled, mutual funds have remained a key institutional pillar in the anchor book, providing both capital and signalling confidence to the broader market. In 2026 their reach widened across more issues, with the largest commitments coming from a few leading fund houses. Here are t",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/mf/analysis/42-mutual-funds-invest-rs-24917-crore-in-ipo-anchor-books-in-2026-icici-prudential-mf-takes-the-lead/slideshow/137241641.cms",
+     "entities": [
+      {
+       "symbol": "TVF2G.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TVF1G.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TVF2DZ.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TVF2D.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      },
+      {
+       "symbol": "TVF1GZ.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T05:05:05.000000Z",
+     "title": "Merger News: ACC-Ambuja Cements amalgamation becomes effective; check share swap ratio, record date",
+     "description": "Merger News: Ambuja Cement and ACC merger has become effective from January 1, 2027. The merger record date is January 13. Ambuja Cements and ACC have also fixed the share swap ratio or the merger ratio. ACC will cease to exist as a separate listed company.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html",
+     "entities": [
+      {
+       "symbol": "ACC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6597
       },
       {
        "symbol": "ACC.BO",
        "type": "equity",
        "country": "in",
-       "sentiment_score": -0.1027
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.064
-      },
-      {
-       "symbol": "HDFCBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29565
-      },
-      {
-       "symbol": "ICICIBANK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.1517
-      },
-      {
-       "symbol": "INDUSINDBK.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.14495
-      },
-      {
-       "symbol": "INFY.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.29295
-      },
-      {
-       "symbol": "IDFC.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.6346
-      },
-      {
-       "symbol": "BANKINDIA.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.16895
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.264
-      },
-      {
-       "symbol": "IFCI.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0.7925
-      },
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": -0.064
+       "sentiment_score": 0.498345
       }
      ]
     }
@@ -3001,317 +3092,23 @@
    [
     "discover",
     {
-     "published_at": "2027-01-01T22:04:17.000000Z",
-     "title": "How India's economy is poised for 7% growth in 2027",
-     "description": "India is projected to achieve around 7 per cent economic growth in 2027, driven by domestic demand and free trade agreements despite global headwinds and inflation.",
-     "source": "rediff.com",
-     "url": "https://www.rediff.com/business/report/india-economy-2027-growth-forecast-gdp-inflation-and-ftas/20270102.htm",
-     "entities": [
-      {
-       "symbol": "BANKBARODA.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": -0.128
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T20:57:59.000000Z",
-     "title": "H.B. Fuller Company Is Being Underestimated",
-     "description": "The bull case for H.B. Fuller Company: pricing gains supported third-quarter profit growth across all three segments; net leverage is 4.06.",
+     "published_at": "2027-01-02T04:35:00.000000Z",
+     "title": "Ingersoll Rand: Data Center-Related Order Growth Could Move The Needle Here (Upgrade)",
+     "description": "The bull case for Ingersoll Rand: organic orders rose 18%, and a $195 million data-centre order supports growth; FY2026 guidance also rose.",
      "source": "seekingalpha.com",
-     "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated",
+     "url": "https://seekingalpha.com/article/4981467-ingersoll-rand-data-centre-related-order-growth-could-move-the-needle-here",
      "entities": [
       {
-       "symbol": "FUL",
+       "symbol": "IR",
        "type": "equity",
        "country": "us",
-       "sentiment_score": -0.2732
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T20:17:09.000000Z",
-     "title": "Chicago. PhD Core Exam. Theory of Income, Employment, and Price Level. Winter Quarter, 1970",
-     "description": "The economics PhD Core examination in the theory of income, employment and price level at the U. of Chicago, Winter Qtr, 1970",
-     "source": "irwincollier.com",
-     "url": "https://www.irwincollier.com/chicago-phd-core-exam-theory-of-income-employment-and-price-level-winter-quarter-1970/",
-     "entities": [
-      {
-       "symbol": "0IL0.L",
-       "type": "equity",
-       "country": "gb",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMA",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAS",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAH",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAP",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAJ",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAG",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMFN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMFO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAK",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAN",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMFM",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAL",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAI",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      },
-      {
-       "symbol": "FNMAO",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T17:00:17.000000Z",
-     "title": "The best running headphones",
-     "description": "We tested more than a dozen earbuds to find the best headphones for running, whether you're outside on a jog or inside grinding on a treadmill.",
-     "source": "businessinsider.com",
-     "url": "https://www.businessinsider.com/guides/tech/best-running-headphones-tested",
-     "entities": [
-      {
-       "symbol": "SONY",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.8504
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:45:01.000000Z",
-     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Esco Technologies (ESE)",
-     "description": "Esco Technologies (ESE) possesses solid growth attributes, which could help it handily outperform the market.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053952/3-reasons-why-growth-investors-shouldnt-overlook-esco-technologies-ese?cid=CS-ZC-FT-fundamental_analysis|yseop_template_11_growth-3053952",
-     "entities": [
-      {
-       "symbol": "ESE",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.3818
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:37:27.000000Z",
-     "title": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
-     "description": "The recruitment comes amid a spate of cyberattacks targeting Indian banks, including State Bank of India, Bank of India, Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Axis Bank and Saraswat Bank.",
-     "source": "livemint.com",
-     "url": "https://www.livemint.com/industry/rbi-seeks-technology-ai-and-cybersecurity-experts-as-cyber-threats-mount-11798817550255.html",
-     "entities": [
-      {
-       "symbol": "SBKFF",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SBIN.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "MAHABANK.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "INDIANB.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "AXISBANK-BL.NS",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "SBIN.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      },
-      {
-       "symbol": "INDIANB.BO",
-       "type": "equity",
-       "country": "in",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:35:14.000000Z",
-     "title": "David Protein CEO: GLP-1 drugs killed diet trends—and is making the future of food harder to predict",
-     "description": "About 10% of the U.S. population has used GLP-1 drugs, helping to create a projected $82 billion market this year.",
-     "source": "fortune.com",
-     "url": "https://fortune.com/article/why-does-david-protein-ceo-say-diet-trends-are-over-because-of-glp-1s/",
-     "entities": [
-      {
-       "symbol": "MSCL.SN",
-       "type": "equity",
-       "country": "cl",
-       "sentiment_score": -0.3182
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:10:04.000000Z",
-     "title": "Will Aon (AON) Beat Estimates Again in Its Next Earnings Report?",
-     "description": "Aon (AON) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053938/will-aon-aon-beat-estimates-again-in-its-next-earnings-report?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053938",
-     "entities": [
-      {
-       "symbol": "AON",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:10:03.000000Z",
-     "title": "Why Virtu Financial (VIRT) is Poised to Beat Earnings Estimates Again",
-     "description": "Virtu Financial (VIRT) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053943/why-virtu-financial-virt-is-poised-to-beat-earnings-estimates-again?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053943",
-     "entities": [
-      {
-       "symbol": "VIRT",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0.25
-      }
-     ]
-    }
-   ],
-   [
-    "discover",
-    {
-     "published_at": "2027-01-01T16:10:03.000000Z",
-     "title": "Will Baker Hughes (BKR) Beat Estimates Again in Its Next Earnings Report?",
-     "description": "Baker Hughes (BKR) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
-     "source": "zacks.com",
-     "url": "https://www.zacks.com/stock/news/3053945/will-baker-hughes-bkr-beat-estimates-again-in-its-next-earnings-report?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053945",
-     "entities": [
-      {
-       "symbol": "BKR",
-       "type": "equity",
-       "country": "us",
-       "sentiment_score": 0
+       "sentiment_score": 0.52615
       }
      ]
     }
    ]
   ],
   "day": "2027-01-02",
-  "n": 8
+  "n": 16
  }
 }
