@@ -1,97 +1,96 @@
 {
- "updated": "2027-01-01T18:58:29+00:00",
+ "updated": "2027-01-02T04:16:31+00:00",
  "scores": {
-  "ANT": 10.074,
-  "GOOG": 8.762,
-  "SPCX": 4.367,
-  "SBKFF": 3.369,
-  "F": 2.875,
-  "NIO": 2.75,
-  "AAOI": 1.993,
-  "OKTA": 1.969,
-  "BORR": 1.938,
-  "DNZOY": 1.938,
-  "FTNT": 1.938,
-  "AIR": 1.938,
-  "GEHC": 1.938,
-  "GLW": 1.875,
-  "LEGN": 1.875,
-  "FIG": 1.875,
-  "TROW": 1.875,
-  "ADM": 1.5,
-  "GM": 1.5,
-  "LTOUF": 1.377,
-  "SNDK": 1.323,
-  "BYDDF": 1.0,
-  "FIVE": 1.0,
-  "CHTR": 1.0,
-  "NTSK": 1.0,
-  "SIG": 1.0,
-  "DCI": 1.0,
-  "LNG": 1.0,
-  "AEO": 1.0,
-  "CBRL": 1.0,
-  "MRAAY": 1.0,
-  "EADSF": 0.938,
-  "CMC": 0.915,
-  "PYPL": 0.75,
-  "SEDG": 0.5,
-  "OKE": 0.375,
-  "TDOC": 0.375
+  "GOOG": 8.381,
+  "ANT": 5.037,
+  "SBKFF": 3.748,
+  "SPCX": 3.183,
+  "ESE": 2.382,
+  "NIO": 2.375,
+  "VIRT": 2.25,
+  "AON": 2.0,
+  "BKR": 2.0,
+  "FIG": 1.938,
+  "LEGN": 1.938,
+  "GLW": 1.938,
+  "GM": 1.75,
+  "LNG": 1.5,
+  "NTSK": 1.5,
+  "MRAAY": 1.5,
+  "F": 1.438,
+  "FNMAN": 1.382,
+  "FNMA": 1.382,
+  "FNMAJ": 1.382,
+  "FNMAS": 1.382,
+  "FNMAL": 1.382,
+  "FNMAO": 1.382,
+  "FNMAH": 1.382,
+  "FNMAP": 1.382,
+  "FNMFM": 1.382,
+  "FNMFN": 1.382,
+  "FNMFO": 1.382,
+  "FNMAM": 1.382,
+  "FNMAI": 1.382,
+  "FNMAG": 1.382,
+  "FNMAK": 1.382,
+  "FNMAT": 1.382,
+  "FUL": 1.273,
+  "MRNA": 1.0,
+  "AAOI": 0.997,
+  "OKTA": 0.985,
+  "DNZOY": 0.969,
+  "FTNT": 0.969,
+  "BORR": 0.969,
+  "AIR": 0.969,
+  "GEHC": 0.969,
+  "TROW": 0.938,
+  "ADM": 0.75,
+  "LTOUF": 0.689,
+  "SNDK": 0.661,
+  "BYDDF": 0.5,
+  "CHTR": 0.5,
+  "AEO": 0.5,
+  "CBRL": 0.5,
+  "SIG": 0.5,
+  "DCI": 0.5,
+  "FIVE": 0.5,
+  "EADSF": 0.469,
+  "CMC": 0.458,
+  "PYPL": 0.375
  },
  "adaptive": [
-  "ANT",
   "GOOG",
-  "SPCX",
+  "ANT",
   "SBKFF",
-  "F",
+  "SPCX",
+  "ESE",
   "NIO",
-  "AAOI",
-  "OKTA",
-  "BORR",
-  "DNZOY",
-  "FTNT",
-  "AIR",
-  "GEHC",
-  "GLW",
-  "LEGN",
+  "VIRT",
+  "AON",
+  "BKR",
   "FIG",
-  "TROW",
-  "ADM",
+  "LEGN",
+  "GLW",
   "GM",
-  "LTOUF",
-  "SNDK",
-  "BYDDF",
-  "FIVE",
-  "CHTR",
-  "NTSK",
-  "SIG",
-  "DCI",
   "LNG",
-  "AEO",
-  "CBRL"
+  "NTSK",
+  "MRAAY",
+  "F",
+  "FNMAN",
+  "FNMA",
+  "FNMAJ",
+  "FNMAS",
+  "FNMAL",
+  "FNMAO",
+  "FNMAH",
+  "FNMAP",
+  "FNMFM",
+  "FNMFN",
+  "FNMFO",
+  "FNMAM",
+  "FNMAI"
  ],
  "names": {
-  "RTNTF": "Rio Tinto Ltd",
-  "RTPPF": "Rio Tinto PLC",
-  "BMY": "Bristol-Myers Squibb Company",
-  "RSVR": "Reservoir Media Inc",
-  "PPG": "PPG Industries, Inc.",
-  "TKOMY": "Tokio Marine Holdings Inc",
-  "MWH": "Solv Energy Inc",
-  "ESP": "Espey MFG & Electronics Corp",
-  "MAPS": "WM Technology Inc",
-  "MCB": "Metropolitan Bank Holding Corp",
-  "AIRI": "Air Industries Group",
-  "APPF": "AppFolio, Inc.",
-  "OXBR": "Oxbridge Re Holdings Ltd",
-  "LTOUF": "Larsen and Toubro Ltd",
-  "APAJF": "APA Group",
-  "IPWR": "Ideal Power Inc",
-  "QUIK": "Quicklogic Corp",
-  "MTVA": "MetaVia Inc",
-  "EBF": "Ennis Inc",
-  "MSS": "Maison Solutions Inc",
   "OCC": "Optical Cable Corp",
   "OPXS": "Optex Systems Holdings Inc",
   "CTXR": "Citius Pharmaceuticals Inc",
@@ -671,7 +670,27 @@
   "DCI": "Donaldson Co Inc",
   "LNG": "Cheniere Energy, Inc.",
   "AEO": "American Eagle Outfitters, Inc.",
-  "CBRL": "Cracker Barrel Old Country Store Inc"
+  "CBRL": "Cracker Barrel Old Country Store Inc",
+  "ESE": "ESCO Technologies Inc.",
+  "VIRT": "Virtu Financial, Inc.",
+  "AON": "Aon PLC",
+  "BKR": "Baker Hughes Company",
+  "MRAAY": "Murata Manufacturing Co., Ltd.",
+  "FNMAN": "Federal National Mortgage Association",
+  "FNMA": "Federal National Mortgage Association",
+  "FNMAJ": "Federal National Mortgage Association",
+  "FNMAS": "Federal National Mortgage Association",
+  "FNMAL": "Federal National Mortgage Association",
+  "FNMAO": "Federal National Mortgage Association",
+  "FNMAH": "Federal National Mortgage Association",
+  "FNMAP": "Federal National Mortgage Association",
+  "FNMFM": "Federal National Mortgage Association",
+  "FNMFN": "Federal National Mortgage Association",
+  "FNMFO": "Federal National Mortgage Association",
+  "FNMAM": "Federal National Mortgage Association",
+  "FNMAI": "Federal National Mortgage Association",
+  "ACP": "abrdn Income Credit Strategies Fund",
+  "LQWC": "LifeQuest World Corp"
  },
  "earn": {
   "AIR": {
@@ -2653,8 +2672,44 @@
   }
  },
  "mx": {
-  "t": "2027-01-01T18:58:29+00:00",
+  "t": "2027-01-02T04:16:31+00:00",
   "a": [
+   [
+    "watch",
+    {
+     "published_at": "2027-01-02T01:30:00.000000Z",
+     "title": "8th Pay Commission Arrears और Tax: किसे Form 39 से फ़ायदा, किसे नहीं (Level-wise उदाहरण)",
+     "description": "8th CPC arrears एक साथ मिले तो tax कितना? Level 6 पर शून्य, Level 8 पर ₹81,815 तक। Section 157 relief और Form 39 के कदम।",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2027/01/blog-post_02.html",
+     "entities": [
+      {
+       "symbol": "SBIN.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      }
+     ]
+    }
+   ],
    [
     "watch",
     {
@@ -2698,19 +2753,397 @@
     }
    ],
    [
-    "watch",
+    "discover",
     {
-     "published_at": "2027-01-01T13:32:49.000000Z",
-     "title": "Post Office FD interest rate 2027: 7.5% for 5 years with tax benefit; should you invest now? Check details",
-     "description": "The Post Office FD suits conservative savers who want a fixed, guaranteed return and can leave the money alone for five years.",
+     "published_at": "2027-01-02T02:33:24.000000Z",
+     "title": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
+     "description": "Cash-strapped SpiceJet has pushed its June quarter results deadline to January 30, 2027, citing a change in statutory auditors. The delay comes amid mounting financial woes, flight cancellations and employee protests over unpaid salaries.",
      "source": "livemint.com",
-     "url": "https://www.livemint.com/money/personal-finance/post-office-fd-interest-rate-2027-7-5-for-5-years-with-tax-benefit-should-you-invest-now-check-details-11798806763704.html",
+     "url": "https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html",
      "entities": [
+      {
+       "symbol": "SPICEJET.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.246063
+      },
+      {
+       "symbol": "SPICEJET.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.246063
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T02:10:26.000000Z",
+     "title": "Huawei Revenue Forecast to Exceed 1 Trillion Yuan in 2026, Reaching New High – Thailand Business News",
+     "description": "Huawei Targets Record Revenue Above 1 Trillion Yuan in 2026 as Chip Supply Remains Tight Huawei expects its revenue to exceed 1 trillion yuan, or roughly US$150",
+     "source": "thailand-business-news.com",
+     "url": "https://www.thailand-business-news.com/news/348817-huawei-revenue-forecast-to-exceed-1-trillion-yuan-in-2026-reaching-new-high",
+     "entities": [
+      {
+       "symbol": "MSCL.SN",
+       "type": "equity",
+       "country": "cl",
+       "sentiment_score": 0.4939
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T01:55:15.000000Z",
+     "title": "METASTONE Open-Sources Meta-Infer, a Long-Context Inference Engine for PCIe GPU Clusters",
+     "description": "METASTONE open-sourced Meta-Infer under Apache 2.0, a long-context inference engine for PCIe GPU clusters that it says delivers 1.66x to 2.79x the throughput of SGLang v1.0.1.",
+     "source": "pandaily.com",
+     "url": "https://pandaily.com/metastone-open-sources-meta-infer-long-context-pcie-gpu-inference",
+     "entities": [
+      {
+       "symbol": "NVDA.MI",
+       "type": "equity",
+       "country": "it",
+       "sentiment_score": 0.3612
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T01:37:43.000000Z",
+     "title": "Cupid says FY27 revenue could exceed ₹880 crore guidance, PAT to beat ₹275 crore target",
+     "description": "Cupid shares fell as much as 26% after the stock joined India’s derivatives market, giving traders a new way to bet against it. The decline followed a roughly 126-fold gain since 2021.",
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html",
+     "entities": [
+      {
+       "symbol": "CUPID.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.248
+      },
+      {
+       "symbol": "CUPID.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.248
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-02T01:30:00.000000Z",
+     "title": "8th Pay Commission Arrears और Tax: किसे Form 39 से फ़ायदा, किसे नहीं (Level-wise उदाहरण)",
+     "description": "8th CPC arrears एक साथ मिले तो tax कितना? Level 6 पर शून्य, Level 8 पर ₹81,815 तक। Section 157 relief और Form 39 के कदम।",
+     "source": "simpletaxindia.net",
+     "url": "https://www.simpletaxindia.net/2027/01/blog-post_02.html",
+     "entities": [
+      {
+       "symbol": "AXISBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
       {
        "symbol": "SBIN.NS",
        "type": "equity",
        "country": "in",
-       "sentiment_score": 0
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "ICICIBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "HDFCBANK.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "BANKINDIA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "INFY.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "IFCI.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      },
+      {
+       "symbol": "AXISBANK-BL.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ICDSLTD.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.2732
+      },
+      {
+       "symbol": "HDB.BA",
+       "type": "equity",
+       "country": "ar",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "AXISBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.21505
+      },
+      {
+       "symbol": "ACC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1027
+      },
+      {
+       "symbol": "SBIN.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.064
+      },
+      {
+       "symbol": "HDFCBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29565
+      },
+      {
+       "symbol": "ICICIBANK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.1517
+      },
+      {
+       "symbol": "INDUSINDBK.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.14495
+      },
+      {
+       "symbol": "INFY.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.29295
+      },
+      {
+       "symbol": "IDFC.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.6346
+      },
+      {
+       "symbol": "BANKINDIA.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.16895
+      },
+      {
+       "symbol": "INDIANB.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.264
+      },
+      {
+       "symbol": "IFCI.BO",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": 0.7925
+      },
+      {
+       "symbol": "SBKFF",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.064
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T22:04:17.000000Z",
+     "title": "How India's economy is poised for 7% growth in 2027",
+     "description": "India is projected to achieve around 7 per cent economic growth in 2027, driven by domestic demand and free trade agreements despite global headwinds and inflation.",
+     "source": "rediff.com",
+     "url": "https://www.rediff.com/business/report/india-economy-2027-growth-forecast-gdp-inflation-and-ftas/20270102.htm",
+     "entities": [
+      {
+       "symbol": "BANKBARODA.NS",
+       "type": "equity",
+       "country": "in",
+       "sentiment_score": -0.128
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T20:57:59.000000Z",
+     "title": "H.B. Fuller Company Is Being Underestimated",
+     "description": "The bull case for H.B. Fuller Company: pricing gains supported third-quarter profit growth across all three segments; net leverage is 4.06.",
+     "source": "seekingalpha.com",
+     "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated",
+     "entities": [
+      {
+       "symbol": "FUL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": -0.2732
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T20:17:09.000000Z",
+     "title": "Chicago. PhD Core Exam. Theory of Income, Employment, and Price Level. Winter Quarter, 1970",
+     "description": "The economics PhD Core examination in the theory of income, employment and price level at the U. of Chicago, Winter Qtr, 1970",
+     "source": "irwincollier.com",
+     "url": "https://www.irwincollier.com/chicago-phd-core-exam-theory-of-income-employment-and-price-level-winter-quarter-1970/",
+     "entities": [
+      {
+       "symbol": "0IL0.L",
+       "type": "equity",
+       "country": "gb",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMA",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAS",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAH",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAP",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAJ",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAG",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMFN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMFO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAK",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAN",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMFM",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAL",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAI",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
+      },
+      {
+       "symbol": "FNMAO",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -2729,6 +3162,24 @@
        "type": "equity",
        "country": "us",
        "sentiment_score": 0.8504
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T16:45:01.000000Z",
+     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Esco Technologies (ESE)",
+     "description": "Esco Technologies (ESE) possesses solid growth attributes, which could help it handily outperform the market.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053952/3-reasons-why-growth-investors-shouldnt-overlook-esco-technologies-ese?cid=CS-ZC-FT-fundamental_analysis|yseop_template_11_growth-3053952",
+     "entities": [
+      {
+       "symbol": "ESE",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.3818
       }
      ]
     }
@@ -2804,9 +3255,63 @@
       }
      ]
     }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T16:10:04.000000Z",
+     "title": "Will Aon (AON) Beat Estimates Again in Its Next Earnings Report?",
+     "description": "Aon (AON) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053938/will-aon-aon-beat-estimates-again-in-its-next-earnings-report?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053938",
+     "entities": [
+      {
+       "symbol": "AON",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T16:10:03.000000Z",
+     "title": "Why Virtu Financial (VIRT) is Poised to Beat Earnings Estimates Again",
+     "description": "Virtu Financial (VIRT) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053943/why-virtu-financial-virt-is-poised-to-beat-earnings-estimates-again?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053943",
+     "entities": [
+      {
+       "symbol": "VIRT",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0.25
+      }
+     ]
+    }
+   ],
+   [
+    "discover",
+    {
+     "published_at": "2027-01-01T16:10:03.000000Z",
+     "title": "Will Baker Hughes (BKR) Beat Estimates Again in Its Next Earnings Report?",
+     "description": "Baker Hughes (BKR) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+     "source": "zacks.com",
+     "url": "https://www.zacks.com/stock/news/3053945/will-baker-hughes-bkr-beat-estimates-again-in-its-next-earnings-report?cid=CS-ZC-FT-fundamental_analysis|yseop_template_7-3053945",
+     "entities": [
+      {
+       "symbol": "BKR",
+       "type": "equity",
+       "country": "us",
+       "sentiment_score": 0
+      }
+     ]
+    }
    ]
   ],
-  "day": "2027-01-01",
-  "n": 20
+  "day": "2027-01-02",
+  "n": 8
  }
 }
